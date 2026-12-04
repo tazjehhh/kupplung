@@ -9839,7 +9839,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34379001/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34379001/small.jpeg",
+        "caption": "Ackerhummel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 22204298",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74291919/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74291919/small.jpg",
+        "caption": "Ackerhummel ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) ajott, some rights reserved (CC BY) · iNaturalist Beob. 46844265",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34379001/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34379001/small.jpeg",
+        "caption": "Ackerhummel ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 22204298",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9963,7 +9991,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203236286/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203236286/small.jpg",
+        "caption": "Baumhummel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 120181136",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328770097/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328770097/small.jpg",
+        "caption": "Baumhummel ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) F. Bemmerlein-Lux, some rights reserved (CC BY) · iNaturalist Beob. 187933584",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82891335/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/82891335/small.jpeg",
+        "caption": "Baumhummel ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 52155415",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
