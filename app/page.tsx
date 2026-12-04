@@ -8,7 +8,7 @@ export default function Home() {
     <div className="space-y-10">
       <section>
         <span className="stamp">Phase 1 · Fundament</span>
-        <h1 className="font-display mt-4 text-5xl font-semibold text-primary">Naturkabinett</h1>
+        <h1 className="font-display mt-4 text-4xl font-semibold text-primary md:text-5xl">Naturkabinett</h1>
         <p className="mt-3 max-w-2xl text-soft">
           Zwischen Wunderkammer und Biolabor: {total} Arten Deutschlands erforschen, vergleichen und sicher bestimmen lernen.
         </p>

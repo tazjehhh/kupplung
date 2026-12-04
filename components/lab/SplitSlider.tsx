@@ -16,7 +16,7 @@ export function SplitSlider({ left, right, leftLabel = "♂", rightLabel = "♀"
         <span className="stamp absolute right-2 top-2 bg-surface">{rightLabel}</span>
       </div>
       <input type="range" min={0} max={100} value={v} onChange={(e) => setV(+e.target.value)}
-        aria-label={`Vergleich ${leftLabel} / ${rightLabel}`} className="mt-2 w-full accent-[var(--accent)]" />
+        aria-label={`Vergleich ${leftLabel} / ${rightLabel}`} className="mt-2 h-11 w-full accent-[var(--accent)]" />
     </div>
   );
 }

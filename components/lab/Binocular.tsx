@@ -12,6 +12,7 @@ export function Binocular({ src, alt, hotspots = [], lensPx = 170 }: {
   const [on, setOn] = useState(false);
   const [zi, setZi] = useState(0);
   const [pos, setPos] = useState({ x: 0.5, y: 0.5 });
+  const [touch, setTouch] = useState(false);
   const [pins, setPins] = useState(false);
   const [open, setOpen] = useState<number | null>(null);
   const zoom = ZOOMS[zi]!;
@@ -25,27 +26,28 @@ export function Binocular({ src, alt, hotspots = [], lensPx = 170 }: {
   }, []);
 
   const move = useCallback((e: React.PointerEvent) => {
+    setTouch(e.pointerType === "touch");
     const r = box.current!.getBoundingClientRect();
     setPos({ x: Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), y: Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)) });
   }, []);
 
   const w = box.current?.clientWidth ?? 600, h = box.current?.clientHeight ?? 400;
-  const lx = pos.x * w - lensPx / 2, ly = pos.y * h - lensPx / 2;
+  const lx = pos.x * w - lensPx / 2, ly = pos.y * h - lensPx / 2 - (touch ? lensPx * 0.75 : 0); // Touch: Lupe über dem Finger
 
   return (
     <figure>
       <div ref={box} className="card relative aspect-[3/2] w-full select-none overflow-hidden"
-        style={{ cursor: on ? "none" : "zoom-in" }} onPointerMove={move}
+        style={{ cursor: on ? "none" : "zoom-in", touchAction: on ? "none" : "pan-y" }} onPointerMove={move} onPointerDown={move}
         onClick={() => setOn((v) => !v)}
         onWheel={(e) => { if (on) { setZi((i) => Math.min(2, Math.max(0, i + (e.deltaY < 0 ? 1 : -1)))); } }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={src} alt={alt} className="h-full w-full object-cover" draggable={false} />
         {pins && hotspots.map((p, i) => (
           <button key={i} aria-label={p.label} onClick={(e) => { e.stopPropagation(); setOpen(open === i ? null : i); }}
-            className="mono absolute grid h-6 w-6 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-accent bg-surface text-[10px] text-accent"
+            className="mono absolute grid h-8 w-8 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-accent bg-surface text-[10px] text-accent"
             style={{ left: `${p.xPercent}%`, top: `${p.yPercent}%` }}>{i + 1}
             {open === i && (
-              <span className="card absolute left-7 top-0 z-10 w-52 p-2 text-left font-sans text-xs text-ink normal-case">
+              <span className="card absolute left-9 top-0 z-10 w-48 sm:w-52 p-2 text-left font-sans text-xs text-ink normal-case">
                 <b>{p.label}</b><br />{p.traitExplanation}</span>)}
           </button>))}
         {on && (
@@ -62,9 +64,12 @@ export function Binocular({ src, alt, hotspots = [], lensPx = 170 }: {
           </div>)}
       </div>
       <figcaption className="mono mt-2 flex flex-wrap items-center gap-4 text-xs text-soft">
-        <button onClick={() => setOn((v) => !v)} aria-pressed={on} className="underline decoration-dotted">Lupe [L] {on ? "an" : "aus"}</button>
-        <span>Zoom: Mausrad ({zoom}×)</span>
-        {hotspots.length > 0 && <button aria-pressed={pins} onClick={() => { setPins((v) => !v); setOpen(null); }} className="underline decoration-dotted">Merkmals-Pins {pins ? "ausblenden" : "aufdecken"}</button>}
+        <button onClick={() => setOn((v) => !v)} aria-pressed={on} className="min-h-11 underline decoration-dotted">Lupe <span className="hidden md:inline">[L] </span>{on ? "an" : "aus"}</button>
+        <span className="flex items-center gap-1">Zoom
+          <button aria-label="Weniger Zoom" onClick={() => setZi((i) => Math.max(0, i - 1))} className="grid h-11 w-11 place-items-center border border-line">−</button>
+          {zoom}×
+          <button aria-label="Mehr Zoom" onClick={() => setZi((i) => Math.min(2, i + 1))} className="grid h-11 w-11 place-items-center border border-line">+</button></span>
+        {hotspots.length > 0 && <button aria-pressed={pins} onClick={() => { setPins((v) => !v); setOpen(null); }} className="min-h-11 underline decoration-dotted">Merkmals-Pins {pins ? "ausblenden" : "aufdecken"}</button>}
       </figcaption>
     </figure>
   );

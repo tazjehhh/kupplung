@@ -59,7 +59,7 @@ export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemo
 
   return (
     <section aria-label={`Bioakustik ${label}`} className="card p-3">
-      <div className="relative cursor-crosshair"
+      <div className="relative cursor-crosshair" style={{ touchAction: "pan-y" }}
         onPointerDown={(e) => { drag.current = secAt(e); setLoop(null); e.currentTarget.setPointerCapture(e.pointerId); }}
         onPointerMove={(e) => { if (drag.current != null) { const s = secAt(e); setLoop([Math.min(drag.current, s), Math.max(drag.current, s)]); } }}
         onPointerUp={(e) => { const s = secAt(e);
@@ -73,10 +73,10 @@ export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemo
       </div>
       <audio ref={audio} src={src} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} />
       <div className="mono mt-2 flex flex-wrap items-center gap-3 text-xs">
-        <button onClick={toggle} className="border border-line px-3 py-1" aria-label={playing ? "Pause" : "Abspielen"}>{playing ? "❚❚" : "▶"} [A]</button>
-        {[0.5, 0.75, 1].map((r) => <button key={r} aria-pressed={rate === r} onClick={() => setRate(r)} className={`border px-2 py-1 ${rate === r ? "border-accent text-accent" : "border-line"}`}>{r}×</button>)}
-        <label className="flex items-center gap-1"><input type="checkbox" checked={keepPitch} onChange={(e) => setKeepPitch(e.target.checked)} />Tonhöhe halten</label>
-        {loop && <button onClick={() => setLoop(null)} className="underline">Loop löschen</button>}
+        <button onClick={toggle} className="min-h-11 min-w-11 border border-line px-3 py-1" aria-label={playing ? "Pause" : "Abspielen"}>{playing ? "❚❚" : "▶"} [A]</button>
+        {[0.5, 0.75, 1].map((r) => <button key={r} aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 min-w-11 border px-2 py-1 ${rate === r ? "border-accent text-accent" : "border-line"}`}>{r}×</button>)}
+        <label className="flex min-h-11 items-center gap-1"><input type="checkbox" checked={keepPitch} onChange={(e) => setKeepPitch(e.target.checked)} />Tonhöhe halten</label>
+        {loop && <button onClick={() => setLoop(null)} className="min-h-11 underline">Loop löschen</button>}
         <span className="text-soft">{t.toFixed(1)} / {meta.current.dur.toFixed(1)} s · Strophe ziehen = Loop</span>
       </div>
       {mnemonic && <p className="latin mt-2 text-soft">„{mnemonic}“</p>}

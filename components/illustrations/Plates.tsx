@@ -12,13 +12,13 @@ function Plate({ title, parts, children }: { title: string; parts: PlatePart[]; 
         {children}
         {parts.map((p) => (
           <g key={p.id} tabIndex={0} role="button" aria-label={`${p.label}: ${p.note}`} className="cursor-pointer outline-none"
-            onMouseEnter={() => setA(p.id)} onMouseLeave={() => setA(null)} onFocus={() => setA(p.id)} onBlur={() => setA(null)}>
-            <circle cx={p.x} cy={p.y} r="9" fill={a === p.id ? "var(--accent)" : "var(--surface)"} stroke="var(--accent)" />
+            onClick={() => setA(p.id)} onPointerEnter={(e) => e.pointerType === "mouse" && setA(p.id)} onPointerLeave={(e) => e.pointerType === "mouse" && setA(null)} onFocus={() => setA(p.id)} onBlur={() => setA(null)}>
+            <circle cx={p.x} cy={p.y} r="18" fill="transparent" stroke="none" /><circle cx={p.x} cy={p.y} r="9" fill={a === p.id ? "var(--accent)" : "var(--surface)"} stroke="var(--accent)" />
             <circle cx={p.x} cy={p.y} r="2" fill="var(--accent)" stroke="none" />
           </g>))}
       </svg>
       <figcaption className="mono min-h-10 text-xs text-soft">
-        {cur ? <><b className="text-ink">{cur.label}</b> – {cur.note}</> : `${title} · Messpunkte berühren`}
+        {cur ? <><b className="text-ink">{cur.label}</b> – {cur.note}</> : `${title} · Messpunkte antippen`}
       </figcaption>
     </figure>
   );

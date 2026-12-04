@@ -44,7 +44,7 @@ export default function Labor() {
   return (
     <div className="space-y-12">
       <header><span className="stamp">Phase 2 · Labor-Komponenten</span>
-        <h1 className="font-display mt-3 text-4xl text-primary">Labor-Werkbank</h1>
+        <h1 className="font-display mt-3 text-3xl text-primary md:text-4xl">Labor-Werkbank</h1>
         <p className="mt-2 max-w-2xl text-sm text-soft">Funktionsprüfung mit synthetischen Testdaten (Testbild, Testton) – keine echten Artenmedien. Diese gibt es ab Phase 3.</p></header>
       <section className="grid gap-6 lg:grid-cols-2">
         <div><h2 className="font-display mb-2 text-2xl">Digitales Binokular</h2><Binocular src={imgs[0]!} alt="Testbild" hotspots={PINS} /></div>
@@ -57,9 +57,9 @@ export default function Labor() {
         <div className="card mt-3 p-2"><ScaleComparison speciesCm={1.2} reference="coin" label="Beispielart (Testwert)" /></div></section>
       <section className="grid gap-6 md:grid-cols-2">
         <div><h2 className="font-display mb-2 text-2xl">Verbreitungskarte</h2>
-          <div className="flex gap-4"><GermanyMap regions={regions} />
-            <div className="mono flex flex-col gap-1 text-xs">{(["nordsee", "ostsee", "tiefland", "mittelgebirge", "alpen"] as RegionId[]).map((r) => (
-              <label key={r}><input type="checkbox" checked={regions.includes(r)} onChange={() => setRegions((x) => x.includes(r) ? x.filter((y) => y !== r) : [...x, r])} /> {r}</label>))}</div></div></div>
+          <div className="flex flex-wrap gap-4"><GermanyMap regions={regions} />
+            <div className="mono flex flex-col text-xs">{(["nordsee", "ostsee", "tiefland", "mittelgebirge", "alpen"] as RegionId[]).map((r) => (
+              <label key={r} className="flex min-h-11 items-center gap-2"><input type="checkbox" checked={regions.includes(r)} onChange={() => setRegions((x) => x.includes(r) ? x.filter((y) => y !== r) : [...x, r])} /> {r}</label>))}</div></div></div>
         <div><h2 className="font-display mb-2 text-2xl">Phänologie-Jahresuhr</h2><PhenologyWheel months={[11, 12, 1, 5, 6, 7]} label="Flugzeit" /></div>
       </section>
       <section><h2 className="font-display mb-2 text-2xl">Bioakustik-Labor</h2>
@@ -67,7 +67,7 @@ export default function Labor() {
       <section><h2 className="font-display mb-2 text-2xl">Anatomie-Tafeln</h2>
         <div className="grid gap-4 md:grid-cols-2"><BirdPlate /><PlantPlate /><InsectPlate /><FishPlate /><HerpPlate /><MolluscPlate /></div></section>
       <section><h2 className="font-display mb-2 text-2xl">Lebenszyklen</h2>
-        <select value={cycle} onChange={(e) => setCycle(e.target.value as CycleId)} className="mono mb-2 border border-line bg-surface p-1 text-xs" aria-label="Zyklus">
+        <select value={cycle} onChange={(e) => setCycle(e.target.value as CycleId)} className="mono mb-2 min-h-11 border border-line bg-surface px-2 text-xs" aria-label="Zyklus">
           {(Object.keys(CYCLES) as CycleId[]).map((c) => <option key={c} value={c}>{CYCLES[c].title}</option>)}</select>
         <div className="max-w-lg"><LifeCycle id={cycle} /></div></section>
     </div>

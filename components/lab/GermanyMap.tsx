@@ -11,7 +11,7 @@ export function GermanyMap({ regions, size = 260 }: { regions: RegionId[]; size?
   const on = (r: RegionId) => regions.includes(r);
   const fill = (r: RegionId) => (on(r) ? "var(--accent)" : "transparent");
   return (
-    <svg viewBox="0 0 300 400" width={size} height={(size * 4) / 3} role="img"
+    <svg viewBox="0 0 300 400" style={{ width: size, maxWidth: "100%", height: "auto" }} role="img"
       aria-label={`Verbreitung in Deutschland: ${regions.map((r) => REGIONS[r]).join(", ") || "keine Angabe"}`}>
       <defs><clipPath id="de"><path d={OUTLINE} /></clipPath></defs>
       <g clipPath="url(#de)">
