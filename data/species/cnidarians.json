@@ -1,0 +1,1313 @@
+[
+  {
+    "id": "DE-CNI-001",
+    "catalogNumber": "NK-DE-CNI-001",
+    "group": "cnidarians",
+    "names": {
+      "german": "Grüne Hydra",
+      "scientific": "Hydra viridissima",
+      "authorYear": "Pallas, 1766",
+      "english": "Green Hydra",
+      "etymology": "viridissima: lat. 'die Grünste'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Hydrozoa",
+      "order": "Anthoathecata",
+      "family": "Hydridae",
+      "genus": "Hydra",
+      "species": "viridissima"
+    },
+    "identification": {
+      "summary": "Kleiner Süßwasserpolyp, durch symbiotische Grünalgen (Chlorella) leuchtend grün. Tentakel kürzer als der Körper.",
+      "keyDiagnosticTraits": [
+        "Grasgrün durch Zoochlorellen",
+        "Tentakel kürzer als die Körpersäule",
+        "Körper ohne abgesetzten Stiel",
+        "Polyp 0,5–1,5 cm"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.5,
+          1.5
+        ],
+        "scaleReference": "matchstick"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Gemeine Hydra",
+          "distinctionCriteria": "Gemeine Hydra (Hydra vulgaris) ist weißlich-bräunlich ohne Algen und hat Tentakel etwa so lang wie bis länger als der Körper.",
+          "speciesId": "DE-CNI-002"
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teiche",
+        "Weiher",
+        "pflanzenreiche Stillgewässer"
+      ],
+      "distributionGermany": "Zerstreut in ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Kleinkrebse (Daphnien), dazu Photosyntheseprodukte der Algen.",
+      "ecologicalRole": "Kleinräuber im Zooplankton; Modell für Endosymbiose."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Keine bundesweite RL-Bewertung bekannt; Kategorie unsicher.",
+      "gbifKey": 5185758,
+      "gbifAcceptedName": "Hydra viridissima"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Grün = Algen-Untermieter."
+    }
+  },
+  {
+    "id": "DE-CNI-002",
+    "catalogNumber": "NK-DE-CNI-002",
+    "group": "cnidarians",
+    "names": {
+      "german": "Gemeine Hydra",
+      "scientific": "Hydra vulgaris",
+      "authorYear": "Pallas, 1766",
+      "english": "Freshwater Hydra",
+      "etymology": "Hydra: nach der vielköpfigen Hydra der griech. Sage (Regeneration)."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Hydrozoa",
+      "order": "Anthoathecata",
+      "family": "Hydridae",
+      "genus": "Hydra",
+      "species": "vulgaris"
+    },
+    "identification": {
+      "summary": "Weißlicher bis bräunlicher Süßwasserpolyp mit 5–7 Tentakeln, der sich mit der Fußscheibe an Pflanzen heftet. Vermehrt sich meist durch seitliche Knospung.",
+      "keyDiagnosticTraits": [
+        "Farbe weißlich, grau oder bräunlich (keine Algen)",
+        "Tentakel etwa körperlang oder länger",
+        "Häufig seitliche Knospen",
+        "Kann sich auf wenige mm kontrahieren"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.5,
+          2
+        ],
+        "scaleReference": "matchstick"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Grüne Hydra",
+          "distinctionCriteria": "Grüne Hydra ist durch Algen grün und hat kürzere Tentakel.",
+          "speciesId": "DE-CNI-001"
+        },
+        {
+          "speciesName": "Hydra oligactis",
+          "distinctionCriteria": "Hydra oligactis hat einen deutlich abgesetzten Stiel und sehr lange Tentakel (bis mehrfache Körperlänge)."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teiche",
+        "Seen",
+        "langsame Fließgewässer"
+      ],
+      "distributionGermany": "In ganz Deutschland häufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Wasserflöhe, Hüpferlinge, Insektenlarven.",
+      "ecologicalRole": "Kleinräuber; klassisches Labormodell für Regeneration."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5185782,
+      "gbifAcceptedName": "Hydra vulgaris"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "BANU Bronze"
+      ]
+    }
+  },
+  {
+    "id": "DE-CNI-003",
+    "catalogNumber": "NK-DE-CNI-003",
+    "group": "cnidarians",
+    "names": {
+      "german": "Süßwasserqualle",
+      "scientific": "Craspedacusta sowerbii",
+      "authorYear": "Lankester, 1880",
+      "english": "Freshwater Jellyfish",
+      "etymology": "sowerbii: nach dem Botaniker James Sowerby (Fund im Victoria-Seerosenbecken, London)."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Hydrozoa",
+      "order": "Limnomedusae",
+      "family": "Olindiidae",
+      "genus": "Craspedacusta",
+      "species": "sowerbii"
+    },
+    "identification": {
+      "summary": "Einzige Süßwasserqualle Mitteleuropas, ursprünglich aus China eingeschleppt. Die 2 cm großen Medusen erscheinen in warmen Sommern massenhaft in Baggerseen; der Polyp ist winzig und tentakellos.",
+      "keyDiagnosticTraits": [
+        "Meduse glasklar, 1–2,5 cm, mit Velum (Hydromeduse)",
+        "Hunderte Randtentakel verschiedener Länge",
+        "4 weißliche Gonaden entlang der Radiärkanäle",
+        "Polyp 1 mm, ohne Tentakel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1,
+          2.5
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "polyp_medusa",
+        "stages": [
+          {
+            "stageName": "Polyp",
+            "description": "Winziger tentakelloser Polyp, bildet Kolonien von 2–4 Köpfchen und Frustel; überdauert als Podocyste.",
+            "keyTraits": [
+              "ca. 1 mm",
+              "ohne Tentakel"
+            ],
+            "seasonMonths": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "stageName": "Meduse",
+            "description": "Freischwimmende Hydromeduse mit Velum, nur bei Wassertemperaturen >25 °C.",
+            "keyTraits": [
+              "1–2,5 cm",
+              "Velum",
+              "viele Randtentakel"
+            ],
+            "seasonMonths": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Ohrenqualle",
+          "distinctionCriteria": "Ohrenqualle lebt nur im Meer, ist viel größer (bis 40 cm) und hat kein Velum.",
+          "speciesId": "DE-CNI-004"
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Baggerseen",
+        "Talsperren",
+        "Teiche"
+      ],
+      "distributionGermany": "Neozoon; zerstreut in ganz Deutschland, Medusen nur in warmen Sommern.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Zooplankton.",
+      "ecologicalRole": "Neozoon ohne erkennbaren Schaden; Medusen meist eines Geschlechts (klonale Herkunft)."
+    },
+    "conservation": {
+      "redListGermany": "nb",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV. Neozoon."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Neozoon, daher RL 'nicht bewertet'.",
+      "gbifKey": 4408321,
+      "gbifAcceptedName": "Craspedacusta sowerbii"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-CNI-004",
+    "catalogNumber": "NK-DE-CNI-004",
+    "group": "cnidarians",
+    "names": {
+      "german": "Ohrenqualle",
+      "scientific": "Aurelia aurita",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Moon Jelly",
+      "etymology": "aurita: lat. 'geöhrt' – nach den ohrförmigen Gonaden."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Scyphozoa",
+      "order": "Semaeostomeae",
+      "family": "Ulmaridae",
+      "genus": "Aurelia",
+      "species": "aurita"
+    },
+    "identification": {
+      "summary": "Häufigste Qualle von Nord- und Ostsee, durchsichtig mit vier hufeisenförmigen, violetten Gonaden. Nesselt für Menschen kaum.",
+      "keyDiagnosticTraits": [
+        "4 hufeisen- bis ringförmige Gonaden (violett/rosa)",
+        "Zahlreiche kurze, feine Randtentakel",
+        "Flacher, durchsichtiger Schirm bis 40 cm",
+        "4 kurze Mundarme"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          40
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "polyp_medusa",
+        "stages": [
+          {
+            "stageName": "Planula",
+            "description": "Bewimperte, freischwimmende Larve aus der befruchteten Eizelle.",
+            "keyTraits": [
+              "wenige mm lang",
+              "bewimpert",
+              "setzt sich nach Tagen fest"
+            ]
+          },
+          {
+            "stageName": "Polyp (Scyphistoma)",
+            "description": "Festsitzender, wenige mm großer Polyp an Hartsubstrat; vermehrt sich ungeschlechtlich und überwintert.",
+            "keyTraits": [
+              "mm-groß",
+              "Tentakelkranz",
+              "an Steinen/Muscheln"
+            ],
+            "seasonMonths": [
+              10,
+              11,
+              12,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "stageName": "Ephyra",
+            "description": "Durch Strobilation (Querteilung) abgeschnürte, sternförmige Jungmeduse.",
+            "keyTraits": [
+              "wenige mm",
+              "8 gegabelte Randlappen"
+            ],
+            "seasonMonths": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "stageName": "Meduse",
+            "description": "Geschlechtliche, freischwimmende Generation.",
+            "keyTraits": [
+              "Schirm mit Gonaden",
+              "Tentakel/Mundarme"
+            ],
+            "seasonMonths": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Kompassqualle",
+          "distinctionCriteria": "Kompassqualle hat braune V-förmige Strahlen auf dem Schirm und 24 lange Tentakel.",
+          "speciesId": "DE-CNI-006"
+        },
+        {
+          "speciesName": "Feuerqualle",
+          "distinctionCriteria": "Gelbe Haarqualle ist gelb-rotbraun mit langen Tentakelbüscheln unter dem Schirm.",
+          "speciesId": "DE-CNI-005"
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "mild",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Küstengewässer",
+        "Häfen",
+        "Förden"
+      ],
+      "distributionGermany": "Nord- und Ostsee, in der Ostsee häufigste Qualle.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Zooplankton, Fischlarven.",
+      "ecologicalRole": "Konkurrent von Planktonfressern; Massenentwicklungen ('Blooms')."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2264442,
+      "gbifAcceptedName": "Aurelia aurita"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Vier Ohren-Ringe im Schirm."
+    }
+  },
+  {
+    "id": "DE-CNI-005",
+    "catalogNumber": "NK-DE-CNI-005",
+    "group": "cnidarians",
+    "names": {
+      "german": "Gelbe Haarqualle",
+      "germanAliases": [
+        "Feuerqualle"
+      ],
+      "scientific": "Cyanea capillata",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Lion's Mane Jellyfish",
+      "etymology": "capillata: lat. 'behaart' – nach den Tentakelbüscheln."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Scyphozoa",
+      "order": "Semaeostomeae",
+      "family": "Cyaneidae",
+      "genus": "Cyanea",
+      "species": "capillata"
+    },
+    "identification": {
+      "summary": "Große gelb- bis rotbraune Qualle mit Hunderten meterlanger Tentakel in acht Büscheln. Stark nesselnd ('Feuerqualle').",
+      "keyDiagnosticTraits": [
+        "Schirm gelb, orange bis rotbraun, bis 50 cm (in der Nordsee meist 20–30)",
+        "8 Büschel mit je 70–150 sehr langen Tentakeln unter dem Schirm",
+        "Gefaltete, vorhangartige Mundarme",
+        "Randlappen in 8 Gruppen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          50
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "polyp_medusa",
+        "stages": [
+          {
+            "stageName": "Planula",
+            "description": "Bewimperte, freischwimmende Larve aus der befruchteten Eizelle.",
+            "keyTraits": [
+              "wenige mm lang",
+              "bewimpert",
+              "setzt sich nach Tagen fest"
+            ]
+          },
+          {
+            "stageName": "Polyp (Scyphistoma)",
+            "description": "Festsitzender, wenige mm großer Polyp an Hartsubstrat; vermehrt sich ungeschlechtlich und überwintert.",
+            "keyTraits": [
+              "mm-groß",
+              "Tentakelkranz",
+              "an Steinen/Muscheln"
+            ],
+            "seasonMonths": [
+              10,
+              11,
+              12,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "stageName": "Ephyra",
+            "description": "Durch Strobilation (Querteilung) abgeschnürte, sternförmige Jungmeduse.",
+            "keyTraits": [
+              "wenige mm",
+              "8 gegabelte Randlappen"
+            ],
+            "seasonMonths": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "stageName": "Meduse",
+            "description": "Geschlechtliche, freischwimmende Generation.",
+            "keyTraits": [
+              "Schirm mit Gonaden",
+              "Tentakel/Mundarme"
+            ],
+            "seasonMonths": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Blaue Nesselqualle",
+          "distinctionCriteria": "Cyanea lamarckii ist blau-violett und kleiner (meist <20 cm)."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "toxic",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Offene Küstengewässer",
+        "Strände"
+      ],
+      "distributionGermany": "Nordsee, westliche Ostsee bis Kieler Bucht.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Zooplankton, Fische, andere Quallen.",
+      "ecologicalRole": "Räuber; Jungfische suchen Schutz zwischen den Tentakeln."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2264478,
+      "gbifAcceptedName": "Cyanea capillata"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Löwenmähne = Haarqualle, Finger weg."
+    }
+  },
+  {
+    "id": "DE-CNI-006",
+    "catalogNumber": "NK-DE-CNI-006",
+    "group": "cnidarians",
+    "names": {
+      "german": "Kompassqualle",
+      "scientific": "Chrysaora hysoscella",
+      "authorYear": "(Linnaeus, 1767)",
+      "english": "Compass Jellyfish",
+      "etymology": "Chrysaora: nach Chrysaor (griech. 'goldenes Schwert'), Sohn der Medusa."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Scyphozoa",
+      "order": "Semaeostomeae",
+      "family": "Pelagiidae",
+      "genus": "Chrysaora",
+      "species": "hysoscella"
+    },
+    "identification": {
+      "summary": "Weißlich-gelbe Qualle mit 16 braunen, V-förmigen Strahlen auf dem Schirm wie eine Kompassrose. Nesselt spürbar.",
+      "keyDiagnosticTraits": [
+        "16 braune V-förmige Streifen auf dem Schirm, zentral oft brauner Fleck",
+        "24 lange Randtentakel in 8 Gruppen à 3",
+        "4 lange gekräuselte Mundarme",
+        "Schirm bis 30 cm"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          30
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "polyp_medusa",
+        "stages": [
+          {
+            "stageName": "Planula",
+            "description": "Bewimperte, freischwimmende Larve aus der befruchteten Eizelle.",
+            "keyTraits": [
+              "wenige mm lang",
+              "bewimpert",
+              "setzt sich nach Tagen fest"
+            ]
+          },
+          {
+            "stageName": "Polyp (Scyphistoma)",
+            "description": "Festsitzender, wenige mm großer Polyp an Hartsubstrat; vermehrt sich ungeschlechtlich und überwintert.",
+            "keyTraits": [
+              "mm-groß",
+              "Tentakelkranz",
+              "an Steinen/Muscheln"
+            ],
+            "seasonMonths": [
+              10,
+              11,
+              12,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "stageName": "Ephyra",
+            "description": "Durch Strobilation (Querteilung) abgeschnürte, sternförmige Jungmeduse.",
+            "keyTraits": [
+              "wenige mm",
+              "8 gegabelte Randlappen"
+            ],
+            "seasonMonths": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "stageName": "Meduse",
+            "description": "Geschlechtliche, freischwimmende Generation.",
+            "keyTraits": [
+              "Schirm mit Gonaden",
+              "Tentakel/Mundarme"
+            ],
+            "seasonMonths": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Ohrenqualle",
+          "distinctionCriteria": "Ohrenqualle hat 4 ringförmige Gonaden statt brauner Strahlen und nur kurze Tentakel.",
+          "speciesId": "DE-CNI-004"
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "mild",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Küstengewässer"
+      ],
+      "distributionGermany": "Nordsee; in der Ostsee nur sporadisch im Westen.",
+      "distributionRegions": [
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Zooplankton, Rippenquallen, Fischlarven.",
+      "ecologicalRole": "Räuber im Plankton; protandrischer Zwitter."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5185425,
+      "gbifAcceptedName": "Chrysaora hysoscella"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Kompassrose auf dem Schirm."
+    }
+  },
+  {
+    "id": "DE-CNI-007",
+    "catalogNumber": "NK-DE-CNI-007",
+    "group": "cnidarians",
+    "names": {
+      "german": "Blumenkohlqualle",
+      "scientific": "Rhizostoma pulmo",
+      "authorYear": "(Macri, 1778)",
+      "english": "Barrel Jellyfish",
+      "etymology": "Rhizostoma: gr. 'Wurzelmund' – viele kleine Mundöffnungen statt eines Mundes."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Scyphozoa",
+      "order": "Rhizostomeae",
+      "family": "Rhizostomatidae",
+      "genus": "Rhizostoma",
+      "species": "pulmo"
+    },
+    "identification": {
+      "summary": "Sehr große, feste, milchig-weiße Qualle mit blauviolettem Schirmrand und massigen, blumenkohlartigen Mundarmen. Ohne Randtentakel.",
+      "keyDiagnosticTraits": [
+        "Glockenförmiger, fester Schirm bis 60 cm",
+        "Schirmrand blau-violett gesäumt",
+        "8 verwachsene, krausige Mundarme mit keulenförmigen Enden",
+        "Keine Randtentakel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          60
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "polyp_medusa",
+        "stages": [
+          {
+            "stageName": "Planula",
+            "description": "Bewimperte, freischwimmende Larve aus der befruchteten Eizelle.",
+            "keyTraits": [
+              "wenige mm lang",
+              "bewimpert",
+              "setzt sich nach Tagen fest"
+            ]
+          },
+          {
+            "stageName": "Polyp (Scyphistoma)",
+            "description": "Festsitzender, wenige mm großer Polyp an Hartsubstrat; vermehrt sich ungeschlechtlich und überwintert.",
+            "keyTraits": [
+              "mm-groß",
+              "Tentakelkranz",
+              "an Steinen/Muscheln"
+            ],
+            "seasonMonths": [
+              10,
+              11,
+              12,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "stageName": "Ephyra",
+            "description": "Durch Strobilation (Querteilung) abgeschnürte, sternförmige Jungmeduse.",
+            "keyTraits": [
+              "wenige mm",
+              "8 gegabelte Randlappen"
+            ],
+            "seasonMonths": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "stageName": "Meduse",
+            "description": "Geschlechtliche, freischwimmende Generation.",
+            "keyTraits": [
+              "Schirm mit Gonaden",
+              "Tentakel/Mundarme"
+            ],
+            "seasonMonths": [
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Ohrenqualle",
+          "distinctionCriteria": "Ohrenqualle ist flach, dünn, mit feinen Randtentakeln und 4 Gonadenringen.",
+          "speciesId": "DE-CNI-004"
+        },
+        {
+          "speciesName": "Rhizostoma octopus",
+          "distinctionCriteria": "Wird teils als eigene atlantische Art geführt; Abgrenzung zu R. pulmo umstritten."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "mild",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Küstengewässer",
+        "Ästuare"
+      ],
+      "distributionGermany": "Nordsee, v. a. Spätsommer; in der Ostsee fehlend.",
+      "distributionRegions": [
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Feines Plankton, über die Mundporen aufgenommen.",
+      "ecologicalRole": "Planktonfresser; Massenauftreten in warmen Jahren."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Nordsee-Populationen werden in der Literatur oft als Rhizostoma octopus geführt; GBIF akzeptiert R. pulmo.",
+      "gbifKey": 5185453,
+      "gbifAcceptedName": "Rhizostoma pulmo"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-CNI-008",
+    "catalogNumber": "NK-DE-CNI-008",
+    "group": "cnidarians",
+    "names": {
+      "german": "Seenelke",
+      "scientific": "Metridium senile",
+      "authorYear": "(Linnaeus, 1761)",
+      "english": "Plumose Anemone",
+      "etymology": "senile: lat. 'greisenhaft' – nach dem weißen 'Haarschopf' der Tentakel."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Anthozoa",
+      "order": "Actiniaria",
+      "family": "Metridiidae",
+      "genus": "Metridium",
+      "species": "senile"
+    },
+    "identification": {
+      "summary": "Hohe Seeanemone mit federbuschartiger Krone aus Hunderten feiner Tentakel. Weiß, orange oder bräunlich, häufig an Hafenmauern und Wracks.",
+      "keyDiagnosticTraits": [
+        "Glatte, hohe Säule bis 30 cm",
+        "Mundscheibe gelappt, mit >1000 kurzen, feinen Tentakeln (Federbusch)",
+        "Kragen (Parapet) unter der Tentakelkrone",
+        "Farbe weiß, orange oder braun"
+      ],
+      "measurements": {
+        "heightCm": [
+          5,
+          30
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Pferdeaktinie",
+          "distinctionCriteria": "Pferdeaktinie ist klein (bis 7 cm), meist rot, mit ca. 190 dickeren Tentakeln und blauen Randkugeln.",
+          "speciesId": "DE-CNI-009"
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "mild",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Hartsubstrat",
+        "Hafenmolen",
+        "Wracks",
+        "Sublitoral"
+      ],
+      "distributionGermany": "Nordsee (Helgoland, Häfen), westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton, mit den Tentakeln gefiltert.",
+      "ecologicalRole": "Dominante Hartbodenart; vermehrt sich klonal durch Fußlazeration."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5183974,
+      "gbifAcceptedName": "Metridium senile"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-CNI-009",
+    "catalogNumber": "NK-DE-CNI-009",
+    "group": "cnidarians",
+    "names": {
+      "german": "Pferdeaktinie",
+      "scientific": "Actinia equina",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Beadlet Anemone",
+      "etymology": "equina: lat. 'pferdeartig'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Anthozoa",
+      "order": "Actiniaria",
+      "family": "Actiniidae",
+      "genus": "Actinia",
+      "species": "equina"
+    },
+    "identification": {
+      "summary": "Kleine, meist rote Seeanemone der Gezeitenzone, die sich bei Ebbe zu einem glänzenden Gallertknopf zusammenzieht. Unter dem Tentakelrand sitzt ein Kranz blauer Nesselkugeln (Akrorhagi).",
+      "keyDiagnosticTraits": [
+        "Säule glatt, glänzend, meist rot (auch grün/braun)",
+        "Kranz leuchtend blauer Randkugeln (Akrorhagi)",
+        "Ca. 190 Tentakel in 6 Kreisen",
+        "Höhe bis 7 cm; bei Ebbe roter Gallertknopf"
+      ],
+      "measurements": {
+        "heightCm": [
+          2,
+          7
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Dickhörnige Seerose",
+          "distinctionCriteria": "Dickhörnige Seerose (Urticina felina) hat eine warzige, mit Steinchen besetzte Säule und dicke, gebänderte Tentakel.",
+          "speciesId": "DE-CNI-010"
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "mild",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Felsküste",
+        "Gezeitenzone",
+        "Molen"
+      ],
+      "distributionGermany": "In Deutschland v. a. Helgoland; vereinzelt Buhnen der Nordseeküste.",
+      "distributionRegions": [
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleine Krebse, Würmer, Fische.",
+      "ecologicalRole": "Räuber der Gezeitenzone; brütet Junge im Gastralraum aus."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2256559,
+      "gbifAcceptedName": "Actinia equina"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Pferdeaktinie = rote 'Tomate' mit blauen Perlen."
+    }
+  },
+  {
+    "id": "DE-CNI-010",
+    "catalogNumber": "NK-DE-CNI-010",
+    "group": "cnidarians",
+    "names": {
+      "german": "Dickhörnige Seerose",
+      "scientific": "Urticina felina",
+      "authorYear": "(Linnaeus, 1761)",
+      "english": "Dahlia Anemone",
+      "etymology": "felina: lat. 'katzenartig'; Urticina: lat. urtica 'Brennnessel'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Anthozoa",
+      "order": "Actiniaria",
+      "family": "Actiniidae",
+      "genus": "Urticina",
+      "species": "felina"
+    },
+    "identification": {
+      "summary": "Große, bunte Seeanemone mit warziger, oft mit Kies und Schalenstücken getarnter Säule. Tentakel dick, kurz und oft hell gebändert.",
+      "keyDiagnosticTraits": [
+        "Säule mit klebrigen Warzen, oft mit Steinchen bedeckt",
+        "Ca. 80–160 dicke, kurze, gebänderte Tentakel",
+        "Mundscheibe bis 12 cm, sehr variabel gefärbt (rot, grün, gelb)",
+        "Keine blauen Randkugeln"
+      ],
+      "measurements": {
+        "heightCm": [
+          5,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Pferdeaktinie",
+          "distinctionCriteria": "Pferdeaktinie hat glatte, glänzende Säule und blaue Akrorhagi.",
+          "speciesId": "DE-CNI-009"
+        },
+        {
+          "speciesName": "Seenelke",
+          "distinctionCriteria": "Seenelke hat Hunderte feine Tentakel (Federbusch) und glatte Säule.",
+          "speciesId": "DE-CNI-008"
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "mild",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Felsküste",
+        "Sublitoral",
+        "Hartsubstrat"
+      ],
+      "distributionGermany": "Helgoland und Nordsee-Hartsubstrate, westliche Ostsee selten.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Krebse, Fische, Seeigel.",
+      "ecologicalRole": "Räuber des Hartbodens."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2256780,
+      "gbifAcceptedName": "Urticina felina"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  }
+]

@@ -1,0 +1,435 @@
+[
+  {
+    "id": "DE-LAM-001",
+    "catalogNumber": "NK-DE-LAM-001",
+    "group": "lampreys",
+    "names": {
+      "german": "Bachneunauge",
+      "scientific": "Lampetra planeri",
+      "authorYear": "(Bloch, 1784)",
+      "english": "European Brook Lamprey"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Petromyzonti",
+      "order": "Petromyzontiformes",
+      "family": "Petromyzontidae",
+      "genus": "Lampetra",
+      "species": "planeri"
+    },
+    "identification": {
+      "summary": "Kleine, nicht parasitische Neunaugenart der Bäche; adulte Tiere nehmen keine Nahrung auf und sterben nach dem Laichen.",
+      "keyDiagnosticTraits": [
+        "Rückenflossen berühren sich bzw. sind verbunden",
+        "Zähne der Saugscheibe stumpf, wenige",
+        "Adult nur 12–17 cm, nicht wandernd"
+      ],
+      "measurements": {
+        "lengthCm": [
+          12,
+          17
+        ],
+        "weightGrams": [
+          2,
+          10
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "ammocoete",
+        "stages": [
+          {
+            "stageName": "Querder (Larve)",
+            "description": "Querderphase 3–6 Jahre im Sediment.",
+            "keyTraits": [
+              "augenlos (Augen unter der Haut)",
+              "hufeisenförmiges Mundsegel statt Saugmund",
+              "lebt eingegraben im Feinsediment, filtriert"
+            ]
+          },
+          {
+            "stageName": "Adulttier",
+            "description": "Nach Metamorphose mit Saugmund, entwickelten Augen und silbriger oder bräunlicher Färbung.",
+            "keyTraits": [
+              "Saugscheibe mit Hornzähnen",
+              "7 Kiemenöffnungen"
+            ],
+            "seasonMonths": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Flussneunauge",
+          "distinctionCriteria": "Flussneunauge ist adult größer (30–40 cm), silbrig, hat scharfe Saugscheibenzähne und getrennte Rückenflossen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Forellen- bis Barbenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bach",
+        "kleiner Fluss mit Sandbänken"
+      ],
+      "distributionGermany": "Mittelgebirge und Tiefland verbreitet.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Querder: Detritus, Diatomeen (Filtrierer); Adulte fressen nicht.",
+      "ecologicalRole": "Sedimentumlagerung; Indikator für Feinsedimentqualität."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang II; nach BArtSchV besonders geschützt; fischereirechtlich ganzjährig geschont."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2421402,
+      "gbifAcceptedName": "Lampetra planeri"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-LAM-002",
+    "catalogNumber": "NK-DE-LAM-002",
+    "group": "lampreys",
+    "names": {
+      "german": "Flussneunauge",
+      "germanAliases": [
+        "Pricke"
+      ],
+      "scientific": "Lampetra fluviatilis",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European River Lamprey"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Petromyzonti",
+      "order": "Petromyzontiformes",
+      "family": "Petromyzontidae",
+      "genus": "Lampetra",
+      "species": "fluviatilis"
+    },
+    "identification": {
+      "summary": "Anadromes Neunauge, das im Meer an Fischen parasitiert und zum Laichen in Flüsse aufsteigt.",
+      "keyDiagnosticTraits": [
+        "Adult 30–40 cm, silbrig-blaugrau",
+        "Rückenflossen deutlich getrennt",
+        "scharfe Hornzähne auf der Saugscheibe"
+      ],
+      "measurements": {
+        "lengthCm": [
+          25,
+          45
+        ],
+        "weightGrams": [
+          30,
+          150
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "ammocoete",
+        "stages": [
+          {
+            "stageName": "Querder (Larve)",
+            "description": "Querderphase 3–5 Jahre, dann Metamorphose und Abwanderung ins Meer.",
+            "keyTraits": [
+              "augenlos (Augen unter der Haut)",
+              "hufeisenförmiges Mundsegel statt Saugmund",
+              "lebt eingegraben im Feinsediment, filtriert"
+            ]
+          },
+          {
+            "stageName": "Adulttier",
+            "description": "Nach Metamorphose mit Saugmund, entwickelten Augen und silbriger oder bräunlicher Färbung.",
+            "keyTraits": [
+              "Saugscheibe mit Hornzähnen",
+              "7 Kiemenöffnungen"
+            ],
+            "seasonMonths": [
+              10,
+              11,
+              12,
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Meerneunauge",
+          "distinctionCriteria": "Meerneunauge ist viel größer (bis 1 m) und deutlich marmoriert."
+        },
+        {
+          "speciesName": "Bachneunauge",
+          "distinctionCriteria": "Bachneunauge bleibt klein und hat stumpfe Zähne."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Laichplätze in Äschen-/Barbenregion; adult Küste"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "Ästuar",
+        "Küste"
+      ],
+      "distributionGermany": "Elbe, Weser, Ems, Rhein, Ostseezuflüsse.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Querder: Detritus; adult im Meer Blut und Gewebe von Fischen.",
+      "ecologicalRole": "Wanderart; Nährstofftransport."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [
+        "II",
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)",
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "FFH Anhang II und V; nach BArtSchV besonders geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL Freyhof 2009 nach bestem Wissen 3.",
+      "gbifKey": 2421365,
+      "gbifAcceptedName": "Lampetra fluviatilis"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-LAM-003",
+    "catalogNumber": "NK-DE-LAM-003",
+    "group": "lampreys",
+    "names": {
+      "german": "Meerneunauge",
+      "scientific": "Petromyzon marinus",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Sea Lamprey"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Petromyzonti",
+      "order": "Petromyzontiformes",
+      "family": "Petromyzontidae",
+      "genus": "Petromyzon",
+      "species": "marinus"
+    },
+    "identification": {
+      "summary": "Größtes Neunauge, anadrom; parasitiert an Meeresfischen und laicht in Kiesbetten großer Flüsse.",
+      "keyDiagnosticTraits": [
+        "bis 1 m lang",
+        "Rücken deutlich dunkel marmoriert",
+        "Saugscheibe mit vielen radiären Zahnreihen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          60,
+          100
+        ],
+        "weightGrams": [
+          800,
+          2500
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "ammocoete",
+        "stages": [
+          {
+            "stageName": "Querder (Larve)",
+            "description": "Querderphase 5–7 Jahre.",
+            "keyTraits": [
+              "augenlos (Augen unter der Haut)",
+              "hufeisenförmiges Mundsegel statt Saugmund",
+              "lebt eingegraben im Feinsediment, filtriert"
+            ]
+          },
+          {
+            "stageName": "Adulttier",
+            "description": "Nach Metamorphose mit Saugmund, entwickelten Augen und silbriger oder bräunlicher Färbung.",
+            "keyTraits": [
+              "Saugscheibe mit Hornzähnen",
+              "7 Kiemenöffnungen"
+            ],
+            "seasonMonths": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Flussneunauge",
+          "distinctionCriteria": "Flussneunauge ist kleiner und einfarbig silbrig."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Laichplätze in Barbenregion; adult marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Fluss",
+        "Ästuar",
+        "Meer"
+      ],
+      "distributionGermany": "Rhein, Elbe, Weser, Ems; selten.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Querder: Detritus; adult Blut von Fischen.",
+      "ecologicalRole": "Wanderart."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)",
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "FFH Anhang II; nach BArtSchV besonders geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL Freyhof 2009 nach bestem Wissen V.",
+      "gbifKey": 8236498,
+      "gbifAcceptedName": "Petromyzon marinus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  }
+]

@@ -1,0 +1,5887 @@
+[
+  {
+    "id": "DE-FIS-001",
+    "catalogNumber": "NK-DE-FIS-001",
+    "group": "fish",
+    "names": {
+      "german": "Bachforelle",
+      "germanAliases": [
+        "Meerforelle",
+        "Seeforelle"
+      ],
+      "scientific": "Salmo trutta",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Brown Trout / Sea Trout"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Salmoniformes",
+      "family": "Salmonidae",
+      "genus": "Salmo",
+      "species": "trutta"
+    },
+    "identification": {
+      "summary": "Salmonide kühler, sauerstoffreicher Bäche; die anadrome Form heißt Meerforelle, die Seeform Seeforelle. Alle Formen gehören zu einer Art.",
+      "keyDiagnosticTraits": [
+        "Fettflosse vorhanden",
+        "rote und schwarze Punkte, rote oft hell umrandet (Bachform)",
+        "Maul reicht bis hinter das Auge",
+        "Schwanzflosse kaum eingebuchtet"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          80
+        ],
+        "weightGrams": [
+          200,
+          10000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Lachs",
+          "distinctionCriteria": "Lachs hat einen schmaleren Schwanzstiel und eine eingebuchtete Schwanzflosse; sein Oberkiefer endet unter dem Auge, bei der Meerforelle dahinter."
+        },
+        {
+          "speciesName": "Regenbogenforelle",
+          "distinctionCriteria": "Regenbogenforelle hat einen rosa Seitenstreif und schwarze Punkte auch auf der Schwanzflosse, die Bachforelle rote Punkte und keine gepunktete Schwanzflosse."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Forellenregion (Epirhithral/Metarhithral); Meerforelle anadrom (Küste ↔ Fließgewässer)"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bach",
+        "Fluss (Oberlauf)",
+        "Küstengewässer (Meerforelle)"
+      ],
+      "distributionGermany": "Mittelgebirge und Alpen verbreitet, im Tiefland in kühlen Bächen; Meerforelle in Nord- und Ostseezuflüssen.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Insektenlarven, Anflugnahrung, Bachflohkrebse, größere Tiere auch Fische.",
+      "ecologicalRole": "Leitart der Forellenregion; Wirt der Flussperlmuschel-Glochidien."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Fischereirechtlich geregelt (Schonzeit meist Oktober bis Februar, Mindestmaß je Land); kein Artenschutzstatus nach BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Bach- und Meerforelle als eine Art (Salmo trutta) geführt; RL gilt für die Art insgesamt, regionale Formen teils gefährdet.",
+      "gbifKey": 8215487,
+      "gbifAcceptedName": "Salmo trutta"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-002",
+    "catalogNumber": "NK-DE-FIS-002",
+    "group": "fish",
+    "names": {
+      "german": "Atlantischer Lachs",
+      "germanAliases": [
+        "Lachs",
+        "Salm"
+      ],
+      "scientific": "Salmo salar",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Atlantic Salmon"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Salmoniformes",
+      "family": "Salmonidae",
+      "genus": "Salmo",
+      "species": "salar"
+    },
+    "identification": {
+      "summary": "Großer anadromer Salmonide, der in Deutschland um 1950 ausstarb und seither in Rhein, Elbe, Weser und Ems wiederangesiedelt wird.",
+      "keyDiagnosticTraits": [
+        "Fettflosse",
+        "schlanker Schwanzstiel, Schwanzflosse eingebuchtet",
+        "Oberkiefer endet unter dem Auge",
+        "wenige x-förmige schwarze Flecken, meist über der Seitenlinie"
+      ],
+      "measurements": {
+        "lengthCm": [
+          50,
+          120
+        ],
+        "weightGrams": [
+          2000,
+          20000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Laichzeit: Männchen mit Laichhaken.",
+        "maleTraits": [
+          "Unterkiefer hakenförmig (Laichhaken)",
+          "Laichkleid rötlich"
+        ],
+        "femaleTraits": [
+          "kein Laichhaken",
+          "Körper fülliger"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Meerforelle",
+          "distinctionCriteria": "Meerforelle hat einen dickeren Schwanzstiel, gerade Schwanzflosse und einen Oberkiefer bis hinter das Auge."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschen-/Barbenregion als Laichgebiet (Kiesbänke); Jungfische in Forellen-/Äschenregion; adult marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Fluss",
+        "Kiesbank",
+        "Meer"
+      ],
+      "distributionGermany": "Wiederansiedlungsbestände in Rhein-, Weser-, Elbe- und Emssystem; Wanderung durch Nord- und Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Juvenil Insektenlarven; im Meer Fische und Krebse; im Süßwasser nach Aufstieg keine Nahrungsaufnahme.",
+      "ecologicalRole": "Nährstofftransport Meer→Fluss; Zeigerart für Durchgängigkeit."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II",
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)",
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "FFH Anhang II und V (nur Süßwasserbestände); in den meisten Ländern ganzjährig geschont."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie 1 nach Freyhof 2009 (Süßwasser); Bestand nur durch Besatz.",
+      "gbifKey": 7595433,
+      "gbifAcceptedName": "Salmo salar"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-003",
+    "catalogNumber": "NK-DE-FIS-003",
+    "group": "fish",
+    "names": {
+      "german": "Äsche",
+      "scientific": "Thymallus thymallus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Grayling"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Salmoniformes",
+      "family": "Salmonidae",
+      "genus": "Thymallus",
+      "species": "thymallus"
+    },
+    "identification": {
+      "summary": "Salmonide mit fahnenartig großer Rückenflosse; Leitfisch der nach ihr benannten Äschenregion.",
+      "keyDiagnosticTraits": [
+        "sehr hohe, lange Rückenflosse",
+        "Fettflosse vorhanden",
+        "kleines Maul, birnenförmige Pupille",
+        "Geruch nach Thymian (frisch gefangen)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          25,
+          50
+        ],
+        "weightGrams": [
+          200,
+          1500
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Rückenflosse des ♂ größer und farbiger.",
+        "maleTraits": [
+          "Rückenflosse groß, nach hinten verlängert, violett-rot gesäumt"
+        ],
+        "femaleTraits": [
+          "Rückenflosse kleiner, vorn höher"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Bachforelle",
+          "distinctionCriteria": "Bachforelle hat eine kurze Rückenflosse und rote Punkte, die Äsche eine fahnenartige Rückenflosse und nur wenige schwarze Flecken."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschenregion (Hyporhithral)"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss mit Kiesgrund",
+        "sommerkühler Mittellauf"
+      ],
+      "distributionGermany": "Mittelgebirge und Alpenvorland, im Norden selten.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenbewohnende Insektenlarven, Anflugnahrung.",
+      "ecologicalRole": "Leitart der Äschenregion; empfindlich gegenüber Kormoranfraß und Erwärmung."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang V; Schonzeit im Frühjahr (Laichzeit März–Mai), oft ganzjährige Schonung."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL Freyhof 2009: 2.",
+      "gbifKey": 5203999,
+      "gbifAcceptedName": "Thymallus thymallus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-004",
+    "catalogNumber": "NK-DE-FIS-004",
+    "group": "fish",
+    "names": {
+      "german": "Groppe",
+      "germanAliases": [
+        "Mühlkoppe",
+        "Westgroppe"
+      ],
+      "scientific": "Cottus gobio",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Bullhead"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "gobio"
+    },
+    "identification": {
+      "summary": "Schuppenloser, keulenförmiger Bodenfisch steiniger Bäche ohne Schwimmblase.",
+      "keyDiagnosticTraits": [
+        "breiter, abgeflachter Kopf mit großem Maul",
+        "zwei Rückenflossen, berührend",
+        "Bauchflossen ungefleckt-hell (Abgrenzung zu C. perifretum diskutiert)",
+        "keine Schuppen, Haut glatt"
+      ],
+      "measurements": {
+        "lengthCm": [
+          8,
+          15
+        ],
+        "weightGrams": [
+          10,
+          50
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Schmerle",
+          "distinctionCriteria": "Schmerle hat sechs Barteln und einen walzenförmigen Körper; die Groppe hat keine Barteln und einen breiten Kopf."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Forellen- und Äschenregion (Rhithral)"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bach mit Steingrund",
+        "sommerkühle Flüsse"
+      ],
+      "distributionGermany": "Mittelgebirge und Alpen, im Tiefland zerstreut.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Insektenlarven, Bachflohkrebse.",
+      "ecologicalRole": "Indikator für Durchgängigkeit und Substratqualität (schwimmschwach)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang II; in vielen Ländern ganzjährig geschont."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 7807208,
+      "gbifAcceptedName": "Cottus gobio"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-005",
+    "catalogNumber": "NK-DE-FIS-005",
+    "group": "fish",
+    "names": {
+      "german": "Elritze",
+      "germanAliases": [
+        "Pfrille"
+      ],
+      "scientific": "Phoxinus phoxinus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Eurasian Minnow"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Phoxinus",
+      "species": "phoxinus"
+    },
+    "identification": {
+      "summary": "Kleiner Schwarmfisch klarer, kühler Bäche und Seen mit dunkler Querfleckung.",
+      "keyDiagnosticTraits": [
+        "sehr kleine Schuppen, Haut wirkt glatt",
+        "Flanken mit dunklen Querflecken",
+        "stumpfe Schnauze, keine Barteln"
+      ],
+      "measurements": {
+        "lengthCm": [
+          6,
+          12
+        ],
+        "weightGrams": [
+          3,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Laichkleid des ♂ auffällig.",
+        "maleTraits": [
+          "Bauch rot, Kehle schwarz, Laichausschlag am Kopf"
+        ],
+        "femaleTraits": [
+          "Färbung blasser, Bauch weißlich"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Gründling",
+          "distinctionCriteria": "Gründling hat zwei Mundbarteln und große Schuppen, die Elritze keine Barteln und winzige Schuppen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Forellen- und Äschenregion; auch Bergseen"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bach",
+        "Bergsee"
+      ],
+      "distributionGermany": "Mittelgebirge und Alpen, im Tiefland zerstreut.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Insekten, Kleinkrebse, Algen.",
+      "ecologicalRole": "Futterfisch für Forelle; Schwarmfisch."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Länderrecht teils Fangverbot/Schonzeit."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Taxonomie der Gattung Phoxinus in Revision (mehrere Arten in Mitteleuropa).",
+      "gbifKey": 4409653,
+      "gbifAcceptedName": "Phoxinus phoxinus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-006",
+    "catalogNumber": "NK-DE-FIS-006",
+    "group": "fish",
+    "names": {
+      "german": "Hecht",
+      "scientific": "Esox lucius",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Northern Pike"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Esociformes",
+      "family": "Esocidae",
+      "genus": "Esox",
+      "species": "lucius"
+    },
+    "identification": {
+      "summary": "Torpedoförmiger Lauerräuber mit entenschnabelartigem Maul; weit hinten sitzende Rücken- und Afterflosse.",
+      "keyDiagnosticTraits": [
+        "entenschnabelförmiges Maul mit vielen Zähnen",
+        "Rücken- und Afterflosse weit hinten, übereinander",
+        "grünliche Flanke mit hellen Flecken/Binden"
+      ],
+      "measurements": {
+        "lengthCm": [
+          40,
+          130
+        ],
+        "weightGrams": [
+          500,
+          20000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Zander",
+          "distinctionCriteria": "Zander hat zwei Rückenflossen (vordere stachelig) und Fangzähne; der Hecht nur eine weit hinten stehende Rückenflosse."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsen- und Barbenregion, Stillgewässer; auch Ostseebodden"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "See",
+        "Altarm",
+        "langsam fließender Fluss",
+        "Bodden"
+      ],
+      "distributionGermany": "Ganz Deutschland, inkl. Ostseeboddengewässer.",
+      "distributionRegions": [
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Fische, auch Frösche, Jungvögel.",
+      "ecologicalRole": "Spitzenprädator; reguliert Weißfischbestände."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Schonzeit meist Februar–April/Mai, Mindestmaß je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2346633,
+      "gbifAcceptedName": "Esox lucius"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-007",
+    "catalogNumber": "NK-DE-FIS-007",
+    "group": "fish",
+    "names": {
+      "german": "Zander",
+      "germanAliases": [
+        "Schill"
+      ],
+      "scientific": "Sander lucioperca",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Zander / Pikeperch"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Perciformes",
+      "family": "Percidae",
+      "genus": "Sander",
+      "species": "lucioperca"
+    },
+    "identification": {
+      "summary": "Großer Barschartiger trüber, großer Gewässer mit Fangzähnen und glasigen Augen.",
+      "keyDiagnosticTraits": [
+        "zwei getrennte Rückenflossen, vordere mit Stachelstrahlen",
+        "Fangzähne (Hundszähne) im Kiefer",
+        "glasig-reflektierende Augen",
+        "graue Querbinden, Rückenflosse in Reihen gefleckt"
+      ],
+      "measurements": {
+        "lengthCm": [
+          40,
+          100
+        ],
+        "weightGrams": [
+          500,
+          15000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Flussbarsch",
+          "distinctionCriteria": "Flussbarsch hat rote Bauch- und Afterflossen und einen schwarzen Fleck am Ende der ersten Rückenflosse; der Zander keine roten Flossen und Hundszähne."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsen- und Kaulbarsch-Flunder-Region, große Seen"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Fluss",
+        "See",
+        "Ästuar"
+      ],
+      "distributionGermany": "Tiefland und große Flüsse; vielerorts durch Besatz.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleinfische (Stint, Ukelei).",
+      "ecologicalRole": "Raubfisch trüber Gewässer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Schonzeit meist April–Mai, Mindestmaß je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2382155,
+      "gbifAcceptedName": "Sander lucioperca"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-008",
+    "catalogNumber": "NK-DE-FIS-008",
+    "group": "fish",
+    "names": {
+      "german": "Flussbarsch",
+      "germanAliases": [
+        "Barsch",
+        "Egli"
+      ],
+      "scientific": "Perca fluviatilis",
+      "authorYear": "Linnaeus, 1758",
+      "english": "European Perch"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Perciformes",
+      "family": "Percidae",
+      "genus": "Perca",
+      "species": "fluviatilis"
+    },
+    "identification": {
+      "summary": "Hochrückiger Barsch mit dunklen Querbinden und roten Bauchflossen; häufig in allen Gewässertypen.",
+      "keyDiagnosticTraits": [
+        "5–9 dunkle Querbinden",
+        "schwarzer Fleck am Ende der ersten Rückenflosse",
+        "Bauch-, After- und Schwanzflosse rot-orange",
+        "zwei getrennte Rückenflossen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          50
+        ],
+        "weightGrams": [
+          50,
+          3000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Kaulbarsch",
+          "distinctionCriteria": "Kaulbarsch hat verwachsene Rückenflossen und Schleimgruben am Kopf, keine Querbinden."
+        },
+        {
+          "speciesName": "Zander",
+          "distinctionCriteria": "Zander hat Fangzähne und keine roten Flossen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Ubiquitär: Äschen- bis Brachsenregion, Seen, Brackwasser"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "See",
+        "Fluss",
+        "Bodden"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton, Wirbellose, später Fische.",
+      "ecologicalRole": "Häufiger Mittelräuber."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Meist ohne Schonzeit; teils Mindestmaß."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 8140485,
+      "gbifAcceptedName": "Perca fluviatilis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung",
+        "BANU Bronze"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-009",
+    "catalogNumber": "NK-DE-FIS-009",
+    "group": "fish",
+    "names": {
+      "german": "Kaulbarsch",
+      "scientific": "Gymnocephalus cernua",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Ruffe"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Perciformes",
+      "family": "Percidae",
+      "genus": "Gymnocephalus",
+      "species": "cernua"
+    },
+    "identification": {
+      "summary": "Kleiner, schleimiger Barsch mit verwachsener Rückenflosse und großen Schleimgruben am Kopf.",
+      "keyDiagnosticTraits": [
+        "Rückenflossen zu einer verwachsen",
+        "große Schleimgruben an Kopfunterseite",
+        "Körper dicht dunkel gesprenkelt, ohne Querbinden"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          20
+        ],
+        "weightGrams": [
+          20,
+          150
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Flussbarsch",
+          "distinctionCriteria": "Flussbarsch hat zwei getrennte Rückenflossen, Querbinden und rote Flossen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Kaulbarsch-Flunder-Region (Ästuar) und Brachsenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Ästuar",
+        "großer Fluss",
+        "See"
+      ],
+      "distributionGermany": "Tiefland, Ästuare von Elbe, Weser, Ems; Ostseeküste.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose, Fischlaich.",
+      "ecologicalRole": "Benthivorer Kleinfisch; Namensgeber der Kaulbarsch-Flunder-Region."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5209574,
+      "gbifAcceptedName": "Gymnocephalus cernua"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-010",
+    "catalogNumber": "NK-DE-FIS-010",
+    "group": "fish",
+    "names": {
+      "german": "Wels",
+      "germanAliases": [
+        "Waller",
+        "Flusswels"
+      ],
+      "scientific": "Silurus glanis",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Wels Catfish"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Siluriformes",
+      "family": "Siluridae",
+      "genus": "Silurus",
+      "species": "glanis"
+    },
+    "identification": {
+      "summary": "Größter Süßwasserfisch Mitteleuropas, schuppenlos, mit sehr langen Oberkieferbarteln.",
+      "keyDiagnosticTraits": [
+        "2 lange Oberkiefer- und 4 kurze Unterkieferbarteln",
+        "sehr lange Afterflosse, winzige Rückenflosse",
+        "schuppenlose Schleimhaut"
+      ],
+      "measurements": {
+        "lengthCm": [
+          100,
+          270
+        ],
+        "weightGrams": [
+          5000,
+          100000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Quappe",
+          "distinctionCriteria": "Quappe hat nur eine Kinnbartel und zwei Rückenflossen, der Wels sechs Barteln und eine winzige Rückenflosse."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion, große Seen"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Fluss",
+        "See",
+        "Altarm"
+      ],
+      "distributionGermany": "Tiefland und große Flüsse; in Ausbreitung.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Fische, Krebse, Amphibien, Wasservögel.",
+      "ecologicalRole": "Spitzenprädator, profitiert von Erwärmung."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Teils Schonzeit im Frühsommer."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2337607,
+      "gbifAcceptedName": "Silurus glanis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-011",
+    "catalogNumber": "NK-DE-FIS-011",
+    "group": "fish",
+    "names": {
+      "german": "Karpfen",
+      "scientific": "Cyprinus carpio",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Common Carp"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Cyprinus",
+      "species": "carpio"
+    },
+    "identification": {
+      "summary": "Hochrückiger Karpfenfisch mit vier Barteln; überwiegend Teichwirtschafts- und Besatzfisch (Schuppen-, Spiegel-, Lederkarpfen).",
+      "keyDiagnosticTraits": [
+        "4 Barteln am Oberkiefer (2 lang, 2 kurz)",
+        "lange Rückenflosse mit gesägtem Hartstrahl",
+        "rüsselartig vorstülpbares Maul"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          100
+        ],
+        "weightGrams": [
+          1000,
+          30000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Karausche",
+          "distinctionCriteria": "Karausche hat keine Barteln und eine konvex gewölbte Rückenflosse."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion, Teiche"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teich",
+        "See",
+        "langsam fließender Fluss"
+      ],
+      "distributionGermany": "Ganz Deutschland, Schwerpunkt Teichgebiete (Lausitz, Franken).",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose, Pflanzenteile.",
+      "ecologicalRole": "Gründelnd – trübt Gewässer; wichtigster Teichwirtschaftsfisch."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Wildform gilt als gefährdet in Herkunftsgebieten; in DE fischereirechtlich (Mindestmaß)."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Wildkarpfen evtl. gesondert bewertet; Status * für Kulturform/Gesamtbestand nach bestem Wissen.",
+      "gbifKey": 4286975,
+      "gbifAcceptedName": "Cyprinus carpio"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-012",
+    "catalogNumber": "NK-DE-FIS-012",
+    "group": "fish",
+    "names": {
+      "german": "Schleie",
+      "scientific": "Tinca tinca",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Tench"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Tinca",
+      "species": "tinca"
+    },
+    "identification": {
+      "summary": "Gedrungener, olivgrüner Karpfenfisch mit winzigen Schuppen und roten Augen; Bewohner verkrauteter Stillgewässer.",
+      "keyDiagnosticTraits": [
+        "sehr kleine Schuppen in dicker Schleimhaut",
+        "rote Iris",
+        "je eine kurze Bartel am Maulwinkel",
+        "alle Flossen abgerundet"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          60
+        ],
+        "weightGrams": [
+          300,
+          5000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Bauchflossen des ♂ größer.",
+        "maleTraits": [
+          "Bauchflossen groß, reichen bis After, 2. Strahl verdickt"
+        ],
+        "femaleTraits": [
+          "Bauchflossen kleiner"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Karausche",
+          "distinctionCriteria": "Karausche hat große Schuppen und keine Barteln."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion, Stillgewässer"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teich",
+        "See",
+        "Altarm"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose, Mückenlarven, Schnecken.",
+      "ecologicalRole": "Benthivor in pflanzenreichen Gewässern."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Schonzeit/Mindestmaß je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2362524,
+      "gbifAcceptedName": "Tinca tinca"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-013",
+    "catalogNumber": "NK-DE-FIS-013",
+    "group": "fish",
+    "names": {
+      "german": "Bitterling",
+      "scientific": "Rhodeus amarus",
+      "authorYear": "(Bloch, 1782)",
+      "english": "European Bitterling"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Rhodeus",
+      "species": "amarus"
+    },
+    "identification": {
+      "summary": "Kleiner Karpfenfisch, dessen Weibchen die Eier mit einer Legeröhre in Großmuscheln (Unio, Anodonta) legt.",
+      "keyDiagnosticTraits": [
+        "blaugrüner Längsstreifen auf hinterer Flanke",
+        "unvollständige Seitenlinie (nur 5–6 Schuppen)",
+        "hochrückig, keine Barteln"
+      ],
+      "measurements": {
+        "lengthCm": [
+          5,
+          9
+        ],
+        "weightGrams": [
+          2,
+          10
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Laichzeit stark dimorph.",
+        "maleTraits": [
+          "Laichkleid rot-violett schillernd, Laichausschlag über dem Maul"
+        ],
+        "femaleTraits": [
+          "Legeröhre (bis mehrere cm) zur Laichzeit"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Moderlieschen",
+          "distinctionCriteria": "Moderlieschen hat eine sehr kurze Seitenlinie, aber keinen blaugrünen Streif und ist schlanker."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion, Altarme, Gräben"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Altarm",
+        "Graben",
+        "Teich mit Großmuscheln"
+      ],
+      "distributionGermany": "Tiefland zerstreut, im Mittelgebirge selten.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Algen, Kleinkrebse.",
+      "ecologicalRole": "Fortpflanzungssymbiose mit Großmuscheln – an deren Vorkommen gebunden."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang II; in den meisten Ländern ganzjährig geschont."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL Freyhof 2009: * (Ungefährdet).",
+      "gbifKey": 2360842,
+      "gbifAcceptedName": "Rhodeus amarus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-014",
+    "catalogNumber": "NK-DE-FIS-014",
+    "group": "fish",
+    "names": {
+      "german": "Schlammpeitzger",
+      "germanAliases": [
+        "Moorgrundel",
+        "Wetterfisch"
+      ],
+      "scientific": "Misgurnus fossilis",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Weatherfish"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cobitidae",
+      "genus": "Misgurnus",
+      "species": "fossilis"
+    },
+    "identification": {
+      "summary": "Aalförmige Schmerle schlammiger Stillgewässer, die Darmatmung beherrscht und bei Luftdruckänderung unruhig wird.",
+      "keyDiagnosticTraits": [
+        "10 Barteln am Maul",
+        "dunkle Längsbänder auf gelbbrauner Flanke",
+        "aalförmig, bis 30 cm"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          30
+        ],
+        "weightGrams": [
+          30,
+          150
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ mit größeren Brustflossen.",
+        "maleTraits": [
+          "Brustflossen groß, 2. Strahl verdickt"
+        ],
+        "femaleTraits": [
+          "Brustflossen kleiner, abgerundet"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Steinbeißer",
+          "distinctionCriteria": "Steinbeißer hat nur 6 Barteln, ist kleiner und hat Fleckenreihen statt Längsbändern."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion: Altarme, Gräben, Moorgewässer"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Graben",
+        "Altarm",
+        "Verlandungszone"
+      ],
+      "distributionGermany": "Tiefland zerstreut, v. a. Norddeutschland und Flussauen.",
+      "distributionRegions": [
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose, Detritus.",
+      "ecologicalRole": "Indikator für naturnahe Auen und Grabensysteme."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang II; ganzjährig geschont."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2367936,
+      "gbifAcceptedName": "Misgurnus fossilis"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-015",
+    "catalogNumber": "NK-DE-FIS-015",
+    "group": "fish",
+    "names": {
+      "german": "Barbe",
+      "scientific": "Barbus barbus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Barbel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Barbus",
+      "species": "barbus"
+    },
+    "identification": {
+      "summary": "Gestreckter, bodenorientierter Karpfenfisch strömender Flüsse; Leitfisch der Barbenregion.",
+      "keyDiagnosticTraits": [
+        "4 Barteln an unterständigem Maul",
+        "Unterseite flach, Körper langgestreckt",
+        "Rückenflosse mit kräftigem, gesägtem Hartstrahl"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          90
+        ],
+        "weightGrams": [
+          500,
+          8000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Gründling",
+          "distinctionCriteria": "Gründling hat nur 2 Barteln und bleibt unter 20 cm."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barbenregion (Epipotamal)"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss mit Kiesgrund",
+        "Strömung"
+      ],
+      "distributionGermany": "Größere Flüsse im Mittelgebirge und Tiefland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose, Laich.",
+      "ecologicalRole": "Leitart der Barbenregion; Rogen giftig (Barbencholera)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang V; Schonzeit im Frühjahr je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5739539,
+      "gbifAcceptedName": "Barbus barbus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-016",
+    "catalogNumber": "NK-DE-FIS-016",
+    "group": "fish",
+    "names": {
+      "german": "Brachse",
+      "germanAliases": [
+        "Blei",
+        "Brassen"
+      ],
+      "scientific": "Abramis brama",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common Bream"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Abramis",
+      "species": "brama"
+    },
+    "identification": {
+      "summary": "Hochrückiger, seitlich stark abgeflachter Weißfisch; Leitfisch der Brachsenregion.",
+      "keyDiagnosticTraits": [
+        "sehr hochrückig, stark seitlich abgeflacht",
+        "lange Afterflosse (24–30 Strahlen)",
+        "rüsselartig vorstülpbares, unterständiges Maul",
+        "Flossen grau"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          70
+        ],
+        "weightGrams": [
+          500,
+          6000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Güster",
+          "distinctionCriteria": "Güster hat rötliche Brust- und Bauchflossenbasen und ein größeres Auge; die Brachse graue Flossen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion (Metapotamal), Seen"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "See",
+        "Unterlauf",
+        "Ästuar"
+      ],
+      "distributionGermany": "Ganz Deutschland, v. a. Tiefland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "ostsee",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zuckmückenlarven, Würmer, Zooplankton.",
+      "ecologicalRole": "Dominanter Benthivore eutropher Gewässer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Fischereirecht ohne Besonderheiten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 9809222,
+      "gbifAcceptedName": "Abramis brama"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-017",
+    "catalogNumber": "NK-DE-FIS-017",
+    "group": "fish",
+    "names": {
+      "german": "Rotauge",
+      "germanAliases": [
+        "Plötze"
+      ],
+      "scientific": "Rutilus rutilus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common Roach"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Rutilus",
+      "species": "rutilus"
+    },
+    "identification": {
+      "summary": "Häufigster Weißfisch; rote Iris und senkrecht über den Bauchflossen beginnende Rückenflosse.",
+      "keyDiagnosticTraits": [
+        "rote Iris",
+        "Rückenflosse beginnt senkrecht über Bauchflossenansatz",
+        "endständiges Maul",
+        "kein Bauchkiel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          40
+        ],
+        "weightGrams": [
+          50,
+          1500
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Rotfeder",
+          "distinctionCriteria": "Rotfeder hat ein oberständiges Maul, einen gekielten Bauch und eine hinter den Bauchflossen beginnende Rückenflosse."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Ubiquitär, Schwerpunkt Brachsenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "See",
+        "Fluss",
+        "Bodden"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton, Wirbellose, Pflanzen, Dreikantmuscheln.",
+      "ecologicalRole": "Wichtigster Futterfisch."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2359706,
+      "gbifAcceptedName": "Rutilus rutilus"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung",
+        "BANU Bronze"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-018",
+    "catalogNumber": "NK-DE-FIS-018",
+    "group": "fish",
+    "names": {
+      "german": "Rotfeder",
+      "scientific": "Scardinius erythrophthalmus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common Rudd"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Scardinius",
+      "species": "erythrophthalmus"
+    },
+    "identification": {
+      "summary": "Weißfisch pflanzenreicher Stillgewässer mit leuchtend roten Flossen und oberständigem Maul.",
+      "keyDiagnosticTraits": [
+        "oberständiges Maul",
+        "Rückenflosse beginnt deutlich hinter Bauchflossen",
+        "Bauch zwischen Bauch- und Afterflosse gekielt",
+        "Flossen kräftig rot"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          40
+        ],
+        "weightGrams": [
+          50,
+          1500
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Rotauge",
+          "distinctionCriteria": "Rotauge hat ein endständiges Maul, rote Iris und keine Kielschuppen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion, Stillgewässer"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "See",
+        "Teich",
+        "Altarm"
+      ],
+      "distributionGermany": "Ganz Deutschland, v. a. Tiefland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Wasserpflanzen, Insekten.",
+      "ecologicalRole": "Herbivorer Weißfisch."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2362635,
+      "gbifAcceptedName": "Scardinius erythrophthalmus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-019",
+    "catalogNumber": "NK-DE-FIS-019",
+    "group": "fish",
+    "names": {
+      "german": "Döbel",
+      "germanAliases": [
+        "Aitel"
+      ],
+      "scientific": "Squalius cephalus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European Chub"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Squalius",
+      "species": "cephalus"
+    },
+    "identification": {
+      "summary": "Kräftiger, walzenförmiger Weißfisch mit breitem Kopf und großen, dunkel gesäumten Schuppen.",
+      "keyDiagnosticTraits": [
+        "Afterflosse konvex (nach außen gewölbt)",
+        "großes, endständiges Maul, breite Stirn",
+        "Schuppen dunkel gesäumt (Netzmuster)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          25,
+          60
+        ],
+        "weightGrams": [
+          300,
+          4000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Hasel",
+          "distinctionCriteria": "Hasel hat eine konkav ausgerandete Afterflosse und ein kleines, unterständiges Maul."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschen- bis Barbenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "Bach",
+        "See"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Omnivor: Insekten, Früchte, Kleinfische, Krebse.",
+      "ecologicalRole": "Anpassungsfähiger Allesfresser."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2365685,
+      "gbifAcceptedName": "Squalius cephalus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-020",
+    "catalogNumber": "NK-DE-FIS-020",
+    "group": "fish",
+    "names": {
+      "german": "Europäischer Aal",
+      "germanAliases": [
+        "Flussaal"
+      ],
+      "scientific": "Anguilla anguilla",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European Eel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Anguilliformes",
+      "family": "Anguillidae",
+      "genus": "Anguilla",
+      "species": "anguilla"
+    },
+    "identification": {
+      "summary": "Katadromer Wanderfisch, der in der Sargassosee laicht; Glasaale wandern in die Flüsse auf.",
+      "keyDiagnosticTraits": [
+        "schlangenförmig, Rücken-, Schwanz- und Afterflosse zu einem Saum verschmolzen",
+        "Unterkiefer vorstehend",
+        "winzige, in der Haut liegende Schuppen",
+        "Rückenflosse beginnt weit hinter den Brustflossen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          40,
+          130
+        ],
+        "weightGrams": [
+          100,
+          4000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ deutlich größer.",
+        "maleTraits": [
+          "meist < 50 cm"
+        ],
+        "femaleTraits": [
+          "bis über 1 m"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Weidenblattlarve (Leptocephalus)",
+            "description": "Glasklare, blattförmige Larve, die mit dem Golfstrom driftet.",
+            "keyTraits": [
+              "blattförmig",
+              "durchsichtig"
+            ]
+          },
+          {
+            "stageName": "Glasaal",
+            "description": "Durchsichtiger Jungaal beim Einwandern in die Küste.",
+            "keyTraits": [
+              "aalförmig, transparent"
+            ],
+            "seasonMonths": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "stageName": "Gelbaal",
+            "description": "Wachstumsphase im Süßwasser.",
+            "keyTraits": [
+              "Bauch gelblich"
+            ]
+          },
+          {
+            "stageName": "Blankaal",
+            "description": "Abwandernder, laichreifer Aal.",
+            "keyTraits": [
+              "silbriger Bauch",
+              "vergrößerte Augen"
+            ],
+            "seasonMonths": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Meerneunauge",
+          "distinctionCriteria": "Neunaugen haben keine Kiefer, keine Brustflossen und sieben Kiemenöffnungen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Alle Regionen bis Äschenregion; katadrom"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "See",
+        "Küste"
+      ],
+      "distributionGermany": "Ganz Deutschland, stark besatzabhängig.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Wirbellose, Fische, Aas.",
+      "ecologicalRole": "Weitwanderer; Bestand stark eingebrochen."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": "II",
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)",
+        "EU-Aalverordnung (EG) Nr. 1100/2007 mit Aalbewirtschaftungsplänen"
+      ],
+      "legalSummary": "CITES Anhang II / EU-ArtSchVO Anhang B → besonders geschützt; EU-Aalverordnung; Schonzeiten/Fangverbote in Küstengewässern."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL Freyhof 2009: 2; international als vom Aussterben bedroht (IUCN CR).",
+      "gbifKey": 5212973,
+      "gbifAcceptedName": "Anguilla anguilla"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-021",
+    "catalogNumber": "NK-DE-FIS-021",
+    "group": "fish",
+    "names": {
+      "german": "Europäischer Stör",
+      "germanAliases": [
+        "Baltischer/Atlantischer Stör"
+      ],
+      "scientific": "Acipenser sturio",
+      "authorYear": "Linnaeus, 1758",
+      "english": "European Sea Sturgeon"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Acipenseriformes",
+      "family": "Acipenseridae",
+      "genus": "Acipenser",
+      "species": "sturio"
+    },
+    "identification": {
+      "summary": "Großer anadromer Knorpelganoide mit Knochenschilden; in Deutschland ausgestorben, Wiederansiedlung in der Elbe.",
+      "keyDiagnosticTraits": [
+        "5 Reihen rhombischer Knochenschilde",
+        "spitze Schnauze mit 4 Barteln vor dem unterständigen Maul",
+        "heterocerke Schwanzflosse"
+      ],
+      "measurements": {
+        "lengthCm": [
+          100,
+          350
+        ],
+        "weightGrams": [
+          10000,
+          300000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Atlantischer Stör (A. oxyrinchus)",
+          "distinctionCriteria": "A. oxyrinchus (Ostsee-Wiederansiedlung) hat kleine Knochenplättchen zwischen den Rückenschilden, die bei A. sturio fehlen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barben-/Brachsenregion großer Ströme als Laichgebiet; adult marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Strom",
+        "Ästuar",
+        "Meer"
+      ],
+      "distributionGermany": "Ausgestorben; Wiederansiedlungsversuche in Elbe (Nordsee).",
+      "distributionRegions": [
+        "nordsee",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "dietOrNutrition": "Bodenwirbellose, kleine Fische.",
+      "ecologicalRole": "Ehemals wichtiger Wanderfisch großer Ströme."
+    },
+    "conservation": {
+      "redListGermany": "0",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "II",
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": "I",
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH II/IV, CITES I/EU Anhang A → streng geschützt; ganzjähriges Fangverbot."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2402203,
+      "gbifAcceptedName": "Acipenser sturio"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-022",
+    "catalogNumber": "NK-DE-FIS-022",
+    "group": "fish",
+    "names": {
+      "german": "Quappe",
+      "germanAliases": [
+        "Rutte",
+        "Aalquappe"
+      ],
+      "scientific": "Lota lota",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Burbot"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Gadiformes",
+      "family": "Lotidae",
+      "genus": "Lota",
+      "species": "lota"
+    },
+    "identification": {
+      "summary": "Einziger Dorschartiger im Süßwasser; laicht im Winter unter Eis.",
+      "keyDiagnosticTraits": [
+        "eine lange Kinnbartel",
+        "zwei Rückenflossen, zweite sehr lang",
+        "marmoriert braun, sehr kleine Schuppen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          80
+        ],
+        "weightGrams": [
+          200,
+          3000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Wels",
+          "distinctionCriteria": "Wels hat 6 Barteln und nur eine winzige Rückenflosse."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschen- bis Brachsenregion, kalte Seen"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "See",
+        "Ästuar"
+      ],
+      "distributionGermany": "Ganz Deutschland zerstreut.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose, Fische, Laich.",
+      "ecologicalRole": "Nachtaktiver Bodenräuber; Winterlaicher."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Schonzeit im Winter (Dez.–Feb.) je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2415460,
+      "gbifAcceptedName": "Lota lota"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-023",
+    "catalogNumber": "NK-DE-FIS-023",
+    "group": "fish",
+    "names": {
+      "german": "Bachschmerle",
+      "germanAliases": [
+        "Schmerle"
+      ],
+      "scientific": "Barbatula barbatula",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Stone Loach"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Nemacheilidae",
+      "genus": "Barbatula",
+      "species": "barbatula"
+    },
+    "identification": {
+      "summary": "Walzenförmiger, bodenlebender Kleinfisch mit sechs Barteln in Bächen und Flüssen.",
+      "keyDiagnosticTraits": [
+        "6 Barteln am unterständigen Maul",
+        "walzenförmig, kaum abgeflacht",
+        "Schwanzflosse gerade abgeschnitten",
+        "kein Dorn unter dem Auge"
+      ],
+      "measurements": {
+        "lengthCm": [
+          8,
+          15
+        ],
+        "weightGrams": [
+          5,
+          20
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Steinbeißer",
+          "distinctionCriteria": "Steinbeißer ist seitlich abgeflacht und hat einen aufrichtbaren Dorn unter dem Auge."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Forellen- bis Barbenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bach",
+        "Fluss mit Kies"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Insektenlarven.",
+      "ecologicalRole": "Nachtaktiver Kleinfisch, relativ belastungstolerant."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5204862,
+      "gbifAcceptedName": "Barbatula barbatula"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-024",
+    "catalogNumber": "NK-DE-FIS-024",
+    "group": "fish",
+    "names": {
+      "german": "Steinbeißer",
+      "germanAliases": [
+        "Dorngrundel"
+      ],
+      "scientific": "Cobitis taenia",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Spined Loach"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cobitidae",
+      "genus": "Cobitis",
+      "species": "taenia"
+    },
+    "identification": {
+      "summary": "Seitlich abgeflachte Schmerle mit Augendorn, die sich in Sand eingräbt.",
+      "keyDiagnosticTraits": [
+        "aufrichtbarer, zweispitziger Dorn unter dem Auge",
+        "6 kurze Barteln",
+        "Flanke mit Reihen dunkler Flecken"
+      ],
+      "measurements": {
+        "lengthCm": [
+          6,
+          12
+        ],
+        "weightGrams": [
+          3,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Bachschmerle",
+          "distinctionCriteria": "Bachschmerle ist walzenförmig und hat keinen Augendorn."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barben- und Brachsenregion, sandige Seen"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss mit Sand",
+        "See"
+      ],
+      "distributionGermany": "Tiefland zerstreut.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleinstorganismen aus Sand gefiltert.",
+      "ecologicalRole": "Feinsubstratbewohner."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang II; meist ganzjährig geschont."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2368185,
+      "gbifAcceptedName": "Cobitis taenia"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-025",
+    "catalogNumber": "NK-DE-FIS-025",
+    "group": "fish",
+    "names": {
+      "german": "Gründling",
+      "scientific": "Gobio gobio",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Gudgeon"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Gobio",
+      "species": "gobio"
+    },
+    "identification": {
+      "summary": "Kleiner Bodenfisch mit zwei Barteln und dunklen Flecken entlang der Flanke.",
+      "keyDiagnosticTraits": [
+        "2 Barteln am Maulwinkel",
+        "unterständiges Maul",
+        "Fleckenreihe entlang der Seitenlinie"
+      ],
+      "measurements": {
+        "lengthCm": [
+          8,
+          20
+        ],
+        "weightGrams": [
+          10,
+          80
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Barbe",
+          "distinctionCriteria": "Barbe hat 4 Barteln und wird viel größer."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschen- bis Brachsenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "Bach",
+        "See"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose.",
+      "ecologicalRole": "Häufiger Kleinfisch sandiger Flüsse."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4409628,
+      "gbifAcceptedName": "Gobio gobio"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-026",
+    "catalogNumber": "NK-DE-FIS-026",
+    "group": "fish",
+    "names": {
+      "german": "Ukelei",
+      "germanAliases": [
+        "Laube"
+      ],
+      "scientific": "Alburnus alburnus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Bleak"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Alburnus",
+      "species": "alburnus"
+    },
+    "identification": {
+      "summary": "Schlanker, silberglänzender Oberflächenschwarmfisch mit oberständigem Maul.",
+      "keyDiagnosticTraits": [
+        "oberständiges Maul",
+        "stark silbrig, Schuppen leicht abfallend",
+        "lange Afterflosse, gekielter Bauch"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          20
+        ],
+        "weightGrams": [
+          10,
+          60
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Moderlieschen",
+          "distinctionCriteria": "Moderlieschen hat eine nur sehr kurze Seitenlinie und bleibt unter 9 cm."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barben- und Brachsenregion, Seen"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "See"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton, Anflug.",
+      "ecologicalRole": "Futterfisch für Zander und Hecht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2362925,
+      "gbifAcceptedName": "Alburnus alburnus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-027",
+    "catalogNumber": "NK-DE-FIS-027",
+    "group": "fish",
+    "names": {
+      "german": "Hasel",
+      "scientific": "Leuciscus leuciscus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common Dace"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Leuciscus",
+      "species": "leuciscus"
+    },
+    "identification": {
+      "summary": "Schlanker Weißfisch strömender Gewässer mit kleinem, unterständigem Maul.",
+      "keyDiagnosticTraits": [
+        "Afterflosse konkav ausgerandet",
+        "kleines, leicht unterständiges Maul",
+        "gelbliche Iris"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          30
+        ],
+        "weightGrams": [
+          50,
+          400
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Döbel",
+          "distinctionCriteria": "Döbel hat eine konvexe Afterflosse und ein großes, breites Maul."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschen- und Barbenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "Bach"
+      ],
+      "distributionGermany": "Ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Insekten, Anflugnahrung.",
+      "ecologicalRole": "Strömungsliebender Kleinfisch."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4409641,
+      "gbifAcceptedName": "Leuciscus leuciscus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-028",
+    "catalogNumber": "NK-DE-FIS-028",
+    "group": "fish",
+    "names": {
+      "german": "Nase",
+      "scientific": "Chondrostoma nasus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common Nase"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Chondrostoma",
+      "species": "nasus"
+    },
+    "identification": {
+      "summary": "Strömungsliebender Weißfisch, der mit hornbedeckter, gerader Unterlippe Algenaufwuchs von Steinen schabt.",
+      "keyDiagnosticTraits": [
+        "vorspringende Nase, unterständiges, querliegendes Maul",
+        "Unterlippe mit scharfer Hornkante",
+        "schwarzes Bauchfell"
+      ],
+      "measurements": {
+        "lengthCm": [
+          25,
+          50
+        ],
+        "weightGrams": [
+          300,
+          1500
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Barbe",
+          "distinctionCriteria": "Barbe hat 4 Barteln und eine fleischige Lippe."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschen- und Barbenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss mit Kies"
+      ],
+      "distributionGermany": "Mittelgebirgsflüsse (Rhein-, Donausystem), im Norden selten.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Algenaufwuchs (Diatomeen).",
+      "ecologicalRole": "Aufwuchsweider; Kieslaicher."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Schonzeit im Frühjahr, teils ganzjährig."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2360551,
+      "gbifAcceptedName": "Chondrostoma nasus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-029",
+    "catalogNumber": "NK-DE-FIS-029",
+    "group": "fish",
+    "names": {
+      "german": "Aland",
+      "germanAliases": [
+        "Orfe",
+        "Nerfling"
+      ],
+      "scientific": "Leuciscus idus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Ide"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Leuciscus",
+      "species": "idus"
+    },
+    "identification": {
+      "summary": "Kräftiger Weißfisch großer Flüsse und Ästuare; die Goldorfe ist seine Zuchtform.",
+      "keyDiagnosticTraits": [
+        "Afterflosse leicht konkav, 9–10 Strahlen",
+        "kleiner Kopf, endständiges Maul",
+        "Flossen rötlich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          60
+        ],
+        "weightGrams": [
+          500,
+          3000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Döbel",
+          "distinctionCriteria": "Döbel hat konvexe Afterflosse und einen breiteren Kopf."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barben- und Brachsenregion, Ästuar"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Fluss",
+        "Ästuar",
+        "Bodden"
+      ],
+      "distributionGermany": "Tiefland, große Ströme, Ostseeküste.",
+      "distributionRegions": [
+        "tiefland",
+        "ostsee",
+        "nordsee",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Wirbellose, Kleinfische.",
+      "ecologicalRole": "Mittelräuber großer Flüsse."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4409643,
+      "gbifAcceptedName": "Leuciscus idus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-030",
+    "catalogNumber": "NK-DE-FIS-030",
+    "group": "fish",
+    "names": {
+      "german": "Rapfen",
+      "germanAliases": [
+        "Schied"
+      ],
+      "scientific": "Leuciscus aspius",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Asp"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Leuciscus",
+      "species": "aspius"
+    },
+    "identification": {
+      "summary": "Einziger echter Raubfisch unter den heimischen Karpfenfischen; jagt an der Oberfläche.",
+      "keyDiagnosticTraits": [
+        "sehr großes, bis unter das Auge reichendes Maul",
+        "Unterkiefer mit Höcker, der in Kerbe des Oberkiefers greift",
+        "Afterflosse stark konkav"
+      ],
+      "measurements": {
+        "lengthCm": [
+          40,
+          80
+        ],
+        "weightGrams": [
+          1000,
+          8000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Döbel",
+          "distinctionCriteria": "Döbel hat eine konvexe Afterflosse und keinen Unterkieferhöcker."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barben- und Brachsenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Fluss",
+        "See"
+      ],
+      "distributionGermany": "Große Ströme im Tiefland, Elbe, Oder, Donau.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleinfische (Ukelei).",
+      "ecologicalRole": "Oberflächenräuber."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II",
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH Anhang II und V; Schonzeit je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5851603,
+      "gbifAcceptedName": "Leuciscus aspius"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Fischerprüfung",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-031",
+    "catalogNumber": "NK-DE-FIS-031",
+    "group": "fish",
+    "names": {
+      "german": "Karausche",
+      "scientific": "Carassius carassius",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Crucian Carp"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Carassius",
+      "species": "carassius"
+    },
+    "identification": {
+      "summary": "Hochrückiger, bartelloser Karpfenfisch kleiner, sauerstoffarmer Stillgewässer.",
+      "keyDiagnosticTraits": [
+        "keine Barteln",
+        "Rückenflosse konvex gewölbt",
+        "oft dunkler Fleck an der Schwanzwurzel (Jungfische)",
+        "Bauchfell hell"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          45
+        ],
+        "weightGrams": [
+          200,
+          2000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Giebel",
+          "distinctionCriteria": "Giebel hat eine gerade bis konkave Rückenflosse und ein schwarzes Bauchfell."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion, Kleingewässer"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teich",
+        "Tümpel",
+        "Altarm"
+      ],
+      "distributionGermany": "Tiefland zerstreut, rückläufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Wirbellose, Pflanzenteile.",
+      "ecologicalRole": "Überlebt Sauerstoffmangel; Hybride mit Giebel gefährden Art."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "In einigen Ländern Schonzeit/Fangverbot."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2366645,
+      "gbifAcceptedName": "Carassius carassius"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-032",
+    "catalogNumber": "NK-DE-FIS-032",
+    "group": "fish",
+    "names": {
+      "german": "Dreistachliger Stichling",
+      "scientific": "Gasterosteus aculeatus",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Three-spined Stickleback"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Gasterosteiformes",
+      "family": "Gasterosteidae",
+      "genus": "Gasterosteus",
+      "species": "aculeatus"
+    },
+    "identification": {
+      "summary": "Kleiner Fisch mit drei freien Rückenstacheln; Männchen bauen Nester und betreiben Brutpflege.",
+      "keyDiagnosticTraits": [
+        "3 freie Rückenstacheln",
+        "Knochenplatten an den Flanken",
+        "schmaler Schwanzstiel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          4,
+          10
+        ],
+        "weightGrams": [
+          1,
+          5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Laichzeit stark dimorph.",
+        "maleTraits": [
+          "Kehle und Bauch rot, Augen blau"
+        ],
+        "femaleTraits": [
+          "silbrig, Bauch zur Laichzeit prall"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Neunstachliger Stichling",
+          "distinctionCriteria": "Neunstachliger Stichling hat 7–12 kurze Rückenstacheln und keine Flankenplatten."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Alle Regionen, Brack- und Küstengewässer"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Graben",
+        "Teich",
+        "Küste",
+        "Bach"
+      ],
+      "distributionGermany": "Ganz Deutschland, Nord- und Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton, Insektenlarven, Laich.",
+      "ecologicalRole": "Modellorganismus der Verhaltensbiologie (Tinbergen)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4286327,
+      "gbifAcceptedName": "Gasterosteus aculeatus"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "BANU Bronze"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-033",
+    "catalogNumber": "NK-DE-FIS-033",
+    "group": "fish",
+    "names": {
+      "german": "Neunstachliger Stichling",
+      "germanAliases": [
+        "Zwergstichling"
+      ],
+      "scientific": "Pungitius pungitius",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Ninespine Stickleback"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Gasterosteiformes",
+      "family": "Gasterosteidae",
+      "genus": "Pungitius",
+      "species": "pungitius"
+    },
+    "identification": {
+      "summary": "Kleinster heimischer Stichling mit 7–12 kurzen Rückenstacheln.",
+      "keyDiagnosticTraits": [
+        "7–12 kurze Rückenstacheln",
+        "keine Flankenplatten, Schwanzstiel mit Kiel",
+        "sehr schmaler Schwanzstiel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          3,
+          7
+        ],
+        "weightGrams": [
+          1,
+          3
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ zur Laichzeit schwarz.",
+        "maleTraits": [
+          "Kehle schwarz, Bauchstacheln weiß"
+        ],
+        "femaleTraits": [
+          "unauffällig grünlich"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Dreistachliger Stichling",
+          "distinctionCriteria": "Dreistachliger Stichling hat 3 lange Stacheln und Knochenplatten."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Brachsenregion, Gräben, Brackwasser"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Graben",
+        "Moor",
+        "Küstengewässer"
+      ],
+      "distributionGermany": "Norddeutsches Tiefland, Küste.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleinkrebse, Insektenlarven.",
+      "ecologicalRole": "Bewohner pflanzenreicher Gräben."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5739510,
+      "gbifAcceptedName": "Pungitius pungitius"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-034",
+    "catalogNumber": "NK-DE-FIS-034",
+    "group": "fish",
+    "names": {
+      "german": "Maifisch",
+      "germanAliases": [
+        "Alse"
+      ],
+      "scientific": "Alosa alosa",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Allis Shad"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Clupeiformes",
+      "family": "Clupeidae",
+      "genus": "Alosa",
+      "species": "alosa"
+    },
+    "identification": {
+      "summary": "Anadromer Heringsverwandter, der im Mai zum Laichen in große Flüsse aufsteigt; im Rhein wiederangesiedelt.",
+      "keyDiagnosticTraits": [
+        "Kielschuppen am Bauch",
+        "Kerbe in Oberkiefermitte",
+        "dunkler Schulterfleck, oft gefolgt von wenigen Flecken",
+        "90–130 Kiemenreusendornen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          70
+        ],
+        "weightGrams": [
+          500,
+          3000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Finte",
+          "distinctionCriteria": "Finte (A. fallax) hat nur 40–60 Kiemenreusendornen und meist mehrere Flankenflecke."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barbenregion großer Ströme als Laichgebiet; adult marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "großer Strom",
+        "Ästuar",
+        "Meer"
+      ],
+      "distributionGermany": "Rhein (Wiederansiedlung), sonst nahezu verschwunden.",
+      "distributionRegions": [
+        "nordsee",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6
+      ],
+      "dietOrNutrition": "Plankton, kleine Fische und Krebse.",
+      "ecologicalRole": "Wanderfisch, Indikator für Durchgängigkeit."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II",
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)",
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "FFH Anhang II und V; ganzjährig geschont."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL Freyhof 2009: 1; im Rhein wiederangesiedelt.",
+      "gbifKey": 2412685,
+      "gbifAcceptedName": "Alosa alosa"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-035",
+    "catalogNumber": "NK-DE-FIS-035",
+    "group": "fish",
+    "names": {
+      "german": "Stint",
+      "scientific": "Osmerus eperlanus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European Smelt"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Osmeriformes",
+      "family": "Osmeridae",
+      "genus": "Osmerus",
+      "species": "eperlanus"
+    },
+    "identification": {
+      "summary": "Schlanker, durchscheinender Schwarmfisch mit Fettflosse und Gurkengeruch; Massenfisch der Ästuare.",
+      "keyDiagnosticTraits": [
+        "Fettflosse",
+        "großes Maul mit kräftigen Zähnen",
+        "halbtransparent, Gurkengeruch"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          25
+        ],
+        "weightGrams": [
+          10,
+          80
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Ukelei",
+          "distinctionCriteria": "Ukelei hat keine Fettflosse und ein oberständiges Maul."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Kaulbarsch-Flunder-Region (Ästuar); Binnenseeform"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Ästuar",
+        "Küste",
+        "See"
+      ],
+      "distributionGermany": "Elbe-, Weser-, Emsästuar, Ostsee, einige Seen.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton, Kleinfische.",
+      "ecologicalRole": "Schlüsselbeute im Ästuar; Laichwanderung Februar–April."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)",
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "Fischereirecht der Länder."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2410854,
+      "gbifAcceptedName": "Osmerus eperlanus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-036",
+    "catalogNumber": "NK-DE-FIS-036",
+    "group": "fish",
+    "names": {
+      "german": "Huchen",
+      "germanAliases": [
+        "Donaulachs"
+      ],
+      "scientific": "Hucho hucho",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Huchen"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Salmoniformes",
+      "family": "Salmonidae",
+      "genus": "Hucho",
+      "species": "hucho"
+    },
+    "identification": {
+      "summary": "Großer, endemischer Salmonide des Donaugebiets; nur in Bayern und Baden-Württemberg.",
+      "keyDiagnosticTraits": [
+        "torpedoförmig, Fettflosse",
+        "großes Maul bis hinter das Auge",
+        "kupferrötliche Flanke mit schwarzen x-förmigen Punkten"
+      ],
+      "measurements": {
+        "lengthCm": [
+          60,
+          150
+        ],
+        "weightGrams": [
+          2000,
+          50000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Bachforelle",
+          "distinctionCriteria": "Bachforelle hat rote Punkte und einen gedrungeneren Körper."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Äschen- und Barbenregion des Donausystems"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss mit Kies"
+      ],
+      "distributionGermany": "Nur Donaueinzugsgebiet (Bayern, Baden-Württemberg).",
+      "distributionRegions": [
+        "alpen",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Fische (Nase, Äsche), Amphibien.",
+      "ecologicalRole": "Spitzenprädator; Leitart naturnaher Donauzuflüsse."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II",
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "FFH II und V; lange Schonzeit (Feb.–Mai), hohe Mindestmaße."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2351413,
+      "gbifAcceptedName": "Hucho hucho"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Fischerprüfung",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-037",
+    "catalogNumber": "NK-DE-FIS-037",
+    "group": "fish",
+    "names": {
+      "german": "Zährte",
+      "germanAliases": [
+        "Russnase"
+      ],
+      "scientific": "Vimba vimba",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Vimba Bream"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Cypriniformes",
+      "family": "Cyprinidae",
+      "genus": "Vimba",
+      "species": "vimba"
+    },
+    "identification": {
+      "summary": "Halbwanderfisch mit nasenartig vorgezogener Schnauze und gekieltem Rücken hinter der Rückenflosse.",
+      "keyDiagnosticTraits": [
+        "vorspringende, fleischige Schnauze",
+        "unterständiges Maul",
+        "beschuppter Kiel zwischen Rücken- und Schwanzflosse"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          40
+        ],
+        "weightGrams": [
+          200,
+          1000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ im Laichkleid dunkel.",
+        "maleTraits": [
+          "Rücken schwarz, Bauch orange"
+        ],
+        "femaleTraits": [
+          "silbrig"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Nase",
+          "distinctionCriteria": "Nase hat eine Hornkante an der Unterlippe und ein schwarzes Bauchfell."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Barben-/Brachsenregion, Ostsee-Ästuare"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fluss",
+        "Ästuar",
+        "Bodden"
+      ],
+      "distributionGermany": "Ostseezuflüsse, Elbe, Donau zerstreut.",
+      "distributionRegions": [
+        "ostsee",
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Bodenwirbellose.",
+      "ecologicalRole": "Halbwanderfisch."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Schonzeit/Mindestmaß je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie unsicher (3 nach bestem Wissen; Freyhof 2009 prüfen).",
+      "gbifKey": 2360504,
+      "gbifAcceptedName": "Vimba vimba"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-038",
+    "catalogNumber": "NK-DE-FIS-038",
+    "group": "fish",
+    "names": {
+      "german": "Atlantischer Hering",
+      "germanAliases": [
+        "Hering"
+      ],
+      "scientific": "Clupea harengus",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Atlantic Herring"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Clupeiformes",
+      "family": "Clupeidae",
+      "genus": "Clupea",
+      "species": "harengus"
+    },
+    "identification": {
+      "summary": "Silbriger Schwarmfisch des Nordatlantiks; in der Ostsee eigene Frühjahrslaicher-Bestände.",
+      "keyDiagnosticTraits": [
+        "Rückenflosse beginnt über den Bauchflossen",
+        "Kiel schwach, Kielschuppen nicht scharf",
+        "keine Flecken, blaugrüner Rücken"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          40
+        ],
+        "weightGrams": [
+          100,
+          500
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Sprotte",
+          "distinctionCriteria": "Sprotte hat einen scharfen Sägekiel am Bauch und die Rückenflosse beginnt hinter dem Bauchflossenansatz."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin/Brackwasser"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "offene See",
+        "Küste",
+        "Bodden (Laich)"
+      ],
+      "distributionGermany": "Nord- und Ostsee, Laichplätze im Greifswalder Bodden.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton (Copepoden).",
+      "ecologicalRole": "Schlüsselart der Nahrungsnetze."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "Fangquoten nach EU-GFP."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL (Thiel et al. 2013): nach bestem Wissen *.",
+      "gbifKey": 8351946,
+      "gbifAcceptedName": "Clupea harengus"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-039",
+    "catalogNumber": "NK-DE-FIS-039",
+    "group": "fish",
+    "names": {
+      "german": "Kabeljau",
+      "germanAliases": [
+        "Dorsch"
+      ],
+      "scientific": "Gadus morhua",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Atlantic Cod"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Gadiformes",
+      "family": "Gadidae",
+      "genus": "Gadus",
+      "species": "morhua"
+    },
+    "identification": {
+      "summary": "Großer Dorschartiger mit drei Rücken- und zwei Afterflossen; in der Ostsee Dorsch genannt.",
+      "keyDiagnosticTraits": [
+        "3 Rücken-, 2 Afterflossen",
+        "Kinnbartel",
+        "helle, nach oben gebogene Seitenlinie, marmorierte Flanken"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          150
+        ],
+        "weightGrams": [
+          500,
+          40000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Wittling",
+          "distinctionCriteria": "Wittling hat keine oder winzige Bartel und einen dunklen Fleck am Brustflossenansatz."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "offene See",
+        "Steingrund",
+        "Küste"
+      ],
+      "distributionGermany": "Nord- und Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Krebse, Fische (Hering, Sprotte).",
+      "ecologicalRole": "Spitzenprädator; Bestände kollabiert."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "EU-Fangquoten, in der westlichen Ostsee Fangverbot/Freizeitfischerei stark beschränkt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL-Kategorie unsicher (Thiel et al. 2013; Ostseebestand evtl. höher eingestuft).",
+      "gbifKey": 8084280,
+      "gbifAcceptedName": "Gadus morhua"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-040",
+    "catalogNumber": "NK-DE-FIS-040",
+    "group": "fish",
+    "names": {
+      "german": "Scholle",
+      "germanAliases": [
+        "Goldbutt"
+      ],
+      "scientific": "Pleuronectes platessa",
+      "authorYear": "Linnaeus, 1758",
+      "english": "European Plaice"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Pleuronectiformes",
+      "family": "Pleuronectidae",
+      "genus": "Pleuronectes",
+      "species": "platessa"
+    },
+    "identification": {
+      "summary": "Rechtsäugiger Plattfisch mit orangeroten Flecken auf der Augenseite.",
+      "keyDiagnosticTraits": [
+        "orangerote Flecken auf der Augenseite",
+        "glatte Haut",
+        "4–7 Knochenhöcker hinter den Augen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          25,
+          60
+        ],
+        "weightGrams": [
+          300,
+          3000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Pelagische Larve",
+            "description": "Symmetrische Larve, ein Auge wandert während der Metamorphose auf die rechte Seite.",
+            "keyTraits": [
+              "symmetrisch",
+              "Augen beidseitig"
+            ]
+          },
+          {
+            "stageName": "Jungfisch",
+            "description": "Bodenlebend im Wattenmeer (Kinderstube).",
+            "keyTraits": [
+              "Augen rechts"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Flunder",
+          "distinctionCriteria": "Flunder hat raue Höckerreihen an Rücken- und Afterflossenbasis und keine deutlichen orangen Flecken."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sandgrund",
+        "Wattenmeer"
+      ],
+      "distributionGermany": "Nordsee, westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Muscheln, Würmer.",
+      "ecologicalRole": "Benthivorer Plattfisch."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "EU-Mindestreferenzgröße und Quoten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 7700106,
+      "gbifAcceptedName": "Pleuronectes platessa"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-041",
+    "catalogNumber": "NK-DE-FIS-041",
+    "group": "fish",
+    "names": {
+      "german": "Flunder",
+      "germanAliases": [
+        "Elbbutt"
+      ],
+      "scientific": "Platichthys flesus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European Flounder"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Pleuronectiformes",
+      "family": "Pleuronectidae",
+      "genus": "Platichthys",
+      "species": "flesus"
+    },
+    "identification": {
+      "summary": "Plattfisch, der als einziger weit ins Süßwasser aufsteigt; Namensgeber der Kaulbarsch-Flunder-Region.",
+      "keyDiagnosticTraits": [
+        "raue Höckerreihen an Basis von Rücken- und Afterflosse",
+        "Seitenlinie fast gerade",
+        "auch linksäugig möglich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          50
+        ],
+        "weightGrams": [
+          200,
+          2000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Scholle",
+          "distinctionCriteria": "Scholle hat orangerote Flecken und glatte Haut."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Kaulbarsch-Flunder-Region, Küste, auch Brachsenregion"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Ästuar",
+        "Küste",
+        "Unterlauf"
+      ],
+      "distributionGermany": "Nord- und Ostsee, Ästuare und Unterläufe.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Würmer, Krebse, Muscheln.",
+      "ecologicalRole": "Leitart der Brackwasserzone."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)",
+        "Landesfischereigesetze und -verordnungen der Länder (Schonzeiten, Mindestmaße, Fangverbote; länderweise verschieden)"
+      ],
+      "legalSummary": "Mindestmaß/Schonzeit je Land."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2409330,
+      "gbifAcceptedName": "Platichthys flesus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-042",
+    "catalogNumber": "NK-DE-FIS-042",
+    "group": "fish",
+    "names": {
+      "german": "Makrele",
+      "scientific": "Scomber scombrus",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Atlantic Mackerel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Perciformes",
+      "family": "Scombridae",
+      "genus": "Scomber",
+      "species": "scombrus"
+    },
+    "identification": {
+      "summary": "Schneller, torpedoförmiger Schwarmfisch mit dunklen Wellenbändern auf blaugrünem Rücken.",
+      "keyDiagnosticTraits": [
+        "dunkle Wellenbänder auf dem Rücken",
+        "5 kleine Flössel hinter Rücken- und Afterflosse",
+        "keine Schwimmblase"
+      ],
+      "measurements": {
+        "lengthCm": [
+          25,
+          50
+        ],
+        "weightGrams": [
+          300,
+          1500
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Hering",
+          "distinctionCriteria": "Hering hat einen ungezeichneten Rücken, nur eine Rückenflosse und keine Flössel."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin (pelagisch)"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "offene See"
+      ],
+      "distributionGermany": "Nordsee, Sommergast in westlicher Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Zooplankton, Kleinfische.",
+      "ecologicalRole": "Pelagischer Schwarmräuber."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "EU-Fangquoten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2374149,
+      "gbifAcceptedName": "Scomber scombrus"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-043",
+    "catalogNumber": "NK-DE-FIS-043",
+    "group": "fish",
+    "names": {
+      "german": "Dornhai",
+      "germanAliases": [
+        "Gemeiner Dornhai"
+      ],
+      "scientific": "Squalus acanthias",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Spiny Dogfish"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Elasmobranchii",
+      "order": "Squaliformes",
+      "family": "Squalidae",
+      "genus": "Squalus",
+      "species": "acanthias"
+    },
+    "identification": {
+      "summary": "Kleiner Hai mit je einem Stachel vor beiden Rückenflossen; lebendgebärend mit sehr langer Tragzeit.",
+      "keyDiagnosticTraits": [
+        "Stachel vor beiden Rückenflossen",
+        "keine Afterflosse",
+        "weiße Flecken auf grauem Rücken"
+      ],
+      "measurements": {
+        "lengthCm": [
+          60,
+          120
+        ],
+        "weightGrams": [
+          1000,
+          9000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Kleingefleckter Katzenhai",
+          "distinctionCriteria": "Katzenhai hat eine Afterflosse, keine Flossenstacheln und dicht gefleckte Haut."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "offene See",
+        "Schelfboden"
+      ],
+      "distributionGermany": "Nordsee, selten westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Fische, Tintenfische, Krebse.",
+      "ecologicalRole": "Langsam reproduzierender Prädator; überfischt."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "EU-Fangverbot bzw. Nullquote."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL-Kategorie unsicher (Thiel et al. 2013).",
+      "gbifKey": 5216368,
+      "gbifAcceptedName": "Squalus acanthias"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-044",
+    "catalogNumber": "NK-DE-FIS-044",
+    "group": "fish",
+    "names": {
+      "german": "Nagelrochen",
+      "germanAliases": [
+        "Keulenrochen"
+      ],
+      "scientific": "Raja clavata",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Thornback Ray"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Elasmobranchii",
+      "order": "Rajiformes",
+      "family": "Rajidae",
+      "genus": "Raja",
+      "species": "clavata"
+    },
+    "identification": {
+      "summary": "Häufigster Rochen der Nordsee mit dornigen Hautplatten (Nägeln) auf Rücken und Schwanz.",
+      "keyDiagnosticTraits": [
+        "große Dornen mit knopfförmiger Basis auf Rücken und Schwanz",
+        "Brustflossenscheibe rhombisch",
+        "Oberseite braun mit hellen Flecken"
+      ],
+      "measurements": {
+        "lengthCm": [
+          50,
+          100
+        ],
+        "weightGrams": [
+          1000,
+          10000
+        ],
+        "scaleReference": "human"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ mit Begattungsorganen (Klaspern).",
+        "maleTraits": [
+          "Klasper an Bauchflossen"
+        ],
+        "femaleTraits": [
+          "mehr Dornen auf der Unterseite"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Sternrochen",
+          "distinctionCriteria": "Sternrochen (Amblyraja radiata) hat eine durchgehende Reihe großer, sternförmig gerippter Dornen und ist kleiner."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sand- und Kiesgrund"
+      ],
+      "distributionGermany": "Nordsee, stark zurückgegangen.",
+      "distributionRegions": [
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Krebse, Fische.",
+      "ecologicalRole": "Benthischer Prädator; Eikapseln ('Seemäuse') am Strand."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "EU-Quotenregelung für Rochen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL-Kategorie unsicher (nach bestem Wissen 2; Thiel et al. 2013 prüfen).",
+      "gbifKey": 5216024,
+      "gbifAcceptedName": "Raja clavata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-045",
+    "catalogNumber": "NK-DE-FIS-045",
+    "group": "fish",
+    "names": {
+      "german": "Große Seenadel",
+      "germanAliases": [
+        "Seenadel"
+      ],
+      "scientific": "Syngnathus acus",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Greater Pipefish"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Syngnathiformes",
+      "family": "Syngnathidae",
+      "genus": "Syngnathus",
+      "species": "acus"
+    },
+    "identification": {
+      "summary": "Langgestreckter, gepanzerter Fisch mit Röhrenmaul; das Männchen trägt die Eier in einer Bruttasche.",
+      "keyDiagnosticTraits": [
+        "Körper mit Knochenringen gepanzert",
+        "Röhrenschnauze, Höcker hinter dem Kopf",
+        "Schwanzflosse vorhanden"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          45
+        ],
+        "weightGrams": [
+          10,
+          50
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ mit Bruttasche.",
+        "maleTraits": [
+          "Bruttasche am Schwanz"
+        ],
+        "femaleTraits": [
+          "ohne Bruttasche"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Grasnadel",
+          "distinctionCriteria": "Grasnadel (S. typhle) hat eine seitlich stark abgeflachte, hohe Schnauze und keinen Nackenhöcker."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Seegraswiese",
+        "Algenzone"
+      ],
+      "distributionGermany": "Nordsee, westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleinkrebse.",
+      "ecologicalRole": "Bewohner von Seegraswiesen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2332927,
+      "gbifAcceptedName": "Syngnathus acus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-046",
+    "catalogNumber": "NK-DE-FIS-046",
+    "group": "fish",
+    "names": {
+      "german": "Aalmutter",
+      "scientific": "Zoarces viviparus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Viviparous Eelpout"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Perciformes",
+      "family": "Zoarcidae",
+      "genus": "Zoarces",
+      "species": "viviparus"
+    },
+    "identification": {
+      "summary": "Aalartiger Küstenfisch, der lebende Junge gebiert; grüne Gräten.",
+      "keyDiagnosticTraits": [
+        "Rücken-, Schwanz- und Afterflosse verbunden mit Einkerbung in der Rückenflosse",
+        "lebendgebärend",
+        "dicke Lippen, grüne Gräten"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          40
+        ],
+        "weightGrams": [
+          50,
+          300
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Europäischer Aal",
+          "distinctionCriteria": "Aal hat einen vorstehenden Unterkiefer, keine Kerbe im Flossensaum und ist nicht lebendgebärend."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin/Brackwasser"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Steinküste",
+        "Seegras",
+        "Bodden"
+      ],
+      "distributionGermany": "Nord- und Ostseeküste.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Wirbellose.",
+      "ecologicalRole": "Bioindikator im Umweltmonitoring (Schadstoffe)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "Schonzeit in Küstenfischereiordnungen teils geregelt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2381013,
+      "gbifAcceptedName": "Zoarces viviparus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-047",
+    "catalogNumber": "NK-DE-FIS-047",
+    "group": "fish",
+    "names": {
+      "german": "Kleiner Sandaal",
+      "germanAliases": [
+        "Tobiasfisch"
+      ],
+      "scientific": "Ammodytes tobianus",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Lesser Sand Eel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Perciformes",
+      "family": "Ammodytidae",
+      "genus": "Ammodytes",
+      "species": "tobianus"
+    },
+    "identification": {
+      "summary": "Schlanker, silbriger Schwarmfisch, der sich in Sand eingräbt; wichtige Nahrung für Seevögel.",
+      "keyDiagnosticTraits": [
+        "vorstehender Unterkiefer",
+        "lange Rückenflosse, keine Bauchflossen",
+        "Oberkiefer vorstülpbar"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          20
+        ],
+        "weightGrams": [
+          5,
+          25
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Großer Sandaal",
+          "distinctionCriteria": "Großer Sandaal (Hyperoplus lanceolatus) hat einen dunklen Fleck vor dem Auge und einen nicht vorstülpbaren Oberkiefer."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sandgrund",
+        "Küste"
+      ],
+      "distributionGermany": "Nord- und Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton.",
+      "ecologicalRole": "Schlüssel-Futterfisch für Seevögel und Schweinswal."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL-Kategorie unsicher (evtl. D).",
+      "gbifKey": 2389991,
+      "gbifAcceptedName": "Ammodytes tobianus"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-048",
+    "catalogNumber": "NK-DE-FIS-048",
+    "group": "fish",
+    "names": {
+      "german": "Wittling",
+      "germanAliases": [
+        "Merlan"
+      ],
+      "scientific": "Merlangius merlangus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Whiting"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Gadiformes",
+      "family": "Gadidae",
+      "genus": "Merlangius",
+      "species": "merlangus"
+    },
+    "identification": {
+      "summary": "Schlanker Dorschartiger mit dunklem Fleck am Brustflossenansatz.",
+      "keyDiagnosticTraits": [
+        "schwarzer Fleck an Brustflossenbasis",
+        "Kinnbartel winzig oder fehlend",
+        "3 Rücken-, 2 Afterflossen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          40
+        ],
+        "weightGrams": [
+          100,
+          1000
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Kabeljau",
+          "distinctionCriteria": "Kabeljau hat eine deutliche Kinnbartel und eine marmorierte Flanke."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "offene See"
+      ],
+      "distributionGermany": "Nordsee, westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Fische, Krebse.",
+      "ecologicalRole": "Mittelräuber."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "EU-Quoten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2415788,
+      "gbifAcceptedName": "Merlangius merlangus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-049",
+    "catalogNumber": "NK-DE-FIS-049",
+    "group": "fish",
+    "names": {
+      "german": "Sprotte",
+      "germanAliases": [
+        "Sprott",
+        "Brisling"
+      ],
+      "scientific": "Sprattus sprattus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European Sprat"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Clupeiformes",
+      "family": "Clupeidae",
+      "genus": "Sprattus",
+      "species": "sprattus"
+    },
+    "identification": {
+      "summary": "Kleiner Heringsfisch mit scharf gesägtem Bauchkiel; Hauptbeute des Ostseedorsches.",
+      "keyDiagnosticTraits": [
+        "scharfer Sägekiel aus Kielschuppen",
+        "Rückenflosse beginnt hinter Bauchflossenansatz",
+        "max. ca. 16 cm"
+      ],
+      "measurements": {
+        "lengthCm": [
+          8,
+          16
+        ],
+        "weightGrams": [
+          5,
+          25
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Hering",
+          "distinctionCriteria": "Hering hat einen glatten Bauch und die Rückenflosse beginnt über den Bauchflossen."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin/Brackwasser"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "offene See",
+        "Küste"
+      ],
+      "distributionGermany": "Nord- und Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Zooplankton.",
+      "ecologicalRole": "Massenfisch, Bindeglied Plankton–Räuber."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "EU-Quoten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2413452,
+      "gbifAcceptedName": "Sprattus sprattus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Fischerprüfung"
+      ]
+    }
+  },
+  {
+    "id": "DE-FIS-050",
+    "catalogNumber": "NK-DE-FIS-050",
+    "group": "fish",
+    "names": {
+      "german": "Seeskorpion",
+      "germanAliases": [
+        "Knurrhahn (volkst.)"
+      ],
+      "scientific": "Myoxocephalus scorpius",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Shorthorn Sculpin"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Actinopterygii",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Myoxocephalus",
+      "species": "scorpius"
+    },
+    "identification": {
+      "summary": "Großköpfiger, stacheliger Grundfisch der Küsten mit kräftigem Kiemendeckeldorn.",
+      "keyDiagnosticTraits": [
+        "breiter Kopf mit langen Kiemendeckeldornen",
+        "schuppenlos, mit Knochenwarzen",
+        "große, gefleckte Brustflossen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          35
+        ],
+        "weightGrams": [
+          100,
+          800
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ zur Laichzeit bunter.",
+        "maleTraits": [
+          "Bauch rot mit hellen Flecken"
+        ],
+        "femaleTraits": [
+          "Bauch gelblich"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Seebull",
+          "distinctionCriteria": "Seebull (Taurulus bubalis) hat eine Bartel am Maulwinkel und ist kleiner."
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Marin"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Steinküste",
+        "Seegras"
+      ],
+      "distributionGermany": "Nord- und Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Krebse, Fische.",
+      "ecologicalRole": "Lauerräuber auf Hartsubstrat."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "specialLaws": [
+        "Küstenfischereiordnungen der Länder bzw. EU-Gemeinsame Fischereipolitik (Mindestreferenzgrößen, Fangquoten)"
+      ],
+      "legalSummary": "Keine besonderen Bestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2333785,
+      "gbifAcceptedName": "Myoxocephalus scorpius"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  }
+]

@@ -1,0 +1,5399 @@
+[
+  {
+    "id": "DE-MOL-001",
+    "catalogNumber": "NK-DE-MOL-001",
+    "group": "mollusks",
+    "names": {
+      "german": "Weinbergschnecke",
+      "germanAliases": [
+        "Römische Schnecke"
+      ],
+      "scientific": "Helix pomatia",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Roman snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Helicidae",
+      "genus": "Helix",
+      "species": "pomatia"
+    },
+    "identification": {
+      "summary": "Größte heimische Landschnecke mit kugeligem, gelblich-braunem Gehäuse. Kalkliebend; verschließt das Gehäuse im Winter mit einem Kalkdeckel (Epiphragma).",
+      "keyDiagnosticTraits": [
+        "Gehäuse 30–50 mm, kugelig, rechtsgewunden",
+        "Bräunlich-cremefarben mit undeutlichen breiten Bändern",
+        "Mündung ohne dunkle Lippe, Nabel fast verdeckt",
+        "Winterdeckel aus Kalk"
+      ],
+      "measurements": {
+        "lengthCm": [
+          3,
+          5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-002",
+          "speciesName": "Gefleckte Weinbergschnecke",
+          "distinctionCriteria": "Cornu aspersum ist kleiner (25–40 mm), runzelig mit dunklen Fleckenbändern und weißer, umgeschlagener Mündungslippe, während Helix pomatia glatter und blass gebändert ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Kalkmagerrasen",
+        "Hecken",
+        "lichte Laubwälder",
+        "Gärten"
+      ],
+      "distributionGermany": "Verbreitet in kalkreichen Gebieten Süd- und Mitteldeutschlands, im Norden zerstreut.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Pflanzenfresser: frische und welke Kräuter, Algenbeläge.",
+      "ecologicalRole": "Zersetzer und Pflanzenfresser; Beute von Igel, Drosseln; Gehäuse als Kalkquelle."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Besonders geschützt nach BArtSchV; FFH-Anhang V (Entnahme regelbar)."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2294287,
+      "gbifAcceptedName": "Helix pomatia"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-002",
+    "catalogNumber": "NK-DE-MOL-002",
+    "group": "mollusks",
+    "names": {
+      "german": "Gefleckte Weinbergschnecke",
+      "germanAliases": [
+        "Gesprenkelte Weinbergschnecke"
+      ],
+      "scientific": "Cornu aspersum",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Garden snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Helicidae",
+      "genus": "Cornu",
+      "species": "aspersum"
+    },
+    "identification": {
+      "summary": "Mittelgroße, runzelige Schnirkelschnecke atlantisch-mediterraner Herkunft. In Deutschland vor allem in Gärten westlicher Landesteile, oft eingeschleppt.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 25–40 mm, gerunzelt",
+        "Dunkelbraune, unterbrochene Spiralbänder",
+        "Weiße, umgeschlagene Mündungslippe",
+        "Nabel geschlossen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2.5,
+          4
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-001",
+          "speciesName": "Weinbergschnecke",
+          "distinctionCriteria": "Helix pomatia ist größer, glatter, blass gebändert und hat keine weiße Lippe, während Cornu aspersum runzelig und dunkel gefleckt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gärten",
+        "Parks",
+        "Mauern"
+      ],
+      "distributionGermany": "Lokal im Westen und in Städten; durch Gartenhandel ausbreitend.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Kräuter, Gemüsepflanzen, Algen.",
+      "ecologicalRole": "Pflanzenfresser, in Gärten teils Schädling."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt. In Deutschland eingeschleppt bzw. nur synanthrop."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Status: als nicht etablierte bzw. gebietsfremde Art nicht bewertet – Einstufung prüfen.",
+      "gbifKey": 5858758,
+      "gbifAcceptedName": "Cornu aspersum"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-003",
+    "catalogNumber": "NK-DE-MOL-003",
+    "group": "mollusks",
+    "names": {
+      "german": "Hain-Bänderschnecke",
+      "germanAliases": [
+        "Schwarzmündige Bänderschnecke"
+      ],
+      "scientific": "Cepaea nemoralis",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Brown-lipped snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Helicidae",
+      "genus": "Cepaea",
+      "species": "nemoralis"
+    },
+    "identification": {
+      "summary": "Häufige, sehr variabel gefärbte Bänderschnecke. Klassisches Objekt der Populationsgenetik (Farb- und Bänderpolymorphismus).",
+      "keyDiagnosticTraits": [
+        "Gehäuse 18–25 mm, gelb, rosa oder braun",
+        "0–5 dunkle Spiralbänder",
+        "Mündungslippe dunkelbraun bis schwarz"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.8,
+          2.5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-004",
+          "speciesName": "Garten-Bänderschnecke",
+          "distinctionCriteria": "Cepaea hortensis hat meist eine weiße Mündungslippe und ist kleiner, während C. nemoralis eine dunkelbraune Lippe hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Hecken",
+        "Waldränder",
+        "Gärten",
+        "Wiesen"
+      ],
+      "distributionGermany": "Häufig im Tiefland und Hügelland, nach Osten seltener.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Welke Pflanzenteile, Kräuter, Algen.",
+      "ecologicalRole": "Zersetzer; wichtige Beute der Singdrossel (Drosselschmieden)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2294280,
+      "gbifAcceptedName": "Cepaea nemoralis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-004",
+    "catalogNumber": "NK-DE-MOL-004",
+    "group": "mollusks",
+    "names": {
+      "german": "Garten-Bänderschnecke",
+      "germanAliases": [
+        "Weißmündige Bänderschnecke"
+      ],
+      "scientific": "Cepaea hortensis",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "White-lipped snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Helicidae",
+      "genus": "Cepaea",
+      "species": "hortensis"
+    },
+    "identification": {
+      "summary": "Kleinere Schwesterart der Hain-Bänderschnecke, ebenfalls farblich polymorph. Bevorzugt kühlere und feuchtere Standorte.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 14–20 mm",
+        "Gelb, oft mit 5 dunklen Bändern oder ungebändert",
+        "Mündungslippe meist weiß"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.4,
+          2
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-003",
+          "speciesName": "Hain-Bänderschnecke",
+          "distinctionCriteria": "Cepaea nemoralis hat eine dunkle Mündungslippe, während C. hortensis eine weiße Lippe hat (Ausnahmen kommen vor)."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Laubwälder",
+        "Hecken",
+        "Gärten",
+        "Feuchtwiesen"
+      ],
+      "distributionGermany": "Weit verbreitet, auch in Mittelgebirgen und Alpenvorland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Kräuter, welkes Laub, Pilze.",
+      "ecologicalRole": "Zersetzer, Beute von Vögeln und Kleinsäugern."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2294279,
+      "gbifAcceptedName": "Cepaea hortensis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-005",
+    "catalogNumber": "NK-DE-MOL-005",
+    "group": "mollusks",
+    "names": {
+      "german": "Gefleckte Schnirkelschnecke",
+      "germanAliases": [
+        "Baumschnecke"
+      ],
+      "scientific": "Arianta arbustorum",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Copse snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Helicidae",
+      "genus": "Arianta",
+      "species": "arbustorum"
+    },
+    "identification": {
+      "summary": "Mittelgroße, kastanienbraune Schnecke mit gelben Sprenkeln und einem dunklen Band. Typisch für feuchte Hochstauden und Auen.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 18–25 mm, kugelig, braun",
+        "Gelbe Strichel und Flecken",
+        "Ein schmales dunkles Band über der Peripherie",
+        "Weiße Mündungslippe"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.8,
+          2.5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-003",
+          "speciesName": "Hain-Bänderschnecke",
+          "distinctionCriteria": "Cepaea nemoralis hat glatte, einfarbige Grundfarbe mit mehreren Bändern, während Arianta braun gesprenkelt mit nur einem Band ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Auwälder",
+        "Hochstaudenfluren",
+        "Feuchtwiesen",
+        "alpine Matten"
+      ],
+      "distributionGermany": "Verbreitet, besonders in Mittelgebirgen und Alpen.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Kräuter, Hochstauden, Totholzaufwuchs.",
+      "ecologicalRole": "Zersetzer feuchter Lebensräume."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5778937,
+      "gbifAcceptedName": "Arianta arbustorum"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-006",
+    "catalogNumber": "NK-DE-MOL-006",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Schließmundschnecke",
+      "germanAliases": [
+        "Zweizähnige Schließmundschnecke"
+      ],
+      "scientific": "Alinda biplicata",
+      "authorYear": "(Montagu, 1803)",
+      "english": "Two-lipped door snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Clausiliidae",
+      "genus": "Alinda",
+      "species": "biplicata"
+    },
+    "identification": {
+      "summary": "Häufigste Schließmundschnecke Mitteleuropas mit spindelförmigem, linksgewundenem Gehäuse. Die Mündung wird durch ein federndes Kalkplättchen (Clausilium) verschlossen.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 16–18 mm, schlank spindelförmig, linksgewunden",
+        "Feine, regelmäßige Rippenstreifung",
+        "Mündung mit Lamellen und Clausilium"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.6,
+          1.8
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-007",
+          "speciesName": "Glatte Schließmundschnecke",
+          "distinctionCriteria": "Cochlodina laminata hat ein glänzend glattes, rotbraunes Gehäuse, während Alinda biplicata deutlich gerippt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Laubwälder",
+        "Mauern",
+        "Gärten",
+        "Felsen"
+      ],
+      "distributionGermany": "Verbreitet in Süd- und Mitteldeutschland, im Nordwesten seltener.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Algen, Flechten, welke Pflanzenteile.",
+      "ecologicalRole": "Zersetzer und Algenweider."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4568664,
+      "gbifAcceptedName": "Alinda biplicata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-007",
+    "catalogNumber": "NK-DE-MOL-007",
+    "group": "mollusks",
+    "names": {
+      "german": "Glatte Schließmundschnecke",
+      "scientific": "Cochlodina laminata",
+      "authorYear": "(Montagu, 1803)",
+      "english": "Plaited door snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Clausiliidae",
+      "genus": "Cochlodina",
+      "species": "laminata"
+    },
+    "identification": {
+      "summary": "Schließmundschnecke mit glänzendem, rotbraunem und glattem Gehäuse. Steigt bei Regen an Buchenstämmen auf.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 15–17 mm, linksgewunden",
+        "Glatt und glänzend hornbraun",
+        "Mündung birnförmig mit Lamellen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.5,
+          1.7
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-006",
+          "speciesName": "Gemeine Schließmundschnecke",
+          "distinctionCriteria": "Alinda biplicata ist matt und deutlich gerippt, während Cochlodina laminata glatt und glänzend ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Buchenwälder",
+        "Schluchtwälder",
+        "Totholz"
+      ],
+      "distributionGermany": "Verbreitet in Wäldern, im Tiefland zerstreut.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Algen und Flechten auf Rinde, Pilze.",
+      "ecologicalRole": "Rindenweider, Zersetzer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4568872,
+      "gbifAcceptedName": "Cochlodina laminata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-008",
+    "catalogNumber": "NK-DE-MOL-008",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Bernsteinschnecke",
+      "scientific": "Succinea putris",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Large amber snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Succineidae",
+      "genus": "Succinea",
+      "species": "putris"
+    },
+    "identification": {
+      "summary": "Feuchtigkeitsliebende Landschnecke mit dünnem, bernsteinfarbenem Gehäuse und sehr großer Mündung. Wirt des Saugwurms Leucochloridium.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 16–22 mm, dünn, durchscheinend bernsteingelb",
+        "Mündung nimmt ca. 2/3 der Gehäusehöhe ein",
+        "Tier passt kaum ins Gehäuse",
+        "Fühler bei Befall mit Leucochloridium pulsierend gestreift"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.6,
+          2.2
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-009",
+          "speciesName": "Schlanke Bernsteinschnecke",
+          "distinctionCriteria": "Oxyloma elegans ist schlanker mit spitzerem Gewinde und schmalerer Mündung, während Succinea putris bauchiger ist (sichere Trennung oft nur anatomisch)."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Uferröhrichte",
+        "Feuchtwiesen",
+        "Grabenränder"
+      ],
+      "distributionGermany": "Häufig in ganz Deutschland an Gewässern.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Pflanzenaufwuchs, Algen, Pollen.",
+      "ecologicalRole": "Glied der Nahrungskette; Zwischenwirt von Leucochloridium paradoxum."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2297206,
+      "gbifAcceptedName": "Succinea putris"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-009",
+    "catalogNumber": "NK-DE-MOL-009",
+    "group": "mollusks",
+    "names": {
+      "german": "Schlanke Bernsteinschnecke",
+      "scientific": "Oxyloma elegans",
+      "authorYear": "(Risso, 1826)",
+      "english": "Pfeiffer's amber snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Succineidae",
+      "genus": "Oxyloma",
+      "species": "elegans"
+    },
+    "identification": {
+      "summary": "Bernsteinschnecke nasser Ufer mit schlankem, glänzendem Gehäuse. Lebt oft direkt an Wasserpflanzen.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 12–18 mm, schlank, spitzes Gewinde",
+        "Mündung schmal-oval",
+        "Oft rötlich-bernsteinfarben, sehr dünnschalig"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.2,
+          1.8
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-008",
+          "speciesName": "Gemeine Bernsteinschnecke",
+          "distinctionCriteria": "Succinea putris ist bauchiger mit breiterer Mündung, während Oxyloma elegans schlanker ist (Genitalanatomie entscheidet)."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Röhrichte",
+        "Seggenriede",
+        "Ufer"
+      ],
+      "distributionGermany": "Verbreitet in Feuchtgebieten.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Algen und Pflanzenaufwuchs.",
+      "ecologicalRole": "Weidegänger an Uferpflanzen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 6098953,
+      "gbifAcceptedName": "Oxyloma elegans"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-010",
+    "catalogNumber": "NK-DE-MOL-010",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Haarschnecke",
+      "scientific": "Trochulus hispidus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Hairy snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Hygromiidae",
+      "genus": "Trochulus",
+      "species": "hispidus"
+    },
+    "identification": {
+      "summary": "Kleine, flache Schnecke mit behaartem Gehäuse (Periostrakum-Haare). Häufig in Krautsäumen und Gärten.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 5–11 mm, flach gedrückt",
+        "Kurze, gebogene Haare (bei Altschalen abgerieben)",
+        "Weiter Nabel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.5,
+          1.1
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-011",
+          "speciesName": "Gefleckte Schüsselschnecke",
+          "distinctionCriteria": "Discus rotundatus ist unbehaart, gerippt und rotbraun gefleckt, während Trochulus hispidus behaart ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Krautsäume",
+        "Gärten",
+        "Auwälder",
+        "Brachen"
+      ],
+      "distributionGermany": "Häufig in ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Welke Pflanzenteile, Kräuter.",
+      "ecologicalRole": "Zersetzer der Streuschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 7363930,
+      "gbifAcceptedName": "Trochulus hispidus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-011",
+    "catalogNumber": "NK-DE-MOL-011",
+    "group": "mollusks",
+    "names": {
+      "german": "Gefleckte Schüsselschnecke",
+      "scientific": "Discus rotundatus",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Rounded snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Discidae",
+      "genus": "Discus",
+      "species": "rotundatus"
+    },
+    "identification": {
+      "summary": "Kleine, scheibenförmige Schnecke mit dichter Rippung und rotbraunen Querflecken. Sehr häufig unter Totholz und Steinen.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 5–7 mm, flach, weit genabelt",
+        "Dichte, regelmäßige Querrippen",
+        "Rotbraune Flammenflecken auf hellem Grund"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.5,
+          0.7
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-010",
+          "speciesName": "Gemeine Haarschnecke",
+          "distinctionCriteria": "Trochulus hispidus ist behaart und ungefleckt, während Discus rotundatus kahl, gerippt und gefleckt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Laubwälder",
+        "Gärten",
+        "Totholz",
+        "Mauerfugen"
+      ],
+      "distributionGermany": "Häufig und flächendeckend.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Pilzhyphen, Moder, Algen.",
+      "ecologicalRole": "Zersetzer in der Streu."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2294144,
+      "gbifAcceptedName": "Discus rotundatus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-012",
+    "catalogNumber": "NK-DE-MOL-012",
+    "group": "mollusks",
+    "names": {
+      "german": "Genabelte Strauchschnecke",
+      "germanAliases": [
+        "Strauchschnecke"
+      ],
+      "scientific": "Fruticicola fruticum",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Bush snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Camaenidae",
+      "genus": "Fruticicola",
+      "species": "fruticum"
+    },
+    "identification": {
+      "summary": "Kugelige, dünnschalige Strauchschnecke mit offenem Nabel. Gehäuse weißlich bis rötlich, gelegentlich mit einem Band.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 17–23 mm, kugelig, durchscheinend",
+        "Weiter, offener Nabel",
+        "Weißlich-gelb oder rötlich, teils mit braunem Band"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.7,
+          2.3
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-005",
+          "speciesName": "Gefleckte Schnirkelschnecke",
+          "distinctionCriteria": "Arianta arbustorum hat einen bedeckten Nabel und gelbe Sprenkel, während Fruticicola fruticum einen weiten Nabel hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gebüsche",
+        "Auwälder",
+        "Hochstauden"
+      ],
+      "distributionGermany": "Verbreitet, besonders im Osten und Süden.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Kräuter und Hochstauden.",
+      "ecologicalRole": "Pflanzenfresser feuchter Gebüsche."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Familienzuordnung nach GBIF (Camaenidae); MolluscaBase führt die Art in Camaenidae (Bradybaeninae).",
+      "gbifKey": 5858882,
+      "gbifAcceptedName": "Fruticicola fruticum"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-013",
+    "catalogNumber": "NK-DE-MOL-013",
+    "group": "mollusks",
+    "names": {
+      "german": "Steinpicker",
+      "scientific": "Helicigona lapicida",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Lapidary snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Helicidae",
+      "genus": "Helicigona",
+      "species": "lapicida"
+    },
+    "identification": {
+      "summary": "Linsenförmig flache Schnecke mit scharfem Kiel, lebt an Felsen und Mauern. Unverwechselbare Gehäuseform.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 15–20 mm breit, linsenförmig",
+        "Scharfer Peripheriekiel",
+        "Mündung mit weißer, frei abgelöster Lippe",
+        "Fein gekörnelte Oberfläche"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.5,
+          2
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-011",
+          "speciesName": "Gefleckte Schüsselschnecke",
+          "distinctionCriteria": "Discus rotundatus ist viel kleiner und gerippt ohne scharfen Kiel, während Helicigona lapicida einen schneidenden Kiel hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Felsen",
+        "Mauern",
+        "Blockschutt",
+        "Buchenwälder"
+      ],
+      "distributionGermany": "Mittelgebirge und Alpen, im Tiefland selten.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Algen, Flechten.",
+      "ecologicalRole": "Felsweider."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie V unsicher.",
+      "gbifKey": 4563484,
+      "gbifAcceptedName": "Helicigona lapicida"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-014",
+    "catalogNumber": "NK-DE-MOL-014",
+    "group": "mollusks",
+    "names": {
+      "german": "Schmale Windelschnecke",
+      "scientific": "Vertigo angustior",
+      "authorYear": "Jeffreys, 1830",
+      "english": "Narrow-mouthed whorl snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Vertiginidae",
+      "genus": "Vertigo",
+      "species": "angustior"
+    },
+    "identification": {
+      "summary": "Winzige, linksgewundene Windelschnecke kalkreicher Feuchtwiesen. FFH-Anhang-II-Art und Indikator für ungestörte Seggenriede.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 1,6–1,9 mm, linksgewunden",
+        "Mündung mit mehreren Zähnchen und Einschnürung",
+        "Rotbraun, fein gestreift"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.16,
+          0.19
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-015",
+          "speciesName": "Bauchige Windelschnecke",
+          "distinctionCriteria": "Vertigo moulinsiana ist rechtsgewunden und größer (2,2–2,7 mm), während V. angustior linksgewunden ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Kalkreiche Feuchtwiesen",
+        "Seggenriede",
+        "Dünentäler"
+      ],
+      "distributionGermany": "Zerstreut, Schwerpunkt Norddeutschland und Alpenvorland.",
+      "distributionRegions": [
+        "tiefland",
+        "alpen",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Mikroorganismen, Pilze und Algen auf Streu.",
+      "ecologicalRole": "Bioindikator für Wasserhaushalt von Niedermooren."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "FFH-Anhang II: Schutzgebiete auszuweisen; nicht nach BNatSchG besonders geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4567182,
+      "gbifAcceptedName": "Vertigo angustior"
+    },
+    "learningMeta": {
+      "difficulty": 5,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-015",
+    "catalogNumber": "NK-DE-MOL-015",
+    "group": "mollusks",
+    "names": {
+      "german": "Bauchige Windelschnecke",
+      "scientific": "Vertigo moulinsiana",
+      "authorYear": "(Dupuy, 1849)",
+      "english": "Desmoulin's whorl snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Vertiginidae",
+      "genus": "Vertigo",
+      "species": "moulinsiana"
+    },
+    "identification": {
+      "summary": "Rechtsgewundene, bauchige Windelschnecke, die an Seggen- und Schilfhalmen hochklettert. FFH-Anhang-II-Art.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 2,2–2,7 mm, eiförmig, rechtsgewunden",
+        "Glänzend gelbbraun",
+        "Mündung mit 4 Zähnchen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.22,
+          0.27
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-014",
+          "speciesName": "Schmale Windelschnecke",
+          "distinctionCriteria": "Vertigo angustior ist linksgewunden und kleiner, während V. moulinsiana rechtsgewunden und bauchig ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Großseggenriede",
+        "Schilfröhrichte",
+        "Kalkniedermoore"
+      ],
+      "distributionGermany": "Zerstreut im Nordosten und Alpenvorland.",
+      "distributionRegions": [
+        "tiefland",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Pilze und Algen auf Blattoberflächen.",
+      "ecologicalRole": "Indikator für dauerhaft nasse Niedermoore."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [
+        "II"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "FFH-Anhang II; nicht nach BNatSchG besonders geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4567215,
+      "gbifAcceptedName": "Vertigo moulinsiana"
+    },
+    "learningMeta": {
+      "difficulty": 5,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-016",
+    "catalogNumber": "NK-DE-MOL-016",
+    "group": "mollusks",
+    "names": {
+      "german": "Berg-Turmschnecke",
+      "germanAliases": [
+        "Große Turmschnecke"
+      ],
+      "scientific": "Ena montana",
+      "authorYear": "(Draparnaud, 1801)",
+      "english": "Mountain bulin"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Enidae",
+      "genus": "Ena",
+      "species": "montana"
+    },
+    "identification": {
+      "summary": "Schlank-kegelförmige Waldschnecke der Mittelgebirge. Klettert bei Regen an Baumstämmen.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 14–17 mm, rechtsgewunden, turmförmig",
+        "Matt braun, fein gekörnelt",
+        "Weiße Mündungslippe"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.4,
+          1.7
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-006",
+          "speciesName": "Gemeine Schließmundschnecke",
+          "distinctionCriteria": "Alinda biplicata ist linksgewunden und schlanker, während Ena montana rechtsgewunden ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Buchen- und Schluchtwälder",
+        "Blockhalden"
+      ],
+      "distributionGermany": "Mittelgebirge und Alpen.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Algen, Flechten, Pilze.",
+      "ecologicalRole": "Rindenweider."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie V unsicher.",
+      "gbifKey": 4566007,
+      "gbifAcceptedName": "Ena montana"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-017",
+    "catalogNumber": "NK-DE-MOL-017",
+    "group": "mollusks",
+    "names": {
+      "german": "Schöne Landdeckelschnecke",
+      "scientific": "Pomatias elegans",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Round-mouthed snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Littorinimorpha",
+      "family": "Pomatiidae",
+      "genus": "Pomatias",
+      "species": "elegans"
+    },
+    "identification": {
+      "summary": "Landschnecke mit Kalkdeckel (Operculum) – verwandt mit Meeresschnecken, nicht mit den Lungenschnecken. Gräbt sich in lockere, kalkreiche Böden.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 13–16 mm, kegelig",
+        "Kräftige Spiralrippen",
+        "Kalkiger Deckel verschließt Mündung",
+        "Getrenntgeschlechtlich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.3,
+          1.6
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Getrenntgeschlechtlich; Weibchen meist größer.",
+        "maleTraits": [
+          "etwas kleiner"
+        ],
+        "femaleTraits": [
+          "etwas größer"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-001",
+          "speciesName": "Weinbergschnecke",
+          "distinctionCriteria": "Helix pomatia hat keinen dauerhaften Deckel und ist viel größer, während Pomatias elegans einen festen Operculum trägt."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Kalkmagerrasen",
+        "Gebüsche auf Kalk",
+        "Weinberge"
+      ],
+      "distributionGermany": "Lokal in warmen Kalkgebieten im Süden und Westen.",
+      "distributionRegions": [
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Moder, welkes Laub.",
+      "ecologicalRole": "Bodenbewohnender Zersetzer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie (*) unsicher; regional gefährdet.",
+      "gbifKey": 5777888,
+      "gbifAcceptedName": "Pomatias elegans"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-018",
+    "catalogNumber": "NK-DE-MOL-018",
+    "group": "mollusks",
+    "names": {
+      "german": "Keller-Glanzschnecke",
+      "scientific": "Oxychilus cellarius",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Cellar glass snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Oxychilidae",
+      "genus": "Oxychilus",
+      "species": "cellarius"
+    },
+    "identification": {
+      "summary": "Flache, glänzend-durchscheinende Glanzschnecke in Kellern, Gärten und Wäldern. Riecht nicht nach Knoblauch (im Gegensatz zu O. alliarius).",
+      "keyDiagnosticTraits": [
+        "Gehäuse 9–12 mm, flach, stark glänzend",
+        "Hell hornfarben, unten milchig",
+        "Tier blaugrau"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.9,
+          1.2
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Knoblauch-Glanzschnecke",
+          "distinctionCriteria": "Oxychilus alliarius riecht bei Störung nach Knoblauch und ist dunkler, während O. cellarius geruchlos ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Keller",
+        "Gärten",
+        "Laubwälder",
+        "Felsspalten"
+      ],
+      "distributionGermany": "Verbreitet und häufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Allesfresser, auch Aas und andere Schnecken.",
+      "ecologicalRole": "Räuberischer Zersetzer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5190768,
+      "gbifAcceptedName": "Oxychilus cellarius"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-019",
+    "catalogNumber": "NK-DE-MOL-019",
+    "group": "mollusks",
+    "names": {
+      "german": "Rote Wegschnecke",
+      "scientific": "Arion rufus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Red slug"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Arionidae",
+      "genus": "Arion",
+      "species": "rufus"
+    },
+    "identification": {
+      "summary": "Große heimische Nacktschnecke, orange-rot bis braun. Durch Verdrängung und Hybridisierung mit der Spanischen Wegschnecke rückläufig.",
+      "keyDiagnosticTraits": [
+        "Länge 10–15 cm",
+        "Atemloch vorn im Mantelschild",
+        "Sohlenrand mit dunklen Querstrichen",
+        "Schleim farblos bis gelblich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-020",
+          "speciesName": "Spanische Wegschnecke",
+          "distinctionCriteria": "Arion vulgaris ist kleiner (7–12 cm), meist ohne Sohlenrandstriche und mit orangem Schleim; sichere Trennung nur genitalanatomisch."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Laub- und Mischwälder",
+        "Waldränder",
+        "Feuchtwiesen"
+      ],
+      "distributionGermany": "Verbreitet, besonders Süddeutschland; rückläufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Allesfresser: Pilze, Aas, Pflanzen.",
+      "ecologicalRole": "Zersetzer, Pilzverbreiter."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Bestandsentwicklung durch Hybridisierung mit A. vulgaris unklar; RL-Einstufung unsicher.",
+      "gbifKey": 2294103,
+      "gbifAcceptedName": "Arion rufus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-020",
+    "catalogNumber": "NK-DE-MOL-020",
+    "group": "mollusks",
+    "names": {
+      "german": "Spanische Wegschnecke",
+      "germanAliases": [
+        "Kapuzinerschnecke"
+      ],
+      "scientific": "Arion vulgaris",
+      "authorYear": "Moquin-Tandon, 1855",
+      "synonyms": [
+        "Arion lusitanicus auct. non Mabille"
+      ],
+      "english": "Spanish slug"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Arionidae",
+      "genus": "Arion",
+      "species": "vulgaris"
+    },
+    "identification": {
+      "summary": "Invasive Nacktschnecke, heute die häufigste Großschnecke in Gärten. Massenvermehrung in feuchten Sommern; kaum Fressfeinde durch zähen Schleim.",
+      "keyDiagnosticTraits": [
+        "Länge 7–12 cm, orange bis braun",
+        "Atemloch vorn rechts im Mantelschild",
+        "Zäher, orangefarbener Schleim",
+        "Kontraktion zur Halbkugel bei Störung"
+      ],
+      "measurements": {
+        "lengthCm": [
+          7,
+          12
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-019",
+          "speciesName": "Rote Wegschnecke",
+          "distinctionCriteria": "Arion rufus ist größer und hat dunkle Querstriche am Sohlenrand, während A. vulgaris kleiner ist (Genitalanatomie entscheidet)."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gärten",
+        "Äcker",
+        "Ruderalflächen",
+        "Waldränder"
+      ],
+      "distributionGermany": "Flächendeckend, seit den 1970er-Jahren eingebürgert.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Pflanzen, Aas, Kot.",
+      "ecologicalRole": "Garten- und Ackerschädling, verdrängt heimische Arion-Arten."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 7540164,
+      "gbifAcceptedName": "Arion vulgaris"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-021",
+    "catalogNumber": "NK-DE-MOL-021",
+    "group": "mollusks",
+    "names": {
+      "german": "Schwarze Wegschnecke",
+      "scientific": "Arion ater",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Black slug"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Arionidae",
+      "genus": "Arion",
+      "species": "ater"
+    },
+    "identification": {
+      "summary": "Große, meist tiefschwarze Wegschnecke, v. a. im Norden und Westen. Unsicher von A. rufus abgegrenzt.",
+      "keyDiagnosticTraits": [
+        "Länge 10–15 cm, schwarz",
+        "Grobe Runzelung des Rückens",
+        "Sohle grau, Schleim farblos"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-023",
+          "speciesName": "Schwarzer Schnegel",
+          "distinctionCriteria": "Limax cinereoniger hat einen Rückenkiel und das Atemloch hinten im Mantelschild, während Arion ater kiellos ist und das Atemloch vorn hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wälder",
+        "Moore",
+        "Wiesen"
+      ],
+      "distributionGermany": "Vor allem Nord- und Westdeutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Allesfresser.",
+      "ecologicalRole": "Zersetzer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Einstufung und Abgrenzung zu A. rufus unsicher.",
+      "gbifKey": 2294101,
+      "gbifAcceptedName": "Arion ater"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-022",
+    "catalogNumber": "NK-DE-MOL-022",
+    "group": "mollusks",
+    "names": {
+      "german": "Tigerschnegel",
+      "germanAliases": [
+        "Großer Schnegel"
+      ],
+      "scientific": "Limax maximus",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Leopard slug"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Limacidae",
+      "genus": "Limax",
+      "species": "maximus"
+    },
+    "identification": {
+      "summary": "Große, grau gefleckte Nacktschnecke mit Rückenkiel. Frisst auch Eier und Jungtiere anderer Nacktschnecken; spektakuläre Paarung am Schleimfaden.",
+      "keyDiagnosticTraits": [
+        "Länge 10–20 cm",
+        "Graue Grundfarbe mit dunklen Flecken und Längsbinden",
+        "Kurzer Kiel am Hinterende",
+        "Atemloch hinten rechts im Mantelschild"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          20
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-023",
+          "speciesName": "Schwarzer Schnegel",
+          "distinctionCriteria": "Limax cinereoniger ist dunkler, größer und hat eine dreigeteilte Sohle mit hellem Mittelfeld, während L. maximus eine einfarbige Sohle hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gärten",
+        "Keller",
+        "Parks",
+        "Wälder"
+      ],
+      "distributionGermany": "Verbreitet, besonders synanthrop.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Pilze, Aas, Moder, andere Schnecken.",
+      "ecologicalRole": "Zersetzer; Gegenspieler der Spanischen Wegschnecke."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2295438,
+      "gbifAcceptedName": "Limax maximus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-023",
+    "catalogNumber": "NK-DE-MOL-023",
+    "group": "mollusks",
+    "names": {
+      "german": "Schwarzer Schnegel",
+      "scientific": "Limax cinereoniger",
+      "authorYear": "Wolf, 1803",
+      "english": "Ash-black slug"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Limacidae",
+      "genus": "Limax",
+      "species": "cinereoniger"
+    },
+    "identification": {
+      "summary": "Größte heimische Nacktschnecke (bis 30 cm), dunkel mit hellem Rückenkiel. Typisch für alte Wälder.",
+      "keyDiagnosticTraits": [
+        "Länge 15–30 cm",
+        "Sohle dreigeteilt: Mittelfeld hell, Seiten dunkel",
+        "Heller Rückenkiel",
+        "Atemloch hinten im Mantelschild"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          30
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-022",
+          "speciesName": "Tigerschnegel",
+          "distinctionCriteria": "Limax maximus hat eine einfarbige Sohle und gefleckten Körper, während L. cinereoniger eine dreigeteilte Sohle hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Buchenwälder",
+        "Totholzreiche Wälder"
+      ],
+      "distributionGermany": "Verbreitet in Wäldern, im Tiefland zerstreut.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Pilze, Flechten, Moder.",
+      "ecologicalRole": "Pilzfresser und -verbreiter."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4567609,
+      "gbifAcceptedName": "Limax cinereoniger"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-024",
+    "catalogNumber": "NK-DE-MOL-024",
+    "group": "mollusks",
+    "names": {
+      "german": "Genetzte Ackerschnecke",
+      "scientific": "Deroceras reticulatum",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Grey field slug"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Agriolimacidae",
+      "genus": "Deroceras",
+      "species": "reticulatum"
+    },
+    "identification": {
+      "summary": "Kleine, hellgraue Nacktschnecke mit dunkler Netzzeichnung. Bedeutender Agrarschädling.",
+      "keyDiagnosticTraits": [
+        "Länge 3,5–5 cm",
+        "Hellgrau bis beige mit dunkler Netzung",
+        "Milchig-weißer Schleim bei Reizung",
+        "Kurzer Kiel am Hinterende"
+      ],
+      "measurements": {
+        "lengthCm": [
+          3.5,
+          5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-025",
+          "speciesName": "Baumschnegel",
+          "distinctionCriteria": "Lehmannia marginata hat zwei dunkle Längsbinden auf dem Mantel und wässrigen Schleim, während Deroceras reticulatum genetzt ist und milchigen Schleim hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Äcker",
+        "Gärten",
+        "Wiesen"
+      ],
+      "distributionGermany": "Häufig und flächendeckend.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Keimlinge, Blätter, Wurzeln.",
+      "ecologicalRole": "Bedeutender Schädling an Raps und Getreide."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5781277,
+      "gbifAcceptedName": "Deroceras reticulatum"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-025",
+    "catalogNumber": "NK-DE-MOL-025",
+    "group": "mollusks",
+    "names": {
+      "german": "Baumschnegel",
+      "scientific": "Lehmannia marginata",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Tree slug"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Stylommatophora",
+      "family": "Limacidae",
+      "genus": "Lehmannia",
+      "species": "marginata"
+    },
+    "identification": {
+      "summary": "Durchscheinende, graubraune Nacktschnecke, die bei Regen an Baumstämmen hochkriecht. Sehr wässriger Schleim.",
+      "keyDiagnosticTraits": [
+        "Länge 5–7,5 cm",
+        "Zwei dunkle Längsbinden auf dem Mantelschild",
+        "Körper durchscheinend, Kiel am Hinterende",
+        "Schleim wässrig, reichlich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          5,
+          7.5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-024",
+          "speciesName": "Genetzte Ackerschnecke",
+          "distinctionCriteria": "Deroceras reticulatum ist kleiner, genetzt und hat milchigen Schleim, während Lehmannia marginata Mantelbinden trägt."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Buchenwälder",
+        "Mischwälder",
+        "Felsen"
+      ],
+      "distributionGermany": "Verbreitet in Wäldern, v. a. Mittelgebirge.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Algen, Flechten, Pilze an Rinde.",
+      "ecologicalRole": "Rindenweider."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5781247,
+      "gbifAcceptedName": "Lehmannia marginata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-026",
+    "catalogNumber": "NK-DE-MOL-026",
+    "group": "mollusks",
+    "names": {
+      "german": "Spitzschlammschnecke",
+      "germanAliases": [
+        "Große Schlammschnecke"
+      ],
+      "scientific": "Lymnaea stagnalis",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Great pond snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Hygrophila",
+      "family": "Lymnaeidae",
+      "genus": "Lymnaea",
+      "species": "stagnalis"
+    },
+    "identification": {
+      "summary": "Größte heimische Wasserlungenschnecke mit spitzem, hohem Gewinde. Atmet Luft an der Wasseroberfläche; Modellorganismus der Neurobiologie.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 35–60 mm, rechtsgewunden",
+        "Spitz ausgezogenes Gewinde, letzte Windung stark erweitert",
+        "Dreieckige, flache Fühler"
+      ],
+      "measurements": {
+        "lengthCm": [
+          3.5,
+          6
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Ohrförmige Schlammschnecke",
+          "distinctionCriteria": "Radix auricularia hat ein kurzes, spitzes Gewinde und ohrförmig erweiterte Mündung, während Lymnaea stagnalis ein langes, spitzes Gewinde hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teiche",
+        "Seen",
+        "Altarme",
+        "Gräben"
+      ],
+      "distributionGermany": "Häufig im Tiefland, zerstreut in Mittelgebirgen.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Algen, Wasserpflanzen, Aas.",
+      "ecologicalRole": "Weidegänger; Zwischenwirt von Zerkarien (Badedermatitis)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Ordnung nach WoRMS/MolluscaBase (Hygrophila); GBIF führt hier keine Ordnung.",
+      "gbifKey": 2291253,
+      "gbifAcceptedName": "Lymnaea stagnalis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-027",
+    "catalogNumber": "NK-DE-MOL-027",
+    "group": "mollusks",
+    "names": {
+      "german": "Posthornschnecke",
+      "germanAliases": [
+        "Große Posthornschnecke"
+      ],
+      "scientific": "Planorbarius corneus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Great ramshorn"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Hygrophila",
+      "family": "Planorbidae",
+      "genus": "Planorbarius",
+      "species": "corneus"
+    },
+    "identification": {
+      "summary": "Große, scheibenförmig aufgewundene Wasserschnecke. Rotes Blut durch Hämoglobin – ermöglicht Leben in sauerstoffarmem Wasser.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 25–35 mm Durchmesser, planspiral",
+        "Dickwandig, dunkel olivbraun",
+        "Tier dunkel, Blut rot (Hämoglobin)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2.5,
+          3.5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Gemeine Tellerschnecke",
+          "distinctionCriteria": "Planorbis planorbis ist viel kleiner (bis 17 mm) und hat einen Kiel, während Planorbarius corneus groß und kiellos ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teiche",
+        "Seen",
+        "Gräben"
+      ],
+      "distributionGermany": "Häufig im Tiefland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Algen, Detritus, welke Pflanzen.",
+      "ecologicalRole": "Weidegänger, beliebt in Aquarien."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Ordnung nach MolluscaBase (Hygrophila); GBIF führt hier keine Ordnung.",
+      "gbifKey": 2290946,
+      "gbifAcceptedName": "Planorbarius corneus"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-028",
+    "catalogNumber": "NK-DE-MOL-028",
+    "group": "mollusks",
+    "names": {
+      "german": "Eiförmige Schlammschnecke",
+      "germanAliases": [
+        "Gemeine Schlammschnecke"
+      ],
+      "scientific": "Ampullaceana balthica",
+      "authorYear": "(Linnaeus, 1758)",
+      "synonyms": [
+        "Radix balthica",
+        "Radix ovata"
+      ],
+      "english": "Wandering snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Hygrophila",
+      "family": "Lymnaeidae",
+      "genus": "Ampullaceana",
+      "species": "balthica"
+    },
+    "identification": {
+      "summary": "Häufigste Schlammschnecke mit eiförmigem Gehäuse und kurzem Gewinde; früher Radix balthica bzw. R. ovata. Kommt auch im Brackwasser der Ostsee vor.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 15–25 mm, eiförmig",
+        "Kurzes, spitzes Gewinde",
+        "Große, ovale Mündung"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.5,
+          2.5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-026",
+          "speciesName": "Spitzschlammschnecke",
+          "distinctionCriteria": "Lymnaea stagnalis hat ein langes, spitzes Gewinde, während Ampullaceana balthica ein kurzes Gewinde hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bäche",
+        "Seen",
+        "Gräben",
+        "Ostsee-Brackwasser"
+      ],
+      "distributionGermany": "Flächendeckend häufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Algenaufwuchs, Detritus.",
+      "ecologicalRole": "Weidegänger."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Ordnung nach MolluscaBase (Hygrophila); GBIF führt hier keine Ordnung.",
+      "gbifKey": 9991201,
+      "gbifAcceptedName": "Ampullaceana balthica"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-029",
+    "catalogNumber": "NK-DE-MOL-029",
+    "group": "mollusks",
+    "names": {
+      "german": "Stumpfe Sumpfdeckelschnecke",
+      "germanAliases": [
+        "Flussdeckelschnecke"
+      ],
+      "scientific": "Viviparus viviparus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "River snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Architaenioglossa",
+      "family": "Viviparidae",
+      "genus": "Viviparus",
+      "species": "viviparus"
+    },
+    "identification": {
+      "summary": "Große Deckelschnecke mit stumpfem Gewinde und drei dunklen Spiralbändern. Lebendgebärend und getrenntgeschlechtlich.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 25–40 mm, Gewinde stumpf",
+        "Drei dunkle Spiralbänder",
+        "Hornartiger Deckel",
+        "Lebendgebärend"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2.5,
+          4
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Männchen am verdickten rechten Fühler erkennbar.",
+        "maleTraits": [
+          "Rechter Fühler zum Begattungsorgan verdickt"
+        ],
+        "femaleTraits": [
+          "beide Fühler gleich"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Spitze Sumpfdeckelschnecke",
+          "distinctionCriteria": "Viviparus contectus hat ein spitzes Gewinde und einen offenen Nabel, während V. viviparus stumpf und eng genabelt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Flüsse",
+        "Kanäle",
+        "große Seen"
+      ],
+      "distributionGermany": "Zerstreut in großen Flüssen des Tieflands.",
+      "distributionRegions": [
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Filtrierer und Detritusfresser.",
+      "ecologicalRole": "Filtrierer in Flüssen."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie 2 unsicher.",
+      "gbifKey": 5725685,
+      "gbifAcceptedName": "Viviparus viviparus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-030",
+    "catalogNumber": "NK-DE-MOL-030",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Schnauzenschnecke",
+      "germanAliases": [
+        "Langfühlerige Schnauzenschnecke"
+      ],
+      "scientific": "Bithynia tentaculata",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common bithynia"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Littorinimorpha",
+      "family": "Bithyniidae",
+      "genus": "Bithynia",
+      "species": "tentaculata"
+    },
+    "identification": {
+      "summary": "Kleine Deckelschnecke mit kalkigem Deckel und rüsselartiger Schnauze. Kann filtrieren und weiden.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 10–15 mm, kegelig, glänzend",
+        "Kalkiger Deckel mit konzentrischen Ringen",
+        "Lange, dünne Fühler"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1,
+          1.5
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-029",
+          "speciesName": "Stumpfe Sumpfdeckelschnecke",
+          "distinctionCriteria": "Viviparus viviparus ist doppelt so groß und gebändert mit hornigem Deckel, während Bithynia tentaculata einen Kalkdeckel hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Seen",
+        "Flüsse",
+        "Gräben"
+      ],
+      "distributionGermany": "Häufig in ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Algen, Schwebstoffe (filtrierend).",
+      "ecologicalRole": "Weidegänger und Filtrierer; Zwischenwirt von Opisthorchis."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2299854,
+      "gbifAcceptedName": "Bithynia tentaculata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-031",
+    "catalogNumber": "NK-DE-MOL-031",
+    "group": "mollusks",
+    "names": {
+      "german": "Spitze Blasenschnecke",
+      "scientific": "Physella acuta",
+      "authorYear": "(Draparnaud, 1805)",
+      "english": "Acute bladder snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Hygrophila",
+      "family": "Physidae",
+      "genus": "Physella",
+      "species": "acuta"
+    },
+    "identification": {
+      "summary": "Kleine, linksgewundene Blasenschnecke mit glänzendem Gehäuse. Weltweit verschleppt, in Aquarien und belasteten Gewässern häufig.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 8–15 mm, linksgewunden",
+        "Glänzend, dünnschalig",
+        "Mantellappen mit fingerförmigen Fortsätzen über die Schale"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.8,
+          1.5
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Moos-Blasenschnecke",
+          "distinctionCriteria": "Aplexa hypnorum ist schlanker und ohne Mantelfortsätze, während Physella acuta Mantelfinger zeigt."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gräben",
+        "Teiche",
+        "warme Abwässer"
+      ],
+      "distributionGermany": "Verbreitet, besonders in Ballungsräumen.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Algen, Detritus.",
+      "ecologicalRole": "Weidegänger, toleriert Verschmutzung."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Ordnung nach MolluscaBase (Hygrophila); GBIF führt hier keine Ordnung.",
+      "gbifKey": 5189806,
+      "gbifAcceptedName": "Physella acuta"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-032",
+    "catalogNumber": "NK-DE-MOL-032",
+    "group": "mollusks",
+    "names": {
+      "german": "Neuseeländische Zwergdeckelschnecke",
+      "scientific": "Potamopyrgus antipodarum",
+      "authorYear": "(J.E.Gray, 1843)",
+      "english": "New Zealand mud snail"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Littorinimorpha",
+      "family": "Tateidae",
+      "genus": "Potamopyrgus",
+      "species": "antipodarum"
+    },
+    "identification": {
+      "summary": "Winzige Deckelschnecke aus Neuseeland, in Europa fast nur parthenogenetische Weibchen. Erreicht extrem hohe Dichten.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 4–6 mm, schlank kegelig",
+        "Teils mit Kiel oder Borstenkranz",
+        "Horniger Deckel",
+        "Lebendgebärend"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.4,
+          0.6
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-030",
+          "speciesName": "Gemeine Schnauzenschnecke",
+          "distinctionCriteria": "Bithynia tentaculata ist größer mit Kalkdeckel, während Potamopyrgus antipodarum klein und hornig gedeckelt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bäche",
+        "Flüsse",
+        "Seen",
+        "Brackwasser"
+      ],
+      "distributionGermany": "Flächendeckend eingebürgert.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Algen und Detritus.",
+      "ecologicalRole": "Konkurrent heimischer Kleinschnecken."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5192470,
+      "gbifAcceptedName": "Potamopyrgus antipodarum"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-033",
+    "catalogNumber": "NK-DE-MOL-033",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Kahnschnecke",
+      "germanAliases": [
+        "Flussschwimmschnecke"
+      ],
+      "scientific": "Theodoxus fluviatilis",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "River nerite"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Cycloneritida",
+      "family": "Neritidae",
+      "genus": "Theodoxus",
+      "species": "fluviatilis"
+    },
+    "identification": {
+      "summary": "Kleine, halbkugelige Schnecke mit bunter Zickzack-Zeichnung und Kalkdeckel. Lebt auf Steinen in Flüssen und an der Ostseeküste.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 6–10 mm, halbkugelig",
+        "Netz- oder Zickzackmuster",
+        "Kalkdeckel mit Fortsatz",
+        "Mündung D-förmig"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.6,
+          1
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-034",
+          "speciesName": "Flussnapfschnecke",
+          "distinctionCriteria": "Ancylus fluviatilis hat ein mützenförmiges, ungewundenes Gehäuse ohne Deckel, während Theodoxus gewunden und gedeckelt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Steinige Flüsse",
+        "Seeufer",
+        "Ostseeküste"
+      ],
+      "distributionGermany": "Zerstreut; Rückgang in Flüssen, häufig an der Ostsee.",
+      "distributionRegions": [
+        "tiefland",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Algenaufwuchs (Diatomeen).",
+      "ecologicalRole": "Weidegänger auf Hartsubstrat."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Besonders geschützt nach BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Schutzstatus (BArtSchV) und RL-Kategorie 2 unsicher – prüfen.",
+      "gbifKey": 2291444,
+      "gbifAcceptedName": "Theodoxus fluviatilis"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-034",
+    "catalogNumber": "NK-DE-MOL-034",
+    "group": "mollusks",
+    "names": {
+      "german": "Flussnapfschnecke",
+      "scientific": "Ancylus fluviatilis",
+      "authorYear": "O.F.Müller, 1774",
+      "english": "River limpet"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Hygrophila",
+      "family": "Planorbidae",
+      "genus": "Ancylus",
+      "species": "fluviatilis"
+    },
+    "identification": {
+      "summary": "Kleine, mützenförmige Lungenschnecke schnell fließender Bäche. Atmet über die Haut, nicht an der Oberfläche.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 5–9 mm, napfförmig",
+        "Spitze nach hinten rechts geneigt",
+        "Kein Deckel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.5,
+          0.9
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Teichnapfschnecke",
+          "distinctionCriteria": "Acroloxus lacustris hat die Spitze nach links geneigt und lebt in Stillgewässern, während Ancylus fluviatilis rechts geneigt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bäche",
+        "Flüsse",
+        "Brandungsufer von Seen"
+      ],
+      "distributionGermany": "Häufig in Mittelgebirgsbächen.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Algenaufwuchs auf Steinen.",
+      "ecologicalRole": "Indikator für saubere Fließgewässer (Saprobie)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Ordnung nach MolluscaBase (Hygrophila); GBIF führt hier keine Ordnung.",
+      "gbifKey": 5189830,
+      "gbifAcceptedName": "Ancylus fluviatilis"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-035",
+    "catalogNumber": "NK-DE-MOL-035",
+    "group": "mollusks",
+    "names": {
+      "german": "Flussperlmuschel",
+      "scientific": "Margaritifera margaritifera",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Freshwater pearl mussel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Unionida",
+      "family": "Margaritiferidae",
+      "genus": "Margaritifera",
+      "species": "margaritifera"
+    },
+    "identification": {
+      "summary": "Langlebige Großmuschel (bis über 100 Jahre) kalkarmer, sauberer Bäche. Larven (Glochidien) parasitieren an Bachforellen.",
+      "keyDiagnosticTraits": [
+        "Schale 10–15 cm, nierenförmig, dickwandig",
+        "Außen schwarzbraun, Wirbel oft korrodiert",
+        "Innen perlmuttartig, Schlosszähne ohne Leisten"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Glochidium",
+            "description": "Larve parasitisch an Kiemen der Bachforelle",
+            "keyTraits": [
+              "0,05 mm",
+              "zweiklappig"
+            ],
+            "seasonMonths": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "stageName": "Jungmuschel",
+            "description": "Lebt Jahre im Kieslückensystem",
+            "keyTraits": [
+              "vergraben im Interstitial"
+            ]
+          },
+          {
+            "stageName": "Adult",
+            "description": "Filtrierend im Bachbett",
+            "keyTraits": [
+              "10–15 cm"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-036",
+          "speciesName": "Malermuschel",
+          "distinctionCriteria": "Unio pictorum ist schlanker, gelblich-braun und hat Seitenleisten am Schloss, während Margaritifera nierenförmig und schwarz ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Kalkarme, sommerkühle Bäche"
+      ],
+      "distributionGermany": "Restvorkommen im Bayerischen Wald, Fichtelgebirge, Vogtland, Lüneburger Heide.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Plankton und Feinpartikel.",
+      "ecologicalRole": "Ökosystem-Ingenieur; Leitart der Gewässergüte."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [
+        "II",
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Streng geschützt nach BArtSchV; FFH-Anhang II und V."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 7911174,
+      "gbifAcceptedName": "Margaritifera margaritifera"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "FFH-Gutachten",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-036",
+    "catalogNumber": "NK-DE-MOL-036",
+    "group": "mollusks",
+    "names": {
+      "german": "Malermuschel",
+      "scientific": "Unio pictorum",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Painter's mussel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Unio",
+      "species": "pictorum"
+    },
+    "identification": {
+      "summary": "Langgestreckte Flussmuschel mit gelbbrauner Schale. Schalen dienten früher als Farbnäpfe der Maler.",
+      "keyDiagnosticTraits": [
+        "Schale 7–12 cm, zungenförmig gestreckt",
+        "Gelb- bis olivbraun, glänzend",
+        "Schloss mit Haupt- und Seitenzähnen",
+        "Wirbel mit Wellenrunzeln"
+      ],
+      "measurements": {
+        "lengthCm": [
+          7,
+          12
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Glochidium",
+            "description": "Parasitische Larve an Fischkiemen",
+            "keyTraits": [
+              "mikroskopisch"
+            ]
+          },
+          {
+            "stageName": "Adult",
+            "description": "Im Sediment eingegraben",
+            "keyTraits": [
+              "7–12 cm"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-037",
+          "speciesName": "Große Teichmuschel",
+          "distinctionCriteria": "Anodonta cygnea hat ein zahnloses Schloss und dünne Schale, während Unio pictorum Schlosszähne hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Flüsse",
+        "Seen",
+        "Kanäle"
+      ],
+      "distributionGermany": "Verbreitet im Tiefland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Plankton.",
+      "ecologicalRole": "Wasserfilterer; Wirt für Bitterling-Eier."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Besonders geschützt nach BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4374772,
+      "gbifAcceptedName": "Unio pictorum"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-037",
+    "catalogNumber": "NK-DE-MOL-037",
+    "group": "mollusks",
+    "names": {
+      "german": "Große Teichmuschel",
+      "germanAliases": [
+        "Schwanenmuschel"
+      ],
+      "scientific": "Anodonta cygnea",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Swan mussel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Anodonta",
+      "species": "cygnea"
+    },
+    "identification": {
+      "summary": "Sehr große, dünnschalige Muschel stehender Gewässer. Schloss ohne Zähne.",
+      "keyDiagnosticTraits": [
+        "Schale 10–20 cm, eiförmig, dünn",
+        "Schloss zahnlos",
+        "Olivgrün mit Zuwachsstreifen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          20
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Glochidium",
+            "description": "Hakenlarve an Fischflossen",
+            "keyTraits": [
+              "mit Haken"
+            ],
+            "seasonMonths": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "stageName": "Adult",
+            "description": "Im Schlamm",
+            "keyTraits": [
+              "10–20 cm"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-036",
+          "speciesName": "Malermuschel",
+          "distinctionCriteria": "Unio pictorum hat Schlosszähne und eine dickere Schale, während Anodonta cygnea zahnlos ist."
+        },
+        {
+          "speciesName": "Gemeine Teichmuschel",
+          "distinctionCriteria": "Anodonta anatina ist kleiner mit kräftigerem Wirbel und höherem Hinterrand; Trennung schwierig."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teiche",
+        "Seen",
+        "Altarme"
+      ],
+      "distributionGermany": "Zerstreut im Tiefland.",
+      "distributionRegions": [
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Plankton und Detritus.",
+      "ecologicalRole": "Filtrierer; Wirt des Bitterlings."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Besonders geschützt nach BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4374774,
+      "gbifAcceptedName": "Anodonta cygnea"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-038",
+    "catalogNumber": "NK-DE-MOL-038",
+    "group": "mollusks",
+    "names": {
+      "german": "Wandermuschel",
+      "germanAliases": [
+        "Zebramuschel",
+        "Dreikantmuschel"
+      ],
+      "scientific": "Dreissena polymorpha",
+      "authorYear": "(Pallas, 1771)",
+      "english": "Zebra mussel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Myida",
+      "family": "Dreissenidae",
+      "genus": "Dreissena",
+      "species": "polymorpha"
+    },
+    "identification": {
+      "summary": "Kleine, dreikantige Muschel mit Zebrastreifen, die mit Byssusfäden auf Hartsubstrat festsitzt. Invasiv aus dem Pontokaspis.",
+      "keyDiagnosticTraits": [
+        "Schale 2–4 cm, dreikantig",
+        "Zickzack-Zebrastreifen",
+        "Byssusfäden",
+        "Freischwimmende Veliger-Larve"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2,
+          4
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Veliger",
+            "description": "Planktische Larve",
+            "keyTraits": [
+              "bewimpertes Velum"
+            ],
+            "seasonMonths": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "stageName": "Adult",
+            "description": "Festsitzend",
+            "keyTraits": [
+              "Byssus"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Quagga-Muschel",
+          "distinctionCriteria": "Dreissena bugensis ist rundlicher ohne scharfe Bauchkante, während D. polymorpha eine scharfe Kante hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Seen",
+        "Flüsse",
+        "Kanäle"
+      ],
+      "distributionGermany": "Flächendeckend in größeren Gewässern.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Phytoplankton.",
+      "ecologicalRole": "Filtrierer, Nahrung für Tauchenten; verstopft Rohre."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2287072,
+      "gbifAcceptedName": "Dreissena polymorpha"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-039",
+    "catalogNumber": "NK-DE-MOL-039",
+    "group": "mollusks",
+    "names": {
+      "german": "Grobgerippte Körbchenmuschel",
+      "germanAliases": [
+        "Asiatische Körbchenmuschel"
+      ],
+      "scientific": "Corbicula fluminea",
+      "authorYear": "(O.F.Müller, 1774)",
+      "english": "Asian clam"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Venerida",
+      "family": "Cyrenidae",
+      "genus": "Corbicula",
+      "species": "fluminea"
+    },
+    "identification": {
+      "summary": "Kleine, dreieckig-runde Muschel mit groben Rippen; seit 1980er-Jahren im Rhein. Invasiv aus Asien.",
+      "keyDiagnosticTraits": [
+        "Schale 2–4 cm, rundlich-dreieckig",
+        "Grobe, regelmäßige konzentrische Rippen",
+        "Gelblich bis braun, innen violett"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2,
+          4
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Feingerippte Körbchenmuschel",
+          "distinctionCriteria": "Corbicula fluminalis hat dichtere, feinere Rippen und eine höhere Schale, während C. fluminea grob gerippt ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Große Flüsse",
+        "Kanäle"
+      ],
+      "distributionGermany": "Rhein, Elbe, Weser, Donau und Kanäle.",
+      "distributionRegions": [
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtrierer, auch Pedal-Feeding im Sediment.",
+      "ecologicalRole": "Dominanter Filtrierer, verdrängt heimische Muscheln."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 8190231,
+      "gbifAcceptedName": "Corbicula fluminea"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-040",
+    "catalogNumber": "NK-DE-MOL-040",
+    "group": "mollusks",
+    "names": {
+      "german": "Bachmuschel",
+      "germanAliases": [
+        "Kleine Flussmuschel"
+      ],
+      "scientific": "Unio crassus",
+      "authorYear": "Philipsson, 1788",
+      "english": "Thick-shelled river mussel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Unio",
+      "species": "crassus"
+    },
+    "identification": {
+      "summary": "Kleine, dickschalige Flussmuschel sauberer Bäche und Flüsse. Stark rückläufig, Glochidien an Döbel und Elritze.",
+      "keyDiagnosticTraits": [
+        "Schale 5–7 cm, gedrungen-oval",
+        "Dunkelbraun bis schwarz",
+        "Kräftige Schlosszähne"
+      ],
+      "measurements": {
+        "lengthCm": [
+          5,
+          7
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Glochidium",
+            "description": "Parasitisch an Fischkiemen",
+            "keyTraits": [
+              "mikroskopisch"
+            ],
+            "seasonMonths": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "stageName": "Adult",
+            "description": "Im Sediment",
+            "keyTraits": [
+              "5–7 cm"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-036",
+          "speciesName": "Malermuschel",
+          "distinctionCriteria": "Unio pictorum ist länger, zungenförmig und gelbbraun, während Unio crassus kurz, oval und dunkel ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bäche",
+        "kleine Flüsse"
+      ],
+      "distributionGermany": "Reliktvorkommen v. a. in Bayern, Baden-Württemberg, Mecklenburg-Vorpommern.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Feinpartikel.",
+      "ecologicalRole": "Indikator für Gewässergüte."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [
+        "II",
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "FFH-Anhang II und IV; streng geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4559558,
+      "gbifAcceptedName": "Unio crassus"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-041",
+    "catalogNumber": "NK-DE-MOL-041",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Kugelmuschel",
+      "germanAliases": [
+        "Hornfarbene Kugelmuschel"
+      ],
+      "scientific": "Sphaerium corneum",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European fingernail clam"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Sphaeriida",
+      "family": "Sphaeriidae",
+      "genus": "Sphaerium",
+      "species": "corneum"
+    },
+    "identification": {
+      "summary": "Kleine, kugelige Süßwassermuschel, die Jungtiere in Bruttaschen austrägt. Sehr häufig in Gräben und Flüssen.",
+      "keyDiagnosticTraits": [
+        "Schale 8–14 mm, kugelig",
+        "Hornfarben, fein gestreift",
+        "Wirbel mittig"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.8,
+          1.4
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Erbsenmuscheln",
+          "distinctionCriteria": "Pisidium-Arten sind kleiner (meist < 6 mm) mit nach hinten verschobenem Wirbel, während Sphaerium den Wirbel mittig hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gräben",
+        "Flüsse",
+        "Seen"
+      ],
+      "distributionGermany": "Flächendeckend häufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtrierer und Detritusfresser.",
+      "ecologicalRole": "Häufige Fischnahrung."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2286709,
+      "gbifAcceptedName": "Sphaerium corneum"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-042",
+    "catalogNumber": "NK-DE-MOL-042",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Miesmuschel",
+      "germanAliases": [
+        "Pfahlmuschel"
+      ],
+      "scientific": "Mytilus edulis",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Blue mussel"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Mytilida",
+      "family": "Mytilidae",
+      "genus": "Mytilus",
+      "species": "edulis"
+    },
+    "identification": {
+      "summary": "Blauschwarze Muschel, die mit Byssusfäden Bänke im Wattenmeer bildet. Wichtige Speisemuschel.",
+      "keyDiagnosticTraits": [
+        "Schale 5–10 cm, keilförmig",
+        "Blauschwarz, innen perlmuttblau",
+        "Byssusfäden",
+        "Wirbel an der Spitze"
+      ],
+      "measurements": {
+        "lengthCm": [
+          5,
+          10
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "larva_pupa",
+        "stages": [
+          {
+            "stageName": "Veliger",
+            "description": "Planktonlarve",
+            "keyTraits": [
+              "schwimmfähig"
+            ],
+            "seasonMonths": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "stageName": "Adult",
+            "description": "Festsitzend",
+            "keyTraits": [
+              "Byssus"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-044",
+          "speciesName": "Pazifische Auster",
+          "distinctionCriteria": "Magallana gigas ist unregelmäßig, grau und plattig ohne Byssus, während Mytilus edulis glatt keilförmig mit Byssus ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wattenmeer",
+        "Hafenmauern",
+        "Buhnen"
+      ],
+      "distributionGermany": "Häufig an Nord- und Ostseeküste.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Phytoplankton.",
+      "ecologicalRole": "Riffbildner, Nahrung für Eiderente und Austernfischer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen; Fischereirecht."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 8288896,
+      "gbifAcceptedName": "Mytilus edulis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-043",
+    "catalogNumber": "NK-DE-MOL-043",
+    "group": "mollusks",
+    "names": {
+      "german": "Essbare Herzmuschel",
+      "germanAliases": [
+        "Gemeine Herzmuschel"
+      ],
+      "scientific": "Cerastoderma edule",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common cockle"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Cardiida",
+      "family": "Cardiidae",
+      "genus": "Cerastoderma",
+      "species": "edule"
+    },
+    "identification": {
+      "summary": "Herzförmig gewölbte Muschel mit radialen Rippen im Sandwatt. Gräbt flach mit kurzem Fuß.",
+      "keyDiagnosticTraits": [
+        "Schale 3–5 cm, stark gewölbt",
+        "22–28 radiale Rippen",
+        "Cremeweiß bis bräunlich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          3,
+          5
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Lagunen-Herzmuschel",
+          "distinctionCriteria": "Cerastoderma glaucum ist dünnschaliger mit weniger Rippen und lebt im Brackwasser, während C. edule im Watt lebt."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sandwatt",
+        "Mischwatt"
+      ],
+      "distributionGermany": "Wattenmeer, westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Plankton.",
+      "ecologicalRole": "Nahrung für Watvögel."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2286583,
+      "gbifAcceptedName": "Cerastoderma edule"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-044",
+    "catalogNumber": "NK-DE-MOL-044",
+    "group": "mollusks",
+    "names": {
+      "german": "Pazifische Auster",
+      "germanAliases": [
+        "Felsenauster"
+      ],
+      "scientific": "Magallana gigas",
+      "authorYear": "(Thunberg, 1793)",
+      "synonyms": [
+        "Crassostrea gigas"
+      ],
+      "english": "Pacific oyster"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Ostreida",
+      "family": "Ostreidae",
+      "genus": "Magallana",
+      "species": "gigas"
+    },
+    "identification": {
+      "summary": "Große, unregelmäßige Auster, für die Aquakultur eingeführt; bildet heute Riffe im Wattenmeer. Früher Crassostrea gigas.",
+      "keyDiagnosticTraits": [
+        "Schale 8–30 cm, unregelmäßig länglich",
+        "Grob blättrig, graue Oberfläche",
+        "Linke Klappe festgewachsen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          8,
+          30
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Europäische Auster",
+          "distinctionCriteria": "Ostrea edulis ist rundlich-flach mit feineren Lamellen und in Deutschland nahezu ausgestorben, während Magallana gigas länglich und grob ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wattenmeer",
+        "Muschelbänke"
+      ],
+      "distributionGermany": "Massenhaft im Wattenmeer.",
+      "distributionRegions": [
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtriert Plankton.",
+      "ecologicalRole": "Riffbildner, verdrängt Miesmuschelbänke teilweise."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 7820753,
+      "gbifAcceptedName": "Magallana gigas"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-045",
+    "catalogNumber": "NK-DE-MOL-045",
+    "group": "mollusks",
+    "names": {
+      "german": "Wellhornschnecke",
+      "scientific": "Buccinum undatum",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Common whelk"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Neogastropoda",
+      "family": "Buccinidae",
+      "genus": "Buccinum",
+      "species": "undatum"
+    },
+    "identification": {
+      "summary": "Größte Meeresschnecke der Nordsee mit gewelltem Gehäuse. Laichballen werden oft angespült.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 6–11 cm",
+        "Quer- und Spiralwellen",
+        "Siphonalkanal kurz",
+        "Horniger Deckel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          6,
+          11
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-046",
+          "speciesName": "Gemeine Strandschnecke",
+          "distinctionCriteria": "Littorina littorea ist viel kleiner und hat keinen Siphonalkanal, während Buccinum einen Kanal hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sublitoral",
+        "Sand- und Schlickböden"
+      ],
+      "distributionGermany": "Nordsee, westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Aas, Muscheln, Würmer.",
+      "ecologicalRole": "Aasfresser und Räuber."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL-Kategorie 3 unsicher (TBT-Rückgang).",
+      "gbifKey": 2305073,
+      "gbifAcceptedName": "Buccinum undatum"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-046",
+    "catalogNumber": "NK-DE-MOL-046",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeine Strandschnecke",
+      "scientific": "Littorina littorea",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common periwinkle"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda",
+      "order": "Littorinimorpha",
+      "family": "Littorinidae",
+      "genus": "Littorina",
+      "species": "littorea"
+    },
+    "identification": {
+      "summary": "Häufigste Schnecke der Felsküsten und Hafenmauern. Kreiselförmiges, dunkles Gehäuse mit Spirallinien.",
+      "keyDiagnosticTraits": [
+        "Gehäuse 2–4 cm, kreiselförmig",
+        "Dunkelbraun-grau mit Spirallinien",
+        "Mündung innen weiß",
+        "Horniger Deckel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2,
+          4
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-045",
+          "speciesName": "Wellhornschnecke",
+          "distinctionCriteria": "Buccinum undatum ist viel größer mit Siphonalkanal, während Littorina littorea keinen Kanal hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Felswatt",
+        "Hafenmauern",
+        "Buhnen"
+      ],
+      "distributionGermany": "Nordsee und westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Algen.",
+      "ecologicalRole": "Weidegänger der Gezeitenzone."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2301117,
+      "gbifAcceptedName": "Littorina littorea"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-047",
+    "catalogNumber": "NK-DE-MOL-047",
+    "group": "mollusks",
+    "names": {
+      "german": "Amerikanische Schwertmuschel",
+      "germanAliases": [
+        "Amerikanische Scheidenmuschel"
+      ],
+      "scientific": "Ensis leei",
+      "authorYear": "M.Huber, 2015",
+      "synonyms": [
+        "Ensis directus auct."
+      ],
+      "english": "American jack-knife clam"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Adapedonta",
+      "family": "Pharidae",
+      "genus": "Ensis",
+      "species": "leei"
+    },
+    "identification": {
+      "summary": "Langgestreckte Muschel aus Nordamerika, seit 1978 in der Nordsee. Leere Schalen am Strand massenhaft. Früher Ensis directus.",
+      "keyDiagnosticTraits": [
+        "Schale 10–17 cm, schwertförmig, leicht gebogen",
+        "Glatt, olivbraun",
+        "Gräbt senkrecht im Sand"
+      ],
+      "measurements": {
+        "lengthCm": [
+          10,
+          17
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Gerade Messerscheide",
+          "distinctionCriteria": "Ensis siliqua ist gerade und größer, während Ensis leei gebogen ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sandwatt",
+        "Sublitoral"
+      ],
+      "distributionGermany": "Massenhaft an der Nordsee, zunehmend Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtrierer.",
+      "ecologicalRole": "Dominanter Filtrierer."
+    },
+    "conservation": {
+      "redListGermany": "♦",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 8485639,
+      "gbifAcceptedName": "Ensis leei"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-048",
+    "catalogNumber": "NK-DE-MOL-048",
+    "group": "mollusks",
+    "names": {
+      "german": "Sandklaffmuschel",
+      "germanAliases": [
+        "Strandauster"
+      ],
+      "scientific": "Mya arenaria",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Softshell clam"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia",
+      "order": "Myida",
+      "family": "Myidae",
+      "genus": "Mya",
+      "species": "arenaria"
+    },
+    "identification": {
+      "summary": "Große, tief eingegrabene Muschel mit langem Sipho. Vermutlich durch Wikinger aus Nordamerika eingeschleppt.",
+      "keyDiagnosticTraits": [
+        "Schale 7–15 cm, oval",
+        "Klafft hinten (Siphoöffnung)",
+        "Linke Klappe mit Löffelfortsatz (Chondrophor)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          7,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-043",
+          "speciesName": "Herzmuschel",
+          "distinctionCriteria": "Cerastoderma edule ist gerippt und gewölbt, während Mya arenaria glatt und klaffend ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Watt",
+        "Brackwasser"
+      ],
+      "distributionGermany": "Nord- und Ostseeküste.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Filtrierer.",
+      "ecologicalRole": "Nahrung für Vögel und Fische."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Archäozoon; Bewertung in der marinen RL unsicher (ggf. ♦).",
+      "gbifKey": 7791733,
+      "gbifAcceptedName": "Mya arenaria"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-049",
+    "catalogNumber": "NK-DE-MOL-049",
+    "group": "mollusks",
+    "names": {
+      "german": "Gemeiner Tintenfisch",
+      "germanAliases": [
+        "Gewöhnliche Sepia"
+      ],
+      "scientific": "Sepia officinalis",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Common cuttlefish"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Cephalopoda",
+      "order": "Sepiida",
+      "family": "Sepiidae",
+      "genus": "Sepia",
+      "species": "officinalis"
+    },
+    "identification": {
+      "summary": "Kopffüßer mit innerem Kalkschulp (Sepiaschale) und Flossensaum. In der Nordsee sommerlicher Gast.",
+      "keyDiagnosticTraits": [
+        "Körper 15–30 cm Mantellänge",
+        "Innerer Schulp",
+        "Durchgehender Flossensaum",
+        "Zebramuster beim Männchen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          30
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Männchen mit kontrastreichem Zebramuster.",
+        "maleTraits": [
+          "Zebrastreifen auf Armen"
+        ],
+        "femaleTraits": [
+          "schlichter"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-050",
+          "speciesName": "Nordischer Kalmar",
+          "distinctionCriteria": "Loligo forbesii ist schlank-torpedoförmig mit Endflossen, während Sepia breit oval mit Saum ist."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "crepuscular"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sublitoral",
+        "Sandgründe"
+      ],
+      "distributionGermany": "Nordsee, selten.",
+      "distributionRegions": [
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Krebse, Fische.",
+      "ecologicalRole": "Räuber."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL: Bewertung unsicher.",
+      "gbifKey": 2290849,
+      "gbifAcceptedName": "Sepia officinalis"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-MOL-050",
+    "catalogNumber": "NK-DE-MOL-050",
+    "group": "mollusks",
+    "names": {
+      "german": "Nordischer Kalmar",
+      "scientific": "Loligo forbesii",
+      "authorYear": "Steenstrup, 1856",
+      "english": "Veined squid"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Cephalopoda",
+      "order": "Myopsida",
+      "family": "Loliginidae",
+      "genus": "Loligo",
+      "species": "forbesii"
+    },
+    "identification": {
+      "summary": "Großer Kalmar der Nordsee mit torpedoförmigem Körper und rautenförmigen Endflossen. Innen ein dünner Gladius.",
+      "keyDiagnosticTraits": [
+        "Mantel bis 90 cm",
+        "Rhombische Flossen",
+        "Gladius (Horn)",
+        "10 Arme"
+      ],
+      "measurements": {
+        "lengthCm": [
+          20,
+          90
+        ],
+        "scaleReference": "foot"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-MOL-049",
+          "speciesName": "Gemeiner Tintenfisch",
+          "distinctionCriteria": "Sepia officinalis hat einen Kalkschulp und Flossensaum, während Loligo forbesii Endflossen und Gladius hat."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "crepuscular"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Offene See"
+      ],
+      "distributionGermany": "Nordsee.",
+      "distributionRegions": [
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Fische, Krebse.",
+      "ecologicalRole": "Räuber."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzbestimmungen."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Marine RL unsicher.",
+      "gbifKey": 2290407,
+      "gbifAcceptedName": "Loligo forbesii"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  }
+]
