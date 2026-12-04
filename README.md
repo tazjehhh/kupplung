@@ -2,7 +2,7 @@
 
 Next.js (App Router) · TypeScript strict · Tailwind 4 · Dexie (IndexedDB) · Framer Motion.
 
-Stand: **Phase 1** (Fundament). Theme-System Herbarium/Nachtlabor, Shell, Datenmodelle (`lib/types.ts`),
+Stand: **Phase 2** (Labor-Komponenten unter `/labor`, Demo mit synthetischen Testdaten). Phase 1: Fundament. Theme-System Herbarium/Nachtlabor, Shell, Datenmodelle (`lib/types.ts`),
 IndexedDB-Store inkl. JSON-Backup (`lib/db`), Seed-Struktur `data/species/*.json` (bisher 1 Art als Schema-Beispiel).
 
 `npm run dev` · `npm test` · `npm run typecheck` · `npm run build`
