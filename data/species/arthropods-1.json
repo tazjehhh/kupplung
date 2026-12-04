@@ -10441,7 +10441,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353530273/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353530273/small.jpeg",
+        "caption": "Gehörnte Mauerbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Feo Marshmallow, some rights reserved (CC BY) · iNaturalist Beob. 200383689",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121304362/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121304362/small.jpg",
+        "caption": "Gehörnte Mauerbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 74234468",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106143732/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106143732/small.jpeg",
+        "caption": "Gehörnte Mauerbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 65900086",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10564,7 +10592,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540224267/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540224267/small.jpg",
+        "caption": "Blauschwarze Holzbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 299914748",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266522654/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/266522654/small.jpg",
+        "caption": "Blauschwarze Holzbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Andreas Soehlke, some rights reserved (CC BY) · iNaturalist Beob. 154258127",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335866554/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/335866554/small.jpeg",
+        "caption": "Blauschwarze Holzbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 191452262",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10683,7 +10739,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/small.jpeg",
+        "caption": "Fuchsrote Sandbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 40713494",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/small.jpeg",
+        "caption": "Fuchsrote Sandbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 40713494",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363989072/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363989072/small.jpeg",
+        "caption": "Fuchsrote Sandbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Rainer Theuer, some rights reserved (CC BY) · iNaturalist Beob. 205829175",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10803,7 +10887,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525113099/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525113099/small.jpg",
+        "caption": "Garten-Wollbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 291887599",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297027775/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297027775/small.jpg",
+        "caption": "Garten-Wollbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jochen Essig, some rights reserved (CC BY) · iNaturalist Beob. 171187861",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85245193/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85245193/small.jpeg",
+        "caption": "Garten-Wollbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 53593068",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617410562/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/617410562/small.jpg",
+          "caption": "Garten-Wollbiene – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Sean Clifford, some rights reserved (CC BY) · iNaturalist Beob. 339400991",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
