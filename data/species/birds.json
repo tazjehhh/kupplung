@@ -104,30 +104,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219687806/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/219687806/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496766010/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/496766010/small.jpeg",
         "caption": "Mönchsgrasmücke – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Manuel R Popp, some rights reserved (CC BY) · iNaturalist Beob. 129285417",
+        "attribution": "(c) Marco Lipka, some rights reserved (CC BY) · iNaturalist Beob. 276629321",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219687806/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/219687806/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390781127/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390781127/small.jpeg",
         "caption": "Mönchsgrasmücke ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Manuel R Popp, some rights reserved (CC BY) · iNaturalist Beob. 129285417",
+        "attribution": "(c) Roman Akberov, some rights reserved (CC BY) · iNaturalist Beob. 220705119",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43898268/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43898268/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119613155/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119613155/small.jpg",
         "caption": "Mönchsgrasmücke ♀",
         "sexOrStage": "female",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 28171737",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Manuel Schwarz, some rights reserved (CC BY) · iNaturalist Beob. 73278909",
         "sourceApi": "inaturalist"
       }
     },

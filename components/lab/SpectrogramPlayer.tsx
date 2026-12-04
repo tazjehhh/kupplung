@@ -52,6 +52,10 @@ export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemo
     raf = requestAnimationFrame(tick); return () => cancelAnimationFrame(raf);
   }, [loop]);
 
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => { if ((e.key === "a" || e.key === "A") && !(e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement)) { const el = audio.current; if (el) { if (el.paused) void el.play(); else el.pause(); } } };
+    addEventListener("keydown", k); return () => removeEventListener("keydown", k);
+  }, []);
   const secAt = (e: React.PointerEvent) => { const r = e.currentTarget.getBoundingClientRect();
     return Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * (meta.current.dur || 0); };
   const toggle = () => { const a = audio.current!; if (a.paused) { void a.play(); } else a.pause(); };

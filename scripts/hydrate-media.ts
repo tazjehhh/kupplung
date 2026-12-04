@@ -18,7 +18,7 @@ const force = args.includes("--force");
 const XC_KEY = process.env.XC_KEY;
 
 interface INatPhoto { url: string; license_code: string; attribution: string }
-interface INatObs { id: number; photos: INatPhoto[]; place_guess?: string }
+interface INatObs { id: number; photos: INatPhoto[]; place_guess?: string; annotations?: Array<{ controlled_attribute_id: number; controlled_value_id: number }> }
 
 const LIC: Record<string, string> = { cc0: "CC0 1.0", "cc-by": "CC BY 4.0", "cc-by-sa": "CC BY-SA 4.0" };
 
@@ -32,9 +32,10 @@ async function inatPhoto(taxon: number, extra: string, caption: string, sexOrSta
   for (const place of [`&place_id=${DE}`, ""]) {
     const r = await getJson<{ results: INatObs[] }>(
       `https://api.inaturalist.org/v1/observations?taxon_id=${taxon}&quality_grade=research&photos=true&photo_license=${LICENSES}` +
-      `${place}${extra}&order_by=votes&per_page=3`);
+      `${place}${extra}&captive=false&without_term_id=17&without_term_value_id=19&order_by=votes&per_page=5`);
     await sleep(1100); // iNaturalist: ~1 Anfrage/s
     for (const o of r.results) {
+      if (o.annotations?.some((a) => a.controlled_attribute_id === 17 && a.controlled_value_id === 19)) continue; // tot gefunden
       const p = o.photos.find((x) => LIC[x.license_code]);
       if (p) return { url: p.url.replace("/square.", "/large."), thumbnailUrl: p.url.replace("/square.", "/small."),
         caption, sexOrStage, license: LIC[p.license_code]!, attribution: `${p.attribution} · iNaturalist Beob. ${o.id}`, sourceApi: "inaturalist" };

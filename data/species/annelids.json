@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "DE-ANN-001",
+    "catalogNumber": "NK-DE-ANN-001",
+    "group": "annelids",
+    "names": {
+      "german": "Tauwurm",
+      "scientific": "Lumbricus terrestris",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Common Earthworm",
+      "etymology": "terrestris: lat. 'zur Erde gehörig'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata",
+      "order": "Crassiclitellata",
+      "family": "Lumbricidae",
+      "genus": "Lumbricus",
+      "species": "terrestris"
+    },
+    "identification": {
+      "summary": "Großer, vorn dunkel rotbrauner, hinten abgeflachter Regenwurm. Lebt in bis zu 2 m tiefen senkrechten Wohnröhren und zieht nachts Laub in die Röhre.",
+      "keyDiagnosticTraits": [
+        "Länge 9–30 cm, Vorderende kräftig rotviolett pigmentiert",
+        "Hinterende paddelförmig abgeflacht",
+        "Clitellum orange, Segmente 31/32–37",
+        "Prostomium tanylob (Kopflappen teilt Segment 1 vollständig)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          9,
+          30
+        ],
+        "weightGrams": [
+          3,
+          10
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Kompostwurm",
+          "distinctionCriteria": "Kompostwurm (Eisenia fetida) ist kleiner (4–13 cm) mit gelben Ringbinden zwischen den Segmenten, der Tauwurm einfarbig rotbraun ohne Binden.",
+          "speciesId": "DE-ANN-002"
+        },
+        {
+          "speciesName": "Lumbricus rubellus",
+          "distinctionCriteria": "Lumbricus rubellus bleibt kleiner (6–15 cm), hat das Clitellum auf Segment 26/27–32 und kein abgeflachtes Hinterende."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wiese",
+        "Weide",
+        "Laubwald",
+        "Garten",
+        "Acker"
+      ],
+      "distributionGermany": "In ganz Deutschland auf nicht zu sauren, frischen Böden häufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Abgestorbenes Pflanzenmaterial (Laub), Bodenmikroorganismen.",
+      "ecologicalRole": "Anezischer Bodenbildner: Bioturbation, Humusbildung, Drainage durch Röhren; wichtige Beute für Maulwurf, Dachs, Drosseln."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4410657,
+      "gbifAcceptedName": "Lumbricus terrestris"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Tau-wurm: kommt bei Tau und Regen nachts an die Oberfläche."
+    }
+  },
+  {
+    "id": "DE-ANN-002",
+    "catalogNumber": "NK-DE-ANN-002",
+    "group": "annelids",
+    "names": {
+      "german": "Kompostwurm",
+      "scientific": "Eisenia fetida",
+      "authorYear": "(Savigny, 1826)",
+      "english": "Red Wiggler",
+      "etymology": "fetida: lat. 'stinkend' – nach der gelben, übelriechenden Abwehrflüssigkeit."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata",
+      "order": "Crassiclitellata",
+      "family": "Lumbricidae",
+      "genus": "Eisenia",
+      "species": "fetida"
+    },
+    "identification": {
+      "summary": "Kleiner, rot und gelb geringelter Regenwurm des Komposts und Misthaufens. Gibt bei Störung eine gelbliche, streng riechende Coelomflüssigkeit ab.",
+      "keyDiagnosticTraits": [
+        "Deutliche Querbänderung: rote Segmente mit gelblichen Intersegmentalfurchen",
+        "Länge 4–13 cm",
+        "Lebt nur in sehr organikreichem Substrat (Kompost, Mist)",
+        "Gelbes, stinkendes Abwehrsekret"
+      ],
+      "measurements": {
+        "lengthCm": [
+          4,
+          13
+        ],
+        "scaleReference": "matchstick"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Tauwurm",
+          "distinctionCriteria": "Tauwurm ist viel größer, einfarbig rotbraun ohne Ringbänderung und lebt im Mineralboden.",
+          "speciesId": "DE-ANN-001"
+        },
+        {
+          "speciesName": "Eisenia andrei",
+          "distinctionCriteria": "Eisenia andrei ist einheitlich dunkelrot ohne helle Bänderung; Trennung oft nur molekular sicher."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Komposthaufen",
+        "Misthaufen",
+        "Laubhaufen"
+      ],
+      "distributionGermany": "Überall in Deutschland in Kompost und Dung, auch als Zuchtwurm verbreitet.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Verrottendes organisches Material, Mikroorganismen.",
+      "ecologicalRole": "Epigäischer Streuzersetzer; zentral in der Kompostierung (Vermikompost)."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5815560,
+      "gbifAcceptedName": "Eisenia fetida"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Fetida = 'stinkt' – gelbes Sekret riechen."
+    }
+  },
+  {
+    "id": "DE-ANN-003",
+    "catalogNumber": "NK-DE-ANN-003",
+    "group": "annelids",
+    "names": {
+      "german": "Medizinischer Blutegel",
+      "scientific": "Hirudo medicinalis",
+      "authorYear": "Linnaeus, 1758",
+      "english": "European Medicinal Leech",
+      "etymology": "medicinalis: lat. 'heilkundlich' – Einsatz im Aderlass."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata",
+      "order": "Arhynchobdellida",
+      "family": "Hirudinidae",
+      "genus": "Hirudo",
+      "species": "medicinalis"
+    },
+    "identification": {
+      "summary": "Großer, olivgrüner Kieferegel mit rotbraunen Längsstreifen, saugt Blut an Wirbeltieren. In Deutschland selten und geschützt.",
+      "keyDiagnosticTraits": [
+        "Rücken olivgrün mit 6 rotbraunen, schwarz gefleckten Längsbinden",
+        "Bauch grünlich mit schwarzen Randflecken",
+        "3 Kiefer mit je ca. 80 Zähnchen (Y-förmiger Biss)",
+        "Länge gestreckt bis 15 cm, 5 Paar Augen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          5,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Pferdeegel",
+          "distinctionCriteria": "Pferdeegel (Haemopis sanguisuga) ist einfarbig grau-schwärzlich ohne rote Längsbinden und hat stumpfe Kiefer, kann daher kein Säugetier anbeißen.",
+          "speciesId": "DE-ANN-004"
+        },
+        {
+          "speciesName": "Hirudo verbana",
+          "distinctionCriteria": "Hirudo verbana hat einen ungefleckten, gelblichen Bauch und orange Längsbinden; Hirudo medicinalis einen schwarz gefleckten Bauch."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teich",
+        "Weiher",
+        "Verlandungszone",
+        "Moorgewässer"
+      ],
+      "distributionGermany": "Sehr zerstreut, v. a. im Norddeutschen Tiefland und in Bayern; stark zurückgegangen.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Blut von Amphibien, Fischen, Säugern und Wasservögeln; Jungtiere v. a. an Amphibien.",
+      "ecologicalRole": "Ektoparasit; Hirudin-Produzent, Zielart des Gewässer- und Amphibienschutzes."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [
+        "V"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": "II",
+      "legalSummary": "Anhang V FFH-RL, CITES Anhang II (EU-VO 338/97 Anh. B); nach BNatSchG besonders geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie (Rote Liste Egel Deutschland) bitte gegen BfN prüfen.",
+      "gbifKey": 2308887,
+      "gbifAcceptedName": "Hirudo medicinalis"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "FFH-Gutachten"
+      ],
+      "mnemonicTip": "Rote Streifen = Blut-Egel."
+    }
+  },
+  {
+    "id": "DE-ANN-004",
+    "catalogNumber": "NK-DE-ANN-004",
+    "group": "annelids",
+    "names": {
+      "german": "Pferdeegel",
+      "scientific": "Haemopis sanguisuga",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Horse Leech",
+      "etymology": "sanguisuga: lat. 'Blutsauger' – irreführend, er ist Räuber."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata",
+      "order": "Arhynchobdellida",
+      "family": "Haemopidae",
+      "genus": "Haemopis",
+      "species": "sanguisuga"
+    },
+    "identification": {
+      "summary": "Großer, dunkelgrauer bis schwarzer Egel, der trotz des Namens kein Blut saugt, sondern Würmer, Schnecken und Insektenlarven ganz verschlingt. Häufig auch an Land unter Steinen am Ufer.",
+      "keyDiagnosticTraits": [
+        "Oberseite einfarbig grau bis schwarzgrün, oft unregelmäßig dunkel gefleckt",
+        "Bauch heller, oft orange-gelblich",
+        "Kiefer schwach mit wenigen stumpfen Zähnen",
+        "Länge bis 15 cm, 5 Augenpaare"
+      ],
+      "measurements": {
+        "lengthCm": [
+          6,
+          15
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Medizinischer Blutegel",
+          "distinctionCriteria": "Blutegel hat rotbraune Längsbinden auf olivgrünem Grund, der Pferdeegel ist einfarbig grau-schwarz.",
+          "speciesId": "DE-ANN-003"
+        },
+        {
+          "speciesName": "Rollegel",
+          "distinctionCriteria": "Rollegel (Erpobdella octoculata) ist kleiner (bis 6 cm), hat 4 Augenpaare und keine Kiefer.",
+          "speciesId": "DE-ANN-005"
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teich",
+        "Graben",
+        "langsame Fließgewässer",
+        "feuchte Ufer"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Räuber: Regenwürmer, Schnecken, Insektenlarven, Aas.",
+      "ecologicalRole": "Räuberischer Egel, Prädator von Makroinvertebraten."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 4411067,
+      "gbifAcceptedName": "Haemopis sanguisuga"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-ANN-005",
+    "catalogNumber": "NK-DE-ANN-005",
+    "group": "annelids",
+    "names": {
+      "german": "Rollegel",
+      "scientific": "Erpobdella octoculata",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Eight-eyed Leech",
+      "etymology": "octoculata: lat. 'achtäugig'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata",
+      "order": "Arhynchobdellida",
+      "family": "Erpobdellidae",
+      "genus": "Erpobdella",
+      "species": "octoculata"
+    },
+    "identification": {
+      "summary": "Häufigster Egel unserer Gewässer, braun mit gelblichen Querflecken, kieferlos. Verschluckt kleine Wirbellose im Ganzen.",
+      "keyDiagnosticTraits": [
+        "4 Augenpaare (2 Gruppen am Vorderrand)",
+        "Braun mit unregelmäßigen gelben Flecken/Querreihen",
+        "Keine Kiefer, kein Rüssel",
+        "Kokons flach, braun-oval an Steinen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          3,
+          6
+        ],
+        "scaleReference": "matchstick"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Pferdeegel",
+          "distinctionCriteria": "Pferdeegel ist größer, dunkler und hat 5 Augenpaare.",
+          "speciesId": "DE-ANN-004"
+        },
+        {
+          "speciesName": "Erpobdella testacea",
+          "distinctionCriteria": "Erpobdella testacea ist ungefleckt hellbraun, E. octoculata gelb gefleckt."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bäche",
+        "Flüsse",
+        "Seen",
+        "Teiche"
+      ],
+      "distributionGermany": "In ganz Deutschland sehr häufig, auch in mäßig belasteten Gewässern.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Chironomidenlarven, Oligochaeten, kleine Krebse.",
+      "ecologicalRole": "Bioindikator (Saprobie ca. II–III); Beute für Fische."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2308846,
+      "gbifAcceptedName": "Erpobdella octoculata"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Rollegel rollt sich bei Störung zusammen."
+    }
+  },
+  {
+    "id": "DE-ANN-006",
+    "catalogNumber": "NK-DE-ANN-006",
+    "group": "annelids",
+    "names": {
+      "german": "Fischegel",
+      "scientific": "Piscicola geometra",
+      "authorYear": "(Linnaeus, 1761)",
+      "english": "Fish Leech",
+      "etymology": "geometra: gr. 'Landvermesser' – nach der spannerartigen Fortbewegung."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata",
+      "order": "Rhynchobdellida",
+      "family": "Piscicolidae",
+      "genus": "Piscicola",
+      "species": "geometra"
+    },
+    "identification": {
+      "summary": "Schlanker, durchscheinend grünlicher Rüsselegel mit großen Saugnäpfen, Parasit an Fischen. Bewegt sich spannerraupenartig.",
+      "keyDiagnosticTraits": [
+        "Körper zylindrisch, schlank, 2–5 cm",
+        "Vorder- und Hintersaugnapf deutlich abgesetzt, hinterer größer als Körperbreite",
+        "Graugrün mit hellen Flecken und Querbändern",
+        "Rüssel statt Kiefer"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2,
+          5
+        ],
+        "scaleReference": "matchstick"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Rollegel",
+          "distinctionCriteria": "Rollegel ist abgeflacht, braun-gelb gefleckt und hat keine abgesetzten großen Saugnäpfe.",
+          "speciesId": "DE-ANN-005"
+        }
+      ],
+      "taxonSpecificData": {
+        "fishZone": "Ektoparasit in allen Fischregionen, v. a. Brachsen- bis Äschenregion",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fließgewässer",
+        "Seen",
+        "Fischteiche"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Blut von Fischen.",
+      "ecologicalRole": "Fischparasit; Überträger von Blutparasiten (Trypanosomen) bei Fischen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5193997,
+      "gbifAcceptedName": "Piscicola geometra"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-ANN-007",
+    "catalogNumber": "NK-DE-ANN-007",
+    "group": "annelids",
+    "names": {
+      "german": "Gemeiner Schlammröhrenwurm",
+      "scientific": "Tubifex tubifex",
+      "authorYear": "(Müller, 1774)",
+      "english": "Sludge Worm",
+      "etymology": "Tubifex: lat. tubus 'Röhre' + facere 'machen'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata",
+      "order": "Tubificida",
+      "family": "Naididae",
+      "genus": "Tubifex",
+      "species": "tubifex"
+    },
+    "identification": {
+      "summary": "Dünner, roter Wenigborster, der kopfüber in Schlammröhren steckt und mit dem Hinterende schlängelnd atmet. Bildet in sauerstoffarmem, organisch belastetem Schlamm dichte rote Rasen.",
+      "keyDiagnosticTraits": [
+        "Fadendünn, rot (Hämoglobin), 2–8 cm",
+        "Kopf im Sediment, Hinterende schwingt frei im Wasser",
+        "Haarborsten und gegabelte Hakenborsten in den Rückenbündeln",
+        "Massenvorkommen als rote Rasen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2,
+          8
+        ],
+        "scaleReference": "matchstick"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Limnodrilus hoffmeisteri",
+          "distinctionCriteria": "Limnodrilus hoffmeisteri hat dorsal nur Hakenborsten ohne Haarborsten; Tubifex besitzt Haarborsten."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Schlammgrund",
+        "Teiche",
+        "belastete Fließgewässer",
+        "Kläranlagen"
+      ],
+      "distributionGermany": "In ganz Deutschland häufig.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Detritus und Bakterien aus dem Schlamm.",
+      "ecologicalRole": "Zeiger starker organischer Belastung (polysaprob); Bioturbation; Fischfutter."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2308444,
+      "gbifAcceptedName": "Tubifex tubifex"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "BANU Silber"
+      ],
+      "mnemonicTip": "Tubifex = Tube-Röhre: Kopf unten, Schwanz wedelt."
+    }
+  },
+  {
+    "id": "DE-ANN-008",
+    "catalogNumber": "NK-DE-ANN-008",
+    "group": "annelids",
+    "names": {
+      "german": "Wattwurm",
+      "scientific": "Arenicola marina",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Lugworm",
+      "etymology": "Arenicola: lat. arena 'Sand' + colere 'bewohnen'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Polychaeta",
+      "order": "Scolecida",
+      "family": "Arenicolidae",
+      "genus": "Arenicola",
+      "species": "marina"
+    },
+    "identification": {
+      "summary": "Vielborster des Watts in U-förmiger Röhre; verrät sich durch geringelte Kothäufchen und Fresstrichter. Kiemenbüschel am Mittelkörper.",
+      "keyDiagnosticTraits": [
+        "Sandhäufchen aus spaghettiartigem Kot und daneben Fresstrichter",
+        "Körper dreiteilig: dicker Vorderkörper, Mittelteil mit 13 Paar roten Kiemenbüscheln, dünner kiemenloser Schwanz",
+        "Länge 12–20 cm, braun-schwarz bis grünlich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          12,
+          20
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Seeringelwurm",
+          "distinctionCriteria": "Seeringelwurm (Hediste diversicolor) hat deutliche Parapodien an allen Segmenten und Kiefer, aber keine Kiemenbüschel und keine Kothäufchen.",
+          "speciesId": "DE-ANN-009"
+        }
+      ],
+      "taxonSpecificData": {
+        "tracksAndSigns": "Geringelte Kotschnüre und flache Trichter im Watt.",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Watt",
+        "Sandwatt",
+        "Mischwatt"
+      ],
+      "distributionGermany": "Nordsee- und westliche Ostseeküste, im Wattenmeer sehr häufig.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Substratfresser: Sand mit Mikroorganismen und Detritus.",
+      "ecologicalRole": "Bedeutender Bioturbator des Watts; Hauptnahrung vieler Watvögel und Plattfische; Köderwurm."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5197443,
+      "gbifAcceptedName": "Arenicola marina"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-ANN-009",
+    "catalogNumber": "NK-DE-ANN-009",
+    "group": "annelids",
+    "names": {
+      "german": "Seeringelwurm",
+      "scientific": "Hediste diversicolor",
+      "authorYear": "(O.F. Müller, 1776)",
+      "english": "Ragworm",
+      "etymology": "diversicolor: lat. 'verschiedenfarbig' – grünlich bis rötlich."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Polychaeta",
+      "order": "Phyllodocida",
+      "family": "Nereididae",
+      "genus": "Hediste",
+      "species": "diversicolor"
+    },
+    "identification": {
+      "summary": "Vielborster mit deutlichem Kopf, Fühlern und Kiefern, schlängelt mit seitlichen Parapodien. Lebt in Schlickröhren auch im Brackwasser.",
+      "keyDiagnosticTraits": [
+        "Kopf mit 4 Augen, Antennen und Palpen sowie 4 Paar Fühlercirren",
+        "Ausstülpbarer Rüssel mit 2 schwarzen Kiefern",
+        "Roter Rückenblutgefäßstreifen, Körper grünlich bis rotbraun",
+        "Länge 6–12 cm, Parapodien an allen Segmenten"
+      ],
+      "measurements": {
+        "lengthCm": [
+          6,
+          12
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Wattwurm",
+          "distinctionCriteria": "Wattwurm hat keinen abgesetzten Kopf, aber rote Kiemenbüschel am Mittelkörper und hinterlässt Kothäufchen.",
+          "speciesId": "DE-ANN-008"
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Schlickwatt",
+        "Brackwasser",
+        "Ästuare"
+      ],
+      "distributionGermany": "Nord- und Ostseeküste, Ästuare von Elbe, Weser, Ems.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Omnivor: Detritus, Algen, kleine Wirbellose; filtriert auch über Schleimnetze.",
+      "ecologicalRole": "Wichtige Beute für Watvögel und Fische; euryhaline Charakterart."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "GBIF schreibt Autor 'O.F.Müller'.",
+      "gbifKey": 2316416,
+      "gbifAcceptedName": "Hediste diversicolor"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "BANU Silber"
+      ]
+    }
+  },
+  {
+    "id": "DE-ANN-010",
+    "catalogNumber": "NK-DE-ANN-010",
+    "group": "annelids",
+    "names": {
+      "german": "Bäumchenröhrenwurm",
+      "scientific": "Lanice conchilega",
+      "authorYear": "(Pallas, 1766)",
+      "english": "Sand Mason",
+      "etymology": "conchilega: lat. 'Muschelsammler' – Röhre aus Schalensplittern."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Polychaeta",
+      "order": "Terebellida",
+      "family": "Terebellidae",
+      "genus": "Lanice",
+      "species": "conchilega"
+    },
+    "identification": {
+      "summary": "Röhrenbauender Vielborster, dessen Röhre aus Sandkörnern und Schalensplittern mit einer bäumchenartig verzweigten Krone aus dem Watt ragt. Der Wurm selbst bleibt verborgen.",
+      "keyDiagnosticTraits": [
+        "Röhre mit fransiger, bäumchenförmiger Spitze über dem Sediment",
+        "Zahlreiche lange Kopftentakel zum Partikelfang",
+        "3 Paar rote Kiemen am Vorderkörper",
+        "Wurm 15–30 cm, rosa-bräunlich"
+      ],
+      "measurements": {
+        "lengthCm": [
+          15,
+          30
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Wattwurm",
+          "distinctionCriteria": "Wattwurm baut keine herausragende Röhre, sondern hinterlässt Kothäufchen und Trichter.",
+          "speciesId": "DE-ANN-008"
+        }
+      ],
+      "taxonSpecificData": {
+        "tracksAndSigns": "Bäumchenförmige Röhrenkronen, oft in dichten Feldern.",
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Sandwatt",
+        "Sublitoral"
+      ],
+      "distributionGermany": "Nordseeküste und westliche Ostsee.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Suspensions- und Depositfresser über Tentakel.",
+      "ecologicalRole": "Ökosystemingenieur: dichte Röhrenfelder stabilisieren Sediment und erhöhen die Artenvielfalt."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2325106,
+      "gbifAcceptedName": "Lanice conchilega"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  }
+]

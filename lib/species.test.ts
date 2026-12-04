@@ -6,5 +6,5 @@ describe("Artdaten", () => {
     expect(ALL_SPECIES.flatMap(validateSpecies)).toEqual([]);
     expect(new Set(ALL_SPECIES.map((s) => s.id)).size).toBe(ALL_SPECIES.length);
   });
-  it("zählt je Gruppe", () => expect(countByGroup().birds).toBe(ALL_SPECIES.length));
+  it("zählt je Gruppe", () => expect(Object.values(countByGroup()).reduce((a, b) => a + b, 0)).toBe(ALL_SPECIES.length));
 });

@@ -1,0 +1,636 @@
+[
+  {
+    "id": "DE-PLH-001",
+    "catalogNumber": "NK-DE-PLH-001",
+    "group": "platyhelminthes",
+    "names": {
+      "german": "Alpenstrudelwurm",
+      "scientific": "Crenobia alpina",
+      "authorYear": "(Dana, 1766)",
+      "english": "Alpine Flatworm",
+      "etymology": "alpina: lat. 'alpin'; Crenobia: gr. krene 'Quelle' + bios 'Leben'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": "Rhabditophora",
+      "order": "Tricladida",
+      "family": "Planariidae",
+      "genus": "Crenobia",
+      "species": "alpina"
+    },
+    "identification": {
+      "summary": "Dunkle Quellplanarie mit zwei seitlichen Kopftentakeln und zwei Augen. Eiszeitrelikt sauerstoffreicher, kalter Quellen und Oberläufe.",
+      "keyDiagnosticTraits": [
+        "Vorderende gerade abgestutzt mit 2 seitlichen, kurzen Öhrchen/Tentakeln",
+        "2 Augen",
+        "Grau bis schwarz, 1–1,6 cm",
+        "Nur in Wasser < 12 °C"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1,
+          1.6
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Dreieckskopfstrudelwurm",
+          "distinctionCriteria": "Dugesia gonocephala hat einen dreieckigen Kopf mit spitzen Öhrchen.",
+          "speciesId": "DE-PLH-002"
+        },
+        {
+          "speciesName": "Vielaugenstrudelwurm",
+          "distinctionCriteria": "Polycelis felina hat viele Augen am Kopfrand.",
+          "speciesId": "DE-PLH-003"
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Quellen",
+        "Quellbäche",
+        "Gebirgsbäche"
+      ],
+      "distributionGermany": "Mittelgebirge und Alpen; im Tiefland nur in Relikten.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleine Wirbellose, Aas.",
+      "ecologicalRole": "Kaltwasser-Indikator, Eiszeitrelikt; zeigt Quellbeeinträchtigung an."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Status bundesweit unsicher (Turbellarien wenig bewertet).",
+      "gbifKey": 4416390,
+      "gbifAcceptedName": "Crenobia alpina"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-PLH-002",
+    "catalogNumber": "NK-DE-PLH-002",
+    "group": "platyhelminthes",
+    "names": {
+      "german": "Dreieckskopfstrudelwurm",
+      "scientific": "Dugesia gonocephala",
+      "authorYear": "(Dugès, 1830)",
+      "english": "Triangle-headed Planarian",
+      "etymology": "gonocephala: gr. 'Winkelkopf'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": "Rhabditophora",
+      "order": "Tricladida",
+      "family": "Dugesiidae",
+      "genus": "Dugesia",
+      "species": "gonocephala"
+    },
+    "identification": {
+      "summary": "Braune Fließgewässerplanarie mit deutlich dreieckigem Kopf und spitzen seitlichen Öhrchen. Häufig unter Steinen in Bächen.",
+      "keyDiagnosticTraits": [
+        "Kopf dreieckig mit spitzen, seitlich abstehenden Öhrchen",
+        "2 Augen in hellen Feldern ('schielender Blick')",
+        "Braun, 1,5–2,5 cm",
+        "Bachunterläufe/Mittelläufe"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1.5,
+          2.5
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Alpenstrudelwurm",
+          "distinctionCriteria": "Alpenstrudelwurm hat einen abgestutzten Kopf mit kleinen Tentakeln, keinen dreieckigen.",
+          "speciesId": "DE-PLH-001"
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Bäche",
+        "kleine Flüsse"
+      ],
+      "distributionGermany": "In Mittelgebirgsbächen weit verbreitet.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "tiefland",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleine Insektenlarven, Krebse, Aas.",
+      "ecologicalRole": "Räuber; Indikator mäßig kühler Fließgewässer."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "GBIF schreibt Autor 'Duges'.",
+      "gbifKey": 2502875,
+      "gbifAcceptedName": "Dugesia gonocephala"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Dugesia = Dreieck."
+    }
+  },
+  {
+    "id": "DE-PLH-003",
+    "catalogNumber": "NK-DE-PLH-003",
+    "group": "platyhelminthes",
+    "names": {
+      "german": "Vielaugenstrudelwurm",
+      "scientific": "Polycelis felina",
+      "authorYear": "(Dalyell, 1814)",
+      "english": "Many-eyed Planarian",
+      "etymology": "Polycelis: gr. 'vielfleckig' – viele Augen."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": "Rhabditophora",
+      "order": "Tricladida",
+      "family": "Planariidae",
+      "genus": "Polycelis",
+      "species": "felina"
+    },
+    "identification": {
+      "summary": "Dunkle Bachplanarie mit zahlreichen kleinen Augen entlang des Kopfrandes und zwei deutlichen Kopftentakeln. Bewohnt die Zone zwischen Crenobia und Dugesia.",
+      "keyDiagnosticTraits": [
+        "Viele (oft >50) Augen in einer Reihe am Kopfrand",
+        "2 deutliche Kopftentakel",
+        "Grau-schwarz, 1–1,8 cm"
+      ],
+      "measurements": {
+        "lengthCm": [
+          1,
+          1.8
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Polycelis nigra",
+          "distinctionCriteria": "Polycelis nigra hat keine Kopftentakel, Kopfrand gerade."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Quellbäche",
+        "Bachoberläufe"
+      ],
+      "distributionGermany": "Mittelgebirge, Alpenvorland.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Kleine Wirbellose.",
+      "ecologicalRole": "Räuber; Indikator kühler Bachoberläufe."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Status unsicher.",
+      "gbifKey": 2502887,
+      "gbifAcceptedName": "Polycelis felina"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-PLH-004",
+    "catalogNumber": "NK-DE-PLH-004",
+    "group": "platyhelminthes",
+    "names": {
+      "german": "Großer Leberegel",
+      "scientific": "Fasciola hepatica",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Common Liver Fluke",
+      "etymology": "hepatica: gr. hepar 'Leber'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": "Trematoda",
+      "order": "Plagiorchiida",
+      "family": "Fasciolidae",
+      "genus": "Fasciola",
+      "species": "hepatica"
+    },
+    "identification": {
+      "summary": "Blattförmiger Saugwurm in den Gallengängen von Rind und Schaf, selten Mensch. Zwischenwirt ist die Kleine Sumpfschnecke Galba truncatula.",
+      "keyDiagnosticTraits": [
+        "Blattförmig, 2–3 cm, mit kegelförmigem 'Kopfzapfen'",
+        "Mund- und Bauchsaugnapf",
+        "Stark verzweigter Darm und Hoden",
+        "Zwischenwirt Galba truncatula"
+      ],
+      "measurements": {
+        "lengthCm": [
+          2,
+          3
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stages": [
+          {
+            "stageName": "Ei",
+            "description": "Gedeckeltes Ei mit dem Kot ins Wasser.",
+            "keyTraits": [
+              "ca. 140 µm",
+              "gedeckelt"
+            ]
+          },
+          {
+            "stageName": "Miracidium",
+            "description": "Bewimperte Larve, dringt in die Schnecke Galba truncatula ein.",
+            "keyTraits": [
+              "bewimpert",
+              "freischwimmend"
+            ]
+          },
+          {
+            "stageName": "Sporocyste/Redie",
+            "description": "Ungeschlechtliche Vermehrung in der Schnecke (Zwischenwirt).",
+            "keyTraits": [
+              "in Schnecke"
+            ]
+          },
+          {
+            "stageName": "Cercarie",
+            "description": "Schwanzlarve verlässt die Schnecke und encystiert an Gräsern.",
+            "keyTraits": [
+              "Ruderschwanz"
+            ],
+            "seasonMonths": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "stageName": "Metacercarie",
+            "description": "Infektiöse Cyste an Pflanzen; wird vom Endwirt gefressen.",
+            "keyTraits": [
+              "an Grashalmen"
+            ]
+          },
+          {
+            "stageName": "Adulttier",
+            "description": "Geschlechtsreifer Zwitter in den Gallengängen des Endwirts (Rind, Schaf, selten Mensch).",
+            "keyTraits": [
+              "2–3 cm",
+              "blattförmig"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Kleiner Leberegel",
+          "distinctionCriteria": "Kleiner Leberegel (Dicrocoelium dendriticum) ist lanzettförmig, nur ~1 cm und nutzt Landschnecken und Ameisen als Zwischenwirte."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Feuchtweiden",
+        "Gräben",
+        "Gallengänge (Wirt)"
+      ],
+      "distributionGermany": "Verbreitet auf feuchten Weiden in ganz Deutschland.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Blut und Gallengangsepithel des Endwirts.",
+      "ecologicalRole": "Parasit; Fasziolose-Erreger, wirtschaftlich bedeutend (Zoonose)."
+    },
+    "conservation": {
+      "redListGermany": "nb",
+      "redListTrend": "unknown",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV. Tierseuchenrechtlich relevanter Parasit."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Parasit, keine RL-Bewertung.",
+      "gbifKey": 6475141,
+      "gbifAcceptedName": "Fasciola hepatica"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Jagdschein"
+      ]
+    }
+  },
+  {
+    "id": "DE-PLH-005",
+    "catalogNumber": "NK-DE-PLH-005",
+    "group": "platyhelminthes",
+    "names": {
+      "german": "Fuchsbandwurm",
+      "scientific": "Echinococcus multilocularis",
+      "authorYear": "(Leuckart, 1863)",
+      "english": "Fox Tapeworm",
+      "etymology": "multilocularis: lat. 'vielkammerig' – nach der Finne."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": "Cestoda",
+      "order": "Cyclophyllidea",
+      "family": "Taeniidae",
+      "genus": "Echinococcus",
+      "species": "multilocularis"
+    },
+    "identification": {
+      "summary": "Winziger Bandwurm im Dünndarm von Fuchs, Marderhund und Hund. Seine Finne verursacht beim Menschen als Fehlwirt die gefährliche Alveoläre Echinokokkose.",
+      "keyDiagnosticTraits": [
+        "Adult nur 2–4 mm mit 3–5 Gliedern",
+        "Skolex mit 4 Saugnäpfen und Hakenkranz",
+        "Finne in Leber von Kleinnagern, tumorartig infiltrierend",
+        "Eier mikroskopisch, im Fuchskot"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.2,
+          0.4
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stages": [
+          {
+            "stageName": "Ei",
+            "description": "Mikroskopisches Ei mit Oncosphäre, mit Fuchskot ausgeschieden; sehr widerstandsfähig.",
+            "keyTraits": [
+              "ca. 30 µm",
+              "kältefest"
+            ],
+            "seasonMonths": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "stageName": "Metacestode (Finne)",
+            "description": "Alveoläre, vielkammerige Finne in der Leber von Zwischenwirten (Feldmaus, Schermaus); beim Menschen Fehlwirt.",
+            "keyTraits": [
+              "vielkammerig",
+              "infiltrativ"
+            ]
+          },
+          {
+            "stageName": "Adulttier",
+            "description": "2–4 mm Bandwurm im Dünndarm des Endwirts (Fuchs, Marderhund, Hund, Katze selten).",
+            "keyTraits": [
+              "3–5 Proglottiden",
+              "Hakenkranz"
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Hundebandwurm",
+          "distinctionCriteria": "Hundebandwurm (Echinococcus granulosus) bildet beim Zwischenwirt eine große, einkammerige Hydatide; E. multilocularis eine vielkammerige, infiltrierende Finne."
+        }
+      ],
+      "taxonSpecificData": {
+        "activityPattern": "cathemeral",
+        "tracksAndSigns": "Infektiöse Eier im Fuchskot."
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Fuchsdarm",
+        "Wiesen (Zwischenwirte)"
+      ],
+      "distributionGermany": "Ganz Deutschland, Schwerpunkt Süddeutschland (Schwäbische Alb, Alpenvorland).",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dietOrNutrition": "Nährstoffe aus dem Darminhalt des Endwirts.",
+      "ecologicalRole": "Parasit; humanmedizinisch bedeutende Zoonose (meldepflichtig nach IfSG)."
+    },
+    "conservation": {
+      "redListGermany": "nb",
+      "redListTrend": "increasing",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV. Nachweis beim Menschen nach IfSG meldepflichtig."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Parasit, keine RL-Bewertung.",
+      "gbifKey": 7725417,
+      "gbifAcceptedName": "Echinococcus multilocularis"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Jagdschein",
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Fuchs-Kot nie mit bloßen Händen."
+    }
+  }
+]
