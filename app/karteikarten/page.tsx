@@ -8,6 +8,7 @@ import { toAnkiTsv, download } from "@/lib/export";
 import { SpeciesPicker } from "@/components/archive/SpeciesPicker";
 import { Study } from "@/components/study/Study";
 import { PrintSheet } from "@/components/study/PrintSheet";
+import { precacheMedia } from "@/components/shell/PwaRegister";
 
 const BY_ID = new Map(ALL_SPECIES.map((s) => [s.id, s]));
 const btn = "mono min-h-11 border border-line px-3 text-xs";
@@ -80,6 +81,8 @@ export default function Karteikarten() {
                 <button onClick={() => void exportDeck(d, "anki")} className={btn}>Anki</button>
                 <button onClick={() => void exportDeck(d, "json")} className={btn}>JSON</button>
                 <button onClick={() => void exportDeck(d, "print")} className={btn}>Druck/PDF</button>
+                <button onClick={() => { precacheMedia(d.speciesIds.flatMap((id) => { const sp = BY_ID.get(id); const m = sp?.media;
+                  return [m?.primaryImage?.url, m?.maleImage?.url, m?.femaleImage?.url, sp?.audio?.songUrl].filter((u): u is string => !!u); })); alert("Medien werden für die Offline-Nutzung geladen."); }} className={btn}>Offline laden</button>
                 <button onClick={() => void removeDeck(d)} className={`${btn} text-soft`} aria-label={`${d.name} löschen`}>✕</button>
               </div>
             </li>

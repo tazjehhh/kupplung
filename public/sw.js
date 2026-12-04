@@ -1,0 +1,37 @@
+/* Naturkabinett Service Worker – offline im Wald.
+ * Seiten/JS/CSS: stale-while-revalidate · Fotos/Audio: cache-first (max. Einträge begrenzt) */
+const VERSION = "nk-v1";
+const SHELL = ["/", "/archiv", "/karteikarten", "/quiz", "/leuchttisch", "/baum", "/tagebuch", "/manifest.webmanifest", "/icon.svg"];
+const MEDIA = "nk-media", MAX_MEDIA = 1500;
+
+self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
+self.addEventListener("activate", (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k !== MEDIA).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+
+async function trim(cache) { const keys = await cache.keys(); for (let i = 0; i < keys.length - MAX_MEDIA; i++) await cache.delete(keys[i]); }
+
+self.addEventListener("fetch", (e) => {
+  const req = e.request; if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  const isMedia = /\.(jpe?g|png|webp|mp3|wav|ogg)$/i.test(url.pathname) || /inaturalist|wikimedia|xeno-canto/.test(url.host);
+  if (isMedia) {
+    e.respondWith(caches.open(MEDIA).then(async (c) => {
+      const hit = await c.match(req); if (hit) return hit;
+      try { const res = await fetch(req); if (res.ok || res.type === "opaque") { c.put(req, res.clone()); trim(c); } return res; }
+      catch { return new Response("", { status: 504 }); }
+    })); return;
+  }
+  if (url.origin !== location.origin) return;
+  e.respondWith(caches.open(VERSION).then(async (c) => {
+    const hit = await c.match(req, { ignoreSearch: req.mode === "navigate" });
+    const net = fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => hit || c.match("/"));
+    return hit || net;
+  }));
+});
+
+/* Vorab-Download eines Decks für Offline-Nutzung: postMessage({ type: "precache", urls: [...] }) */
+self.addEventListener("message", (e) => {
+  if (e.data?.type !== "precache") return;
+  e.waitUntil(caches.open(MEDIA).then((c) => Promise.all(e.data.urls.map((u) => c.match(u).then((h) => h || fetch(u, { mode: "no-cors" }).then((r) => c.put(u, r)).catch(() => {}))))));
+});

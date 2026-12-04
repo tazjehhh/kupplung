@@ -1,5 +1,5 @@
 "use client";
-import { useDeferredValue, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { ALL_SPECIES } from "@/lib/species";
 import { GROUPS, type GroupId, type RedList } from "@/lib/types";
 import { searchText, normalize, MONTHS_DE } from "@/lib/format";
@@ -18,6 +18,8 @@ export default function Archiv() {
   const [diff, setDiff] = useState(0);
   const [flags, setFlags] = useState({ dimorph: false, audio: false, stages: false });
   const [open, setOpen] = useState(false);
+  const box = useRef<HTMLInputElement>(null);
+  useEffect(() => { if (new URLSearchParams(location.search).has("fokus")) box.current?.focus(); }, []);
 
   const hits = useMemo(() => {
     const words = normalize(dq).split(" ").filter(Boolean);
@@ -37,7 +39,7 @@ export default function Archiv() {
       <h1 className="font-display text-3xl text-primary md:text-4xl">Archiv</h1>
       <div className="sticky top-14 z-10 -mx-4 mt-4 bg-bg/95 px-4 py-2 backdrop-blur md:top-16 md:mx-0 md:px-0">
         <div className="flex gap-2">
-          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Deutsch, Latein, Familie, Merkmal …"
+          <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Deutsch, Latein, Familie, Merkmal …"
             aria-label="Volltextsuche" className="min-h-11 flex-1 border border-line bg-surface px-3 text-base md:text-sm" />
           <button onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mono min-h-11 border border-line px-3 text-xs md:hidden">Filter{active ? ` (${active})` : ""}</button>
         </div>
