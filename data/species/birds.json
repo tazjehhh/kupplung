@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DE-AVE-001", "catalogNumber": "NK-DE-AVE-001", "group": "birds",
+    "names": { "german": "Mönchsgrasmücke", "scientific": "Sylvia atricapilla", "authorYear": "(Linnaeus, 1758)",
+      "english": "Eurasian Blackcap", "etymology": "atricapilla: lat. ater 'schwarz' + capillus 'Haar' – 'Schwarzkopf'." },
+    "taxonomy": { "domain": "Eukaryota", "kingdom": "Animalia", "phylum": "Chordata", "subphylum": "Vertebrata",
+      "class": "Aves", "order": "Passeriformes", "family": "Sylviidae", "genus": "Sylvia", "species": "atricapilla" },
+    "identification": {
+      "summary": "Schlanke Grasmücke mit auffälliger Kopfkappe: schwarz beim Männchen, rotbraun beim Weibchen.",
+      "keyDiagnosticTraits": ["Kappe bis unter das Auge: ♂ schwarz, ♀ rotbraun", "Oberseite graubraun, Unterseite hellgrau", "Fehlende Flügelbinden und Überaugenstreif"],
+      "measurements": { "lengthCm": [13, 15], "wingspanCm": [20, 23], "weightGrams": [16, 25], "scaleReference": "hand" },
+      "sexualDimorphism": { "hasDimorphism": true, "summary": "Kappenfarbe trennt die Geschlechter sicher.",
+        "maleTraits": ["schwarze Kappe"], "femaleTraits": ["rotbraune Kappe"] },
+      "developmentalStages": { "hasDistinctStages": false, "stages": [] },
+      "confusionSpecies": [{ "speciesName": "Sumpfmeise", "distinctionCriteria": "Sumpfmeise (Poecile palustris) hat zusätzlich einen schwarzen Kehlfleck und weiße Wangen, die Mönchsgrasmücke nicht." }],
+      "taxonSpecificData": { "migrationStatus": "short_distance", "activityPattern": "diurnal" }
+    },
+    "ecology": { "habitats": ["Laubwald", "Park", "Garten", "Auwald"], "distributionGermany": "Flächendeckend in Deutschland.",
+      "distributionRegions": [], "phenologyMonths": [4, 5, 6, 7, 8, 9],
+      "dietOrNutrition": "Insekten, im Herbst Beeren.", "ecologicalRole": "Insektenfresser; Samenverbreiter." },
+    "conservation": { "redListGermany": "*", "redListTrend": "stable", "bnatschgStatus": "besonders_geschuetzt", "bartschv": true,
+      "ffhDirective": [], "euBirdsDirective": false, "citesAppendix": null,
+      "legalSummary": "Europäische Vogelart: nach BNatSchG besonders geschützt." },
+    "media": {},
+    "audio": { "songUrl": "", "songCredit": "Noch nicht hydratisiert (Xeno-canto, Phase 3)",
+      "mnemonic": "Flötender, schmetternder Gesang, der in der Regel leise beginnt.",
+      "acousticDescription": "Weiche, flötende Strophe mit lautem Schluss.", "frequencyRangeKhz": [2, 7] },
+    "learningMeta": { "difficulty": 1, "examTags": ["BANU Bronze"] }
+  }
+]
