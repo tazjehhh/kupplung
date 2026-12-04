@@ -40,7 +40,7 @@ export function Study({ deck, byId, onClose, onReviewed }: { deck: Deck; byId: M
       <header className="flex items-center justify-between"><button onClick={onClose} className="mono min-h-11 text-xs underline">← {deck.name}</button>
         <span className="mono text-xs text-soft">{done} gelernt · {queue.length} offen</span></header>
       {!card || !s ? <div className="card p-8 text-center"><p className="stamp">Pensum erledigt</p><p className="mt-3 text-soft">Für heute sind keine Karten mehr fällig.</p></div> : (<>
-        <div style={{ perspective: 1200 }} className="h-[60vh] max-h-[34rem] min-h-80"
+        <div style={{ perspective: 1200 }} className="h-[52vh] max-h-[34rem] min-h-72 md:h-[60vh]"
           onPointerDown={(e) => { x0.current = e.clientX; }}
           onPointerUp={(e) => { const dx = x0.current == null ? 0 : e.clientX - x0.current; x0.current = null;
             if (flipped && Math.abs(dx) > 80) void rate(dx > 0 ? 3 : 1); else if (Math.abs(dx) < 10) setFlipped((f) => !f); }}>
