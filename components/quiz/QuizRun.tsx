@@ -1,4 +1,5 @@
 "use client";
+import { audioSrc } from "@/lib/media";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { getDB } from "@/lib/db";
 import { ALL_SPECIES } from "@/lib/species";
@@ -75,7 +76,7 @@ export function QuizRun({ cfg, onExit }: { cfg: QuizConfig; onExit: () => void }
           {q.mode === "zoom" && !answered && zoom > 1 && <button onClick={() => setZoom((z) => Math.max(1, z - 1.5))} className="mono absolute bottom-2 right-2 min-h-11 bg-surface/90 px-3 text-xs">Herauszoomen ({zoom.toFixed(1)}×)</button>}
         </div>
       )}
-      {q.prompt.audioUrl && <audio src={q.prompt.audioUrl} controls autoPlay className="w-full" />}
+      {q.prompt.audioUrl && <audio src={audioSrc(q.prompt.audioUrl)} controls autoPlay className="w-full" />}
       {q.prompt.lines && <ul className="card space-y-1 p-4 text-sm">{q.prompt.lines.map((l, i) => <li key={i}>· {l}</li>)}</ul>}
       {q.prompt.hints && (
         <div className="card space-y-2 p-4">

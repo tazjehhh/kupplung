@@ -1,4 +1,5 @@
 "use client";
+import { audioSrc } from "@/lib/media";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ALL_SPECIES } from "@/lib/species";
@@ -119,7 +120,7 @@ export function MorningConcert({ onExit }: { onExit: () => void }) {
     setRound(pick); setGuess([]); setChecked(false);
     const c = (ctx.current ??= new AudioContext());
     await Promise.all(pick.map(async (s, i) => {
-      const buf = await c.decodeAudioData(await (await fetch(s.audio!.songUrl)).arrayBuffer());
+      const buf = await c.decodeAudioData(await (await fetch(audioSrc(s.audio!.songUrl))).arrayBuffer());
       const src = c.createBufferSource(); src.buffer = buf; src.loop = true;
       const pan = c.createStereoPanner(); pan.pan.value = n === 1 ? 0 : -0.7 + (1.4 * i) / (n - 1);
       const g = c.createGain(); g.gain.value = 0.8 / n; src.connect(pan).connect(g).connect(c.destination); src.start(c.currentTime + i * 0.7); srcs.current.push(src);
@@ -175,7 +176,7 @@ export function Excursion({ onExit }: { onExit: () => void }) {
         <p className="text-sm">{q.mode === "audio" ? "Aus dem Gebüsch ertönt es …" : q.mode === "traits" || q.mode === "hints" ? "Im Feldbuch notiert:" : "Fund am Wegesrand:"}</p>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {q.prompt.image && <img src={q.prompt.image.url} alt="Fund" className="card aspect-[3/2] w-full object-cover" />}
-        {q.prompt.audioUrl && <audio src={q.prompt.audioUrl} controls autoPlay className="w-full" />}
+        {q.prompt.audioUrl && <audio src={audioSrc(q.prompt.audioUrl)} controls autoPlay className="w-full" />}
         {(q.prompt.lines ?? q.prompt.hints?.slice(1, 4))?.map((l) => <p key={l} className="text-sm">· {l}</p>)}
         <div className="grid gap-2 sm:grid-cols-2">{q.options.map((o) => <button key={o.id} onClick={() => { setLog((L) => [...L, { q, given: o.id, ok: o.id === q.correctId }]); setI((x) => x + 1); }}
           className="card min-h-12 p-2 text-left"><span className="font-display text-lg">{o.label}</span></button>)}</div></>)}

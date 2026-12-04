@@ -1,11 +1,13 @@
 "use client";
+import { audioSrc } from "@/lib/media";
 import { useEffect, useRef, useState } from "react";
 import { spectrogram, binToKhz } from "@/lib/lab";
 
 const FFT = 1024, HOP = 256, MAX_KHZ = 10;
 
 /** Bioakustik-Labor: Sonagramm (Frequenz/Zeit) + Playhead, Tempo 0.5–1×, Tonhöhe erhalten oder absenken, Loop per Ziehen. */
-export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemonic?: string; label: string }) {
+export function SpectrogramPlayer({ src: rawSrc, mnemonic, label }: { src: string; mnemonic?: string; label: string }) {
+  const src = audioSrc(rawSrc);
   const canvas = useRef<HTMLCanvasElement>(null);
   const audio = useRef<HTMLAudioElement>(null);
   const meta = useRef({ frames: 0, dur: 0 });
@@ -15,6 +17,7 @@ export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemo
   const [t, setT] = useState(0);
   const [err, setErr] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
+  const [duration, setDuration] = useState(0);
   const drag = useRef<number | null>(null);
 
   useEffect(() => {
@@ -32,7 +35,7 @@ export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemo
         frames.forEach((f, x) => { for (let b = 0; b < maxBin; b++) {
           const v = f[b]!, y = maxBin - 1 - b, i = (y * frames.length + x) * 4;
           img.data[i] = 20 + 235 * v * v; img.data[i + 1] = 40 + 190 * v; img.data[i + 2] = 60 + 140 * v; img.data[i + 3] = 255; } });
-        g.putImageData(img, 0, 0); meta.current = { frames: frames.length, dur: ab.duration };
+        g.putImageData(img, 0, 0); meta.current = { frames: frames.length, dur: ab.duration }; setDuration(ab.duration);
         void binToKhz;
       } catch { if (!dead) setErr("Audio konnte nicht dekodiert werden."); }
     })();
@@ -59,7 +62,7 @@ export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemo
   const secAt = (e: React.PointerEvent) => { const r = e.currentTarget.getBoundingClientRect();
     return Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * (meta.current.dur || 0); };
   const toggle = () => { const a = audio.current!; if (a.paused) { void a.play(); } else a.pause(); };
-  const dur = meta.current.dur || 1;
+  const dur = duration || 1;
 
   return (
     <section aria-label={`Bioakustik ${label}`} className="card p-3">
@@ -81,7 +84,7 @@ export function SpectrogramPlayer({ src, mnemonic, label }: { src: string; mnemo
         {[0.5, 0.75, 1].map((r) => <button key={r} aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 min-w-11 border px-2 py-1 ${rate === r ? "border-accent text-accent" : "border-line"}`}>{r}×</button>)}
         <label className="flex min-h-11 items-center gap-1"><input type="checkbox" checked={keepPitch} onChange={(e) => setKeepPitch(e.target.checked)} />Tonhöhe halten</label>
         {loop && <button onClick={() => setLoop(null)} className="min-h-11 underline">Loop löschen</button>}
-        <span className="text-soft">{t.toFixed(1)} / {meta.current.dur.toFixed(1)} s · Strophe ziehen = Loop</span>
+        <span className="text-soft">{t.toFixed(1)} / {duration.toFixed(1)} s · Strophe ziehen = Loop</span>
       </div>
       {mnemonic && <p className="latin mt-2 text-soft">„{mnemonic}“</p>}
       {err && <p role="alert" className="text-sm" style={{ color: "var(--rl1)" }}>{err}</p>}

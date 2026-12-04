@@ -1,3 +1,4 @@
+import { audioSrc } from "@/lib/media";
 import type { CardTemplate, Species } from "@/lib/types";
 import { BNAT, RL_LABEL } from "@/lib/format";
 import { redact } from "@/lib/quiz";
@@ -26,7 +27,7 @@ export function CardFace({ t, s, side }: { t: CardTemplate; s: Species; side: "f
     <div className="flex h-full flex-col items-center justify-center gap-3 p-4 text-center">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       {f.image && <img src={f.image} alt="Präparat" className="max-h-64 w-full object-contain" />}
-      {f.audio && <audio src={f.audio} controls className="w-full" />}
+      {f.audio && <audio src={audioSrc(f.audio)} controls className="w-full" />}
       <p className="font-display text-3xl text-primary">{f.title}</p>
       {f.lines && <ul className="space-y-1 text-left text-sm">{f.lines.map((l) => <li key={l}>· {l}</li>)}</ul>}
     </div>); }

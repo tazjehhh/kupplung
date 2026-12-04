@@ -1,6 +1,6 @@
 /* Naturkabinett Service Worker – offline im Wald.
  * Seiten/JS/CSS: stale-while-revalidate · Fotos/Audio: cache-first (max. Einträge begrenzt) */
-const VERSION = "nk-v1";
+const VERSION = "nk-v2";
 const SHELL = ["/", "/archiv", "/karteikarten", "/quiz", "/leuchttisch", "/baum", "/tagebuch", "/manifest.webmanifest", "/icon.svg"];
 const MEDIA = "nk-media", MAX_MEDIA = 1500;
 
@@ -14,7 +14,7 @@ async function trim(cache) { const keys = await cache.keys(); for (let i = 0; i 
 self.addEventListener("fetch", (e) => {
   const req = e.request; if (req.method !== "GET") return;
   const url = new URL(req.url);
-  const isMedia = /\.(jpe?g|png|webp|mp3|wav|ogg)$/i.test(url.pathname) || /inaturalist|wikimedia|xeno-canto/.test(url.host);
+  const isMedia = /\.(jpe?g|png|webp|mp3|wav|ogg)$/i.test(url.pathname) || /inaturalist|wikimedia|xeno-canto/.test(url.host) || url.pathname === "/api/audio";
   if (isMedia) {
     e.respondWith(caches.open(MEDIA).then(async (c) => {
       const hit = await c.match(req); if (hit) return hit;

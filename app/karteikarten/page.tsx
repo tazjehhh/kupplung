@@ -1,4 +1,5 @@
 "use client";
+import { audioSrc } from "@/lib/media";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { getDB } from "@/lib/db";
 import { ALL_SPECIES } from "@/lib/species";
@@ -82,7 +83,7 @@ export default function Karteikarten() {
                 <button onClick={() => void exportDeck(d, "json")} className={btn}>JSON</button>
                 <button onClick={() => void exportDeck(d, "print")} className={btn}>Druck/PDF</button>
                 <button onClick={() => { precacheMedia(d.speciesIds.flatMap((id) => { const sp = BY_ID.get(id); const m = sp?.media;
-                  return [m?.primaryImage?.url, m?.maleImage?.url, m?.femaleImage?.url, sp?.audio?.songUrl].filter((u): u is string => !!u); })); alert("Medien werden für die Offline-Nutzung geladen."); }} className={btn}>Offline laden</button>
+                  return [m?.primaryImage?.url, m?.maleImage?.url, m?.femaleImage?.url, sp?.audio?.songUrl ? audioSrc(sp.audio.songUrl) : undefined].filter((u): u is string => !!u); })); alert("Medien werden für die Offline-Nutzung geladen."); }} className={btn}>Offline laden</button>
                 <button onClick={() => void removeDeck(d)} className={`${btn} text-soft`} aria-label={`${d.name} löschen`}>✕</button>
               </div>
             </li>
