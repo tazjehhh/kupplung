@@ -2530,7 +2530,16 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Propylea.quatuordecimpunctata.7363.jpg/1280px-Propylea.quatuordecimpunctata.7363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Vierzehnpunkt-Marienkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 2.5",
+        "attribution": "Please report references to olei@despammed.com. · Wikimedia Commons File:Propylea.quatuordecimpunctata.7363.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2668,7 +2677,35 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386484221/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/386484221/small.jpg",
+        "caption": "Gelbrandkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 218415733",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482209447/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482209447/small.jpg",
+        "caption": "Gelbrandkäfer ♂",
+        "sexOrStage": "male",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 268278116",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542665599/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/542665599/small.jpg",
+        "caption": "Gelbrandkäfer ♀",
+        "sexOrStage": "female",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 301155678",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2797,7 +2834,26 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG streng geschützt; FFH-Richtlinie Anhang II und IV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539710614/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/539710614/small.jpg",
+        "caption": "Breitrand – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Daniel Ellehammer Larsen, some rights reserved (CC BY) · iNaturalist Beob. 299573771",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539710614/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/539710614/small.jpg",
+        "caption": "Breitrand ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Daniel Ellehammer Larsen, some rights reserved (CC BY) · iNaturalist Beob. 299573771",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2913,7 +2969,28 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388150198/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388150198/small.jpeg",
+        "caption": "Großer Kolbenwasserkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 219298648",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19054008/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19054008/small.jpg",
+          "caption": "Großer Kolbenwasserkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Ane Hos, some rights reserved (CC BY) · iNaturalist Beob. 13080656",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3031,7 +3108,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524081129/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524081129/small.jpg",
+        "caption": "Taumelkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Daniel Tomas-López, some rights reserved (CC BY) · iNaturalist Beob. 291289064",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3161,7 +3248,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG streng geschützt; FFH-Richtlinie Anhang II und IV (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42247823/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42247823/small.jpeg",
+        "caption": "Großer Eichenbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 27171647",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257288798/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257288798/small.jpeg",
+        "caption": "Großer Eichenbock ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dimitǎr Boevski, some rights reserved (CC BY) · iNaturalist Beob. 149323516",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534088886/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/534088886/small.jpg",
+        "caption": "Großer Eichenbock ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Oleksii Vasyliuk, some rights reserved (CC BY) · iNaturalist Beob. 296605612",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3282,7 +3397,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG streng geschützt; FFH-Richtlinie Anhang II und IV (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613851147/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613851147/small.jpg",
+        "caption": "Alpenbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Lucas Benaiche, some rights reserved (CC BY-SA) · iNaturalist Beob. 337647451",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60169184/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60169184/small.jpeg",
+        "caption": "Alpenbock ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Yves Bas, some rights reserved (CC BY) · iNaturalist Beob. 37909306",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395891813/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/395891813/small.jpeg",
+        "caption": "Alpenbock ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michael Knapp, some rights reserved (CC BY) · iNaturalist Beob. 223431678",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3404,7 +3547,26 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551488908/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/551488908/small.jpg",
+        "caption": "Moschusbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 305846142",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118465009/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118465009/small.jpeg",
+        "caption": "Moschusbock ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Peter T. Rühr, some rights reserved (CC BY) · iNaturalist Beob. 72638252",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3520,7 +3682,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206573098/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/206573098/small.jpg",
+        "caption": "Schmalbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dieter Schulten, some rights reserved (CC BY) · iNaturalist Beob. 122052247",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3633,7 +3805,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71939223/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71939223/small.jpg",
+        "caption": "Gemeiner Widderbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dieter Schulten, some rights reserved (CC BY) · iNaturalist Beob. 45370453",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3744,7 +3926,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558851568/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/558851568/small.jpg",
+        "caption": "Großer Pappelbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 309677931",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3857,7 +4049,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74698305/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74698305/small.jpeg",
+        "caption": "Zangenbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Armin G. Fabritzek, some rights reserved (CC BY) · iNaturalist Beob. 47101418",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33486436/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33486436/small.jpg",
+          "caption": "Zangenbock – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 21630329",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3972,7 +4185,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150877991/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/150877991/small.jpeg",
+        "caption": "Kartoffelkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sarah Faulwetter, some rights reserved (CC BY) · iNaturalist Beob. 91234299",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26830863/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26830863/small.jpeg",
+          "caption": "Kartoffelkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 17617378",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4086,7 +4320,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343267211/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343267211/small.jpeg",
+        "caption": "Rothalsiges Getreidehähnchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 195164368",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4200,7 +4444,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534554995/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/534554995/small.jpg",
+        "caption": "Lilienhähnchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 296849406",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400571910/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/400571910/small.jpg",
+          "caption": "Lilienhähnchen – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Hannes Dahm, some rights reserved (CC BY) · iNaturalist Beob. 225901808",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4315,7 +4580,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414686761/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/414686761/small.jpeg",
+        "caption": "Gemeiner Totengräber – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 233284358",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4427,7 +4702,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43512078/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43512078/small.jpg",
+        "caption": "Roter Weichkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 27935837",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463391722/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463391722/small.jpeg",
+          "caption": "Roter Weichkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Michal Honskus, some rights reserved (CC BY) · iNaturalist Beob. 258297511",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4540,7 +4836,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45786886/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45786886/small.jpeg",
+        "caption": "Buchdrucker – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 29341015",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192950287/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192950287/small.jpeg",
+          "caption": "Buchdrucker – Larve",
+          "sexOrStage": "larva",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 114251848",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4668,7 +4985,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255678351/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255678351/small.jpeg",
+        "caption": "Tagpfauenauge – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) ahabo, some rights reserved (CC BY) · iNaturalist Beob. 148467588",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551370685/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/551370685/small.jpg",
+          "caption": "Tagpfauenauge – Larve",
+          "sexOrStage": "larva",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 305782154",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4793,7 +5131,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207163097/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207163097/small.jpg",
+        "caption": "Kleiner Fuchs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Piotr Lukasik, some rights reserved (CC BY) · iNaturalist Beob. 122364703",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129877058/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/129877058/small.jpg",
+          "caption": "Kleiner Fuchs – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 79300895",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4921,7 +5280,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4997585/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4997585/small.jpg",
+        "caption": "Admiral – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Ansgar Gruber, some rights reserved (CC BY-SA) · iNaturalist Beob. 4194739",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312470975/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/312470975/small.jpg",
+          "caption": "Admiral – Larve",
+          "sexOrStage": "larva",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 179476562",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5047,7 +5427,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342259883/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342259883/small.jpg",
+        "caption": "Distelfalter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) F. Bemmerlein-Lux, some rights reserved (CC BY) · iNaturalist Beob. 194674762",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42507097/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42507097/small.jpg",
+          "caption": "Distelfalter – Larve",
+          "sexOrStage": "larva",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 27217074",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5171,7 +5572,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107346904/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107346904/small.jpeg",
+        "caption": "C-Falter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 66571403",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597521878/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597521878/small.jpg",
+          "caption": "C-Falter – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) ☆.:°*angel*°:.☆, some rights reserved (CC BY) · iNaturalist Beob. 329613364",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5295,7 +5717,28 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634739319/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/634739319/small.jpg",
+        "caption": "Trauermantel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 348066933",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301118733/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/301118733/small.jpeg",
+          "caption": "Trauermantel – Larve",
+          "sexOrStage": "larva",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 173394377",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5425,7 +5868,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25686612/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25686612/small.jpg",
+        "caption": "Großer Schillerfalter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 16988603",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693855947/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/693855947/small.jpg",
+        "caption": "Großer Schillerfalter ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dmitry Trutsko, some rights reserved (CC BY) · iNaturalist Beob. 379324398",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408915852/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408915852/small.jpg",
+        "caption": "Großer Schillerfalter ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 230306194",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173509838/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173509838/small.jpg",
+          "caption": "Großer Schillerfalter – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 103641066",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5551,7 +6033,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59899764/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59899764/small.jpeg",
+        "caption": "Kaisermantel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37745416",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359469511/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359469511/small.jpeg",
+        "caption": "Kaisermantel ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Tim Parker, some rights reserved (CC BY) · iNaturalist Beob. 203453967",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59899764/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59899764/small.jpeg",
+        "caption": "Kaisermantel ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37745416",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18674823/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18674823/small.jpeg",
+          "caption": "Kaisermantel – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 12866810",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5672,7 +6193,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195724452/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/195724452/small.jpeg",
+        "caption": "Landkärtchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Björn Sothmann, some rights reserved (CC BY-SA) · iNaturalist Beob. 115969667",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447378643/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/447378643/small.jpeg",
+          "caption": "Landkärtchen – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Anne Heckmann, some rights reserved (CC BY) · iNaturalist Beob. 250181820",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5801,7 +6343,46 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541678615/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/541678615/small.jpg",
+        "caption": "Schachbrett – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dieter Schulten, some rights reserved (CC BY) · iNaturalist Beob. 300623404",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80107393/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/80107393/small.jpeg",
+        "caption": "Schachbrett ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) agujaceratops, some rights reserved (CC BY) · iNaturalist Beob. 50452482",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210584483/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/210584483/small.jpeg",
+        "caption": "Schachbrett ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 124252768",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499333780/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/499333780/small.jpeg",
+          "caption": "Schachbrett – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Céline, some rights reserved (CC BY) · iNaturalist Beob. 277846621",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
