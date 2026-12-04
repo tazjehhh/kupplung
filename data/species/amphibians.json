@@ -130,7 +130,37 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37885628/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37885628/small.jpeg",
+        "caption": "Feuersalamander – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 24500408",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349999779/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349999779/small.jpg",
+          "caption": "Feuersalamander – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 198561833",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598476289/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/598476289/small.jpg",
+          "caption": "Feuersalamander – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Taalke Janssen, some rights reserved (CC BY) · iNaturalist Beob. 330085013",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -245,7 +275,17 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398047399/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/398047399/small.jpg",
+        "caption": "Alpensalamander – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 224572390",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -406,7 +446,16 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mesotriton_aplestris_side_view_chrischan.jpeg/1280px-Mesotriton_aplestris_side_view_chrischan.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Bergmolch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "unbekannt · Wikimedia Commons File:Mesotriton aplestris side view chrischan.jpeg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -572,7 +621,55 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60293320/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60293320/small.jpg",
+        "caption": "Teichmolch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37979629",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60293320/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60293320/small.jpg",
+        "caption": "Teichmolch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37979629",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130367034/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130367034/small.jpeg",
+        "caption": "Teichmolch ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 79585611",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135028395/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/135028395/small.jpg",
+          "caption": "Teichmolch – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 82294424",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153294665/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/153294665/small.jpeg",
+          "caption": "Teichmolch – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 92580316",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -727,7 +824,55 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/small.jpg",
+        "caption": "Fadenmolch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY) · iNaturalist Beob. 217958155",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/small.jpg",
+        "caption": "Fadenmolch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY) · iNaturalist Beob. 217958155",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628519487/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628519487/small.jpg",
+        "caption": "Fadenmolch ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 344907089",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312241109/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/312241109/small.jpeg",
+          "caption": "Fadenmolch – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) luluchouette, some rights reserved (CC BY) · iNaturalist Beob. 179360202",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139194190/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/139194190/small.jpeg",
+          "caption": "Fadenmolch – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) jvilla, some rights reserved (CC BY-SA) · iNaturalist Beob. 84675501",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -890,7 +1035,55 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG. Zudem Anhang II: FFH-Gebiete auszuweisen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/small.jpeg",
+        "caption": "Nördlicher Kammmolch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 116677622",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/small.jpeg",
+        "caption": "Nördlicher Kammmolch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 116677622",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205298289/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205298289/small.jpeg",
+        "caption": "Nördlicher Kammmolch ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 121330070",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433539148/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433539148/small.jpg",
+          "caption": "Nördlicher Kammmolch – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 243159388",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551486238/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/551486238/small.jpg",
+          "caption": "Nördlicher Kammmolch – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Adam Śliż, some rights reserved (CC BY) · iNaturalist Beob. 305825029",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1041,7 +1234,55 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404322975/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404322975/small.jpeg",
+        "caption": "Alpen-Kammmolch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 227881666",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847698/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847698/small.jpg",
+        "caption": "Alpen-Kammmolch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 285861117",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847644/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847644/small.jpg",
+        "caption": "Alpen-Kammmolch ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 285861119",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404020922/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404020922/small.jpeg",
+          "caption": "Alpen-Kammmolch – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Daniele Marini, some rights reserved (CC BY) · iNaturalist Beob. 227723533",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24819330/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24819330/small.jpeg",
+          "caption": "Alpen-Kammmolch – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) silk128, some rights reserved (CC BY) · iNaturalist Beob. 16489615",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1194,7 +1435,37 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125095479/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/125095479/small.jpeg",
+        "caption": "Gelbbauchunke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 76477221",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152671219/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152671219/small.jpg",
+          "caption": "Gelbbauchunke – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY) · iNaturalist Beob. 92226077",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361947138/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/361947138/small.jpeg",
+          "caption": "Gelbbauchunke – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Francesco Santoro, some rights reserved (CC BY) · iNaturalist Beob. 204752324",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "audio": {
       "songUrl": "",
       "songCredit": "Noch nicht hydratisiert",
@@ -1351,7 +1622,37 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129811356/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/129811356/small.jpeg",
+        "caption": "Rotbauchunke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Marco Sommer, some rights reserved (CC BY) · iNaturalist Beob. 79264702",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388327580/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388327580/small.jpg",
+        "caption": "Rotbauchunke ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Марина Тарасова, some rights reserved (CC BY) · iNaturalist Beob. 219398483",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548108373/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/548108373/small.jpg",
+          "caption": "Rotbauchunke – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 304069784",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "audio": {
       "songUrl": "",
       "songCredit": "Noch nicht hydratisiert",
