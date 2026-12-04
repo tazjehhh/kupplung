@@ -55,6 +55,11 @@ export interface Species {
     customSvgDiagramId?: string };
   audio?: { songUrl: string; songCredit: string; callUrl?: string; mnemonic?: string;
     acousticDescription: string; frequencyRangeKhz?: [number, number] };
+  /** Herkunft & Prüfstatus der Angaben (wissenschaftliche Integrität). */
+  verification?: {
+    taxonomy: "gbif" | "unverified"; gbifKey?: number; gbifAcceptedName?: string;
+    conservation: "bfn_checked" | "unverified"; note?: string;
+  };
   learningMeta: { difficulty: 1 | 2 | 3 | 4 | 5; examTags: string[]; mnemonicTip?: string };
 }
 
