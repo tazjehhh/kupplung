@@ -289,10 +289,49 @@
       "citesAppendix": null,
       "legalSummary": "Europäische Vogelart: nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2973004/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2973004/small.jpg",
+        "caption": "Amsel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Eric Knight, some rights reserved (CC BY) · iNaturalist Beob. 2647582",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250814617/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250814617/small.jpeg",
+        "caption": "Amsel ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 145952013",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295311755/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/295311755/small.jpeg",
+        "caption": "Amsel ♀",
+        "sexOrStage": "female",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 170279015",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19399759/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19399759/small.jpeg",
+          "caption": "Amsel – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 13256806",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "audio": {
-      "songUrl": "",
-      "songCredit": "Noch nicht hydratisiert",
+      "songUrl": "https://xeno-canto.org/1197589/download",
+      "songCredit": "XC1197589 · Amselforscher · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tix-tix-tix … düdlüdüüh",
       "acousticDescription": "Melodischer, ruhiger Flötengesang in langsam vorgetragenen Strophen, oft von Dachfirsten; Warnruf zeterndes „tix-tix-tix“, abends „tsieh“.",
       "frequencyRangeKhz": [

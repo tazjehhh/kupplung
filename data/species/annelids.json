@@ -97,7 +97,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16911219/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16911219/small.jpg",
+        "caption": "Tauwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 11820629",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -210,7 +220,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61957582/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61957582/small.jpeg",
+        "caption": "Kompostwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 39048305",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -318,7 +338,17 @@
       "citesAppendix": "II",
       "legalSummary": "Anhang V FFH-RL, CITES Anhang II (EU-VO 338/97 Anh. B); nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60927015/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60927015/small.jpg",
+        "caption": "Medizinischer Blutegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) ajott, some rights reserved (CC BY) · iNaturalist Beob. 38344231",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -429,7 +459,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41647551/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41647551/small.jpeg",
+        "caption": "Pferdeegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Philipp Pavelka, some rights reserved (CC BY) · iNaturalist Beob. 26807077",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -542,7 +582,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649733462/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/649733462/small.jpg",
+        "caption": "Rollegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 356294128",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -653,7 +703,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420299057/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/420299057/small.jpeg",
+        "caption": "Fischegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 236258488",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -760,7 +820,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5524955/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5524955/small.jpeg",
+        "caption": "Gemeiner Schlammröhrenwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Summit Metro Parks, some rights reserved (CC BY) · iNaturalist Beob. 4575735",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -868,7 +938,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375592949/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/375592949/small.jpeg",
+        "caption": "Wattwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 212538638",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -975,7 +1055,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217924044/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217924044/small.jpg",
+        "caption": "Seeringelwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Leon Sulmann, some rights reserved (CC BY) · iNaturalist Beob. 128304321",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1083,7 +1173,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468107916/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/468107916/small.jpg",
+        "caption": "Bäumchenröhrenwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jamie O'Neill, some rights reserved (CC BY) · iNaturalist Beob. 260650695",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

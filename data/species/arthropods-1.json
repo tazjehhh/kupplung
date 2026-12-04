@@ -121,7 +121,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt; FFH-Richtlinie Anhang II (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137222574/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/137222574/small.jpg",
+        "caption": "Hirschkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carabus123, some rights reserved (CC BY) · iNaturalist Beob. 83545499",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82111325/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/82111325/small.jpeg",
+        "caption": "Hirschkäfer ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 51674763",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295992581/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/295992581/small.jpeg",
+        "caption": "Hirschkäfer ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Valentin R., some rights reserved (CC BY) · iNaturalist Beob. 170639876",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371958740/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/371958740/small.jpg",
+          "caption": "Hirschkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Sylvain Montagner, some rights reserved (CC BY) · iNaturalist Beob. 210283954",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -254,7 +293,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290811380/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290811380/small.jpg",
+        "caption": "Balkenschröter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 167843282",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462536278/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462536278/small.jpeg",
+        "caption": "Balkenschröter ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Arne Fahrenholz, some rights reserved (CC BY) · iNaturalist Beob. 257809922",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290811380/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290811380/small.jpg",
+        "caption": "Balkenschröter ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 167843282",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181467811/large.png",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181467811/small.png",
+          "caption": "Balkenschröter – Larve",
+          "sexOrStage": "larva",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 107849098",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -383,7 +461,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83952095/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/83952095/small.jpg",
+        "caption": "Nashornkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 52798414",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675797897/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/675797897/small.jpg",
+        "caption": "Nashornkäfer ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 369944115",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83952095/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/83952095/small.jpg",
+        "caption": "Nashornkäfer ♀",
+        "sexOrStage": "female",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 52798414",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322159661/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/322159661/small.jpeg",
+          "caption": "Nashornkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 184550317",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -514,7 +631,46 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498843040/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498843040/small.jpeg",
+        "caption": "Feldmaikäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Letizia Weichgrebe, some rights reserved (CC BY) · iNaturalist Beob. 277819060",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498843040/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498843040/small.jpeg",
+        "caption": "Feldmaikäfer ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Letizia Weichgrebe, some rights reserved (CC BY) · iNaturalist Beob. 277819060",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485959438/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485959438/small.jpeg",
+        "caption": "Feldmaikäfer ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Björn Sothmann, some rights reserved (CC BY-SA) · iNaturalist Beob. 270232704",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601992530/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601992530/small.jpg",
+          "caption": "Feldmaikäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Lucas Benaiche, some rights reserved (CC BY-SA) · iNaturalist Beob. 331798547",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -632,7 +788,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298358683/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298358683/small.jpg",
+        "caption": "Junikäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 171915561",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -749,7 +915,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520113240/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/520113240/small.jpg",
+        "caption": "Gartenlaubkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 289184743",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -871,7 +1047,28 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280564395/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/280564395/small.jpeg",
+        "caption": "Goldglänzender Rosenkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 162266943",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234313525/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234313525/small.jpg",
+          "caption": "Goldglänzender Rosenkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 137220863",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -987,7 +1184,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558888685/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/558888685/small.jpg",
+        "caption": "Gemeiner Mistkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jennifer Woollin, some rights reserved (CC BY) · iNaturalist Beob. 309697980",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1099,7 +1306,28 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG streng geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38336419/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38336419/small.jpeg",
+        "caption": "Großer Puppenräuber – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) anasacuta, some rights reserved (CC BY) · iNaturalist Beob. 24789966",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290322618/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290322618/small.jpg",
+          "caption": "Großer Puppenräuber – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Gabriele Franzini, some rights reserved (CC BY) · iNaturalist Beob. 167583191",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1219,7 +1447,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529940755/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/529940755/small.jpg",
+        "caption": "Goldlaufkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 294421369",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1335,7 +1573,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498040574/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498040574/small.jpeg",
+        "caption": "Hain-Laufkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 277374188",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1450,7 +1698,28 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733623756/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/733623756/small.jpg",
+        "caption": "Lederlaufkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 399834737",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111895586/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111895586/small.jpeg",
+          "caption": "Lederlaufkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Eleftherios Katsillis, some rights reserved (CC BY) · iNaturalist Beob. 69018201",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1568,7 +1837,28 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168763121/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/168763121/small.jpg",
+        "caption": "Feld-Sandlaufkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 101076784",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363936715/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363936715/small.jpeg",
+          "caption": "Feld-Sandlaufkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Dr. Guido Bohne, some rights reserved (CC BY-SA) · iNaturalist Beob. 205802007",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1681,7 +1971,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570945761/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/570945761/small.jpg",
+        "caption": "Großer Bombardierkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Cameron Findlay, some rights reserved (CC BY) · iNaturalist Beob. 316024247",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1808,7 +2108,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315524697/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/315524697/small.jpeg",
+        "caption": "Siebenpunkt-Marienkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sascha Nunheim, some rights reserved (CC BY) · iNaturalist Beob. 181073371",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/281311118/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/281311118/small.jpeg",
+          "caption": "Siebenpunkt-Marienkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 162709186",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1927,7 +2248,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64316422/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64316422/small.jpeg",
+        "caption": "Zweipunkt-Marienkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 40580326",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198559695/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/198559695/small.jpeg",
+          "caption": "Zweipunkt-Marienkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 117560683",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2053,7 +2395,28 @@
       "citesAppendix": null,
       "legalSummary": "Kein besonderer gesetzlicher Schutz."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295587287/large.png",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/295587287/small.png",
+        "caption": "Asiatischer Marienkäfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 170424058",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502664337/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/502664337/small.jpeg",
+          "caption": "Asiatischer Marienkäfer – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) richyfourtytwo, some rights reserved (CC BY) · iNaturalist Beob. 279897925",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
