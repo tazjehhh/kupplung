@@ -7978,7 +7978,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187869380/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187869380/small.jpeg",
+        "caption": "Gemeiner Rückenschwimmer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Arne Fahrenholz, some rights reserved (CC BY) · iNaturalist Beob. 111297318",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8098,7 +8108,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229519609/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/229519609/small.jpeg",
+        "caption": "Gemeiner Wasserskorpion – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) jmmaes, some rights reserved (CC BY-SA) · iNaturalist Beob. 134635073",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8210,7 +8230,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40449555/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40449555/small.jpeg",
+        "caption": "Blutzikade – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Jauch, some rights reserved (CC BY) · iNaturalist Beob. 26071553",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8326,7 +8356,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102136059/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102136059/small.jpg",
+        "caption": "Wiesenschaumzikade – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 63620244",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8453,7 +8493,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536231091/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536231091/small.jpg",
+        "caption": "Gemeine Florfliege – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 297736802",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8573,7 +8623,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39195854/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39195854/small.jpeg",
+        "caption": "Gemeine Eintagsfliege – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Attila Oláh, some rights reserved (CC BY) · iNaturalist Beob. 25314586",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8690,7 +8750,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673589306/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/673589306/small.jpg",
+        "caption": "Große Köcherfliege – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Nina Taylor, some rights reserved (CC BY) · iNaturalist Beob. 368781242",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8808,7 +8878,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387928866/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/387928866/small.jpeg",
+        "caption": "Große Steinfliege – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 219182083",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8916,7 +8996,35 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320101611/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/320101611/small.jpeg",
+        "caption": "Gartenkreuzspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sascha Nunheim, some rights reserved (CC BY) · iNaturalist Beob. 183473641",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320101611/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/320101611/small.jpeg",
+        "caption": "Gartenkreuzspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sascha Nunheim, some rights reserved (CC BY) · iNaturalist Beob. 183473641",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161843265/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161843265/small.jpg",
+        "caption": "Gartenkreuzspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 97325300",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9020,7 +9128,35 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701722393/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/701722393/small.jpg",
+        "caption": "Wespenspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 383398889",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44208473/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44208473/small.jpeg",
+        "caption": "Wespenspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 28362873",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704047397/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/704047397/small.jpg",
+        "caption": "Wespenspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexander Bach, some rights reserved (CC BY) · iNaturalist Beob. 384606137",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9126,7 +9262,35 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665587911/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/665587911/small.jpg",
+        "caption": "Listspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 364586910",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502609462/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/502609462/small.jpg",
+        "caption": "Listspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 279875246",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702903165/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/702903165/small.jpg",
+        "caption": "Listspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Giacomo Navari, some rights reserved (CC BY) · iNaturalist Beob. 384014315",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9236,7 +9400,35 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400745194/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/400745194/small.jpeg",
+        "caption": "Große Winkelspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ole N., some rights reserved (CC BY) · iNaturalist Beob. 225996162",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51147181/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51147181/small.jpeg",
+        "caption": "Große Winkelspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 32601357",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588826809/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588826809/small.jpg",
+        "caption": "Große Winkelspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julien Tchilinguirian, some rights reserved (CC BY) · iNaturalist Beob. 325243405",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9347,7 +9539,35 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435708997/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435708997/small.jpeg",
+        "caption": "Große Zitterspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 244268125",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609805361/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/609805361/small.jpg",
+        "caption": "Große Zitterspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julien Tchilinguirian, some rights reserved (CC BY) · iNaturalist Beob. 335655747",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435708997/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435708997/small.jpeg",
+        "caption": "Große Zitterspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 244268125",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9450,7 +9670,35 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376384223/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/376384223/small.jpeg",
+        "caption": "Veränderliche Krabbenspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 212993735",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287635274/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287635274/small.jpg",
+        "caption": "Veränderliche Krabbenspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 166121231",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287635671/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287635671/small.jpg",
+        "caption": "Veränderliche Krabbenspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 166121267",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9557,7 +9805,35 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314301966/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/314301966/small.jpeg",
+        "caption": "Gemeiner Weberknecht – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 180434486",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253358638/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253358638/small.jpg",
+        "caption": "Gemeiner Weberknecht ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dieter Schulten, some rights reserved (CC BY) · iNaturalist Beob. 147258546",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314301966/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/314301966/small.jpeg",
+        "caption": "Gemeiner Weberknecht ♀",
+        "sexOrStage": "female",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 180434486",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9690,7 +9966,46 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374400386/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/374400386/small.jpeg",
+        "caption": "Gemeiner Holzbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 211819940",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374400386/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/374400386/small.jpeg",
+        "caption": "Gemeiner Holzbock ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 211819940",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18006642/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18006642/small.jpg",
+        "caption": "Gemeiner Holzbock ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY) · iNaturalist Beob. 12477591",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72100999/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72100999/small.jpg",
+          "caption": "Gemeiner Holzbock – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 45467708",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9797,7 +10112,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45786733/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45786733/small.jpeg",
+        "caption": "Kellerassel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 29340854",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9903,7 +10228,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45786695/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45786695/small.jpeg",
+        "caption": "Mauerassel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 29340761",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10017,7 +10352,35 @@
       "citesAppendix": null,
       "legalSummary": "BArtSchV besonders geschützt; FFH-Anhang V."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53046059/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53046059/small.jpeg",
+        "caption": "Edelkrebs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 33753623",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53046059/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53046059/small.jpeg",
+        "caption": "Edelkrebs ♂",
+        "sexOrStage": "male",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 33753623",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469875680/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469875680/small.jpg",
+        "caption": "Edelkrebs ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) martin ingemansson, some rights reserved (CC BY) · iNaturalist Beob. 261533637",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10133,7 +10496,35 @@
       ],
       "legalSummary": "Invasive Art der Unionsliste."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539292406/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/539292406/small.jpg",
+        "caption": "Signalkrebs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jenni Ly, some rights reserved (CC BY) · iNaturalist Beob. 299343054",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539292406/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/539292406/small.jpg",
+        "caption": "Signalkrebs ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jenni Ly, some rights reserved (CC BY) · iNaturalist Beob. 299343054",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104058563/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/104058563/small.jpg",
+        "caption": "Signalkrebs ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Parsa Fard, some rights reserved (CC BY) · iNaturalist Beob. 64700017",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10266,7 +10657,46 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97414888/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97414888/small.jpeg",
+        "caption": "Strandkrabbe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY) · iNaturalist Beob. 60906336",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70118035/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/70118035/small.jpeg",
+        "caption": "Strandkrabbe ♂",
+        "sexOrStage": "male",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 44224349",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686533716/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686533716/small.jpg",
+        "caption": "Strandkrabbe ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sylvie, some rights reserved (CC BY) · iNaturalist Beob. 375533637",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13454799/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13454799/small.jpeg",
+          "caption": "Strandkrabbe – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Jaro Guzinski, some rights reserved (CC BY) · iNaturalist Beob. 9827455",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10376,7 +10806,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356634295/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/356634295/small.jpeg",
+        "caption": "Bachflohkrebs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 201979545",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10474,7 +10914,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631392728/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/631392728/small.jpg",
+        "caption": "Gerandeter Saftkugler – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 346381179",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10578,7 +11028,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244656993/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244656993/small.jpg",
+        "caption": "Brauner Steinläufer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 142686658",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

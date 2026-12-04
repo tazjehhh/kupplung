@@ -122,7 +122,17 @@
       ],
       "legalSummary": "FFH Anhang II; nach BArtSchV besonders geschützt; fischereirechtlich ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668328099/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/668328099/small.jpg",
+        "caption": "Bachneunauge – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 366033750",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -275,7 +285,17 @@
       ],
       "legalSummary": "FFH Anhang II und V; nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77674487/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/77674487/small.jpeg",
+        "caption": "Flussneunauge – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY) · iNaturalist Beob. 48940591",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -417,7 +437,17 @@
       ],
       "legalSummary": "FFH Anhang II; nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3074887/large.JPG",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3074887/small.JPG",
+        "caption": "Meerneunauge – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jessica Newbern, some rights reserved (CC BY) · iNaturalist Beob. 2726682",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

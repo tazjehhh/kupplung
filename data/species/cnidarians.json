@@ -87,7 +87,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747550700/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/747550700/small.jpg",
+        "caption": "Grüne Hydra – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Hannes Dahm, some rights reserved (CC BY) · iNaturalist Beob. 406847679",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -198,7 +208,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666426897/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/666426897/small.jpg",
+        "caption": "Gemeine Hydra – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Thomas Gyselinck, some rights reserved (CC BY) · iNaturalist Beob. 365030653",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -335,7 +355,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV. Neozoon."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725743150/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725743150/small.jpg",
+        "caption": "Süßwasserqualle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 395784013",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -499,7 +529,28 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259517928/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259517928/small.jpeg",
+        "caption": "Ohrenqualle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Charlie Barber, some rights reserved (CC BY) · iNaturalist Beob. 150497012",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611651730/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/611651730/small.jpg",
+          "caption": "Ohrenqualle – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Fraser Higgins, some rights reserved (CC BY) · iNaturalist Beob. 336567972",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -658,7 +709,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709657278/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/709657278/small.jpg",
+        "caption": "Gelbe Haarqualle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) darmozrac, some rights reserved (CC BY) · iNaturalist Beob. 387539079",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -811,7 +872,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409446650/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409446650/small.jpeg",
+        "caption": "Kompassqualle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Markéta Žlebková, some rights reserved (CC BY-SA) · iNaturalist Beob. 230588391",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -968,7 +1039,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6750817/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6750817/small.jpg",
+        "caption": "Blumenkohlqualle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jon Mortin, some rights reserved (CC BY) · iNaturalist Beob. 5481338",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1077,7 +1158,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629209844/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629209844/small.jpg",
+        "caption": "Seenelke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Adi Peter, some rights reserved (CC BY) · iNaturalist Beob. 345271873",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1183,7 +1274,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23295542/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23295542/small.jpeg",
+        "caption": "Pferdeaktinie – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ane Hos, some rights reserved (CC BY) · iNaturalist Beob. 15575632",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1296,7 +1397,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596777/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596777/small.jpeg",
+        "caption": "Dickhörnige Seerose – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 99353759",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

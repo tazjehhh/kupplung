@@ -116,7 +116,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109128194/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109128194/small.jpg",
+        "caption": "Rotbuche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Harrison J Elkins, some rights reserved (CC BY) · iNaturalist Beob. 67531259",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -248,7 +258,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216854955/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/216854955/small.jpeg",
+        "caption": "Stiel-Eiche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 127718410",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -348,7 +368,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565320185/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/565320185/small.jpg",
+        "caption": "Hainbuche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 313067783",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -482,7 +512,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719769911/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/719769911/small.jpg",
+        "caption": "Gewöhnliche Esche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katrin Simon, some rights reserved (CC BY) · iNaturalist Beob. 392734135",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -614,7 +654,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445949270/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/445949270/small.jpeg",
+        "caption": "Berg-Ahorn – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Andreas Taeger, some rights reserved (CC BY) · iNaturalist Beob. 249467080",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -713,7 +763,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78339117/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/78339117/small.jpg",
+        "caption": "Winter-Linde – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 49349733",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -812,7 +872,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20550801/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20550801/small.jpeg",
+        "caption": "Hänge-Birke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 13912232",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -913,7 +983,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32093493/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32093493/small.jpeg",
+        "caption": "Schwarz-Erle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Jauch, some rights reserved (CC BY) · iNaturalist Beob. 20808530",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1011,7 +1091,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66534708/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66534708/small.jpg",
+        "caption": "Wald-Kiefer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Patrick Cox, some rights reserved (CC BY) · iNaturalist Beob. 41926754",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1114,7 +1204,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369736539/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/369736539/small.jpg",
+        "caption": "Gewöhnliche Fichte – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katrin Simon, some rights reserved (CC BY) · iNaturalist Beob. 208948447",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1216,7 +1316,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht nach BNatSchG besonders geschützt; RL D gefährdet (natürliche Vorkommen). Taxane (Taxin) hochgiftig."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247362660/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247362660/small.jpg",
+        "caption": "Europäische Eibe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 144155675",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1321,7 +1431,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8874654/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8874654/small.jpg",
+        "caption": "Eberesche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) portioid, some rights reserved (CC BY) · iNaturalist Beob. 6944153",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1421,7 +1541,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298903764/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298903764/small.jpeg",
+        "caption": "Sal-Weide – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 172202196",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1527,7 +1657,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43490464/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43490464/small.jpg",
+        "caption": "Schwarzer Holunder – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Guido Bohne, some rights reserved (CC BY-SA) · iNaturalist Beob. 27924342",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1627,7 +1767,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31532077/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31532077/small.jpeg",
+        "caption": "Gewöhnliche Hasel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 20421636",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1726,7 +1876,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277134955/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277134955/small.jpeg",
+        "caption": "Eingriffeliger Weißdorn – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sofia Larrandart, some rights reserved (CC BY) · iNaturalist Beob. 160380991",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1828,7 +1988,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159530591/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159530591/small.jpg",
+        "caption": "Schlehe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 96052271",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1928,7 +2098,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt; Entnahme verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97311863/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97311863/small.jpg",
+        "caption": "Echter Seidelbast – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jonathan, some rights reserved (CC BY) · iNaturalist Beob. 60843106",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2028,7 +2208,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54044970/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54044970/small.jpeg",
+        "caption": "Gewöhnliches Pfaffenhütchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 34348374",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2128,7 +2318,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462153425/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462153425/small.jpeg",
+        "caption": "Heidelbeere – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 257627494",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2229,7 +2429,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425137108/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/425137108/small.jpeg",
+        "caption": "Besenheide – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Bin Aden, some rights reserved (CC BY) · iNaturalist Beob. 238766383",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2327,7 +2537,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50310737/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50310737/small.jpeg",
+        "caption": "Gewöhnlicher Efeu – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 32098007",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2423,7 +2643,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139341620/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/139341620/small.jpg",
+        "caption": "Hunds-Rose – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Felix Seebauer, some rights reserved (CC BY) · iNaturalist Beob. 84758535",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2526,7 +2756,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42203045/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42203045/small.jpg",
+        "caption": "Große Brennnessel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 27143896",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2629,7 +2869,16 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Anemone_nemorosa_001.JPG/1280px-Anemone_nemorosa_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Busch-Windröschen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Lilly M · Wikimedia Commons File:Anemone nemorosa 001.JPG",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2734,7 +2983,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75940879/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75940879/small.jpg",
+        "caption": "Scharfer Hahnenfuß – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 47873784",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2837,7 +3096,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556595618/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556595618/small.jpg",
+        "caption": "Sumpfdotterblume – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Kai Löhr, some rights reserved (CC BY) · iNaturalist Beob. 308510083",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2948,7 +3217,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16325474/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16325474/small.jpg",
+        "caption": "Scharbockskraut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Andreas Rockstein, some rights reserved (CC BY-SA) · iNaturalist Beob. 11444315",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3052,7 +3331,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87239400/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/87239400/small.jpeg",
+        "caption": "Blauer Eisenhut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 54813322",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3155,7 +3444,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt; Pflücken und Ausgraben verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357547615/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357547615/small.jpeg",
+        "caption": "Gewöhnliche Kuhschelle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) bernhard_hiller, some rights reserved (CC BY) · iNaturalist Beob. 202448895",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3266,7 +3565,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709497501/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/709497501/small.jpg",
+        "caption": "Echte Kamille – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Beatrix Kammerer, some rights reserved (CC BY) · iNaturalist Beob. 387452787",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3375,7 +3684,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297488674/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297488674/small.jpeg",
+        "caption": "Geruchlose Kamille – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 171441656",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3482,7 +3801,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486847133/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/486847133/small.jpeg",
+        "caption": "Gewöhnlicher Löwenzahn – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 270694943",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3592,7 +3921,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64220079/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64220079/small.jpeg",
+        "caption": "Gänseblümchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 40523496",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3697,7 +4036,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang V; nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560845023/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/560845023/small.jpg",
+        "caption": "Arnika – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY) · iNaturalist Beob. 310730297",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3803,7 +4152,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97725991/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97725991/small.jpeg",
+        "caption": "Huflattich – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 61091488",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3907,7 +4266,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109926972/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109926972/small.jpeg",
+        "caption": "Gewöhnliche Schafgarbe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 67958059",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4018,7 +4387,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198630087/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/198630087/small.jpg",
+        "caption": "Jakobs-Greiskraut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Hannes Dahm, some rights reserved (CC BY) · iNaturalist Beob. 117601335",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4119,7 +4498,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455850738/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455850738/small.jpeg",
+        "caption": "Rot-Klee – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 254489244",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4221,7 +4610,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409642464/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409642464/small.jpeg",
+        "caption": "Weiß-Klee – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 230689929",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4323,7 +4722,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149187633/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/149187633/small.jpeg",
+        "caption": "Gewöhnlicher Hornklee – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 90279439",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4422,7 +4831,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291260108/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/291260108/small.jpg",
+        "caption": "Zaun-Wicke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 168087224",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4528,7 +4947,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125137788/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/125137788/small.jpg",
+        "caption": "Wiesen-Kerbel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) richyfourtytwo, some rights reserved (CC BY) · iNaturalist Beob. 76501718",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4636,7 +5065,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149478162/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/149478162/small.jpg",
+        "caption": "Gefleckter Schierling – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ane Hos, some rights reserved (CC BY) · iNaturalist Beob. 90442504",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4739,7 +5178,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417545640/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417545640/small.jpeg",
+        "caption": "Wiesen-Bärenklau – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 234833718",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4839,7 +5288,17 @@
       "citesAppendix": null,
       "legalSummary": "Unionsliste invasiver Arten (EU-VO 1143/2014): Besitz, Handel und Ausbringen verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319710749/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/319710749/small.jpg",
+        "caption": "Riesen-Bärenklau – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) F. Bemmerlein-Lux, some rights reserved (CC BY) · iNaturalist Beob. 183272313",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4942,7 +5401,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66275003/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66275003/small.jpeg",
+        "caption": "Giersch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY) · iNaturalist Beob. 41771237",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5045,7 +5514,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413123878/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/413123878/small.jpeg",
+        "caption": "Wilde Möhre – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 232529713",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5149,7 +5628,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276641975/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/276641975/small.jpeg",
+        "caption": "Weiße Taubnessel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Jauch, some rights reserved (CC BY) · iNaturalist Beob. 160101157",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5250,7 +5739,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66158103/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66158103/small.jpg",
+        "caption": "Gundermann – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Kai Löhr, some rights reserved (CC BY) · iNaturalist Beob. 41701102",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5351,7 +5850,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250312089/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250312089/small.jpeg",
+        "caption": "Wiesen-Salbei – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Jauch, some rights reserved (CC BY) · iNaturalist Beob. 145695387",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5454,7 +5963,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307821152/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/307821152/small.jpg",
+        "caption": "Arznei-Thymian – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Stephan Mende, some rights reserved (CC BY) · iNaturalist Beob. 177024497",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5556,7 +6075,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149104642/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/149104642/small.jpg",
+        "caption": "Wasser-Minze – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ane Hos, some rights reserved (CC BY) · iNaturalist Beob. 90231872",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5655,7 +6184,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392541362/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392541362/small.jpeg",
+        "caption": "Wald-Erdbeere – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jenni, some rights reserved (CC BY) · iNaturalist Beob. 221651237",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5754,7 +6293,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225167416/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/225167416/small.jpg",
+        "caption": "Blutwurz – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Andreas Stiller, some rights reserved (CC BY) · iNaturalist Beob. 132238509",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5855,7 +6404,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90406799/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/90406799/small.jpeg",
+        "caption": "Echte Nelkenwurz – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 56718673",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5956,7 +6515,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528197458/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/528197458/small.jpg",
+        "caption": "Echtes Mädesüß – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Markéta Žlebková, some rights reserved (CC BY) · iNaturalist Beob. 293464356",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6057,7 +6626,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192100697/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192100697/small.jpeg",
+        "caption": "Knoblauchsrauke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 113718636",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6165,7 +6744,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240335563/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/240335563/small.jpg",
+        "caption": "Hirtentäschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Stephan Mende, some rights reserved (CC BY) · iNaturalist Beob. 140406806",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6263,7 +6852,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266312701/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/266312701/small.jpeg",
+        "caption": "Wiesen-Schaumkraut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Holger Braun, some rights reserved (CC BY) · iNaturalist Beob. 154145924",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6365,7 +6964,17 @@
       "citesAppendix": "II",
       "legalSummary": "FFH-Anhang II und IV, CITES Anh. II, nach BNatSchG streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76333161/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76333161/small.jpg",
+        "caption": "Gelber Frauenschuh – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Felicia Seichter, some rights reserved (CC BY) · iNaturalist Beob. 48117652",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6468,7 +7077,17 @@
       "citesAppendix": "II",
       "legalSummary": "Alle Orchideen: CITES Anh. II / EU-ArtSchVO Anh. B → nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277050226/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277050226/small.jpeg",
+        "caption": "Breitblättriges Knabenkraut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Jauch, some rights reserved (CC BY) · iNaturalist Beob. 160333925",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6574,7 +7193,17 @@
       "citesAppendix": "II",
       "legalSummary": "CITES Anh. II / EU-ArtSchVO Anh. B → besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202252513/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/202252513/small.jpg",
+        "caption": "Bienen-Ragwurz – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jochen Essig, some rights reserved (CC BY) · iNaturalist Beob. 119630538",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6675,7 +7304,17 @@
       "citesAppendix": "II",
       "legalSummary": "CITES Anh. II / EU-ArtSchVO Anh. B → besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386062814/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/386062814/small.jpeg",
+        "caption": "Breitblättrige Stendelwurz – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) C. Oppermann, some rights reserved (CC BY-SA) · iNaturalist Beob. 218187165",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6780,7 +7419,17 @@
       "citesAppendix": "II",
       "legalSummary": "CITES Anh. II / EU-ArtSchVO Anh. B → besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497963581/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/497963581/small.jpeg",
+        "caption": "Großes Zweiblatt – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Philokretes, some rights reserved (CC BY) · iNaturalist Beob. 277346311",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6893,7 +7542,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490968203/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/490968203/small.jpeg",
+        "caption": "Bär-Lauch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 272899695",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6995,7 +7654,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72129305/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72129305/small.jpeg",
+        "caption": "Maiglöckchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 45485611",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7103,7 +7772,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101081760/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101081760/small.jpg",
+        "caption": "Herbst-Zeitlose – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Markus Krieger, some rights reserved (CC BY) · iNaturalist Beob. 63026448",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7204,7 +7883,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488323413/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/488323413/small.jpeg",
+        "caption": "Vierblättrige Einbeere – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Patrick Bayan, some rights reserved (CC BY) · iNaturalist Beob. 271474317",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7305,7 +7994,16 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Atropa_belladonna_030705.jpg/1280px-Atropa_belladonna_030705.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Schwarze Tollkirsche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 2.5",
+        "attribution": "BerndH · Wikimedia Commons File:Atropa belladonna 030705.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7405,7 +8103,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552698750/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/552698750/small.jpg",
+        "caption": "Roter Fingerhut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dietmar K. L. Moser, some rights reserved (CC BY) · iNaturalist Beob. 306477119",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7506,7 +8214,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560359980/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/560359980/small.jpg",
+        "caption": "Wald-Sauerklee – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Kai Löhr, some rights reserved (CC BY) · iNaturalist Beob. 310478349",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7607,7 +8325,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7934460/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7934460/small.jpg",
+        "caption": "Waldmeister – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Andreas Stiller, some rights reserved (CC BY) · iNaturalist Beob. 6302771",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7710,7 +8438,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535883608/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/535883608/small.jpg",
+        "caption": "Großes Springkraut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 297552662",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7812,7 +8550,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710185212/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/710185212/small.jpg",
+        "caption": "Rundblättriger Sonnentau – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ole N., some rights reserved (CC BY) · iNaturalist Beob. 387810278",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7913,7 +8661,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388968299/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388968299/small.jpg",
+        "caption": "Fieberklee – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 219732820",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8015,7 +8773,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225881851/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/225881851/small.jpeg",
+        "caption": "Lungen-Enzian – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Björn Sothmann, some rights reserved (CC BY-SA) · iNaturalist Beob. 132664585",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8117,7 +8885,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380978454/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/380978454/small.jpg",
+        "caption": "Spitz-Wegerich – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Hannes Dahm, some rights reserved (CC BY) · iNaturalist Beob. 215482603",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8218,7 +8996,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294928054/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/294928054/small.jpeg",
+        "caption": "Weißer Gänsefuß – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 170071726",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8317,7 +9105,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628447674/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628447674/small.jpg",
+        "caption": "Wald-Bingelkraut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Kerstin Reifenrath, some rights reserved (CC BY) · iNaturalist Beob. 344887261",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8416,7 +9214,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713664223/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/713664223/small.jpg",
+        "caption": "Echtes Johanniskraut – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) C. Oppermann, some rights reserved (CC BY-SA) · iNaturalist Beob. 389604438",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8518,7 +9326,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260140985/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260140985/small.jpg",
+        "caption": "Echte Schlüsselblume – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jochen Essig, some rights reserved (CC BY) · iNaturalist Beob. 150823886",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8620,7 +9438,17 @@
       "citesAppendix": "II",
       "legalSummary": "FFH-Anhang V, CITES Anh. II; nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31966317/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31966317/small.jpeg",
+        "caption": "Kleines Schneeglöckchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 20734121",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8723,7 +9551,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409026300/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409026300/small.jpeg",
+        "caption": "Wiesen-Knäuelgras – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) jrcagle, some rights reserved (CC BY) · iNaturalist Beob. 230364031",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8824,7 +9662,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78309660/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/78309660/small.jpg",
+        "caption": "Glatthafer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 49331576",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8927,7 +9775,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41744481/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41744481/small.jpg",
+        "caption": "Deutsches Weidelgras – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 26867288",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9030,7 +9888,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749061926/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/749061926/small.jpg",
+        "caption": "Schilfrohr – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Stephan Mende, some rights reserved (CC BY) · iNaturalist Beob. 407600161",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9131,7 +9999,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395838418/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/395838418/small.jpg",
+        "caption": "Borstgras – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 223404190",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9232,7 +10110,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409430226/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409430226/small.jpeg",
+        "caption": "Rasen-Schmiele – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katrin Simon, some rights reserved (CC BY) · iNaturalist Beob. 230579664",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9331,7 +10219,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202775423/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/202775423/small.jpg",
+        "caption": "Gewöhnliches Ruchgras – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Armin G. Fabritzek, some rights reserved (CC BY) · iNaturalist Beob. 119922716",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9433,7 +10331,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66253711/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66253711/small.jpeg",
+        "caption": "Scheiden-Wollgras – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Jauch, some rights reserved (CC BY) · iNaturalist Beob. 41758455",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9535,7 +10443,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41420981/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41420981/small.jpg",
+        "caption": "Wald-Segge – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 26666564",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9633,7 +10551,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726800791/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/726800791/small.jpg",
+        "caption": "Weiße Hainsimse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 396317569",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9738,7 +10666,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108980605/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108980605/small.jpeg",
+        "caption": "Adlerfarn – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 67465268",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9840,7 +10778,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588528679/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588528679/small.jpg",
+        "caption": "Gewöhnlicher Wurmfarn – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 325087923",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9969,7 +10917,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38562466/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38562466/small.jpg",
+        "caption": "Acker-Schachtelhalm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 24927385",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10072,7 +11030,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang V; nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298379431/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298379431/small.jpeg",
+        "caption": "Keulen-Bärlapp – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Niko Ioannidis, some rights reserved (CC BY) · iNaturalist Beob. 171920120",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10195,7 +11163,17 @@
       "citesAppendix": null,
       "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376703255/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/376703255/small.jpeg",
+        "caption": "Goldenes Frauenhaarmoos – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 213163457",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10298,7 +11276,17 @@
       "citesAppendix": null,
       "legalSummary": "Gattung Sphagnum: FFH-Anhang V → nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595519303/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595519303/small.jpg",
+        "caption": "Sumpf-Torfmoos – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) arthur_haendler, some rights reserved (CC BY) · iNaturalist Beob. 328618338",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10409,7 +11397,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang V → nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55770702/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55770702/small.jpeg",
+        "caption": "Weißmoos – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Markus Krieger, some rights reserved (CC BY) · iNaturalist Beob. 35372381",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

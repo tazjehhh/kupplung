@@ -94,7 +94,17 @@
       "citesAppendix": null,
       "legalSummary": "Besonders geschützt nach BArtSchV; FFH-Anhang V (Entnahme regelbar)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105140780/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105140780/small.jpeg",
+        "caption": "Weinbergschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 65336341",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -201,7 +211,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt. In Deutschland eingeschleppt bzw. nur synanthrop."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693866680/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/693866680/small.jpg",
+        "caption": "Gefleckte Weinbergschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Kai Löhr, some rights reserved (CC BY) · iNaturalist Beob. 379330412",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -307,7 +327,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483107803/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483107803/small.jpeg",
+        "caption": "Hain-Bänderschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexander Pohle, some rights reserved (CC BY) · iNaturalist Beob. 268745641",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -414,7 +444,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342553707/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342553707/small.jpeg",
+        "caption": "Garten-Bänderschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 194816981",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -522,7 +562,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42841251/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42841251/small.jpeg",
+        "caption": "Gefleckte Schnirkelschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 27528815",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -628,7 +678,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/372867876/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/372867876/small.jpeg",
+        "caption": "Gemeine Schließmundschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 210843937",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -730,7 +790,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373163707/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/373163707/small.jpeg",
+        "caption": "Glatte Schließmundschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 211032826",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -831,7 +901,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451611352/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451611352/small.jpeg",
+        "caption": "Gemeine Bernsteinschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katherine King, some rights reserved (CC BY) · iNaturalist Beob. 252297249",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -931,7 +1011,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391500455/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/391500455/small.jpeg",
+        "caption": "Schlanke Bernsteinschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jakob Horz, some rights reserved (CC BY) · iNaturalist Beob. 221087284",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1034,7 +1124,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5869436/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5869436/small.jpg",
+        "caption": "Gemeine Haarschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 4835543",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1140,7 +1240,16 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Discus_rotundatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Gefleckte Schüsselschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 2.5",
+        "attribution": "Francisco Welter Schultes · Wikimedia Commons File:Discus rotundatus.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1244,7 +1353,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506968853/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/506968853/small.jpg",
+        "caption": "Genabelte Strauchschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 282197434",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1348,7 +1467,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39955387/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39955387/small.jpg",
+        "caption": "Steinpicker – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 25774656",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1451,7 +1580,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang II: Schutzgebiete auszuweisen; nicht nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410612149/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/410612149/small.jpg",
+        "caption": "Schmale Windelschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 231206551",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1551,7 +1690,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang II; nicht nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51631264/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51631264/small.jpg",
+        "caption": "Bauchige Windelschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sigitas Juzėnas, some rights reserved (CC BY) · iNaturalist Beob. 32897359",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1654,7 +1803,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276976597/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/276976597/small.jpeg",
+        "caption": "Berg-Turmschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) ffnaturalist, some rights reserved (CC BY) · iNaturalist Beob. 160285795",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1763,7 +1922,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702222315/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/702222315/small.jpg",
+        "caption": "Schöne Landdeckelschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jose Castro, some rights reserved (CC BY) · iNaturalist Beob. 383661027",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1869,7 +2038,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16325234/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16325234/small.jpg",
+        "caption": "Keller-Glanzschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Halema J, some rights reserved (CC BY) · iNaturalist Beob. 11444159",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1969,7 +2148,16 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Orange_slug.jpg/1280px-Orange_slug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rote Wegschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Guillaume Brocker/Gbrocker · Wikimedia Commons File:Orange slug.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2077,7 +2265,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315440405/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/315440405/small.jpeg",
+        "caption": "Spanische Wegschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 181027773",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2176,7 +2374,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204082614/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204082614/small.jpeg",
+        "caption": "Schwarze Wegschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 120648487",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2282,7 +2490,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251868034/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251868034/small.jpeg",
+        "caption": "Tigerschnegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 146492207",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2383,7 +2601,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264338688/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264338688/small.jpeg",
+        "caption": "Schwarzer Schnegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 153076277",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2489,7 +2717,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346879149/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346879149/small.jpeg",
+        "caption": "Genetzte Ackerschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 197010271",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2591,7 +2829,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599147516/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599147516/small.jpg",
+        "caption": "Baumschnegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 330413775",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2695,7 +2943,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36272299/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36272299/small.jpeg",
+        "caption": "Spitzschlammschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 23442722",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2799,7 +3057,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66700055/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66700055/small.jpeg",
+        "caption": "Posthornschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Björn Riesbeck, some rights reserved (CC BY-SA) · iNaturalist Beob. 42026031",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2911,7 +3179,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42344726/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42344726/small.jpg",
+        "caption": "Eiförmige Schlammschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Pavel Kacl, some rights reserved (CC BY) · iNaturalist Beob. 27229835",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3020,7 +3298,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297000259/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297000259/small.jpeg",
+        "caption": "Stumpfe Sumpfdeckelschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 171172637",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3125,7 +3413,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275068893/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/275068893/small.jpeg",
+        "caption": "Gemeine Schnauzenschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Andy Slater, some rights reserved (CC BY) · iNaturalist Beob. 159216697",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3224,7 +3522,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349616948/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349616948/small.jpg",
+        "caption": "Spitze Blasenschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) 胡正恆(Jackson Hu), some rights reserved (CC BY) · iNaturalist Beob. 198367800",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3334,7 +3642,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57162990/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57162990/small.jpeg",
+        "caption": "Neuseeländische Zwergdeckelschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jacqui Geux, some rights reserved (CC BY) · iNaturalist Beob. 36182113",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3437,7 +3755,17 @@
       "citesAppendix": null,
       "legalSummary": "Besonders geschützt nach BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347805962/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347805962/small.jpg",
+        "caption": "Gemeine Kahnschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 197469330",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3542,7 +3870,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366336227/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366336227/small.jpeg",
+        "caption": "Flussnapfschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Markus Krieger, some rights reserved (CC BY) · iNaturalist Beob. 207124514",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3677,7 +4015,17 @@
       "citesAppendix": null,
       "legalSummary": "Streng geschützt nach BArtSchV; FFH-Anhang II und V."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326405095/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/326405095/small.jpg",
+        "caption": "Flussperlmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) F. Bemmerlein-Lux, some rights reserved (CC BY) · iNaturalist Beob. 186740721",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3799,7 +4147,17 @@
       "citesAppendix": null,
       "legalSummary": "Besonders geschützt nach BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566681302/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/566681302/small.jpg",
+        "caption": "Malermuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Anne Heckmann, some rights reserved (CC BY) · iNaturalist Beob. 313781300",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3931,7 +4289,28 @@
       "citesAppendix": null,
       "legalSummary": "Besonders geschützt nach BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462495363/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462495363/small.jpeg",
+        "caption": "Große Teichmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Fyodor Pudovikov, some rights reserved (CC BY) · iNaturalist Beob. 257787474",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406208583/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/406208583/small.jpeg",
+          "caption": "Große Teichmuschel – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 228877587",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4062,7 +4441,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14820330/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14820330/small.jpg",
+        "caption": "Wandermuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Clifton Ladd, C.W.B., some rights reserved (CC BY) · iNaturalist Beob. 10624480",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4166,7 +4555,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205424063/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205424063/small.jpeg",
+        "caption": "Grobgerippte Körbchenmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) ritirene, some rights reserved (CC BY) · iNaturalist Beob. 121398376",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4296,7 +4695,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang II und IV; streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9957311/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9957311/small.jpeg",
+        "caption": "Bachmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Natalya Ivanova, some rights reserved (CC BY) · iNaturalist Beob. 7616987",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4403,7 +4812,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557707827/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557707827/small.jpg",
+        "caption": "Gemeine Kugelmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jakob Horz, some rights reserved (CC BY) · iNaturalist Beob. 309091127",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4532,7 +4951,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen; Fischereirecht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587723220/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587723220/small.jpg",
+        "caption": "Gemeine Miesmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 324687045",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4638,7 +5067,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587726474/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587726474/small.jpg",
+        "caption": "Essbare Herzmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 324688657",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4746,7 +5185,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562153666/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/562153666/small.jpg",
+        "caption": "Pazifische Auster – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 311409471",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4850,7 +5299,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91516092/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91516092/small.jpg",
+        "caption": "Wellhornschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 57378788",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4957,7 +5416,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306317750/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306317750/small.jpeg",
+        "caption": "Gemeine Strandschnecke – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Fabian Orozco, some rights reserved (CC BY) · iNaturalist Beob. 176206916",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5065,7 +5534,17 @@
       "citesAppendix": null,
       "legalSummary": "Gebietsfremde Art (Neozoon), nicht geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318277200/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318277200/small.jpeg",
+        "caption": "Amerikanische Schwertmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Erin E., some rights reserved (CC BY) · iNaturalist Beob. 182535522",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5171,7 +5650,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47278188/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47278188/small.jpg",
+        "caption": "Sandklaffmuschel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY) · iNaturalist Beob. 30268377",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5278,7 +5767,26 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48352484/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48352484/small.jpeg",
+        "caption": "Gemeiner Tintenfisch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katerina Kalogerini, some rights reserved (CC BY) · iNaturalist Beob. 30927192",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657895419/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657895419/small.jpg",
+        "caption": "Gemeiner Tintenfisch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) John Hepburn, some rights reserved (CC BY) · iNaturalist Beob. 360542464",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5381,7 +5889,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597683273/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597683273/small.jpg",
+        "caption": "Nordischer Kalmar – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 329695383",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
