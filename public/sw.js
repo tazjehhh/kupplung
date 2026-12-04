@@ -1,7 +1,8 @@
 /* Naturkabinett Service Worker – offline im Wald.
  * Seiten/JS/CSS: stale-while-revalidate · Fotos/Audio: cache-first (max. Einträge begrenzt) */
-const VERSION = "nk-v2";
-const SHELL = ["/", "/archiv", "/karteikarten", "/quiz", "/leuchttisch", "/baum", "/tagebuch", "/manifest.webmanifest", "/icon.svg"];
+const VERSION = "nk-v3";
+const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
+const SHELL = ["/", "/archiv/", "/karteikarten/", "/quiz/", "/leuchttisch/", "/baum/", "/tagebuch/", "/manifest.webmanifest", "/icon.svg"].map((p) => BASE + p);
 const MEDIA = "nk-media", MAX_MEDIA = 1500;
 
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
@@ -14,7 +15,7 @@ async function trim(cache) { const keys = await cache.keys(); for (let i = 0; i 
 self.addEventListener("fetch", (e) => {
   const req = e.request; if (req.method !== "GET") return;
   const url = new URL(req.url);
-  const isMedia = /\.(jpe?g|png|webp|mp3|wav|ogg)$/i.test(url.pathname) || /inaturalist|wikimedia|xeno-canto/.test(url.host) || url.pathname === "/api/audio";
+  const isMedia = /\.(jpe?g|png|webp|mp3|wav|ogg)$/i.test(url.pathname) || /inaturalist|wikimedia|xeno-canto/.test(url.host) || url.pathname.startsWith(BASE + "/audio/");
   if (isMedia) {
     e.respondWith(caches.open(MEDIA).then(async (c) => {
       const hit = await c.match(req); if (hit) return hit;
@@ -25,7 +26,7 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== location.origin) return;
   e.respondWith(caches.open(VERSION).then(async (c) => {
     const hit = await c.match(req, { ignoreSearch: req.mode === "navigate" });
-    const net = fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => hit || c.match("/"));
+    const net = fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => hit || c.match(BASE + "/"));
     return hit || net;
   }));
 });

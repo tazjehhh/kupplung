@@ -1,5 +1,6 @@
 "use client";
 import { audioSrc } from "@/lib/media";
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { getDB } from "@/lib/db";
 import { ALL_SPECIES } from "@/lib/species";
@@ -128,7 +129,7 @@ function Summary({ answers, score, onExit }: { answers: QuizAnswer[]; score: num
         <p className="mono text-sm text-soft">{right} von {answers.length} richtig · {score} Punkte</p></div>
       {wrong.length > 0 && <div className="card p-4"><h3 className="font-display text-xl">Zum Wiederholen</h3>
         <ul className="mt-2 space-y-1 text-sm">{[...new Set(wrong.map((w) => w.speciesId))].map((id) => { const s = BY_ID.get(id); const g = wrong.find((w) => w.speciesId === id)!.given;
-          return <li key={id}><a href={`/art/${id}`} className="underline decoration-accent">{s?.names.german}</a>{BY_ID.get(g) ? <span className="text-soft"> – verwechselt mit {BY_ID.get(g)!.names.german}</span> : null}</li>; })}</ul></div>}
+          return <li key={id}><Link href={`/art/${id}`} className="underline decoration-accent">{s?.names.german}</Link>{BY_ID.get(g) ? <span className="text-soft"> – verwechselt mit {BY_ID.get(g)!.names.german}</span> : null}</li>; })}</ul></div>}
       <button onClick={onExit} className="mono min-h-12 w-full border border-accent text-sm text-accent">Zur Übersicht</button>
     </div>
   );

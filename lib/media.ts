@@ -1,2 +1,4 @@
-/** Leitet Aufnahmen ohne CORS über den eigenen Proxy (/api/audio), damit Web Audio sie analysieren kann. */
-export const audioSrc = (url: string) => (/xeno-canto\.org/.test(url) ? `/api/audio?u=${encodeURIComponent(url)}` : url);
+/** Präfix für Dateien aus public/ (GitHub Pages liegt unter /<repo>/). */
+export const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+/** Lokale Aufnahmen (audio/…) liegen in public/ und werden mit dem Basis-Pfad versehen; externe URLs bleiben unverändert. */
+export const audioSrc = (url: string) => (/^https?:/.test(url) ? url : `${BASE}/${url.replace(/^\//, "")}`);

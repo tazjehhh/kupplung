@@ -7,14 +7,15 @@ import "@fontsource/inter/latin-600.css";
 import "@fontsource/jetbrains-mono/latin-400.css";
 import "./globals.css";
 import { PwaRegister } from "@/components/shell/PwaRegister";
+import { BASE } from "@/lib/media";
 import { Header } from "@/components/shell/Header";
 
 export const metadata: Metadata = {
   title: "Naturkabinett // Labor für Artenkenntnis Deutschland",
   description: "Artenkenntnis Deutschland lernen, vergleichen und trainieren.",
-  manifest: "/manifest.webmanifest",
+  manifest: `${BASE}/manifest.webmanifest`,
   appleWebApp: { capable: true, title: "Naturkabinett", statusBarStyle: "default" },
-  icons: { icon: "/icon.svg", apple: "/icon.svg" },
+  icons: { icon: `${BASE}/icon.svg`, apple: `${BASE}/icon.svg` },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F4EFE6" }, { media: "(prefers-color-scheme: dark)", color: "#0C1210" }] };
