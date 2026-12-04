@@ -1,0 +1,1807 @@
+[
+  {
+    "id": "DE-REP-001",
+    "catalogNumber": "NK-DE-REP-001",
+    "group": "reptiles",
+    "names": {
+      "german": "Europäische Sumpfschildkröte",
+      "scientific": "Emys orbicularis",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "European Pond Turtle",
+      "etymology": "Emys: gr. 'Süßwasserschildkröte'; orbicularis 'kreisförmig'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Testudines",
+      "order": "Testudines",
+      "family": "Emydidae",
+      "genus": "Emys",
+      "species": "orbicularis"
+    },
+    "identification": {
+      "summary": "Einzige heimische Schildkröte; dunkler, flacher Panzer mit gelben Pünktchen und Strahlen. In Deutschland nur noch Restvorkommen in Brandenburg, Wiederansiedlungen in mehreren Ländern.",
+      "keyDiagnosticTraits": [
+        "Rückenpanzer flach-oval, dunkelbraun-schwarz mit gelben Punkten/Strahlen",
+        "Kopf und Beine dunkel mit gelben Punkten",
+        "Bauchpanzer mit beweglichem Scharnier",
+        "keine roten Wangenflecken (≠ Schmuckschildkröten)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          12,
+          20
+        ],
+        "weightGrams": [
+          300,
+          1000
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Iris und Plastron unterscheiden die Geschlechter.",
+        "maleTraits": [
+          "Iris rotbraun-orange",
+          "Bauchpanzer konkav",
+          "Schwanz länger, Kloake hinter Panzerrand"
+        ],
+        "femaleTraits": [
+          "Iris gelb",
+          "Bauchpanzer flach",
+          "größer"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Schlüpfling 2,5 cm, rundlicher Panzer mit Kiel, langer Schwanz; Schlupf Aug–Sept, z. T. Überwinterung im Nest.",
+            "keyTraits": [
+              "Schlüpfling 2,5 cm, rundlicher Panzer mit Kiel, langer Schwanz"
+            ],
+            "seasonMonths": [
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Rotwangen-Schmuckschildkröte",
+          "distinctionCriteria": "Die Schmuckschildkröte (Trachemys scripta elegans) hat einen roten oder gelben Fleck hinter dem Auge und gestreiften Kopf; die Sumpfschildkröte nur gelbe Pünktchen."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Altarme",
+        "Moore",
+        "Waldseen mit Sonnplätzen"
+      ],
+      "distributionGermany": "Autochthon nur Brandenburg (Uckermark, Barnim); Wiederansiedlung u. a. Hessen, Baden-Württemberg.",
+      "distributionRegions": [
+        "tiefland"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Wasserinsekten, Schnecken, Amphibienlarven, Aas.",
+      "ecologicalRole": "Aasbeseitigung und Prädation in Stillgewässern."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "II",
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Viele Freilandfunde sind ausgesetzte Tiere unbekannter Herkunft.",
+      "gbifKey": 8909809,
+      "gbifAcceptedName": "Emys orbicularis"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ],
+      "mnemonicTip": "Gelbe Sterne auf dunklem Panzer."
+    }
+  },
+  {
+    "id": "DE-REP-002",
+    "catalogNumber": "NK-DE-REP-002",
+    "group": "reptiles",
+    "names": {
+      "german": "Blindschleiche",
+      "scientific": "Anguis fragilis",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Slow Worm",
+      "etymology": "Anguis 'Schlange'; fragilis 'zerbrechlich' (Schwanzautotomie)."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Anguidae",
+      "genus": "Anguis",
+      "species": "fragilis"
+    },
+    "identification": {
+      "summary": "Beinlose Echse mit glatten, glänzenden Schuppen und beweglichen Augenlidern. Häufig, harmlos und oft mit Schlangen verwechselt.",
+      "keyDiagnosticTraits": [
+        "beinlos, Schuppen glatt und glänzend",
+        "bewegliche Augenlider (blinzelt)",
+        "Schwanz kann abgeworfen werden",
+        "Kopf nicht vom Körper abgesetzt"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          50
+        ],
+        "weightGrams": [
+          20,
+          100
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Männchen einfarbiger, Weibchen mit Rückenstrich.",
+        "maleTraits": [
+          "einfarbig braun-grau, teils blaue Punkte",
+          "Kopf breiter"
+        ],
+        "femaleTraits": [
+          "dunkle Flanken und Rückenmittellinie",
+          "Bauch dunkel"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Jungtier silbrig-golden mit schwarzer Rückenlinie und schwarzem Bauch; Lebendgeburt Aug–Sept.",
+            "keyTraits": [
+              "Jungtier silbrig-golden mit schwarzer Rückenlinie und schwarzem Bauch"
+            ],
+            "seasonMonths": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-011",
+          "speciesName": "Schlingnatter",
+          "distinctionCriteria": "Die Schlingnatter hat keine Augenlider, einen abgesetzten Kopf und einen dunklen Augenstreif; die Blindschleiche blinzelt und hat glatte, gleichmäßige Körperschuppen."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "crepuscular"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Waldränder",
+        "Gärten",
+        "Wiesen",
+        "Heiden"
+      ],
+      "distributionGermany": "Flächendeckend.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "ostsee",
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Nacktschnecken, Regenwürmer, Insektenlarven.",
+      "ecologicalRole": "Natürlicher Schneckenvertilger."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2468095,
+      "gbifAcceptedName": "Anguis fragilis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ],
+      "mnemonicTip": "Blinzelt – also keine Schlange."
+    }
+  },
+  {
+    "id": "DE-REP-003",
+    "catalogNumber": "NK-DE-REP-003",
+    "group": "reptiles",
+    "names": {
+      "german": "Zauneidechse",
+      "scientific": "Lacerta agilis",
+      "authorYear": "Linnaeus, 1758",
+      "english": "Sand Lizard",
+      "etymology": "agilis 'flink'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Lacertidae",
+      "genus": "Lacerta",
+      "species": "agilis"
+    },
+    "identification": {
+      "summary": "Kräftige, kurzbeinige Eidechse mit Rückenband aus Augenflecken. Männchen zur Paarungszeit mit leuchtend grünen Flanken.",
+      "keyDiagnosticTraits": [
+        "gedrungen, kurzer Kopf",
+        "Rücken mit braunem Band, weiße Strichel und dunkle Augenflecken (Ocellen)",
+        "Schuppen auf Rückenmitte schmaler (Rückenband)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          16,
+          24
+        ],
+        "weightGrams": [
+          10,
+          30
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Paarungstracht: ♂ mit grünen Flanken.",
+        "maleTraits": [
+          "Flanken und Kopfseiten leuchtend grün (Apr–Juni)",
+          "Schwanzwurzel verdickt"
+        ],
+        "femaleTraits": [
+          "braun, kontrastreiche Augenflecken",
+          "Bauch ungefleckt"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Schlüpfling braun mit Augenflecken, 5–6 cm; Schlupf Aug–Sept aus in Sand vergrabenen Eiern.",
+            "keyTraits": [
+              "Schlüpfling braun mit Augenflecken, 5–6 cm"
+            ],
+            "seasonMonths": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-004",
+          "speciesName": "Waldeidechse",
+          "distinctionCriteria": "Die Waldeidechse ist zierlicher, hat eine kleine runde Kopfform und dunkle Flanken ohne Augenflecken; die Zauneidechse ist kräftig mit Ocellen."
+        },
+        {
+          "speciesId": "DE-REP-005",
+          "speciesName": "Mauereidechse",
+          "distinctionCriteria": "Die Mauereidechse ist flacher, langschwänzig und hat eine netzartige Zeichnung ohne Ocellen."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Heiden",
+        "Bahndämme",
+        "Trockenrasen",
+        "Waldränder"
+      ],
+      "distributionGermany": "Flächendeckend in tiefen Lagen.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "ostsee"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Insekten, Spinnen.",
+      "ecologicalRole": "FFH-Leitart vieler Eingriffsplanungen."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 6159223,
+      "gbifAcceptedName": "Lacerta agilis"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-004",
+    "catalogNumber": "NK-DE-REP-004",
+    "group": "reptiles",
+    "names": {
+      "german": "Waldeidechse",
+      "germanAliases": [
+        "Bergeidechse",
+        "Mooreidechse"
+      ],
+      "scientific": "Zootoca vivipara",
+      "authorYear": "(Lichtenstein, 1823)",
+      "synonyms": [
+        "Lacerta vivipara"
+      ],
+      "english": "Viviparous Lizard",
+      "etymology": "vivipara 'lebendgebärend'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Lacertidae",
+      "genus": "Zootoca",
+      "species": "vivipara"
+    },
+    "identification": {
+      "summary": "Kleine, braune Eidechse mit kleinem Kopf, kältetolerant bis in die Alpen. Meist lebendgebärend.",
+      "keyDiagnosticTraits": [
+        "schlank, kleiner rundlicher Kopf",
+        "braun mit dunklem Flankenband und heller Seitenlinie",
+        "Halsband gezähnt",
+        "dicker Schwanz"
+      ],
+      "measurements": {
+        "lengthCm": [
+          12,
+          18
+        ],
+        "weightGrams": [
+          3,
+          8
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ Bauch orange mit schwarzen Punkten.",
+        "maleTraits": [
+          "Bauch orangerot, dicht schwarz gepunktet",
+          "Schwanzwurzel verdickt"
+        ],
+        "femaleTraits": [
+          "Bauch gelblich, kaum gefleckt"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Neugeborene fast schwarz, 3–4 cm; Lebendgeburt Juli–Aug.",
+            "keyTraits": [
+              "Neugeborene fast schwarz, 3–4 cm"
+            ],
+            "seasonMonths": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-003",
+          "speciesName": "Zauneidechse",
+          "distinctionCriteria": "Die Zauneidechse ist kräftiger mit Augenflecken; Waldeidechse zierlich ohne Ocellen."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Moore",
+        "Waldlichtungen",
+        "Heiden",
+        "Bergwiesen"
+      ],
+      "distributionGermany": "Flächendeckend bis 2500 m.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen",
+        "ostsee",
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Spinnen, kleine Insekten.",
+      "ecologicalRole": "Kältetoleranteste Eidechse."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 9702100,
+      "gbifAcceptedName": "Zootoca vivipara"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-005",
+    "catalogNumber": "NK-DE-REP-005",
+    "group": "reptiles",
+    "names": {
+      "german": "Mauereidechse",
+      "scientific": "Podarcis muralis",
+      "authorYear": "(Laurenti, 1768)",
+      "english": "Common Wall Lizard",
+      "etymology": "muralis 'an Mauern'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Lacertidae",
+      "genus": "Podarcis",
+      "species": "muralis"
+    },
+    "identification": {
+      "summary": "Schlanke, abgeflachte Eidechse mit sehr langem Schwanz, sonnt sich an Mauern und Felsen. Heimisch in Weinbergsregionen; vielfach allochthone Populationen.",
+      "keyDiagnosticTraits": [
+        "Körper abgeflacht, Schwanz ca. doppelt Körperlänge",
+        "netzartige braune Zeichnung",
+        "gefleckte Kehle",
+        "guter Kletterer"
+      ],
+      "measurements": {
+        "lengthCm": [
+          18,
+          22
+        ],
+        "weightGrams": [
+          5,
+          10
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ kräftiger, netzartig.",
+        "maleTraits": [
+          "Kopf größer",
+          "Rücken netzmuster",
+          "Bauch mit blauen Randflecken"
+        ],
+        "femaleTraits": [
+          "Seitenband ruhiger"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Schlüpflinge 5 cm, gräulich; Juli–Sept.",
+            "keyTraits": [
+              "Schlüpflinge 5 cm, gräulich"
+            ],
+            "seasonMonths": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-003",
+          "speciesName": "Zauneidechse",
+          "distinctionCriteria": "Die Zauneidechse ist gedrungen mit kurzen Schwanz und Ocellen; die Mauereidechse ist flach mit langem Schwanz."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Weinberge",
+        "Mauern",
+        "Felsen",
+        "Bahnanlagen"
+      ],
+      "distributionGermany": "Oberrhein, Mosel, Mittelrhein, Neckar; eingeschleppt in vielen Städten.",
+      "distributionRegions": [
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Insekten, Spinnen.",
+      "ecologicalRole": "Thermophile Felsbewohnerin."
+    },
+    "conservation": {
+      "redListGermany": "V",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2469188,
+      "gbifAcceptedName": "Podarcis muralis"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-006",
+    "catalogNumber": "NK-DE-REP-006",
+    "group": "reptiles",
+    "names": {
+      "german": "Östliche Smaragdeidechse",
+      "scientific": "Lacerta viridis",
+      "authorYear": "(Laurenti, 1768)",
+      "english": "Eastern Green Lizard",
+      "etymology": "viridis 'grün'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Lacertidae",
+      "genus": "Lacerta",
+      "species": "viridis"
+    },
+    "identification": {
+      "summary": "Große, leuchtend grüne Eidechse. In Deutschland nur Reliktvorkommen in Brandenburg (Oder) und Bayern (Passau).",
+      "keyDiagnosticTraits": [
+        "leuchtend grün, fein schwarz gepunktet",
+        "große Art bis 40 cm",
+        "♂ Kehle blau"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          40
+        ],
+        "weightGrams": [
+          20,
+          40
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ mit blauer Kehle.",
+        "maleTraits": [
+          "blaue Kehle (Paarungszeit)",
+          "Kopf massiger"
+        ],
+        "femaleTraits": [
+          "oft mit hellen Längsstreifen",
+          "Kehle grün-gelblich"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Jungtier braun mit hellen Seitenstreifen.",
+            "keyTraits": [
+              "Jungtier braun mit hellen Seitenstreifen."
+            ],
+            "seasonMonths": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-007",
+          "speciesName": "Westliche Smaragdeidechse",
+          "distinctionCriteria": "Morphologisch kaum trennbar; Unterscheidung über Verbreitung (östl.: Brandenburg/Donautal Passau; westl.: Rheingebiet) und Genetik."
+        },
+        {
+          "speciesId": "DE-REP-003",
+          "speciesName": "Zauneidechse",
+          "distinctionCriteria": "Grüne Zauneidechsen-♂ haben braunes Rückenband mit Ocellen; Smaragdeidechse ist ganz grün und größer."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Trockenhänge",
+        "Felshänge",
+        "Gebüschsäume"
+      ],
+      "distributionGermany": "Brandenburg (Oderhänge), Bayern (Donauleiten bei Passau).",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Insekten, Spinnen, kleine Wirbeltiere.",
+      "ecologicalRole": "Wärmeliebender Prädator."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 6159273,
+      "gbifAcceptedName": "Lacerta viridis"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-007",
+    "catalogNumber": "NK-DE-REP-007",
+    "group": "reptiles",
+    "names": {
+      "german": "Westliche Smaragdeidechse",
+      "scientific": "Lacerta bilineata",
+      "authorYear": "Daudin, 1802",
+      "english": "Western Green Lizard",
+      "etymology": "bilineata 'zweistreifig' (Jungtiere)."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Lacertidae",
+      "genus": "Lacerta",
+      "species": "bilineata"
+    },
+    "identification": {
+      "summary": "Große grüne Eidechse des Rheingebiets. Erst 1990er als eigene Art von L. viridis getrennt.",
+      "keyDiagnosticTraits": [
+        "leuchtend grün",
+        "♂ Kehle blau",
+        "Jungtiere/♀ mit 2–4 hellen Längsstreifen"
+      ],
+      "measurements": {
+        "lengthCm": [
+          30,
+          40
+        ],
+        "weightGrams": [
+          20,
+          40
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ blau gefärbte Kehle.",
+        "maleTraits": [
+          "blaue Kehle",
+          "massiger Kopf"
+        ],
+        "femaleTraits": [
+          "oft mit Längsstreifen"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Jungtier braun mit hellen Längslinien.",
+            "keyTraits": [
+              "Jungtier braun mit hellen Längslinien."
+            ],
+            "seasonMonths": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-006",
+          "speciesName": "Östliche Smaragdeidechse",
+          "distinctionCriteria": "Äußerlich kaum unterscheidbar; Trennung über Verbreitung (westlich: Rhein, Mosel, Nahe) und Genetik."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Weinbergsbrachen",
+        "Felshänge"
+      ],
+      "distributionGermany": "Mittelrhein, Mosel, Nahe, Kaiserstuhl.",
+      "distributionRegions": [
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Insekten, Spinnen.",
+      "ecologicalRole": "Wärmeliebender Prädator."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 6159243,
+      "gbifAcceptedName": "Lacerta bilineata"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-008",
+    "catalogNumber": "NK-DE-REP-008",
+    "group": "reptiles",
+    "names": {
+      "german": "Ringelnatter",
+      "germanAliases": [
+        "Östliche Ringelnatter"
+      ],
+      "scientific": "Natrix natrix",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Grass Snake",
+      "etymology": "Natrix 'Schwimmerin'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Colubridae",
+      "genus": "Natrix",
+      "species": "natrix"
+    },
+    "identification": {
+      "summary": "Häufigste Schlange Deutschlands mit hellen, gelben Mondflecken am Hinterkopf. Harmlos, stellt sich bei Gefahr tot.",
+      "keyDiagnosticTraits": [
+        "gelbe bis weiße Halbmondflecken am Hinterkopf, schwarz gesäumt",
+        "runde Pupille",
+        "grau-olivgrün mit kleinen schwarzen Flecken",
+        "Rückenschuppen gekielt"
+      ],
+      "measurements": {
+        "lengthCm": [
+          70,
+          150
+        ],
+        "weightGrams": [
+          100,
+          500
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ deutlich größer.",
+        "maleTraits": [
+          "kleiner, Schwanz länger"
+        ],
+        "femaleTraits": [
+          "bis 1,5 m, massiger"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Schlüpfling 15–20 cm; Eiablage in Komposthaufen.",
+            "keyTraits": [
+              "Schlüpfling 15–20 cm"
+            ],
+            "seasonMonths": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-009",
+          "speciesName": "Barrenringelnatter",
+          "distinctionCriteria": "Die Barrenringelnatter hat senkrechte schwarze Barren an den Flanken und keine Rückenstreifen; die Ringelnatter kleine Flecken."
+        },
+        {
+          "speciesId": "DE-REP-010",
+          "speciesName": "Würfelnatter",
+          "distinctionCriteria": "Die Würfelnatter hat KEINE gelben Mondflecken, sondern einen Λ-förmigen Nackenfleck, schachbrettartige Würfelflecken und einen spitzeren, schmaleren Kopf mit höher sitzenden Augen; die Ringelnatter hat hell-gelbe Halbmondflecken am Hinterkopf."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teiche",
+        "Feuchtwiesen",
+        "Gärten"
+      ],
+      "distributionGermany": "Östlich der Elbe-Weser-Linie (Hybridzone mit N. helvetica).",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "ostsee",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Frösche, Kröten, Molche, Fische.",
+      "ecologicalRole": "Wichtiger Amphibienprädator."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Taxonomie seit 2017 geteilt (Kindler et al.): N. natrix östlich, N. helvetica westlich; RL-D 2020 bewertet beide getrennt – Kategorie für N. natrix s. str. prüfen ('V'/'3').",
+      "gbifKey": 6161347,
+      "gbifAcceptedName": "Natrix natrix"
+    },
+    "learningMeta": {
+      "difficulty": 1,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-009",
+    "catalogNumber": "NK-DE-REP-009",
+    "group": "reptiles",
+    "names": {
+      "german": "Barrenringelnatter",
+      "scientific": "Natrix helvetica",
+      "authorYear": "(Lacépède, 1789)",
+      "english": "Barred Grass Snake",
+      "etymology": "helvetica 'schweizerisch'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Colubridae",
+      "genus": "Natrix",
+      "species": "helvetica"
+    },
+    "identification": {
+      "summary": "Westliche Schwesterart der Ringelnatter mit schwarzen Querbarren an den Flanken. Seit 2017 als eigene Art anerkannt.",
+      "keyDiagnosticTraits": [
+        "senkrechte schwarze Barren an den Flanken",
+        "Mondflecken oft blasser",
+        "graugrün"
+      ],
+      "measurements": {
+        "lengthCm": [
+          70,
+          150
+        ],
+        "weightGrams": [
+          100,
+          500
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ größer.",
+        "maleTraits": [
+          "kleiner"
+        ],
+        "femaleTraits": [
+          "bis 1,5 m"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Schlüpfling 15–20 cm.",
+            "keyTraits": [
+              "Schlüpfling 15–20 cm."
+            ],
+            "seasonMonths": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-008",
+          "speciesName": "Ringelnatter",
+          "distinctionCriteria": "Die Ringelnatter hat kleine Flecken statt Barren an den Flanken."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Teiche",
+        "Auen"
+      ],
+      "distributionGermany": "Westdeutschland (westlich Elbe-Weser).",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "nordsee"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Amphibien, Fische.",
+      "ecologicalRole": "Amphibienprädator."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "RL-Kategorie unsicher (Aufspaltung).",
+      "gbifKey": 9350124,
+      "gbifAcceptedName": "Natrix helvetica"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "BANU Silber",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-010",
+    "catalogNumber": "NK-DE-REP-010",
+    "group": "reptiles",
+    "names": {
+      "german": "Würfelnatter",
+      "scientific": "Natrix tessellata",
+      "authorYear": "(Laurenti, 1768)",
+      "english": "Dice Snake",
+      "etymology": "tessellata 'gewürfelt'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Colubridae",
+      "genus": "Natrix",
+      "species": "tessellata"
+    },
+    "identification": {
+      "summary": "Fischjagende Wassernatter mit schachbrettartiger Zeichnung. In Deutschland nur an Lahn, Mosel und Nahe.",
+      "keyDiagnosticTraits": [
+        "keine Mondflecken; dunkler Λ-förmiger Nackenfleck",
+        "Würfelfleckung in Reihen",
+        "schmaler, spitzer Kopf, Augen nach oben gerichtet",
+        "Bauch schachbrettartig gelb-schwarz"
+      ],
+      "measurements": {
+        "lengthCm": [
+          60,
+          100
+        ],
+        "weightGrams": [
+          100,
+          300
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ größer.",
+        "maleTraits": [
+          "kleiner"
+        ],
+        "femaleTraits": [
+          "größer, massiger"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": true,
+        "stageType": "juvenile_coat",
+        "stages": [
+          {
+            "stageName": "Jungtier",
+            "description": "Schlüpfling 15–20 cm.",
+            "keyTraits": [
+              "Schlüpfling 15–20 cm."
+            ],
+            "seasonMonths": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-008",
+          "speciesName": "Ringelnatter",
+          "distinctionCriteria": "Die Ringelnatter hat gelb-weiße Mondflecken am Hinterkopf, die Würfelnatter nicht (stattdessen Λ-Nackenfleck und Würfelmuster)."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Flussufer",
+        "Weinbergsmauern"
+      ],
+      "distributionGermany": "Nur Lahn, Mosel, Nahe (Rheinland-Pfalz).",
+      "distributionRegions": [
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Fische.",
+      "ecologicalRole": "Fischprädator."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 6161327,
+      "gbifAcceptedName": "Natrix tessellata"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-011",
+    "catalogNumber": "NK-DE-REP-011",
+    "group": "reptiles",
+    "names": {
+      "german": "Schlingnatter",
+      "germanAliases": [
+        "Glattnatter"
+      ],
+      "scientific": "Coronella austriaca",
+      "authorYear": "Laurenti, 1768",
+      "english": "Smooth Snake",
+      "etymology": "coronella 'kleine Krone' (Nackenfleck)."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Colubridae",
+      "genus": "Coronella",
+      "species": "austriaca"
+    },
+    "identification": {
+      "summary": "Kleine, glattschuppige Natter, oft mit Kreuzotter verwechselt. Würgt Eidechsen; harmlos.",
+      "keyDiagnosticTraits": [
+        "dunkler Streifen vom Nasenloch durch das Auge zum Mundwinkel",
+        "runde Pupille",
+        "glatte Schuppen",
+        "zwei Reihen kleiner Rückenflecken, hufeisenförmiger Nackenfleck"
+      ],
+      "measurements": {
+        "lengthCm": [
+          50,
+          75
+        ],
+        "weightGrams": [
+          50,
+          150
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-013",
+          "speciesName": "Kreuzotter",
+          "distinctionCriteria": "Die Kreuzotter hat eine senkrechte Schlitzpupille, rote Iris, ein durchgehendes Zickzackband und gekielte Schuppen; die Schlingnatter eine runde Pupille, einen Augenstreif und paarige Flecken, glatte Schuppen."
+        },
+        {
+          "speciesId": "DE-REP-002",
+          "speciesName": "Blindschleiche",
+          "distinctionCriteria": "Die Blindschleiche blinzelt und hat keinen Augenstreif."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Heiden",
+        "Steinbrüche",
+        "Bahndämme"
+      ],
+      "distributionGermany": "Zerstreut, Schwerpunkt Mittelgebirge.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Eidechsen, Blindschleichen.",
+      "ecologicalRole": "Reptilienprädator."
+    },
+    "conservation": {
+      "redListGermany": "3",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "GBIF-Match 'NONE' wegen Homonym: 'Coronella austriaca Kristan, 1957' (Foraminifere, Trocholinidae). Gemeint ist Coronella austriaca Laurenti, 1768 (GBIF usageKey 5959617, ACCEPTED, Squamata/Colubridae).",
+      "gbifKey": 5959617,
+      "gbifAcceptedName": "Coronella austriaca"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-012",
+    "catalogNumber": "NK-DE-REP-012",
+    "group": "reptiles",
+    "names": {
+      "german": "Äskulapnatter",
+      "scientific": "Zamenis longissimus",
+      "authorYear": "(Laurenti, 1768)",
+      "synonyms": [
+        "Elaphe longissima"
+      ],
+      "english": "Aesculapian Snake",
+      "etymology": "longissimus 'sehr lang'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Colubridae",
+      "genus": "Zamenis",
+      "species": "longissimus"
+    },
+    "identification": {
+      "summary": "Größte heimische Schlange (bis 2 m), sehr gute Kletterin. Nur wenige Reliktvorkommen.",
+      "keyDiagnosticTraits": [
+        "oliv-braun, glänzend",
+        "Schuppen mit weißen Punkten",
+        "gelblicher Bauch"
+      ],
+      "measurements": {
+        "lengthCm": [
+          100,
+          200
+        ],
+        "weightGrams": [
+          300,
+          1000
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-008",
+          "speciesName": "Ringelnatter",
+          "distinctionCriteria": "Die Ringelnatter hat gelbe Mondflecken; die Äskulapnatter einfarbig mit Weißpunkten."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "none",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Waldränder",
+        "Streuobstwiesen"
+      ],
+      "distributionGermany": "Odenwald, Taunus, Passau, Salzach.",
+      "distributionRegions": [
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Mäuse, Vögel.",
+      "ecologicalRole": "Kleinsäugerprädator."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": false,
+      "ffhDirective": [
+        "IV"
+      ],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2458538,
+      "gbifAcceptedName": "Zamenis longissimus"
+    },
+    "learningMeta": {
+      "difficulty": 4,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-013",
+    "catalogNumber": "NK-DE-REP-013",
+    "group": "reptiles",
+    "names": {
+      "german": "Kreuzotter",
+      "scientific": "Vipera berus",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common European Adder",
+      "etymology": "Vipera 'lebendgebärend'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Viperidae",
+      "genus": "Vipera",
+      "species": "berus"
+    },
+    "identification": {
+      "summary": "Giftschlange mit Zickzackband auf dem Rücken. Lebendgebärend.",
+      "keyDiagnosticTraits": [
+        "dunkles Zickzackband",
+        "senkrechte Schlitzpupille, Iris rot",
+        "gekielte Schuppen",
+        "Kopf mit kleinen Schuppen, X-Fleck"
+      ],
+      "measurements": {
+        "lengthCm": [
+          50,
+          80
+        ],
+        "weightGrams": [
+          50,
+          200
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Geschlechtsdichromatismus.",
+        "maleTraits": [
+          "grau-silbrig mit schwarzem Zickzack"
+        ],
+        "femaleTraits": [
+          "braun mit dunkelbraunem Zickzack"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-011",
+          "speciesName": "Schlingnatter",
+          "distinctionCriteria": "Die Schlingnatter hat runde Pupille und glatte Schuppen; die Kreuzotter Schlitzpupille und Zickzackband."
+        },
+        {
+          "speciesId": "DE-REP-014",
+          "speciesName": "Aspisviper",
+          "distinctionCriteria": "Die Aspisviper hat aufgestülpte Schnauze und Querbänder statt Zickzackband."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "toxic",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Moore",
+        "Heiden",
+        "Bergwiesen"
+      ],
+      "distributionGermany": "Norddeutsches Tiefland, Mittelgebirge, Alpen.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Mäuse, Eidechsen.",
+      "ecologicalRole": "Kleinsäugerprädator."
+    },
+    "conservation": {
+      "redListGermany": "2",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "besonders_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5960862,
+      "gbifAcceptedName": "Vipera berus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "BANU Bronze",
+        "Uni-Grundpraktikum"
+      ]
+    }
+  },
+  {
+    "id": "DE-REP-014",
+    "catalogNumber": "NK-DE-REP-014",
+    "group": "reptiles",
+    "names": {
+      "german": "Aspisviper",
+      "scientific": "Vipera aspis",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Asp Viper",
+      "etymology": "aspis 'Natter'."
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "subphylum": "Vertebrata",
+      "class": "Squamata",
+      "order": "Squamata",
+      "family": "Viperidae",
+      "genus": "Vipera",
+      "species": "aspis"
+    },
+    "identification": {
+      "summary": "Giftschlange mit leicht aufgestülpter Schnauzenspitze. In Deutschland nur im Südschwarzwald.",
+      "keyDiagnosticTraits": [
+        "aufgestülpte Schnauze",
+        "Querbänder",
+        "senkrechte Pupille"
+      ],
+      "measurements": {
+        "lengthCm": [
+          50,
+          75
+        ],
+        "weightGrams": [
+          50,
+          200
+        ],
+        "scaleReference": "hand"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-REP-013",
+          "speciesName": "Kreuzotter",
+          "distinctionCriteria": "Die Kreuzotter hat ein Zickzackband und keine aufgestülpte Schnauze."
+        }
+      ],
+      "taxonSpecificData": {
+        "toxicity": "toxic",
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Felshänge",
+        "Blockschutthalden"
+      ],
+      "distributionGermany": "Nur Südschwarzwald.",
+      "distributionRegions": [
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Mäuse.",
+      "ecologicalRole": "Kleinsäugerprädator."
+    },
+    "conservation": {
+      "redListGermany": "1",
+      "redListTrend": "decreasing",
+      "bnatschgStatus": "streng_geschuetzt",
+      "bartschv": true,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht in FFH-Anhang IV; nach BArtSchV Anlage 1 (Spalte 3) streng geschützt."
+    },
+    "media": {},
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "note": "Schutzstatus (BArtSchV streng) und RL-Kategorie 1 nach bestem Wissen – prüfen.",
+      "gbifKey": 2444339,
+      "gbifAcceptedName": "Vipera aspis"
+    },
+    "learningMeta": {
+      "difficulty": 5,
+      "examTags": [
+        "BANU Gold",
+        "FFH-Gutachten"
+      ]
+    }
+  }
+]

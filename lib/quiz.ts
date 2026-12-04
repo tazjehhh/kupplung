@@ -1,0 +1,136 @@
+import type { Species, QuizAnswer, MediaAsset } from "./types";
+import { normalize, RL_LABEL, BNAT } from "./format";
+
+export type Modality = QuizAnswer["modality"];
+export type QMode = "image" | "sex" | "stage" | "zoom" | "audio" | "traits" | "hints" | "doppel" | "doppelTrait" | "taxonomy" | "legal";
+export const MODE_INFO: Record<QMode, { label: string; modality: Modality }> = {
+  image: { label: "Bild-Bestimmung", modality: "visual" }, sex: { label: "♂/♀-Bestimmung", modality: "visual" },
+  stage: { label: "Larven & Jugendstadien", modality: "visual" }, zoom: { label: "Mikroskop-Crop", modality: "visual" },
+  audio: { label: "Stimmen", modality: "acoustic" }, traits: { label: "Merkmals-Steckbrief", modality: "text" },
+  hints: { label: "Wer bin ich?", modality: "text" }, doppel: { label: "Doppelgänger-Arena", modality: "visual" },
+  doppelTrait: { label: "Trennmerkmal", modality: "text" }, taxonomy: { label: "Systematik", modality: "taxonomy" },
+  legal: { label: "Naturschutzrecht", modality: "legal" },
+};
+
+export interface Option { id: string; label: string; sub?: string }
+export interface Question {
+  key: string; mode: QMode; speciesId: string;
+  prompt: { text: string; image?: MediaAsset; audioUrl?: string; hints?: string[]; lines?: string[]; pair?: [string, string] };
+  /** "species": Antwort ist eine Art (MC oder Freitext); "option": feste Auswahl */
+  answerType: "species" | "option"; options: Option[]; correctId: string; explanation: string;
+}
+
+export type Rng = () => number;
+export const mulberry = (seed: number): Rng => () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const pick = <T,>(a: T[], r: Rng) => a[Math.floor(r() * a.length)]!;
+export const shuffle = <T,>(a: T[], r: Rng) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [b[i], b[j]] = [b[j]!, b[i]!]; } return b; };
+
+/** Plausible Distraktoren: zuerst Verwechslungsarten, dann gleiche Gattung/Familie/Ordnung/Klasse/Gruppe. */
+export function distractors(s: Species, pool: Species[], n: number, r: Rng, filter: (x: Species) => boolean = () => true): Species[] {
+  const out: Species[] = []; const add = (x?: Species) => { if (x && x.id !== s.id && filter(x) && !out.includes(x) && out.length < n) out.push(x); };
+  for (const c of s.identification.confusionSpecies) add(pool.find((x) => x.id === c.speciesId || x.names.german === c.speciesName));
+  for (const lvl of ["genus", "family", "order", "class"] as const) shuffle(pool.filter((x) => x.taxonomy[lvl] === s.taxonomy[lvl]), r).forEach(add);
+  shuffle(pool.filter((x) => x.group === s.group), r).forEach(add); shuffle(pool, r).forEach(add);
+  return out;
+}
+const sp = (x: Species): Option => ({ id: x.id, label: x.names.german, sub: x.names.scientific });
+
+/** Welche Modi sind für eine Art möglich? */
+export function availableModes(s: Species, pool: Species[]): QMode[] {
+  const m = s.media, out: QMode[] = ["traits", "hints", "taxonomy", "legal"];
+  if (m.primaryImage) out.push("image", "zoom");
+  if (m.maleImage && m.femaleImage) out.push("sex");
+  if (m.juvenileOrLarvaImages?.length) out.push("stage");
+  if (s.audio?.songUrl) out.push("audio");
+  if (s.identification.confusionSpecies.some((c) => pool.some((x) => x.id === c.speciesId))) out.push("doppelTrait", ...(m.primaryImage ? ["doppel" as const] : []));
+  return out;
+}
+
+export function makeQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): Question {
+  const key = `${s.id}:${mode}:${Math.floor(r() * 1e9)}`;
+  const opts = () => shuffle([sp(s), ...distractors(s, pool, 3, r).map(sp)], r);
+  const base = { key, mode, speciesId: s.id, answerType: "species" as const, correctId: s.id };
+  const why = `${s.names.german} (${s.names.scientific}): ${s.identification.keyDiagnosticTraits.slice(0, 2).join("; ")}.`;
+  switch (mode) {
+    case "image": return { ...base, prompt: { text: "Welche Art ist das?", image: s.media.primaryImage }, options: opts(), explanation: why };
+    case "zoom": return { ...base, prompt: { text: "Extreme-Zoom: Welche Art? (Herauszoomen kostet Punkte)", image: s.media.primaryImage }, options: opts(), explanation: why };
+    case "sex": { const male = r() < 0.5; const img = male ? s.media.maleImage! : s.media.femaleImage!;
+      return { ...base, prompt: { text: `Welche Art – und dieses Tier ist ein ${male ? "Männchen ♂" : "Weibchen ♀"}?`, image: img }, options: opts(),
+        explanation: `${male ? "♂" : "♀"}: ${(male ? s.identification.sexualDimorphism.maleTraits : s.identification.sexualDimorphism.femaleTraits)?.join("; ")}` }; }
+    case "stage": { const img = pick(s.media.juvenileOrLarvaImages!, r);
+      return { ...base, prompt: { text: `Zu welcher Art gehört dieses Stadium (${img.caption.split("–").pop()?.trim()})?`, image: img }, options: opts(),
+        explanation: s.identification.developmentalStages.stages.map((x) => `${x.stageName}: ${x.description}`).join(" ") || why }; }
+    case "audio": return { ...base, prompt: { text: "Wer singt/ruft hier?", audioUrl: s.audio!.songUrl }, options: shuffle([sp(s), ...distractors(s, pool, 3, r, (x) => !!x.audio?.songUrl).map(sp)], r),
+      explanation: `${s.names.german}: ${s.audio!.acousticDescription}${s.audio!.mnemonic ? ` – „${s.audio!.mnemonic}“` : ""}` };
+    case "traits": return { ...base, prompt: { text: "Steckbrief – welche Art?", lines: [s.identification.summary.replaceAll(s.names.german, "Diese Art"), ...s.identification.keyDiagnosticTraits].map((l) => redact(l, s)) }, options: opts(), explanation: why };
+    case "hints": return { ...base, prompt: { text: "Wer bin ich? Je früher, desto mehr Punkte.", hints: [
+      `Ich gehöre zur Klasse ${s.taxonomy.class}, Ordnung ${s.taxonomy.order}.`, `Man findet mich in: ${s.ecology.habitats.join(", ")}.`,
+      redact(`${s.ecology.dietOrNutrition} ${s.ecology.ecologicalRole}`, s), `Familie ${s.taxonomy.family}. ${redact(s.identification.keyDiagnosticTraits[0] ?? "", s)}`,
+      redact(s.identification.keyDiagnosticTraits.slice(1).join(" · "), s)] }, options: opts(), explanation: why };
+    case "doppel": { const o = pool.find((x) => s.identification.confusionSpecies.some((c) => c.speciesId === x.id))!;
+      return { ...base, prompt: { text: `Doppelgänger-Arena: ${s.names.german} oder ${o.names.german}?`, image: s.media.primaryImage, pair: [s.id, o.id] },
+        options: shuffle([sp(s), sp(o)], r), explanation: s.identification.confusionSpecies.find((c) => c.speciesId === o.id)!.distinctionCriteria }; }
+    case "doppelTrait": { const c = pick(s.identification.confusionSpecies.filter((c) => pool.some((x) => x.id === c.speciesId)), r);
+      const wrong = shuffle(pool.filter((x) => x.id !== s.id && x.group === s.group).flatMap((x) => x.identification.confusionSpecies.map((y) => y.distinctionCriteria)), r).slice(0, 3);
+      const options = shuffle([{ id: "ok", label: c.distinctionCriteria }, ...wrong.map((w, i) => ({ id: `x${i}`, label: w }))], r);
+      return { ...base, answerType: "option", correctId: "ok", prompt: { text: `Welches Merkmal trennt ${s.names.german} sicher von ${c.speciesName}?` }, options, explanation: c.distinctionCriteria }; }
+    case "taxonomy": { const lvl = r() < 0.5 ? "family" : "order"; const correct = s.taxonomy[lvl];
+      const others = shuffle([...new Set(pool.filter((x) => x.taxonomy.class === s.taxonomy.class || x.group === s.group).map((x) => x.taxonomy[lvl]))].filter((f) => f !== correct), r).slice(0, 3);
+      return { ...base, answerType: "option", correctId: correct, prompt: { text: `Zu welcher ${lvl === "family" ? "Familie" : "Ordnung"} gehört ${s.names.german} (${s.names.scientific})?` },
+        options: shuffle([correct, ...others], r).map((f) => ({ id: f, label: f })), explanation: `${s.taxonomy.class} › ${s.taxonomy.order} › ${s.taxonomy.family} › ${s.taxonomy.genus}` }; }
+    case "legal": { const c = s.conservation; const kind = pick(["rl", "bnat", "ffh"] as const, r);
+      if (kind === "rl") { const opts2 = shuffle([...new Set([c.redListGermany, ...shuffle(["1", "2", "3", "V", "*", "G"] as const, r)])].slice(0, 4), r);
+        return { ...base, answerType: "option", correctId: c.redListGermany, prompt: { text: `Rote Liste Deutschland: Kategorie von ${s.names.german}?` }, options: opts2.map((x) => ({ id: x, label: `${x} – ${RL_LABEL[x]}` })), explanation: c.legalSummary }; }
+      if (kind === "bnat") return { ...base, answerType: "option", correctId: c.bnatschgStatus, prompt: { text: `Schutzstatus nach BNatSchG: ${s.names.german}?` },
+        options: (["none", "besonders_geschuetzt", "streng_geschuetzt"] as const).map((x) => ({ id: x, label: BNAT[x] })), explanation: c.legalSummary };
+      const id = c.ffhDirective.length ? c.ffhDirective.join("+") : "keiner";
+      const all = ["keiner", "II", "IV", "II+IV", "V", "II+V", "IV+V"]; const o = shuffle([...new Set([id, ...shuffle(all, r)])].slice(0, 4), r);
+      return { ...base, answerType: "option", correctId: id, prompt: { text: `FFH-Richtlinie: In welchen Anhängen steht ${s.names.german}?` }, options: o.map((x) => ({ id: x, label: x === "keiner" ? "in keinem" : `Anhang ${x}` })), explanation: c.legalSummary }; }
+  }
+}
+
+/** Entfernt Art- und Gattungsnamen aus Hinweistexten. */
+export function redact(t: string, s: Species): string {
+  let out = t; for (const n of [s.names.german, s.names.scientific, s.taxonomy.genus, ...(s.names.germanAliases ?? [])].filter((n) => n.length > 3))
+    out = out.replace(new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), "▒▒▒"); return out;
+}
+
+export function levenshtein(a: string, b: string): number {
+  const d = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) { let prev = d[0]!; d[0] = i;
+    for (let j = 1; j <= b.length; j++) { const tmp = d[j]!; d[j] = Math.min(d[j]! + 1, d[j - 1]! + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = tmp; } }
+  return d[b.length]!;
+}
+/** Freitext mit Fehlertoleranz gegen deutschen/wissenschaftlichen Namen und Aliase. */
+export function fuzzyMatch(input: string, s: Species): "exact" | "close" | false {
+  const a = normalize(input).trim().replace(/\s+/g, " "); if (!a) return false;
+  const names = [s.names.german, s.names.scientific, ...(s.names.germanAliases ?? []), ...(s.names.synonyms ?? [])].map((n) => normalize(n).trim().replace(/\s+/g, " "));
+  if (names.includes(a)) return "exact";
+  return names.some((n) => levenshtein(a, n) <= Math.max(1, Math.floor(n.length * 0.15))) ? "close" : false;
+}
+
+export interface SpeciesStat { seen: number; wrong: number; lastModes: QMode[] }
+export function statsFrom(answers: QuizAnswer[]): Map<string, SpeciesStat> {
+  const m = new Map<string, SpeciesStat>();
+  for (const a of answers) { const s = m.get(a.speciesId) ?? { seen: 0, wrong: 0, lastModes: [] }; s.seen++; if (!a.correct) s.wrong++; m.set(a.speciesId, s); }
+  return m;
+}
+/** Adaptiv: schwache/neue Arten häufiger; Modus wechselt bei wiederholter Abfrage. */
+export function nextQuestion(pool: Species[], modes: QMode[], stats: Map<string, SpeciesStat>, recent: string[], r: Rng): Question | undefined {
+  const cands = pool.filter((s) => !recent.includes(s.id)).map((s) => ({ s, m: availableModes(s, pool).filter((x) => modes.includes(x)) })).filter((c) => c.m.length);
+  if (!cands.length) return undefined;
+  const w = cands.map(({ s }) => { const st = stats.get(s.id); return st ? 1 + 4 * (st.wrong + 1) / (st.seen + 2) : 2.5; });
+  let x = r() * w.reduce((a, b) => a + b, 0), i = 0; while ((x -= w[i]!) > 0) i++;
+  const c = cands[Math.min(i, cands.length - 1)]!; const st = stats.get(c.s.id);
+  const fresh = c.m.filter((m) => !st?.lastModes.includes(m)); const mode = pick(fresh.length ? fresh : c.m, r);
+  if (st) st.lastModes = [mode, ...st.lastModes].slice(0, 2);
+  return makeQuestion(c.s, mode, pool, r);
+}
+
+/** Verwechslungs-Matrix: (richtig → gewählt) Häufigkeiten. */
+export function confusionPairs(answers: QuizAnswer[], valid: Set<string>): Array<{ truth: string; given: string; n: number }> {
+  const m = new Map<string, number>();
+  for (const a of answers) if (!a.correct && valid.has(a.given)) m.set(`${a.speciesId}|${a.given}`, (m.get(`${a.speciesId}|${a.given}`) ?? 0) + 1);
+  return [...m].map(([k, n]) => { const [truth, given] = k.split("|") as [string, string]; return { truth, given, n }; }).sort((a, b) => b.n - a.n);
+}
