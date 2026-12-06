@@ -132,7 +132,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1198755/download",
+      "songUrl": "audio/DE-AVE-001.mp3",
       "songCredit": "XC1198755 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "Flötender, schmetternder Gesang, der in der Regel leise beginnt.",
       "acousticDescription": "Weiche, flötende Strophe mit lautem Schluss.",
@@ -140,7 +140,7 @@
         2,
         7
       ],
-      "callUrl": "https://xeno-canto.org/793447/download"
+      "callUrl": "audio/DE-AVE-001-call.mp3"
     },
     "learningMeta": {
       "difficulty": 1,
@@ -331,7 +331,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1197589/download",
+      "songUrl": "audio/DE-AVE-002.mp3",
       "songCredit": "XC1197589 · Amselforscher · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tix-tix-tix … düdlüdüüh",
       "acousticDescription": "Melodischer, ruhiger Flötengesang in langsam vorgetragenen Strophen, oft von Dachfirsten; Warnruf zeterndes „tix-tix-tix“, abends „tsieh“.",
@@ -467,7 +467,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1185218/download",
+      "songUrl": "audio/DE-AVE-003.mp3",
       "songCredit": "XC1185218 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "Philipp, Philipp, Philipp – komm her, komm her – tüttü tüttü",
       "acousticDescription": "Laute, klare Motive, die jeweils 2–4-mal wiederholt werden; Ruf kurzes „zipp“.",
@@ -604,7 +604,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/783211/download",
+      "songUrl": "audio/DE-AVE-004.mp3",
       "songCredit": "XC783211 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "trrrrr – schnarrendes Knarren",
       "acousticDescription": "Amselähnlicher, aber kürzerer, melancholischer Gesang oft schon im Februar; Ruf trockenes Schnarren.",
@@ -612,7 +612,7 @@
         1.5,
         6
       ],
-      "callUrl": "https://xeno-canto.org/90954/download"
+      "callUrl": "audio/DE-AVE-004-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -741,7 +741,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/174409/download",
+      "songUrl": "audio/DE-AVE-005.mp3",
       "songCredit": "XC174409 · Michele Peron · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tschak-tschak-tschak",
       "acousticDescription": "Rauer, schwätzender Gesang; Ruf hartes „tschack-tschack“.",
@@ -749,7 +749,7 @@
         1.5,
         6
       ],
-      "callUrl": "https://xeno-canto.org/1087166/download"
+      "callUrl": "audio/DE-AVE-005-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -907,7 +907,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1097262/download",
+      "songUrl": "audio/DE-AVE-006.mp3",
       "songCredit": "XC1097262 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "perlende Kaskade – zick-zick",
       "acousticDescription": "Wehmütiger, perlender Gesang mit hohen, klaren Tönen, auch nachts unter Laternen; Ruf scharfes „zick“.",
@@ -915,7 +915,7 @@
         2,
         8
       ],
-      "callUrl": "https://xeno-canto.org/757939/download"
+      "callUrl": "audio/DE-AVE-006-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1041,7 +1041,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1106212/download",
+      "songUrl": "audio/DE-AVE-007.mp3",
       "songCredit": "XC1106212 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "dju-dju-dju … crescendo „lü-lü-lü-lü“",
       "acousticDescription": "Sehr variabler, lauter Gesang mit schluchzenden Crescendo-Reihen und schmetternden Passagen, häufig nachts.",
@@ -1049,7 +1049,7 @@
         1.5,
         8
       ],
-      "callUrl": "https://xeno-canto.org/816184/download"
+      "callUrl": "audio/DE-AVE-007-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1204,7 +1204,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1136935/download",
+      "songUrl": "audio/DE-AVE-008.mp3",
       "songCredit": "XC1136935 · Frank Holzapfel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "krrchch – Knirschen wie zerknülltes Papier",
       "acousticDescription": "Kurze Strophe: hastige Pfeiftöne, gefolgt von gepresstem Knirschen; Ruf „fid-teck-teck“.",
@@ -1212,7 +1212,7 @@
         2,
         8
       ],
-      "callUrl": "https://xeno-canto.org/935675/download"
+      "callUrl": "audio/DE-AVE-008-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1365,7 +1365,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/809079/download",
+      "songUrl": "audio/DE-AVE-009.mp3",
       "songCredit": "XC809079 · Regina Eidner · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "hüit – tick-tick … dann wehmütiges Ende",
       "acousticDescription": "Kurze Strophe mit fallendem Anfangston und variablem Ende; Ruf „hüit-tick-tick“.",
@@ -1529,7 +1529,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/714344/download",
+      "songUrl": "audio/DE-AVE-010.mp3",
       "songCredit": "XC714344 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "wied-trak-trak (wie zwei Steine)",
       "acousticDescription": "Kratziger, kurzer Gesang; Ruf „wied“ mit hartem, steinklopfendem „trak“.",
@@ -1686,7 +1686,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/915278/download",
+      "songUrl": "audio/DE-AVE-011.mp3",
       "songCredit": "XC915278 · Kalle Nibbenhagen · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "schnelles Kratzen mit Imitationen – djü-teck-teck",
       "acousticDescription": "Kurze, kratzige Strophen mit Imitationen; Ruf „djü-teck-teck“.",
@@ -1694,7 +1694,7 @@
         2,
         7
       ],
-      "callUrl": "https://xeno-canto.org/420433/download"
+      "callUrl": "audio/DE-AVE-011-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1855,7 +1855,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1091980/download",
+      "songUrl": "audio/DE-AVE-012.mp3",
       "songCredit": "XC1091980 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "zi-zi-bä, zi-zi-bä (Zeit-ist-da)",
       "acousticDescription": "Zweisilbig wiederholte, metallische Motive; sehr variables Rufrepertoire.",
@@ -1863,7 +1863,7 @@
         2.5,
         8
       ],
-      "callUrl": "https://xeno-canto.org/1049551/download"
+      "callUrl": "audio/DE-AVE-012-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1993,7 +1993,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1103110/download",
+      "songUrl": "audio/DE-AVE-013.mp3",
       "songCredit": "XC1103110 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "zi-zi-sürrrr",
       "acousticDescription": "Hohe Einleitungstöne gefolgt von einem Triller; Schimpfruf „zerretetet“.",
@@ -2001,7 +2001,7 @@
         3,
         9
       ],
-      "callUrl": "https://xeno-canto.org/1185821/download"
+      "callUrl": "audio/DE-AVE-013-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2133,7 +2133,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1092922/download",
+      "songUrl": "audio/DE-AVE-014.mp3",
       "songCredit": "XC1092922 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "wize-wize-wize / sitüi-sitüi",
       "acousticDescription": "Rasch wiederholte zweisilbige, hohe Motive, heller als bei der Kohlmeise.",
@@ -2141,7 +2141,7 @@
         3,
         9
       ],
-      "callUrl": "https://xeno-canto.org/430407/download"
+      "callUrl": "audio/DE-AVE-014-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2273,7 +2273,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/986923/download",
+      "songUrl": "audio/DE-AVE-015.mp3",
       "songCredit": "XC986923 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "pistjä – djä-djä-djä",
       "acousticDescription": "Ruf explosives „pistjä“; Gesang klappernde Reihe „tjipp-tjipp-tjipp“.",
@@ -2281,7 +2281,7 @@
         2,
         8
       ],
-      "callUrl": "https://xeno-canto.org/893390/download"
+      "callUrl": "audio/DE-AVE-015-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2410,7 +2410,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/645359/download",
+      "songUrl": "audio/DE-AVE-016.mp3",
       "songCredit": "XC645359 · Regina Eidner · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "sri-sri-sri / tserr",
       "acousticDescription": "Hohe, dünne Kontaktrufe „sri-sri“ und schnarrendes „tserr“; Gesang selten.",
@@ -2418,7 +2418,7 @@
         3,
         9
       ],
-      "callUrl": "https://xeno-canto.org/628144/download"
+      "callUrl": "audio/DE-AVE-016-call.mp3"
     },
     "verification": {
       "taxonomy": "unverified",
@@ -2578,7 +2578,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1138259/download",
+      "songUrl": "audio/DE-AVE-017.mp3",
       "songCredit": "XC1138259 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "Bin ich nicht ein schöner Feldmarschall? / pink-pink",
       "acousticDescription": "Absteigender, schmetternder Schlag mit Endschnörkel; Ruf „pink“, Regenruf „rülsch“.",
@@ -2586,7 +2586,7 @@
         2,
         8
       ],
-      "callUrl": "https://xeno-canto.org/1092889/download"
+      "callUrl": "audio/DE-AVE-017-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2748,7 +2748,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/380224/download",
+      "songUrl": "audio/DE-AVE-018.mp3",
       "songCredit": "XC380224 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "dschuiii – gedehnt quetschend",
       "acousticDescription": "Gezwitscher mit Trillern und gedehntem, nasalem „dschuiii“.",
@@ -2756,7 +2756,7 @@
         2,
         7
       ],
-      "callUrl": "https://xeno-canto.org/480383/download"
+      "callUrl": "audio/DE-AVE-018-call.mp3"
     },
     "verification": {
       "taxonomy": "unverified",
@@ -2917,7 +2917,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/685910/download",
+      "songUrl": "audio/DE-AVE-019.mp3",
       "songCredit": "XC685910 · W. Agster · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "stiglitt – stiglitt",
       "acousticDescription": "Lebhaftes, klirrendes Gezwitscher mit eingestreuten „stiglitt“-Rufen.",
@@ -3083,7 +3083,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/377651/download",
+      "songUrl": "audio/DE-AVE-020.mp3",
       "songCredit": "XC377651 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "djü – weiches Flöten",
       "acousticDescription": "Ruf leises, melancholisches „djü“; Gesang leise und knirschend.",
@@ -3091,7 +3091,7 @@
         1.5,
         5
       ],
-      "callUrl": "https://xeno-canto.org/1092890/download"
+      "callUrl": "audio/DE-AVE-020-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3249,7 +3249,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/666347/download",
+      "songUrl": "audio/DE-AVE-021.mp3",
       "songCredit": "XC666347 · Bastian Forkel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "gegegeg – zwitschernd-trillernd",
       "acousticDescription": "Melodiöses, abwechslungsreiches Zwitschern; Flugruf trockenes „gegeg“.",
@@ -3415,7 +3415,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1096343/download",
+      "songUrl": "audio/DE-AVE-022.mp3",
       "songCredit": "XC1096343 · Johannes Worona · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tschilp – tschilp",
       "acousticDescription": "Monotones Tschilpen; im Trupp lautes Geschwätz.",
@@ -3423,7 +3423,7 @@
         2,
         6
       ],
-      "callUrl": "https://xeno-canto.org/1136052/download"
+      "callUrl": "audio/DE-AVE-022-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3553,7 +3553,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1133462/download",
+      "songUrl": "audio/DE-AVE-023.mp3",
       "songCredit": "XC1133462 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tschett – tet-tet (im Flug)",
       "acousticDescription": "Ruf höher als Haussperling, Flugruf „tet-tet“.",
@@ -3561,7 +3561,7 @@
         2,
         6
       ],
-      "callUrl": "https://xeno-canto.org/1133464/download"
+      "callUrl": "audio/DE-AVE-023-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3688,7 +3688,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/932071/download",
+      "songUrl": "audio/DE-AVE-024.mp3",
       "songCredit": "XC932071 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "gleichmäßiges Plätschern wie ein Bach",
       "acousticDescription": "Langer, gleichmäßig plaudernder, tiefer Gesang ohne Überschlag.",
@@ -3965,7 +3965,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1103429/download",
+      "songUrl": "audio/DE-AVE-026.mp3",
       "songCredit": "XC1103429 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "zilp-zalp-zelp-zilp",
       "acousticDescription": "Monoton im Wechsel vorgetragene Silben „zilp-zalp“; Ruf „huid“.",
@@ -3973,7 +3973,7 @@
         3,
         8
       ],
-      "callUrl": "https://xeno-canto.org/746804/download"
+      "callUrl": "audio/DE-AVE-026-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4098,7 +4098,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1187288/download",
+      "songUrl": "audio/DE-AVE-027.mp3",
       "songCredit": "XC1187288 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "weich abfallende Tonleiter – „hüid“",
       "acousticDescription": "Weiche, melancholisch abfallende Strophe; Ruf zweisilbig „hüid“.",
@@ -4106,7 +4106,7 @@
         3,
         8
       ],
-      "callUrl": "https://xeno-canto.org/741851/download"
+      "callUrl": "audio/DE-AVE-027-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4232,7 +4232,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1137304/download",
+      "songUrl": "audio/DE-AVE-028.mp3",
       "songCredit": "XC1137304 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tiri-tiri-tiri tschiripp-tschiripp",
       "acousticDescription": "Gleichmäßig rhythmisches, knarrendes Schwätzen, jedes Motiv 2–3-mal.",
@@ -4240,7 +4240,7 @@
         2,
         7
       ],
-      "callUrl": "https://xeno-canto.org/491657/download"
+      "callUrl": "audio/DE-AVE-028-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4359,7 +4359,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1073280/download",
+      "songUrl": "audio/DE-AVE-029.mp3",
       "songCredit": "XC1073280 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "Imitationskonzert mit „zi-zäh“-Einschüben",
       "acousticDescription": "Schneller, sehr variabler Gesang mit Imitationen (z. B. Rauchschwalbe, Kohlmeise) und nasalen „zi-zäh“.",
@@ -4367,7 +4367,7 @@
         2,
         8
       ],
-      "callUrl": "https://xeno-canto.org/738990/download"
+      "callUrl": "audio/DE-AVE-029-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4504,7 +4504,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/530807/download",
+      "songUrl": "audio/DE-AVE-030.mp3",
       "songCredit": "XC530807 · Jarek Matusiak · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "krah-krah-krah",
       "acousticDescription": "Raue, harte, meist drei- bis viermal gereihte Rufe.",
@@ -4512,7 +4512,7 @@
         0.5,
         4
       ],
-      "callUrl": "https://xeno-canto.org/1053150/download"
+      "callUrl": "audio/DE-AVE-030-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4645,7 +4645,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/929702/download",
+      "songUrl": "audio/DE-AVE-031.mp3",
       "songCredit": "XC929702 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "korrk – klong",
       "acousticDescription": "Tiefes, sonores „korrk“ und glockenartige Laute.",
@@ -4785,7 +4785,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1043581/download",
+      "songUrl": "audio/DE-AVE-032.mp3",
       "songCredit": "XC1043581 · Johannes Worona · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "schäk-schäk-schäk",
       "acousticDescription": "Lautes, schnelles Schackern.",
@@ -4793,7 +4793,7 @@
         1,
         5
       ],
-      "callUrl": "https://xeno-canto.org/1166978/download"
+      "callUrl": "audio/DE-AVE-032-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4930,7 +4930,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1075235/download",
+      "songUrl": "audio/DE-AVE-033.mp3",
       "songCredit": "XC1075235 · Lars Lachmann · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "rätsch!",
       "acousticDescription": "Rauer Warnruf „rätsch“, imitiert häufig Mäusebussard.",
@@ -4938,7 +4938,7 @@
         0.5,
         5
       ],
-      "callUrl": "https://xeno-canto.org/1174996/download"
+      "callUrl": "audio/DE-AVE-033-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5070,7 +5070,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/786964/download",
+      "songUrl": "audio/DE-AVE-034.mp3",
       "songCredit": "XC786964 · Johannes Worona · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kja – kjack",
       "acousticDescription": "Helles, kurzes „kja“.",
@@ -5232,7 +5232,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1043386/download",
+      "songUrl": "audio/DE-AVE-035.mp3",
       "songCredit": "XC1043386 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "zwitschern mit schnarrendem Endknoten – „witt-witt“",
       "acousticDescription": "Lebhaftes Zwitschern mit eingeschobenem Schnarren; Ruf „witt“.",
@@ -5240,7 +5240,7 @@
         2,
         8
       ],
-      "callUrl": "https://xeno-canto.org/1043387/download"
+      "callUrl": "audio/DE-AVE-035-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5368,7 +5368,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1175786/download",
+      "songUrl": "audio/DE-AVE-036.mp3",
       "songCredit": "XC1175786 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "prrt – prrt",
       "acousticDescription": "Ruf kurzes „prrt“; Gesang leises Zwitschern.",
@@ -5376,7 +5376,7 @@
         2,
         7
       ],
-      "callUrl": "https://xeno-canto.org/747155/download"
+      "callUrl": "audio/DE-AVE-036-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5534,7 +5534,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/659807/download",
+      "songUrl": "audio/DE-AVE-037.mp3",
       "songCredit": "XC659807 · Micha Luhn · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "ziwitt",
       "acousticDescription": "Ruf zweisilbig „ziwitt“; Gesang lebhaftes Zwitschern.",
@@ -5542,7 +5542,7 @@
         3,
         8
       ],
-      "callUrl": "https://xeno-canto.org/815975/download"
+      "callUrl": "audio/DE-AVE-037-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5701,7 +5701,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1104717/download",
+      "songUrl": "audio/DE-AVE-038.mp3",
       "songCredit": "XC1104717 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "wie-wie-wie-wie hab ich dich liiieb",
       "acousticDescription": "Reihe gleicher Töne mit gedehntem Schlusston.",
@@ -5709,7 +5709,7 @@
         3,
         8
       ],
-      "callUrl": "https://xeno-canto.org/1092913/download"
+      "callUrl": "audio/DE-AVE-038-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6047,7 +6047,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1092225/download",
+      "songUrl": "audio/DE-AVE-040.mp3",
       "songCredit": "XC1092225 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "pfeifendes Schwätzen mit Imitationen, „wiu“",
       "acousticDescription": "Schwätzend-pfeifender Gesang mit Imitationen (Pirol, Bussard, Handy).",
@@ -6055,7 +6055,7 @@
         1,
         8
       ],
-      "callUrl": "https://xeno-canto.org/996283/download"
+      "callUrl": "audio/DE-AVE-040-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6181,7 +6181,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1094212/download",
+      "songUrl": "audio/DE-AVE-041.mp3",
       "songCredit": "XC1094212 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tirilierende Endlosstrophe",
       "acousticDescription": "Minutenlanges, trillerndes Tirilieren im Steig- und Schwebeflug.",
@@ -6318,7 +6318,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1075414/download",
+      "songUrl": "audio/DE-AVE-042.mp3",
       "songCredit": "XC1075414 · Lars Lachmann · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "schmettern mit Triller – „zerrrr“",
       "acousticDescription": "Sehr laute, schmetternde Strophe mit Trillern; Warnruf „zerrrr“.",
@@ -6326,7 +6326,7 @@
         3,
         9
       ],
-      "callUrl": "https://xeno-canto.org/872888/download"
+      "callUrl": "audio/DE-AVE-042-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6456,7 +6456,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/983181/download",
+      "songUrl": "audio/DE-AVE-043.mp3",
       "songCredit": "XC983181 · Jorge Leitão · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "hastiges Plätschern – „tiih“",
       "acousticDescription": "Hohe, hastig plätschernde Strophe ohne Höhepunkt.",
@@ -6464,7 +6464,7 @@
         3,
         9
       ],
-      "callUrl": "https://xeno-canto.org/761839/download"
+      "callUrl": "audio/DE-AVE-043-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6591,7 +6591,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1185222/download",
+      "songUrl": "audio/DE-AVE-044.mp3",
       "songCredit": "XC1185222 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "twit-twit / wiwiwiwi",
       "acousticDescription": "Laute Pfiffe „twit“, auch schnelle Reihen „wiwiwiwi“.",
@@ -6599,7 +6599,7 @@
         1.5,
         6
       ],
-      "callUrl": "https://xeno-canto.org/1089127/download"
+      "callUrl": "audio/DE-AVE-044-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6726,7 +6726,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/700488/download",
+      "songUrl": "audio/DE-AVE-045.mp3",
       "songCredit": "XC700488 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "ti-ti-ti-terroit",
       "acousticDescription": "Kurze, rhythmische Strophe mit Schnörkel; Ruf durchdringend „tiit“.",
@@ -6734,7 +6734,7 @@
         4,
         9
       ],
-      "callUrl": "https://xeno-canto.org/777048/download"
+      "callUrl": "audio/DE-AVE-045-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6887,7 +6887,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/384549/download",
+      "songUrl": "audio/DE-AVE-046.mp3",
       "songCredit": "XC384549 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "sisisisi – sehr hoch",
       "acousticDescription": "Sehr hohe, rhythmische Strophe mit Endschnörkel; für ältere Menschen oft unhörbar.",
@@ -6895,7 +6895,7 @@
         6,
         10
       ],
-      "callUrl": "https://xeno-canto.org/712109/download"
+      "callUrl": "audio/DE-AVE-046-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -7072,7 +7072,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/799948/download",
+      "songUrl": "audio/DE-AVE-047.mp3",
       "songCredit": "XC799948 · Franck Hollander · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tschäk – gepresstes Schwätzen",
       "acousticDescription": "Ruf hartes „tschäk“; leiser Gesang mit Imitationen.",
@@ -7080,7 +7080,7 @@
         2,
         7
       ],
-      "callUrl": "https://xeno-canto.org/926769/download"
+      "callUrl": "audio/DE-AVE-047-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -7203,7 +7203,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/661936/download",
+      "songUrl": "audio/DE-AVE-048.mp3",
       "songCredit": "XC661936 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "zieh – tk-tk",
       "acousticDescription": "Ruf dünnes „zieh“, Warnruf „zieh-tk-tk“; Gesang unscheinbar.",
@@ -7363,7 +7363,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/787396/download",
+      "songUrl": "audio/DE-AVE-049.mp3",
       "songCredit": "XC787396 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "zississ",
       "acousticDescription": "Ruf scharf metallisch „zississ“.",
@@ -7507,7 +7507,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1019332/download",
+      "songUrl": "audio/DE-AVE-050.mp3",
       "songCredit": "XC1019332 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "hiääh",
       "acousticDescription": "Miauendes „hiääh“, oft von Eichelhäher imitiert.",
@@ -7639,7 +7639,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/891740/download",
+      "songUrl": "audio/DE-AVE-051.mp3",
       "songCredit": "XC891740 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "hijüüü-hi-hi-hi",
       "acousticDescription": "Wiehernde, gedehnte Pfeifrufe.",
@@ -7769,7 +7769,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1106035/download",
+      "songUrl": "audio/DE-AVE-052.mp3",
       "songCredit": "XC1106035 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "hiä-hihihi",
       "acousticDescription": "Wiehernder Triller, weniger gedehnt als beim Rotmilan.",
@@ -7939,7 +7939,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1075227/download",
+      "songUrl": "audio/DE-AVE-053.mp3",
       "songCredit": "XC1075227 · Lars Lachmann · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "gik-gik-gik",
       "acousticDescription": "Heftige Rufreihen am Horst.",
@@ -7947,7 +7947,7 @@
         1,
         5
       ],
-      "callUrl": "https://xeno-canto.org/756188/download"
+      "callUrl": "audio/DE-AVE-053-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -8115,7 +8115,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/721201/download",
+      "songUrl": "audio/DE-AVE-054.mp3",
       "songCredit": "XC721201 · Franz Lindinger · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kjikjikji",
       "acousticDescription": "Schnelle Rufreihen am Horst.",
@@ -8123,7 +8123,7 @@
         1.5,
         5
       ],
-      "callUrl": "https://xeno-canto.org/1176994/download"
+      "callUrl": "audio/DE-AVE-054-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -8289,7 +8289,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1158092/download",
+      "songUrl": "audio/DE-AVE-055.mp3",
       "songCredit": "XC1158092 · Johannes Dag Mayer · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kikikiki",
       "acousticDescription": "Hohe Rufreihen „kikiki“.",
@@ -8489,7 +8489,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/133325/download",
+      "songUrl": "audio/DE-AVE-056.mp3",
       "songCredit": "XC133325 · Lars Lachmann · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/3.0/",
       "mnemonic": "kek-kek-kek",
       "acousticDescription": "Harte Rufreihen „kek-kek“.",
@@ -8497,7 +8497,7 @@
         1,
         5
       ],
-      "callUrl": "https://xeno-canto.org/437532/download"
+      "callUrl": "audio/DE-AVE-056-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -8661,7 +8661,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/784475/download",
+      "songUrl": "audio/DE-AVE-057.mp3",
       "songCredit": "XC784475 · Stein Ø. Nilsen · Norway · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kjü-kjü-kjü",
       "acousticDescription": "Bellende Rufreihen.",
@@ -8669,7 +8669,7 @@
         1,
         4
       ],
-      "callUrl": "https://xeno-canto.org/1086857/download"
+      "callUrl": "audio/DE-AVE-057-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -8820,7 +8820,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/636318/download",
+      "songUrl": "audio/DE-AVE-058.mp3",
       "songCredit": "XC636318 · Jarek Matusiak · Poland · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "kjie",
       "acousticDescription": "Ruf hoch; Balz „kwie-ä“.",
@@ -8828,7 +8828,7 @@
         1,
         4
       ],
-      "callUrl": "https://xeno-canto.org/1133142/download"
+      "callUrl": "audio/DE-AVE-058-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -8982,7 +8982,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1080797/download",
+      "songUrl": "audio/DE-AVE-059.mp3",
       "songCredit": "XC1080797 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "huuu – hu – huhuhuuu / kuwitt",
       "acousticDescription": "Tremolierender Reviergesang des ♂ und „kuwitt“ des ♀.",
@@ -8990,7 +8990,7 @@
         0.5,
         3
       ],
-      "callUrl": "https://xeno-canto.org/1074412/download"
+      "callUrl": "audio/DE-AVE-059-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -9149,7 +9149,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/737571/download",
+      "songUrl": "audio/DE-AVE-060.mp3",
       "songCredit": "XC737571 · W. Agster · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "huh – huh (gedämpft, alle 2–3 s)",
       "acousticDescription": "Dumpfes, gleichmäßiges „huh“.",
@@ -9283,7 +9283,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1070934/download",
+      "songUrl": "audio/DE-AVE-061.mp3",
       "songCredit": "XC1070934 · Erik Eckstein · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "chrrrüüh – kreischen",
       "acousticDescription": "Kreischendes, schnarchendes „chrrrüh“.",
@@ -9291,7 +9291,7 @@
         1,
         10
       ],
-      "callUrl": "https://xeno-canto.org/1084375/download"
+      "callUrl": "audio/DE-AVE-061-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -9418,7 +9418,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/779442/download",
+      "songUrl": "audio/DE-AVE-062.mp3",
       "songCredit": "XC779442 · Stephan Börnecke · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "u-hu (tief)",
       "acousticDescription": "Tiefer Ruf „buho“, weit hörbar.",
@@ -9426,7 +9426,7 @@
         0.2,
         1
       ],
-      "callUrl": "https://xeno-canto.org/1024306/download"
+      "callUrl": "audio/DE-AVE-062-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -9553,7 +9553,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/815734/download",
+      "songUrl": "audio/DE-AVE-063.mp3",
       "songCredit": "XC815734 · Franz Lindinger · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "guhk – kiwitt",
       "acousticDescription": "Klagendes „guhk“ und „kiwitt“.",
@@ -9742,7 +9742,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1075748/download",
+      "songUrl": "audio/DE-AVE-064.mp3",
       "songCredit": "XC1075748 · Lars Lachmann · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kix – Trommeln",
       "acousticDescription": "Ruf hartes „kix“; kurzer Trommelwirbel.",
@@ -9750,7 +9750,7 @@
         1,
         6
       ],
-      "callUrl": "https://xeno-canto.org/1167003/download"
+      "callUrl": "audio/DE-AVE-064-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -9903,7 +9903,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/980211/download",
+      "songUrl": "audio/DE-AVE-065.mp3",
       "songCredit": "XC980211 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "klü-klü-klü (Lachen)",
       "acousticDescription": "Lautes lachendes „klüklüklü“.",
@@ -9911,7 +9911,7 @@
         1,
         4
       ],
-      "callUrl": "https://xeno-canto.org/795519/download"
+      "callUrl": "audio/DE-AVE-065-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -10063,7 +10063,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/872280/download",
+      "songUrl": "audio/DE-AVE-066.mp3",
       "songCredit": "XC872280 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "krrü-krrü / kliöh",
       "acousticDescription": "Flugruf „krrü-krrü“, Sitzruf „kliöh“; lauter Trommelwirbel.",
@@ -10071,7 +10071,7 @@
         0.5,
         4
       ],
-      "callUrl": "https://xeno-canto.org/901958/download"
+      "callUrl": "audio/DE-AVE-066-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -10199,7 +10199,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/999134/download",
+      "songUrl": "audio/DE-AVE-067.mp3",
       "songCredit": "XC999134 · Lars · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "gäk-gäk-gäk (quäkend)",
       "acousticDescription": "Quäkende Reihen, selten Trommeln.",
@@ -10207,7 +10207,7 @@
         1,
         4
       ],
-      "callUrl": "https://xeno-canto.org/1089287/download"
+      "callUrl": "audio/DE-AVE-067-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -10368,7 +10368,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/433108/download",
+      "songUrl": "audio/DE-AVE-068.mp3",
       "songCredit": "XC433108 · Aladdin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "quaak (♀) / räb (♂)",
       "acousticDescription": "♀ lautes „quaak“, ♂ leises „räb“.",
@@ -10534,7 +10534,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1085464/download",
+      "songUrl": "audio/DE-AVE-069.mp3",
       "songCredit": "XC1085464 · Timo Roeke · Netherlands · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kerr (♀)",
       "acousticDescription": "Knarrendes „kerr“.",
@@ -10542,7 +10542,7 @@
         0.5,
         3
       ],
-      "callUrl": "https://xeno-canto.org/1189631/download"
+      "callUrl": "audio/DE-AVE-069-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -10698,7 +10698,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/368567/download",
+      "songUrl": "audio/DE-AVE-070.mp3",
       "songCredit": "XC368567 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "ärr",
       "acousticDescription": "Knarrende Laute.",
@@ -10862,7 +10862,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1168469/download",
+      "songUrl": "audio/DE-AVE-071.mp3",
       "songCredit": "XC1168469 · Stanislas Wroza · Finland · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "krick",
       "acousticDescription": "Hohes „krick“.",
@@ -10870,7 +10870,7 @@
         1,
         4
       ],
-      "callUrl": "https://xeno-canto.org/1167197/download"
+      "callUrl": "audio/DE-AVE-071-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -11063,7 +11063,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/797609/download",
+      "songUrl": "audio/DE-AVE-072.mp3",
       "songCredit": "XC797609 · Jorge Leitão · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "wuuwuu (Flügel)",
       "acousticDescription": "Zischen; singendes Fluggeräusch.",
@@ -11202,7 +11202,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1103968/download",
+      "songUrl": "audio/DE-AVE-073.mp3",
       "songCredit": "XC1103968 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "ang-ang-ang",
       "acousticDescription": "Laute Rufe wie Hausgans.",
@@ -11364,7 +11364,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1043616/download",
+      "songUrl": "audio/DE-AVE-074.mp3",
       "songCredit": "XC1043616 · Lars Burnus · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kjü-kjü (hoch)",
       "acousticDescription": "Höhere Rufe als Graugans.",
@@ -11542,7 +11542,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1134998/download",
+      "songUrl": "audio/DE-AVE-075.mp3",
       "songCredit": "XC1134998 · Stanislas Wroza · Greece · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "krrr-ök",
       "acousticDescription": "Raue Rufe.",
@@ -11550,7 +11550,7 @@
         0.5,
         3
       ],
-      "callUrl": "https://xeno-canto.org/1198567/download"
+      "callUrl": "audio/DE-AVE-075-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -11676,7 +11676,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1093939/download",
+      "songUrl": "audio/DE-AVE-076.mp3",
       "songCredit": "XC1093939 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "bibibibi (Triller)",
       "acousticDescription": "Wiehernder Triller.",
@@ -11684,7 +11684,7 @@
         1,
         5
       ],
-      "callUrl": "https://xeno-canto.org/669669/download"
+      "callUrl": "audio/DE-AVE-076-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -11845,7 +11845,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1097651/download",
+      "songUrl": "audio/DE-AVE-077.mp3",
       "songCredit": "XC1097651 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "pix / köw",
       "acousticDescription": "Explosives „pix“.",
@@ -12009,7 +12009,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/912011/download",
+      "songUrl": "audio/DE-AVE-078.mp3",
       "songCredit": "XC912011 · Bastian Forkel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kürrk",
       "acousticDescription": "Ruf „kürrk“.",
@@ -12173,7 +12173,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/637494/download",
+      "songUrl": "audio/DE-AVE-079.mp3",
       "songCredit": "XC637494 · Regina Eidner · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "grru-grru (Trompeten)",
       "acousticDescription": "Trompetende Duettrufe.",
@@ -12181,7 +12181,7 @@
         0.3,
         3
       ],
-      "callUrl": "https://xeno-canto.org/1094236/download"
+      "callUrl": "audio/DE-AVE-079-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -12332,7 +12332,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1094240/download",
+      "songUrl": "audio/DE-AVE-080.mp3",
       "songCredit": "XC1094240 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kiewitt",
       "acousticDescription": "Ruf „kie-witt“.",
@@ -12467,7 +12467,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/76241/download",
+      "songUrl": "audio/DE-AVE-081.mp3",
       "songCredit": "XC76241 · Volker Arnold · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/2.5/",
       "mnemonic": "kliep",
       "acousticDescription": "Lautes „kliep“.",
@@ -12475,7 +12475,7 @@
         1,
         5
       ],
-      "callUrl": "https://xeno-canto.org/943812/download"
+      "callUrl": "audio/DE-AVE-081-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -12603,7 +12603,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/379284/download",
+      "songUrl": "audio/DE-AVE-082.mp3",
       "songCredit": "XC379284 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tlüih",
       "acousticDescription": "Flötende Rufe.",
@@ -12611,7 +12611,7 @@
         1,
         4
       ],
-      "callUrl": "https://xeno-canto.org/379402/download"
+      "callUrl": "audio/DE-AVE-082-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -12740,7 +12740,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/922572/download",
+      "songUrl": "audio/DE-AVE-083.mp3",
       "songCredit": "XC922572 · Markus Jacobs · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "ätsch / Meckern",
       "acousticDescription": "Ruf „ätsch“.",
@@ -12868,7 +12868,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1106059/download",
+      "songUrl": "audio/DE-AVE-084.mp3",
       "songCredit": "XC1106059 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "piu",
       "acousticDescription": "Ruf „piu“.",
@@ -13056,7 +13056,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/637819/download",
+      "songUrl": "audio/DE-AVE-085.mp3",
       "songCredit": "XC637819 · Regina Eidner · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kriääh",
       "acousticDescription": "Raues „kriääh“.",
@@ -13245,7 +13245,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1196001/download",
+      "songUrl": "audio/DE-AVE-086.mp3",
       "songCredit": "XC1196001 · Johannes Worona · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kjau-kjau (Lachen)",
       "acousticDescription": "Lautes Lachen.",
@@ -13374,7 +13374,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/143034/download",
+      "songUrl": "audio/DE-AVE-087.mp3",
       "songCredit": "XC143034 · Golo Peters · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/3.0/",
       "mnemonic": "kirri-ääh",
       "acousticDescription": "Raue Rufe.",
@@ -13530,7 +13530,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1103936/download",
+      "songUrl": "audio/DE-AVE-088.mp3",
       "songCredit": "XC1103936 · Petter Westberg · Sweden · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "Klappern",
       "acousticDescription": "Klappern mit dem Schnabel.",
@@ -13538,7 +13538,7 @@
         0.5,
         4
       ],
-      "callUrl": "https://xeno-canto.org/922887/download"
+      "callUrl": "audio/DE-AVE-088-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -13661,7 +13661,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/421071/download",
+      "songUrl": "audio/DE-AVE-089.mp3",
       "songCredit": "XC421071 · Livon · Estonia · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "selten Rufe",
       "acousticDescription": "Wenige Rufe.",
@@ -13669,7 +13669,7 @@
         0.5,
         3
       ],
-      "callUrl": "https://xeno-canto.org/999435/download"
+      "callUrl": "audio/DE-AVE-089-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -13832,7 +13832,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/741306/download",
+      "songUrl": "audio/DE-AVE-090.mp3",
       "songCredit": "XC741306 · NEVILLE MADON · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kräik",
       "acousticDescription": "Raue Rufe.",
@@ -14004,7 +14004,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/921160/download",
+      "songUrl": "audio/DE-AVE-091.mp3",
       "songCredit": "XC921160 · Beatrix Saadi-Varchmin · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "grrr",
       "acousticDescription": "Grollende Laute.",
@@ -14143,7 +14143,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/380502/download",
+      "songUrl": "audio/DE-AVE-092.mp3",
       "songCredit": "XC380502 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "gru-guu-gu-gu",
       "acousticDescription": "Gurrende Rufe.",
@@ -14151,7 +14151,7 @@
         0.3,
         1
       ],
-      "callUrl": "https://xeno-canto.org/1011624/download"
+      "callUrl": "audio/DE-AVE-092-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -14283,7 +14283,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/378736/download",
+      "songUrl": "audio/DE-AVE-093.mp3",
       "songCredit": "XC378736 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "gu-guu-gu",
       "acousticDescription": "Dreisilbiges Gurren.",
@@ -14411,7 +14411,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/664104/download",
+      "songUrl": "audio/DE-AVE-094.mp3",
       "songCredit": "XC664104 · Markus Jacobs · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "turrrr",
       "acousticDescription": "Schnurrende Rufe.",
@@ -14562,7 +14562,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/508594/download",
+      "songUrl": "audio/DE-AVE-095.mp3",
       "songCredit": "XC508594 · Mathieu Waldeck · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "kirr-ek",
       "acousticDescription": "Kratziges „kirr-ek“.",
@@ -14723,7 +14723,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1137297/download",
+      "songUrl": "audio/DE-AVE-096.mp3",
       "songCredit": "XC1137297 · Jens Schöller · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "gö-gock",
       "acousticDescription": "Krähender Ruf.",
@@ -14731,7 +14731,7 @@
         0.5,
         4
       ],
-      "callUrl": "https://xeno-canto.org/724794/download"
+      "callUrl": "audio/DE-AVE-096-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -14905,7 +14905,7 @@
       ]
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/910347/download",
+      "songUrl": "audio/DE-AVE-097.mp3",
       "songCredit": "XC910347 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "ku-kuck",
       "acousticDescription": "Ruf „ku-kuck“.",
@@ -15063,7 +15063,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/581603/download",
+      "songUrl": "audio/DE-AVE-098.mp3",
       "songCredit": "XC581603 · Regina Eidner · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "tiit",
       "acousticDescription": "Hoher Pfiff „tiit“.",
@@ -15071,7 +15071,7 @@
         3,
         8
       ],
-      "callUrl": "https://xeno-canto.org/1016585/download"
+      "callUrl": "audio/DE-AVE-098-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -15192,7 +15192,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/331848/download",
+      "songUrl": "audio/DE-AVE-099.mp3",
       "songCredit": "XC331848 · Timo Schnabel · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "mnemonic": "srii",
       "acousticDescription": "Schrille Rufe.",
@@ -15200,7 +15200,7 @@
         3,
         8
       ],
-      "callUrl": "https://xeno-canto.org/577759/download"
+      "callUrl": "audio/DE-AVE-099-call.mp3"
     },
     "verification": {
       "taxonomy": "gbif",
@@ -15319,7 +15319,7 @@
       }
     },
     "audio": {
-      "songUrl": "https://xeno-canto.org/1133785/download",
+      "songUrl": "audio/DE-AVE-100.mp3",
       "songCredit": "XC1133785 · Bodo Sonnenburg · Germany · Qualität A · Lizenz https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "mnemonic": "up-up-up",
       "acousticDescription": "Dumpfes „up-up-up“.",
