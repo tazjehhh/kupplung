@@ -1,27 +1,52 @@
+import Link from "next/link";
 import { GROUPS, type GroupId } from "@/lib/types";
 import { ALL_SPECIES, countByGroup } from "@/lib/species";
 
+const MAIN = [
+  { href: "/karteikarten", icon: "🗂", title: "Lernen", text: "Karteikarten mit Foto, Merkmalen und Stimme – die App merkt sich, was du schon kannst." },
+  { href: "/quiz", icon: "❓", title: "Quiz spielen", text: "Erkennst du die Art? Bilder, Vogelstimmen, Hinweise – mit Punkten." },
+  { href: "/archiv", icon: "🔎", title: "Arten ansehen", text: "Alle Arten mit Fotos, Steckbrief und Verwechslungsgefahr durchstöbern." },
+] as const;
+const MORE = [
+  { href: "/leuchttisch", title: "Vergleichen", text: "Bis zu 4 Arten nebeneinander legen" },
+  { href: "/labor", title: "Labor", text: "Lupe, Größenvergleich, Klang-Analyse" },
+  { href: "/baum", title: "Stammbaum", text: "Wer ist mit wem verwandt?" },
+  { href: "/tagebuch", title: "Tagebuch", text: "Eigene Notizen und Sichtungen" },
+] as const;
+
 export default function Home() {
   const counts = countByGroup(ALL_SPECIES);
-  const total = Object.values(GROUPS).reduce((a, g) => a + g.target, 0);
   return (
-    <div className="space-y-10">
+    <div className="space-y-8">
       <section>
-        <span className="stamp">Phase 1 · Fundament</span>
-        <h1 className="font-display mt-4 text-4xl font-semibold text-primary md:text-5xl">Naturkabinett</h1>
-        <p className="mt-3 max-w-2xl text-soft">
-          Zwischen Wunderkammer und Biolabor: {total} Arten Deutschlands erforschen, vergleichen und sicher bestimmen lernen.
-        </p>
+        <h1 className="font-display text-4xl font-semibold text-primary md:text-5xl">Hallo! 🌿</h1>
+        <p className="mt-2 max-w-2xl text-soft">Lerne {ALL_SPECIES.length} Tier- und Pflanzenarten Deutschlands kennen. Was möchtest du tun?</p>
       </section>
-      <section aria-label="Organismengruppen" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {(Object.keys(GROUPS) as GroupId[]).map((g) => (
-          <article key={g} className="card p-4">
-            <h2 className="font-display text-2xl text-primary">{GROUPS[g].label}</h2>
-            <p className="latin text-soft">{GROUPS[g].latin}</p>
-            <p className="mono mt-3 text-xs text-accent">{counts[g]} / {GROUPS[g].target} dokumentiert</p>
-            <div className="mt-2 h-1 bg-line"><div className="h-full bg-accent" style={{ width: `${(counts[g] / GROUPS[g].target) * 100}%` }} /></div>
-          </article>
-        ))}
+      <section className="grid gap-3 md:grid-cols-3" aria-label="Hauptfunktionen">
+        {MAIN.map((m) => (
+          <Link key={m.href} href={m.href} className="card flex items-center gap-4 p-4 hover:border-accent active:scale-[.99]">
+            <span className="text-4xl" aria-hidden>{m.icon}</span>
+            <span><span className="font-display block text-2xl text-primary">{m.title}</span><span className="text-sm text-soft">{m.text}</span></span>
+          </Link>))}
+      </section>
+      <section aria-label="Organismengruppen">
+        <h2 className="font-display mb-2 text-2xl text-primary">Nach Gruppe stöbern</h2>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+          {(Object.keys(GROUPS) as GroupId[]).filter((g) => counts[g]).map((g) => (
+            <Link key={g} href={`/archiv/?g=${g}`} className="card flex min-h-16 flex-col justify-center px-3 py-2 hover:border-accent">
+              <span className="font-display text-lg leading-tight text-primary">{GROUPS[g].label}</span>
+              <span className="mono text-[11px] text-soft">{counts[g]} Arten</span>
+            </Link>))}
+        </div>
+      </section>
+      <section aria-label="Weitere Werkzeuge">
+        <h2 className="font-display mb-2 text-2xl text-primary">Weitere Werkzeuge</h2>
+        <div className="grid grid-cols-2 gap-2 md:grid-cols-4">
+          {MORE.map((m) => (
+            <Link key={m.href} href={m.href} className="card min-h-20 p-3 hover:border-accent">
+              <span className="font-display block text-lg text-primary">{m.title}</span><span className="text-xs text-soft">{m.text}</span>
+            </Link>))}
+        </div>
       </section>
     </div>
   );

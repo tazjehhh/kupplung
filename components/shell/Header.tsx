@@ -4,14 +4,15 @@ import { usePathname } from "next/navigation";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV = [
-  ["/archiv", "Archiv", "Archiv"], ["/leuchttisch", "Leuchttisch", "Tisch"], ["/baum", "Baum des Lebens", "Baum"],
-  ["/karteikarten", "Karteikarten", "Karten"], ["/quiz", "Quiz", "Quiz"], ["/tagebuch", "Feld-Tagebuch", "Tagebuch"],
+  ["/archiv", "Arten"], ["/karteikarten", "Lernen"], ["/quiz", "Quiz"], ["/leuchttisch", "Vergleichen"],
+  ["/labor", "Labor"], ["/baum", "Stammbaum"], ["/tagebuch", "Tagebuch"],
 ] as const;
+const TABS = [["/", "Start", "⌂"], ["/archiv", "Arten", "🔎"], ["/karteikarten", "Lernen", "🗂"], ["/quiz", "Quiz", "❓"], ["/tagebuch", "Notizen", "✎"]] as const;
 
 /** Desktop: Kopfleiste mit Navigation. Mobil: schlanker Kopf + Tab-Leiste unten (Daumen-Navigation). */
 export function Header() {
   const path = usePathname();
-  const cur = (h: string) => (path.startsWith(h) ? "page" : undefined);
+  const cur = (h: string) => ((h === "/" ? path === "/" : path.startsWith(h)) ? "page" : undefined);
   return (
     <>
       <header className="sticky top-0 z-20 border-b border-line bg-bg/90 backdrop-blur">
@@ -28,11 +29,12 @@ export function Header() {
         </div>
       </header>
       <nav aria-label="Hauptnavigation (mobil)"
-        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-6 border-t border-line bg-surface/95 backdrop-blur md:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-surface/95 backdrop-blur md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
-        {NAV.map(([href, , short]) => (
+        {TABS.map(([href, label, icon]) => (
           <Link key={href} href={href} aria-current={cur(href)}
-            className="mono flex min-h-14 items-center justify-center text-[0.62rem] uppercase tracking-wide text-soft aria-[current]:text-accent">{short}</Link>))}
+            className="flex min-h-14 flex-col items-center justify-center text-xs text-soft aria-[current]:font-semibold aria-[current]:text-accent">
+            <span className="text-lg leading-none" aria-hidden>{icon}</span>{label}</Link>))}
       </nav>
     </>
   );

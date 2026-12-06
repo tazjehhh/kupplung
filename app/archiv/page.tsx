@@ -18,6 +18,7 @@ export default function Archiv() {
   const [diff, setDiff] = useState(0);
   const [flags, setFlags] = useState({ dimorph: false, audio: false, stages: false });
   const [open, setOpen] = useState(false);
+  useEffect(() => { const g = new URLSearchParams(location.search).get("g"); if (g) setGroup(g as GroupId); }, []);
   const box = useRef<HTMLInputElement>(null);
   useEffect(() => { if (new URLSearchParams(location.search).has("fokus")) box.current?.focus(); }, []);
 

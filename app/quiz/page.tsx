@@ -47,7 +47,7 @@ export default function Quiz() {
   return (
     <div className="space-y-8">
       <header><h1 className="font-display text-3xl text-primary md:text-4xl">Quiz & Übungsmodi</h1>
-        <p className="text-sm text-soft">Adaptiv: schwache Arten kommen häufiger und in wechselnder Modalität. Tastatur: 1–4 antworten, Enter weiter.</p></header>
+        <p className="text-sm text-soft">Einfach unten ein Quiz antippen. Arten, die du verwechselst, kommen öfter dran.</p></header>
 
       <section className="card space-y-3 p-4">
         <h2 className="font-display text-xl">Einstellungen</h2>

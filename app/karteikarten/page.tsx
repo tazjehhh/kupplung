@@ -62,10 +62,10 @@ export default function Karteikarten() {
     <div className="space-y-6">
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="font-display text-3xl text-primary md:text-4xl">Karteikarten-Studio</h1>
-          <p className="text-sm text-soft">Spaced Repetition nach FSRS · Tastatur: Leertaste umdrehen, 1–4 bewerten · Mobil: tippen &amp; wischen</p>
+          <h1 className="font-display text-3xl text-primary md:text-4xl">Lernen mit Karteikarten</h1>
+          <p className="text-sm text-soft">Karte antippen zum Umdrehen, dann sagen, wie gut du es wusstest. Die App zeigt dir schwierige Arten öfter.</p>
         </div>
-        <button onClick={() => setEditing((v) => !v)} className={`${btn} border-accent text-accent`}>{editing ? "Abbrechen" : "+ Neues Deck"}</button>
+        <button onClick={() => setEditing((v) => !v)} className={`${btn} border-accent text-accent`}>{editing ? "Abbrechen" : "+ Eigener Stapel"}</button>
       </header>
       {editing && <DeckEditor onCreate={createDeck} />}
       {decks.length === 0 && !editing && <QuickStart onCreate={createDeck} />}
@@ -100,8 +100,8 @@ function QuickStart({ onCreate }: { onCreate: (n: string, ids: string[], t: Card
     .filter((x) => x.ids.length);
   return (
     <section className="card p-4">
-      <h2 className="font-display text-xl">Schnellstart</h2>
-      <p className="text-sm text-soft">Fertige Decks je Organismengruppe (Foto, Merkmale, Deutsch→Latein, Stimme):</p>
+      <h2 className="font-display text-xl">Los geht’s – wähle eine Gruppe</h2>
+      <p className="text-sm text-soft">Tipp: Mit den Vögeln oder Amphibien anfangen. Später kannst du eigene Stapel anlegen.</p>
       <div className="mt-3 flex flex-wrap gap-2">
         {groups.map(({ g, ids }) => (
           <button key={g} onClick={() => onCreate(`Alle ${GROUPS[g].label}`, ids, ["photo→name", "traits→name", "german→latin", "audio→name"])} className={btn}>
