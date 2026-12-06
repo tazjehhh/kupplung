@@ -9,7 +9,6 @@ const MAIN = [
 ] as const;
 const MORE = [
   { href: "/leuchttisch", title: "Vergleichen", text: "Bis zu 4 Arten nebeneinander legen" },
-  { href: "/labor", title: "Labor", text: "Lupe, Größenvergleich, Klang-Analyse" },
   { href: "/baum", title: "Stammbaum", text: "Wer ist mit wem verwandt?" },
   { href: "/tagebuch", title: "Tagebuch", text: "Eigene Notizen und Sichtungen" },
 ] as const;
@@ -41,7 +40,7 @@ export default function Home() {
       </section>
       <section aria-label="Weitere Werkzeuge">
         <h2 className="font-display mb-2 text-2xl text-primary">Weitere Werkzeuge</h2>
-        <div className="grid grid-cols-2 gap-2 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 md:grid-cols-3">
           {MORE.map((m) => (
             <Link key={m.href} href={m.href} className="card min-h-20 p-3 hover:border-accent">
               <span className="font-display block text-lg text-primary">{m.title}</span><span className="text-xs text-soft">{m.text}</span>

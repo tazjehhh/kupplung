@@ -22,7 +22,7 @@ export default function Leuchttisch() {
   return (
     <div className="space-y-6">
       <header><h1 className="font-display text-3xl text-primary md:text-4xl">Leuchttisch</h1>
-        <p className="text-sm text-soft">Bis zu 4 Präparate nebeneinander. Im Dossier mit „+ Leuchttisch“ oder Taste C ablegen.</p></header>
+        <p className="text-sm text-soft">Lege bis zu 4 Arten nebeneinander, um Unterschiede zu sehen. Auf der Seite einer Art „+ Leuchttisch“ antippen.</p></header>
       {list.length < 4 && <div className="max-w-md"><SpeciesPicker exclude={lb.list} onPick={(id) => lb.toggle(id)} label="Präparat auflegen …" /></div>}
       {split && <p className="card p-3 text-sm"><span className="mono text-[10px] text-accent">SYSTEMATIK-ABZWEIGUNG · </span>
         Gemeinsam bis {split.shared ? <><b>{split.shared}</b> <span className="latin">{split.sharedName}</span></> : "zur Domäne"}, getrennt ab <b>{split.splitsAt ?? "–"}</b>.</p>}

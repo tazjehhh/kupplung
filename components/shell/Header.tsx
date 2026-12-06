@@ -4,8 +4,7 @@ import { usePathname } from "next/navigation";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV = [
-  ["/archiv", "Arten"], ["/karteikarten", "Lernen"], ["/quiz", "Quiz"], ["/leuchttisch", "Vergleichen"],
-  ["/labor", "Labor"], ["/baum", "Stammbaum"], ["/tagebuch", "Tagebuch"],
+  ["/archiv", "Arten"], ["/karteikarten", "Lernen"], ["/quiz", "Quiz"], ["/leuchttisch", "Vergleichen"], ["/baum", "Stammbaum"], ["/tagebuch", "Tagebuch"],
 ] as const;
 const TABS = [["/", "Start", "⌂"], ["/archiv", "Arten", "🔎"], ["/karteikarten", "Lernen", "🗂"], ["/quiz", "Quiz", "❓"], ["/tagebuch", "Notizen", "✎"]] as const;
 

@@ -48,7 +48,7 @@ export function Dossier({ s }: { s: Species }) {
         <div className="space-y-6">
           <MorphViewer s={s} />
           {s.audio?.songUrl ? <SpectrogramPlayer src={s.audio.songUrl} label={s.names.german} mnemonic={s.audio.mnemonic} />
-            : s.audio && <div className="card p-3 text-sm"><p className="mono text-[10px] text-soft">BIOAKUSTIK · Aufnahme noch nicht hydratisiert</p>
+            : s.audio && <div className="card p-3 text-sm"><p className="mono text-[10px] text-soft">STIMME · keine Aufnahme vorhanden</p>
               {s.audio.mnemonic && <p className="latin mt-1">„{s.audio.mnemonic}“</p>}<p className="mt-1 text-soft">{s.audio.acousticDescription}</p></div>}
           <section><H>Bestimmung</H>
             <p>{id.summary}</p>

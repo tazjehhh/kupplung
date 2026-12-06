@@ -22,7 +22,7 @@ export function MorphViewer({ s }: { s: Species }) {
   if (!tabs.length) return (
     <div className="card grid aspect-[3/2] place-items-center p-6 text-center">
       <div><p className="font-display text-6xl text-line">{s.names.german[0]}</p>
-        <p className="mono mt-2 text-xs text-soft">Noch kein Foto hydratisiert · scripts/hydrate-media.ts</p></div></div>);
+        <p className="mono mt-2 text-xs text-soft">Noch kein Foto vorhanden</p></div></div>);
   const detail = m.detailImages?.find((d) => d === t?.asset);
   return (
     <div>

@@ -127,7 +127,7 @@ export function MorningConcert({ onExit }: { onExit: () => void }) {
     }));
   };
   useEffect(() => () => { stop(); void ctx.current?.close(); }, []);
-  if (singers.length < 2) return <Shell title="Morgenkonzert" onExit={onExit}><p className="text-sm text-soft">Für das Morgenkonzert werden mindestens zwei Arten mit hydratisierter Aufnahme benötigt. Vogelstimmen werden über Xeno-canto geladen (scripts/hydrate-media.ts mit XC_KEY).</p></Shell>;
+  if (singers.length < 2) return <Shell title="Morgenkonzert" onExit={onExit}><p className="text-sm text-soft">Für das Morgenkonzert werden mindestens zwei Arten mit Tonaufnahme benötigt.</p></Shell>;
   return (
     <Shell title="Morgenkonzert" onExit={onExit} sub="2–3 Arten singen gleichzeitig (Stereo verteilt). Wähle alle aus, die du hörst.">
       <button onClick={() => void start()} className={`${btn} border-accent text-accent`}>{round.length ? "Neues Konzert" : "Konzert starten"}</button>
