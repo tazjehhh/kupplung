@@ -54,7 +54,7 @@ export function makeQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): 
   const why = `${s.names.german} (${s.names.scientific}): ${s.identification.keyDiagnosticTraits.slice(0, 2).join("; ")}.`;
   switch (mode) {
     case "image": return { ...base, prompt: { text: "Welche Art ist das?", image: s.media.primaryImage }, options: opts(), explanation: why };
-    case "zoom": return { ...base, prompt: { text: "Extreme-Zoom: Welche Art? (Herauszoomen kostet Punkte)", image: s.media.primaryImage }, options: opts(), explanation: why };
+    case "zoom": return { ...base, prompt: { text: "Ausschnitt – welche Art?", image: s.media.primaryImage }, options: opts(), explanation: why };
     case "sex": { const male = r() < 0.5; const img = male ? s.media.maleImage! : s.media.femaleImage!;
       return { ...base, prompt: { text: `Welche Art – und dieses Tier ist ein ${male ? "Männchen ♂" : "Weibchen ♀"}?`, image: img }, options: opts(),
         explanation: `${male ? "♂" : "♀"}: ${(male ? s.identification.sexualDimorphism.maleTraits : s.identification.sexualDimorphism.femaleTraits)?.join("; ")}` }; }
@@ -64,7 +64,7 @@ export function makeQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): 
     case "audio": return { ...base, prompt: { text: "Wer singt/ruft hier?", audioUrl: s.audio!.songUrl }, options: shuffle([sp(s), ...distractors(s, pool, 3, r, (x) => !!x.audio?.songUrl).map(sp)], r),
       explanation: `${s.names.german}: ${s.audio!.acousticDescription}${s.audio!.mnemonic ? ` – „${s.audio!.mnemonic}“` : ""}` };
     case "traits": return { ...base, prompt: { text: "Steckbrief – welche Art?", lines: [s.identification.summary.replaceAll(s.names.german, "Diese Art"), ...s.identification.keyDiagnosticTraits].map((l) => redact(l, s)) }, options: opts(), explanation: why };
-    case "hints": return { ...base, prompt: { text: "Wer bin ich? Je früher, desto mehr Punkte.", hints: [
+    case "hints": return { ...base, prompt: { text: "Wer bin ich?", hints: [
       `Ich gehöre zur Klasse ${s.taxonomy.class}, Ordnung ${s.taxonomy.order}.`, `Man findet mich in: ${s.ecology.habitats.join(", ")}.`,
       redact(`${s.ecology.dietOrNutrition} ${s.ecology.ecologicalRole}`, s), `Familie ${s.taxonomy.family}. ${redact(s.identification.keyDiagnosticTraits[0] ?? "", s)}`,
       redact(s.identification.keyDiagnosticTraits.slice(1).join(" · "), s)] }, options: opts(), explanation: why };

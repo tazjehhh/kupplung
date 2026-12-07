@@ -16,7 +16,7 @@ import { TreeWheel } from "@/components/explore/TreeWheel";
 const INDEX = ALL_SPECIES.map((s) => ({ s, t: searchText(s) }));
 const TREE = indexTree(buildTree(ALL_SPECIES));
 const RLS: RedList[] = ["0", "1", "2", "3", "G", "R", "V", "D", "*", "nb", "♦"];
-const sel = "mono min-h-11 border border-line bg-surface px-2 text-xs";
+const sel = "mono min-h-11 rounded-lg border border-line bg-surface px-2 text-xs";
 const PAGE = 60;
 type Prog = ReadonlyMap<string, Progress> | null;
 
@@ -115,6 +115,10 @@ function Explorer({ p, prog }: { p: string | null; prog: Prog }) {
   const nodes = items.filter((i) => i.kind === "node"), spec = items.filter((i) => i.kind === "species");
   return (
     <div>
+      <div role="tablist" aria-label="Ansicht" className="mb-2 grid grid-cols-2 rounded-lg border border-line p-1 text-sm">
+        {(["liste", "rad"] as const).map((v) => <button key={v} role="tab" aria-selected={view === v} onClick={() => pick(v)}
+          className={`min-h-11 rounded-md px-3 transition-colors ${view === v ? "bg-surface text-ink shadow-sm" : "text-soft"}`}>{v === "liste" ? "Liste" : "Baum des Lebens"}</button>)}
+      </div>
       <nav aria-label="Pfad" className="-mx-4 overflow-x-auto px-4">
         <ol className="mono flex min-h-11 w-max items-center gap-1 whitespace-nowrap text-xs">
           <li><Link href={exploreHref()} className={`flex min-h-11 items-center px-1 ${isRoot ? "text-primary" : "text-accent underline"}`}>Alle Arten</Link></li>
@@ -138,10 +142,6 @@ function Explorer({ p, prog }: { p: string | null; prog: Prog }) {
       </header>
       <div className="mt-6 flex items-center justify-between gap-2">
         <h3 className="text-sm text-soft">{nodes.length ? `${LEVEL_DE[(nodes[0] as { node: TaxNode }).node.rank as keyof typeof LEVEL_DE]}: wähle weiter` : "Arten"}</h3>
-        <div role="tablist" aria-label="Ansicht" className="flex rounded-lg border border-line p-0.5 text-sm">
-          {(["liste", "rad"] as const).map((v) => <button key={v} role="tab" aria-selected={view === v} onClick={() => pick(v)}
-            className={`min-h-10 rounded-md px-3 transition-colors ${view === v ? "bg-surface text-ink shadow-sm" : "text-soft"}`}>{v === "liste" ? "Liste" : "Rad"}</button>)}
-        </div>
       </div>
       {view === "rad" ? <div className="mt-2"><TreeWheel node={node} items={items} prog={prog} /></div> : <div className="mt-2 grid gap-2 md:grid-cols-2">
         {nodes.map((i) => i.kind === "node" && <NodeCard key={i.node.rank + i.node.name} n={i.node} prog={prog} />)}
@@ -190,8 +190,8 @@ function Arten() {
       <div className="sticky top-14 z-10 -mx-4 mt-3 bg-bg/95 px-4 py-2 backdrop-blur md:top-16 md:mx-0 md:px-0">
         <div className="flex gap-2">
           <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name, Familie, Merkmal …"
-            aria-label="Suche" className="min-h-11 min-w-0 flex-1 border border-line bg-surface px-3 text-base md:text-sm" />
-          <button onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mono min-h-11 border border-line px-3 text-xs">Filter{active ? ` (${active})` : ""}</button>
+            aria-label="Suche" className="min-h-11 min-w-0 flex-1 rounded-lg border border-line bg-surface px-3 text-base md:text-sm" />
+          <button onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mono min-h-11 rounded-lg border border-line px-3 text-xs">Filter{active ? ` (${active})` : ""}</button>
         </div>
         <div className={`${open ? "flex" : "hidden"} mt-2 flex-wrap gap-2`}>
           <select className={sel} value={group} onChange={(e) => setGroup(e.target.value as GroupId)} aria-label="Gruppe">

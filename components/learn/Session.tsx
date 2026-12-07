@@ -49,7 +49,7 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
     if (!step || chosen) return;
     const c = ctx.current!; const s = step.species; const correct = id === step.q.correctId; const now = Date.now();
     setChosen(id);
-    c.log.push({ id: s.id, kind: step.kind, correct, given: id });
+    c.log.push({ id: s.id, kind: step.kind, correct, given: id, mode: step.q.mode });
     let p: Progress;
     if (step.kind === "pretest") p = correct ? recordAnswer(c.prog.get(s.id), { speciesId: s.id, mode: step.q.mode, correct, now, knewIt: true }) : introduce(s.id, now);
     else {
