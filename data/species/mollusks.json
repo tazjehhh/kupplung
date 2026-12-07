@@ -5230,7 +5230,7 @@
       "species": "undatum"
     },
     "identification": {
-      "summary": "Größte Meeresschnecke der Nordsee mit gewelltem Gehäuse. Laichballen werden oft angespült.",
+      "summary": "Große, häufige Meeresschnecke der Nordsee mit gewelltem Gehäuse. Laichballen werden oft angespült.",
       "keyDiagnosticTraits": [
         "Gehäuse 6–11 cm",
         "Quer- und Spiralwellen",
@@ -5604,9 +5604,8 @@
       },
       "confusionSpecies": [
         {
-          "speciesId": "DE-MOL-043",
-          "speciesName": "Herzmuschel",
-          "distinctionCriteria": "Cerastoderma edule ist gerippt und gewölbt, während Mya arenaria glatt und klaffend ist."
+          "speciesName": "Gestutzte Sandklaffmuschel",
+          "distinctionCriteria": "Mya truncata hat ein hinten wie abgeschnitten wirkendes (gestutztes) Ende und klafft hinten weiter, während Mya arenaria hinten gerundet-oval ist."
         }
       ],
       "taxonSpecificData": {
@@ -5717,7 +5716,7 @@
         "hasDimorphism": true,
         "summary": "Männchen mit kontrastreichem Zebramuster.",
         "maleTraits": [
-          "Zebrastreifen auf Armen"
+          "Zebrastreifen auf Mantel und Kopf"
         ],
         "femaleTraits": [
           "schlichter"
