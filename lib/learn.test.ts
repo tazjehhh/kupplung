@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALL_SPECIES, SPECIES_BY_ID } from "./species";
 import { mulberry } from "./quiz";
-import { introduce, recordAnswer, type Progress } from "./progress";
+import { FACET_OF, introduce, recordAnswer, type Progress } from "./progress";
 import { DONT_KNOW, focusPool, nextStep, type FocusId, type SessionCtx } from "./learn";
 
 const NOW = Date.UTC(2026, 4, 10);
@@ -20,7 +20,7 @@ function play(ctx: SessionCtx, answer: (i: number) => boolean, knows = () => fal
       prog.set(st.species.id, k ? recordAnswer(undefined, { speciesId: st.species.id, mode: "image", correct: true, now: NOW, knewIt: true }) : introduce(st.species.id, NOW));
     } else {
       const ok = answer(i); const wrong = st.q.options.find((o) => o.id !== st.q.correctId)!.id;
-      ctx.log.push({ id: st.species.id, kind: st.kind, correct: ok, given: ok ? st.species.id : wrong });
+      ctx.log.push({ id: st.species.id, kind: st.kind, correct: ok, given: ok ? st.species.id : wrong, mode: st.q.mode });
       prog.set(st.species.id, recordAnswer(prog.get(st.species.id), { speciesId: st.species.id, mode: st.q.mode, correct: ok, now: NOW }));
     }
   }
@@ -57,6 +57,14 @@ describe("Lernrunde", () => {
   });
   it("„Jetzt draußen“ enthält auch Ganzjahresarten im Winter", () => {
     expect(focusPool(ALL_SPECIES, "season", new Map(), 12).length).toBeGreaterThan(150);
+  });
+  it("fragt abwechselnd über Foto, Stimme und Merkmale ab", () => {
+    const prog = new Map<string, Progress>();
+    for (const s of ALL_SPECIES.filter((x) => x.group === "birds").slice(0, 30)) prog.set(s.id, recordAnswer(undefined, { speciesId: s.id, mode: "image", correct: true, now: NOW - 1e10 }));
+    const log = play(ctxFor(prog, "group:birds", true), () => true).filter((l) => l.kind !== "contrast");
+    const facets = new Set(log.map((l) => FACET_OF[l.mode!]));
+    expect(facets.size).toBeGreaterThanOrEqual(2);
+    expect(log.filter((l) => FACET_OF[l.mode!] === "visual").length).toBeLessThan(log.length * 0.6);
   });
   it("Übungsmodus führt keine neuen Arten ein", () => {
     const log = play(ctxFor(new Map(), "group:amphibians", true), () => true);

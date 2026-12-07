@@ -6,7 +6,7 @@
  */
 import type { GroupId, MediaAsset, Species } from "./types";
 import { makeQuestion, availableModes, distractors, shuffle, type QMode, type Question, type Rng } from "./quiz";
-import { isWeak, stability, type Progress } from "./progress";
+import { FACET_OF, isWeak, stability, type Progress } from "./progress";
 import { LEVEL_DE, MONTH_NAMES } from "./format";
 import { TAXA_DE } from "./taxa-de";
 
@@ -52,7 +52,7 @@ export function focusPool(all: Species[], focus: FocusId, prog: ReadonlyMap<stri
 export type StepKind = "pretest" | "recall" | "review" | "contrast" | "practice";
 export interface Step { kind: StepKind; species: Species; q: Question; relative?: Relative; partner?: Species }
 export interface Relative { species: Species; rank: "genus" | "family" | "order" }
-export interface LogEntry { id: string; kind: StepKind; correct: boolean; given?: string }
+export interface LogEntry { id: string; kind: StepKind; correct: boolean; given?: string; mode?: QMode }
 
 export interface SessionCtx {
   all: Species[]; byId: ReadonlyMap<string, Species>;
@@ -170,13 +170,16 @@ export function nextStep(ctx: SessionCtx): Step | undefined {
   return ask(cand[i]!, ctx.practice ? "practice" : "review", "vary");
 
   function ask(s: Species, kind: StepKind, level: "first" | "vary" | "hard"): Step {
-    if (level === "first") { const alt = altImage(s); if (alt) return { kind, species: s, q: withImage(makeQuestion(s, "image", distPool, rng), alt) }; }
-    const prefer: QMode[] = level === "first" ? ["audio", "traits"] : level === "vary" ? ["image", "audio", "traits", "sex", "stage"] : ["zoom", "hints", "stage", "sex", "doppelTrait", "audio", "traits"];
-    const avail = availableModes(s, distPool);
+    const firstAlt = level === "first" ? altImage(s) : undefined;
+    const prefer: QMode[] = level === "first" ? ["image", "audio", "traits"] : level === "vary" ? ["image", "audio", "traits", "hints", "sex", "stage"] : ["zoom", "hints", "stage", "sex", "doppelTrait", "audio", "traits"];
+    const avail = availableModes(s, distPool).filter((m) => !(level === "first" && m === "image" && !firstAlt)); // direkt nach dem Kennenlernen nie dasselbe Foto
     const modes = prefer.filter((m) => avail.includes(m));
-    const mode = modes.length ? modes[Math.floor(rng() * modes.length)]! : avail.includes("image") ? "image" : "traits";
+    // Abwechslung mit Sinn: die am wenigsten geübte Facette (Sehen/Hören/Merkmale) zuerst, und nicht zweimal hintereinander dieselbe Frageart
+    const p = prog.get(s.id), lastModes = log.slice(-2).map((l) => l.mode);
+    const cost = (m: QMode) => (p?.facets[FACET_OF[m]]?.stability ?? 0) + (lastModes.includes(m) ? 4 : 0) + (lastModes.some((x) => x && FACET_OF[x] === FACET_OF[m]) ? 1.5 : 0) + rng() * 2;
+    const mode = modes.length ? modes.reduce((a, b) => (cost(b) < cost(a) ? b : a)) : avail.includes("image") ? "image" : "traits";
     const q = makeQuestion(s, mode, distPool, rng);
-    const alt = mode === "image" ? altImage(s, rng) : undefined; // möglichst nicht immer dasselbe Foto
+    const alt = mode === "image" ? firstAlt ?? altImage(s, rng) : undefined; // möglichst nicht immer dasselbe Foto
     return { kind, species: s, q: alt ? withImage(q, alt) : q };
   }
   function contrast(s: Species, partner: Species): Step {
