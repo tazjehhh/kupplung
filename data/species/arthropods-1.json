@@ -1253,7 +1253,7 @@
         "stages": [
           {
             "stageName": "Larve",
-            "description": "Schwarze, räuberische Campodea-Larve, jagt ebenfalls Raupen.",
+            "description": "Schwarze, räuberische campodeoide Larve, jagt ebenfalls Raupen.",
             "keyTraits": [
               "schwarz, gestreckt",
               "räuberisch"
@@ -2532,7 +2532,7 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Propylea.quatuordecimpunctata.7363.jpg/1280px-Propylea.quatuordecimpunctata.7363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Propylea.quatuordecimpunctata.7363.jpg/1280px-Propylea.quatuordecimpunctata.7363.jpg",
         "caption": "Vierzehnpunkt-Marienkäfer – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 2.5",
@@ -4541,7 +4541,7 @@
       "confusionSpecies": [
         {
           "speciesName": "Schwarzhörniger Totengräber",
-          "distinctionCriteria": "Nicrophorus vespilloides hat schwarze Fühlerkeulen, während N. vespillo orange Keulen hat."
+          "distinctionCriteria": "Nicrophorus vespilloides hat gerade Hinterschienen und eine Fühlerkeule mit schwarzem Basisglied, während N. vespillo deutlich gebogene Hinterschienen und eine ganz orange Fühlerkeule hat."
         }
       ],
       "taxonSpecificData": {
@@ -6307,8 +6307,8 @@
       },
       "confusionSpecies": [
         {
-          "speciesName": "Großer Kohlweißling",
-          "distinctionCriteria": "Kohlweißlinge sind überwiegend weiß ohne Schachbrettmuster."
+          "speciesName": "Weißer Waldportier",
+          "distinctionCriteria": "Brintesia circe ist deutlich größer (Spannweite 6,5–7,5 cm), hat eine breite weiße Binde auf dunkelbraunem Grund statt eines feinen Schachbrettmusters und kommt nur sehr lokal in Wärmegebieten Süd- und Südwestdeutschlands vor."
         }
       ],
       "taxonSpecificData": {
@@ -8227,7 +8227,7 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Polyommatus_bellargus_male%2C_Aveyron%2C_France_-_Diliff.jpg/1280px-Polyommatus_bellargus_male%2C_Aveyron%2C_France_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Polyommatus_bellargus_male%2C_Aveyron%2C_France_-_Diliff.jpg/1280px-Polyommatus_bellargus_male%2C_Aveyron%2C_France_-_Diliff.jpg",
         "caption": "Himmelblauer Bläuling – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 3.0",
@@ -8358,7 +8358,7 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lysandra_coridon_%28Chalkhill_blue_butterfly%29_male_worn.jpg/1280px-Lysandra_coridon_%28Chalkhill_blue_butterfly%29_male_worn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Lysandra_coridon_%28Chalkhill_blue_butterfly%29_male_worn.jpg/1280px-Lysandra_coridon_%28Chalkhill_blue_butterfly%29_male_worn.jpg",
         "caption": "Silbergrüner Bläuling – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
@@ -8538,7 +8538,7 @@
       "species": "phlaeas"
     },
     "identification": {
-      "summary": "Kleiner, kupferroter Bläuling mit schwarzen Flecken; Hinterflügel dunkel mit orangem Saum.",
+      "summary": "Kleiner, kupferroter Feuerfalter mit schwarzen Flecken; Hinterflügel dunkel mit orangem Saum.",
       "keyDiagnosticTraits": [
         "Vorderflügel kupferorange mit schwarzen Punkten",
         "Hinterflügel braun mit orangem Saumband",
@@ -8678,7 +8678,7 @@
       "species": "dispar"
     },
     "identification": {
-      "summary": "Großer kupferroter Bläuling feuchter Standorte; Unterseite hellblaugrau mit orangem Band.",
+      "summary": "Großer kupferroter Feuerfalter feuchter Standorte; Unterseite hellblaugrau mit orangem Band.",
       "keyDiagnosticTraits": [
         "leuchtend kupferorange",
         "Hinterflügelunterseite blaugrau mit orangem Saumband",
@@ -10441,7 +10441,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353530273/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353530273/small.jpeg",
+        "caption": "Gehörnte Mauerbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Feo Marshmallow, some rights reserved (CC BY) · iNaturalist Beob. 200383689",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121304362/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121304362/small.jpg",
+        "caption": "Gehörnte Mauerbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 74234468",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106143732/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106143732/small.jpeg",
+        "caption": "Gehörnte Mauerbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 65900086",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10564,7 +10592,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540224267/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540224267/small.jpg",
+        "caption": "Blauschwarze Holzbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 299914748",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266522654/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/266522654/small.jpg",
+        "caption": "Blauschwarze Holzbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Andreas Soehlke, some rights reserved (CC BY) · iNaturalist Beob. 154258127",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335866554/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/335866554/small.jpeg",
+        "caption": "Blauschwarze Holzbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 191452262",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10683,7 +10739,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/small.jpeg",
+        "caption": "Fuchsrote Sandbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 40713494",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540617/small.jpeg",
+        "caption": "Fuchsrote Sandbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 40713494",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363989072/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363989072/small.jpeg",
+        "caption": "Fuchsrote Sandbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Rainer Theuer, some rights reserved (CC BY) · iNaturalist Beob. 205829175",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10803,7 +10887,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BNatSchG besonders geschützt (BArtSchV)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525113099/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525113099/small.jpg",
+        "caption": "Garten-Wollbiene – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 291887599",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297027775/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297027775/small.jpg",
+        "caption": "Garten-Wollbiene ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jochen Essig, some rights reserved (CC BY) · iNaturalist Beob. 171187861",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85245193/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85245193/small.jpeg",
+        "caption": "Garten-Wollbiene ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 53593068",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617410562/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/617410562/small.jpg",
+          "caption": "Garten-Wollbiene – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Sean Clifford, some rights reserved (CC BY) · iNaturalist Beob. 339400991",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

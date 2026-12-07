@@ -119,7 +119,46 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412366501/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/412366501/small.jpeg",
+        "caption": "Europäische Sumpfschildkröte – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 232132320",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332361568/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/332361568/small.jpeg",
+        "caption": "Europäische Sumpfschildkröte ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Марат Адиев, some rights reserved (CC BY) · iNaturalist Beob. 189687689",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464514324/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464514324/small.jpeg",
+        "caption": "Europäische Sumpfschildkröte ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Viktor Strenada, some rights reserved (CC BY) · iNaturalist Beob. 258845816",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474191963/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474191963/small.jpg",
+          "caption": "Europäische Sumpfschildkröte – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Conny Löhne, some rights reserved (CC BY) · iNaturalist Beob. 263910272",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -256,7 +295,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44355488/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44355488/small.jpeg",
+        "caption": "Blindschleiche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) koha1, some rights reserved (CC BY) · iNaturalist Beob. 28453384",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39936036/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39936036/small.jpg",
+        "caption": "Blindschleiche ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 25762242",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300332186/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300332186/small.jpeg",
+        "caption": "Blindschleiche ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Buckelkopfcichlide, some rights reserved (CC BY) · iNaturalist Beob. 172965328",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487096163/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/487096163/small.jpg",
+          "caption": "Blindschleiche – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Andreas Taeger, some rights reserved (CC BY) · iNaturalist Beob. 270872172",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -396,7 +474,46 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/small.jpeg",
+        "caption": "Zauneidechse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 9896561",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/small.jpeg",
+        "caption": "Zauneidechse ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 9896561",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221945174/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221945174/small.jpg",
+        "caption": "Zauneidechse ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sem Khatov, some rights reserved (CC BY) · iNaturalist Beob. 130501388",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50862707/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50862707/small.jpeg",
+          "caption": "Zauneidechse – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 32430817",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -537,7 +654,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/small.jpeg",
+        "caption": "Waldeidechse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 73311055",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379344445/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/379344445/small.jpg",
+        "caption": "Waldeidechse ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Marius K., some rights reserved (CC BY) · iNaturalist Beob. 214606889",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/small.jpeg",
+        "caption": "Waldeidechse ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 73311055",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215671742/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/215671742/small.jpeg",
+          "caption": "Waldeidechse – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) le0p0ld_d, some rights reserved (CC BY) · iNaturalist Beob. 127062906",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -627,7 +783,7 @@
         {
           "speciesId": "DE-REP-003",
           "speciesName": "Zauneidechse",
-          "distinctionCriteria": "Die Zauneidechse ist gedrungen mit kurzen Schwanz und Ocellen; die Mauereidechse ist flach mit langem Schwanz."
+          "distinctionCriteria": "Die Zauneidechse ist gedrungen mit kurzem Schwanz und Ocellen; die Mauereidechse ist flach mit langem Schwanz."
         }
       ],
       "taxonSpecificData": {
@@ -673,7 +829,46 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518228879/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/518228879/small.jpg",
+        "caption": "Mauereidechse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 288183622",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867704/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867704/small.jpeg",
+        "caption": "Mauereidechse ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 101702219",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867627/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867627/small.jpeg",
+        "caption": "Mauereidechse ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 101702218",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321845314/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/321845314/small.jpeg",
+          "caption": "Mauereidechse – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 184382912",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -808,7 +1003,46 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/small.jpeg",
+        "caption": "Östliche Smaragdeidechse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Gleb Barmashenko, some rights reserved (CC BY) · iNaturalist Beob. 279911928",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/small.jpeg",
+        "caption": "Östliche Smaragdeidechse ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Gleb Barmashenko, some rights reserved (CC BY) · iNaturalist Beob. 279911928",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656654067/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656654067/small.jpg",
+        "caption": "Östliche Smaragdeidechse ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) agujaceratops, some rights reserved (CC BY) · iNaturalist Beob. 359885634",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169851416/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169851416/small.jpeg",
+          "caption": "Östliche Smaragdeidechse – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 101694039",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -935,7 +1169,46 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/small.jpeg",
+        "caption": "Westliche Smaragdeidechse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 16657283",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37592633/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37592633/small.jpeg",
+        "caption": "Westliche Smaragdeidechse ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 24314174",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/small.jpeg",
+        "caption": "Westliche Smaragdeidechse ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 16657283",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141750510/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/141750510/small.jpg",
+          "caption": "Westliche Smaragdeidechse – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Dieter Schulten, some rights reserved (CC BY) · iNaturalist Beob. 86086465",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1074,7 +1347,46 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469051863/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469051863/small.jpeg",
+        "caption": "Ringelnatter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jenni Ly, some rights reserved (CC BY) · iNaturalist Beob. 261118417",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718586483/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/718586483/small.jpg",
+        "caption": "Ringelnatter ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) k, some rights reserved (CC BY) · iNaturalist Beob. 392145209",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295547175/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/295547175/small.jpeg",
+        "caption": "Ringelnatter ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY) · iNaturalist Beob. 170401721",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245094091/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245094091/small.jpg",
+          "caption": "Ringelnatter – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Daniel Benák, some rights reserved (CC BY) · iNaturalist Beob. 142917323",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1203,7 +1515,37 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397384116/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/397384116/small.jpeg",
+        "caption": "Barrenringelnatter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 224228457",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199158159/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199158159/small.jpeg",
+        "caption": "Barrenringelnatter ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gianluca Congi🪶🦆🌲, some rights reserved (CC BY-SA) · iNaturalist Beob. 117904481",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197590184/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/197590184/small.jpg",
+          "caption": "Barrenringelnatter – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) ruth_yibeige, some rights reserved (CC BY) · iNaturalist Beob. 117026007",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1332,7 +1674,28 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10864669/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10864669/small.jpg",
+        "caption": "Würfelnatter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA) · iNaturalist Beob. 8202085",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518222430/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/518222430/small.jpg",
+          "caption": "Würfelnatter – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 288180433",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1451,7 +1814,17 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51618677/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51618677/small.jpg",
+        "caption": "Schlingnatter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 16657291",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1562,7 +1935,17 @@
       "citesAppendix": null,
       "legalSummary": "Art des Anhangs IV der FFH-Richtlinie: nach § 7 Abs. 2 Nr. 14 BNatSchG streng geschützt; Zugriffsverbote nach § 44 BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567434116/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/567434116/small.jpg",
+        "caption": "Äskulapnatter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lukas Krenn, some rights reserved (CC BY) · iNaturalist Beob. 314175575",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1605,7 +1988,7 @@
         "dunkles Zickzackband",
         "senkrechte Schlitzpupille, Iris rot",
         "gekielte Schuppen",
-        "Kopf mit kleinen Schuppen, X-Fleck"
+        "Kopfoberseite mit großen Kopfschildern, X-/V-förmige Nackenzeichnung"
       ],
       "measurements": {
         "lengthCm": [
@@ -1684,7 +2067,35 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV Anlage 1 besonders geschützt; Fang, Störung und Tötung nach § 44 BNatSchG verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/small.jpeg",
+        "caption": "Kreuzotter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 279081326",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393984114/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393984114/small.jpeg",
+        "caption": "Kreuzotter ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 222412433",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/small.jpeg",
+        "caption": "Kreuzotter ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 279081326",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1788,7 +2199,17 @@
       "citesAppendix": null,
       "legalSummary": "Nicht in FFH-Anhang IV; nach BArtSchV Anlage 1 (Spalte 3) streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235723710/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/235723710/small.jpeg",
+        "caption": "Aspisviper – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Samuel GUIRAUDOU, some rights reserved (CC BY) · iNaturalist Beob. 137965387",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

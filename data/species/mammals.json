@@ -94,7 +94,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt; Entnahme aus der Natur nur zur Pflege hilfloser Tiere zulässig."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713440508/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/713440508/small.jpg",
+        "caption": "Braunbrustigel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 389487547",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -207,7 +217,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50315113/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50315113/small.jpg",
+        "caption": "Waldspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 32100675",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -320,7 +340,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18564771/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18564771/small.jpg",
+        "caption": "Zwergspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY) · iNaturalist Beob. 12803300",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -431,7 +461,16 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sorex_coronatus.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Schabrackenspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 3.0",
+        "attribution": "Simon J. Tonge · Wikimedia Commons File:Sorex coronatus.jpeg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -467,7 +506,7 @@
       "species": "alpinus"
     },
     "identification": {
-      "summary": "Großer, fast einfarbig schiefergrauer Rotzahnspitzmaus der Gebirge mit sehr langem Schwanz.",
+      "summary": "Große, fast einfarbig schiefergraue Rotzahnspitzmaus der Gebirge mit sehr langem Schwanz.",
       "keyDiagnosticTraits": [
         "Fell einfarbig schiefergrau",
         "Schwanz fast so lang wie Kopf-Rumpf, unterseits hell",
@@ -542,7 +581,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217734070/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217734070/small.jpg",
+        "caption": "Alpenspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) John G. Phillips, some rights reserved (CC BY) · iNaturalist Beob. 128199046",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -655,7 +704,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219138183/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/219138183/small.jpeg",
+        "caption": "Wasserspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 128981940",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -767,7 +826,16 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Neomys_anomalus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Sumpfspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Mnolf (talk · contribs) · Wikimedia Commons File:Neomys anomalus.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -879,7 +947,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70074965/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/70074965/small.jpg",
+        "caption": "Hausspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 44198989",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -990,7 +1068,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595097678/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595097678/small.jpg",
+        "caption": "Feldspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Roland Gromes, some rights reserved (CC BY) · iNaturalist Beob. 328414334",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1101,7 +1189,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28799747/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28799747/small.jpeg",
+        "caption": "Gartenspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY) · iNaturalist Beob. 18801978",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1215,7 +1313,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705422280/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/705422280/small.jpg",
+        "caption": "Maulwurf – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 385375959",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1325,7 +1433,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang II und IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642916714/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642916714/small.jpg",
+        "caption": "Große Hufeisennase – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 352251355",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1437,7 +1555,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang II und IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412215357/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/412215357/small.jpeg",
+        "caption": "Kleine Hufeisennase – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY) · iNaturalist Beob. 232052426",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1548,7 +1676,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang II und IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376483411/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/376483411/small.jpg",
+        "caption": "Großes Mausohr – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 213038674",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1659,7 +1797,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang II und IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525800078/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525800078/small.jpg",
+        "caption": "Bechsteinfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 292204304",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1770,7 +1918,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438754/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438754/small.jpg",
+        "caption": "Fransenfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 346914422",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1882,7 +2040,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang II und IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438673/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438673/small.jpg",
+        "caption": "Wimperfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 346914421",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1994,7 +2162,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438719/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438719/small.jpg",
+        "caption": "Wasserfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 346914423",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2106,7 +2284,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang II und IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438658/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632438658/small.jpg",
+        "caption": "Teichfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 346914430",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2218,7 +2406,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572838645/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/572838645/small.jpg",
+        "caption": "Kleine Bartfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 317039796",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2328,7 +2526,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443673242/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443673242/small.jpg",
+        "caption": "Große Bartfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 248329438",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2437,7 +2645,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544990404/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/544990404/small.jpg",
+        "caption": "Nymphenfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Leonardo Ancillotto, some rights reserved (CC BY) · iNaturalist Beob. 302402281",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2548,7 +2766,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320256386/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/320256386/small.jpeg",
+        "caption": "Großer Abendsegler – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Adam Golenia, some rights reserved (CC BY) · iNaturalist Beob. 183556764",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2658,7 +2886,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21348852/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21348852/small.jpeg",
+        "caption": "Kleiner Abendsegler – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Louis Imbeau, some rights reserved (CC BY) · iNaturalist Beob. 14363096",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2767,7 +3005,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61169688/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61169688/small.jpeg",
+        "caption": "Riesenabendsegler – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Eamon Corbett, some rights reserved (CC BY) · iNaturalist Beob. 38484887",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2879,7 +3127,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409082323/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409082323/small.jpeg",
+        "caption": "Breitflügelfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 230391271",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2989,7 +3247,16 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Eptesicus_nilssoni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Nordfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Mnolf · Wikimedia Commons File:Eptesicus nilssoni.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3099,7 +3366,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447733388/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/447733388/small.jpeg",
+        "caption": "Zweifarbfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Rolf A. Engelmann, some rights reserved (CC BY) · iNaturalist Beob. 250356509",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3211,7 +3488,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54139849/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54139849/small.jpg",
+        "caption": "Zwergfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Анатолий Озерной /Anatoly Ozernoy, some rights reserved (CC BY-SA) · iNaturalist Beob. 34402140",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3322,7 +3609,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569696293/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/569696293/small.jpg",
+        "caption": "Mückenfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY) · iNaturalist Beob. 315368073",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3433,7 +3730,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449046478/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449046478/small.jpg",
+        "caption": "Rauhautfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 251012771",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3542,7 +3849,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15002831/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15002831/small.jpeg",
+        "caption": "Weißrandfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Valentin Moser, some rights reserved (CC BY) · iNaturalist Beob. 10736088",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3651,7 +3968,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139525697/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/139525697/small.jpeg",
+        "caption": "Alpenfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Leonardo Ancillotto, some rights reserved (CC BY) · iNaturalist Beob. 84859113",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3762,7 +4089,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang II und IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182258501/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182258501/small.jpg",
+        "caption": "Mopsfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Oleksii Vasyliuk, some rights reserved (CC BY) · iNaturalist Beob. 108270523",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3873,7 +4210,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607422951/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607422951/small.jpg",
+        "caption": "Braunes Langohr – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 334478617",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3983,7 +4330,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182258515/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182258515/small.jpg",
+        "caption": "Graues Langohr – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Oleksii Vasyliuk, some rights reserved (CC BY) · iNaturalist Beob. 108270524",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4092,7 +4449,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708412401/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/708412401/small.jpg",
+        "caption": "Alpenlangohr – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Valentin Moser, some rights reserved (CC BY) · iNaturalist Beob. 386892407",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4209,7 +4576,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320841337/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/320841337/small.jpeg",
+        "caption": "Eurasisches Eichhörnchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 183864693",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4278,7 +4655,7 @@
         }
       ],
       "taxonSpecificData": {
-        "dentalFormula": "1.0.1.3/1.0.1.3 = 20",
+        "dentalFormula": "1.0.2.3/1.0.1.3 = 22",
         "tracksAndSigns": "Erdbaue mit unauffälligem Eingang.",
         "activityPattern": "diurnal"
       }
@@ -4320,7 +4697,16 @@
       ],
       "legalSummary": "Invasive gebietsfremde Art der Unionsliste (VO (EU) 1143/2014): Haltung, Handel und Freilassung verboten; Managementpflicht nach § 40a ff. BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Streifenhoernchen.jpg/1280px-Streifenhoernchen.jpg",
+        "caption": "Sibirisches Streifenhörnchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "Public domain",
+        "attribution": "AndiW 10:51:45, 2005-09-04 (UTC) · Wikimedia Commons File:Streifenhoernchen.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4427,7 +4813,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (BJagdG), in Bayern ganzjährig geschont bzw. eng regulierte Bejagung."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52948507/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52948507/small.jpeg",
+        "caption": "Alpenmurmeltier – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Isabella Paleari, some rights reserved (CC BY) · iNaturalist Beob. 33694424",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4535,7 +4931,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang II und IV; streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366405289/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366405289/small.jpg",
+        "caption": "Europäischer Ziesel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Petr Harant, some rights reserved (CC BY) · iNaturalist Beob. 207162554",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4650,7 +5056,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang II und IV; streng geschützt; Entnahmen nur per Ausnahmegenehmigung (Bibermanagement)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449495585/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449495585/small.jpeg",
+        "caption": "Europäischer Biber – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 251235919",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4756,7 +5172,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang IV; streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697317281/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/697317281/small.jpg",
+        "caption": "Feldhamster – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 381117378",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4861,7 +5287,16 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/7schlaefer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Siebenschläfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Michael Hanselmann · Wikimedia Commons File:7schlaefer.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4968,7 +5403,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang IV; streng geschützt (Nesttubes-Kartierung bei Eingriffsplanung)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508329559/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/508329559/small.jpg",
+        "caption": "Haselmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lucy Constance Reeves, some rights reserved (CC BY) · iNaturalist Beob. 282918254",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5075,7 +5520,17 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498538728/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498538728/small.jpg",
+        "caption": "Gartenschläfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) claudeheidt, some rights reserved (CC BY) · iNaturalist Beob. 277646663",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5179,7 +5634,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang IV; streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450316460/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/450316460/small.jpeg",
+        "caption": "Baumschläfer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 251649942",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5290,7 +5755,16 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/R%C3%B6telmaus_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Rötelmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "unbekannt · Wikimedia Commons File:Rötelmaus I.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5402,7 +5876,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41246973/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41246973/small.jpg",
+        "caption": "Schermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) GrahamC57, some rights reserved (CC BY) · iNaturalist Beob. 26557932",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5514,7 +5998,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403629351/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403629351/small.jpg",
+        "caption": "Feldmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katrin Simon, some rights reserved (CC BY) · iNaturalist Beob. 227517629",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5625,7 +6119,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631968348/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/631968348/small.jpg",
+        "caption": "Erdmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Anne Heckmann, some rights reserved (CC BY) · iNaturalist Beob. 346673228",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5735,7 +6239,16 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Microtus_oeconomus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Nordische Wühlmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Owca · Wikimedia Commons File:Microtus oeconomus 01.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5849,7 +6362,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196092909/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/196092909/small.jpeg",
+        "caption": "Kleinäugige Wühlmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 116198681",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5957,7 +6480,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60061308/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60061308/small.jpeg",
+        "caption": "Schneemaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37836809",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6075,7 +6608,17 @@
       ],
       "legalSummary": "Invasive gebietsfremde Art der Unionsliste (VO (EU) 1143/2014): Haltung, Handel und Freilassung verboten; Managementpflicht nach § 40a ff. BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46101056/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46101056/small.jpeg",
+        "caption": "Bisamratte – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Martin Jung, some rights reserved (CC BY) · iNaturalist Beob. 29536490",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6111,7 +6654,7 @@
       "species": "sylvaticus"
     },
     "identification": {
-      "summary": "Langschwänzige Springmaus mit großen Augen und Ohren; häufig in Gärten und Wäldern.",
+      "summary": "Langschwänzige Maus mit großen Augen und Ohren; häufig in Gärten und Wäldern.",
       "keyDiagnosticTraits": [
         "Große Augen und Ohren",
         "Schwanz etwa körperlang",
@@ -6187,7 +6730,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469514891/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469514891/small.jpg",
+        "caption": "Waldmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 261351394",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6297,7 +6850,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44796381/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44796381/small.jpeg",
+        "caption": "Gelbhalsmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 28724711",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6408,7 +6971,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54505127/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54505127/small.jpeg",
+        "caption": "Brandmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 34267652",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6518,7 +7091,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185351381/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185351381/small.jpeg",
+        "caption": "Zwergmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 109920563",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6630,7 +7213,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145913575/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/145913575/small.jpeg",
+        "caption": "Hausmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Tomás Carranza Perales, some rights reserved (CC BY) · iNaturalist Beob. 88437970",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6742,7 +7335,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44959778/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44959778/small.jpg",
+        "caption": "Wanderratte – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ane Hos, some rights reserved (CC BY) · iNaturalist Beob. 28826165",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6852,7 +7455,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3218063/large.JPG",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3218063/small.JPG",
+        "caption": "Hausratte – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY) · iNaturalist Beob. 2827206",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6958,7 +7571,17 @@
       "citesAppendix": null,
       "legalSummary": "FFH-Anhang IV; streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557191065/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557191065/small.jpg",
+        "caption": "Waldbirkenmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Valentin Moser, some rights reserved (CC BY) · iNaturalist Beob. 308821257",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7073,7 +7696,17 @@
       ],
       "legalSummary": "Invasive gebietsfremde Art der Unionsliste (VO (EU) 1143/2014): Haltung, Handel und Freilassung verboten; Managementpflicht nach § 40a ff. BNatSchG. In mehreren Ländern dem Jagdrecht unterstellt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95059712/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/95059712/small.jpeg",
+        "caption": "Nutria – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) agujaceratops, some rights reserved (CC BY) · iNaturalist Beob. 59490943",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7187,7 +7820,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht; Jagdzeit 1.10.–15.1."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44511103/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44511103/small.jpeg",
+        "caption": "Feldhase – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Dr. Guido Bohne, some rights reserved (CC BY-SA) · iNaturalist Beob. 28548522",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7302,7 +7945,17 @@
       ],
       "legalSummary": "FFH-Anhang V; unterliegt dem Jagdrecht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258580848/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258580848/small.jpg",
+        "caption": "Schneehase – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY) · iNaturalist Beob. 150007129",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7419,7 +8072,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht; keine Schonzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3330118/large.JPG",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3330118/small.JPG",
+        "caption": "Wildkaninchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 2910267",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7536,7 +8199,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht; Elterntierschutz während der Aufzucht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460489108/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460489108/small.jpeg",
+        "caption": "Rotfuchs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) ahabo, some rights reserved (CC BY) · iNaturalist Beob. 256788247",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7592,9 +8265,9 @@
       },
       "sexualDimorphism": {
         "hasDimorphism": true,
-        "summary": "Männchen deutlich größer und schwerer.",
+        "summary": "Rüden etwas größer und schwerer.",
         "maleTraits": [
-          "bis ca. 1,5–2× schwerer",
+          "ca. 20–30 % schwerer",
           "breiterer Kopf"
         ],
         "femaleTraits": [
@@ -7661,7 +8334,17 @@
       ],
       "legalSummary": "FFH-Anhang II; seit 2025 Anhang V (Herabstufung). Nach BNatSchG bislang streng geschützt; nationale Umsetzung der Herabstufung beachten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30941821/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30941821/small.jpeg",
+        "caption": "Wolf – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Rob Foster, some rights reserved (CC BY) · iNaturalist Beob. 20041916",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7779,7 +8462,17 @@
       ],
       "legalSummary": "FFH-Anhang V; in einigen Ländern dem Jagdrecht unterstellt mit ganzjähriger Schonzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27277652/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27277652/small.jpeg",
+        "caption": "Goldschakal – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY) · iNaturalist Beob. 17866487",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -7894,7 +8587,17 @@
       ],
       "legalSummary": "Invasive gebietsfremde Art der Unionsliste (VO (EU) 1143/2014); in den meisten Ländern jagdbar."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49822185/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49822185/small.jpg",
+        "caption": "Marderhund – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY) · iNaturalist Beob. 31808212",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8008,7 +8711,17 @@
       ],
       "legalSummary": "Invasive gebietsfremde Art der Unionsliste (VO (EU) 1143/2014); in allen Flächenländern jagdbar."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2679010/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2679010/small.jpg",
+        "caption": "Waschbär – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michael D Fox, some rights reserved (CC BY) · iNaturalist Beob. 2402257",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8123,7 +8836,17 @@
       ],
       "legalSummary": "FFH-Anhang IV, streng geschützt; unterliegt dem Jagdrecht ohne Jagdzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732420843/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/732420843/small.jpg",
+        "caption": "Europäische Wildkatze – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 399220069",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8239,7 +8962,17 @@
       ],
       "legalSummary": "FFH II/IV, streng geschützt; unterliegt in einigen Ländern dem Jagdrecht ohne Jagdzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73281346/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73281346/small.jpg",
+        "caption": "Eurasischer Luchs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Heikki Auvinen, some rights reserved (CC BY) · iNaturalist Beob. 46203063",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8355,7 +9088,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449080292/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449080292/small.jpeg",
+        "caption": "Europäischer Dachs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Elina Zepp, some rights reserved (CC BY) · iNaturalist Beob. 251027390",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8479,7 +9222,17 @@
       ],
       "legalSummary": "FFH-Anhang V; unterliegt dem Jagdrecht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211084115/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/211084115/small.jpeg",
+        "caption": "Baummarder – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 124529258",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8603,7 +9356,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263607624/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263607624/small.jpeg",
+        "caption": "Steinmarder – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 152678115",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8729,7 +9492,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57314466/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57314466/small.jpg",
+        "caption": "Hermelin – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Bin Aden, some rights reserved (CC BY) · iNaturalist Beob. 36269909",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8855,7 +9628,17 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Bundesrecht; in mehreren Ländern ganzjährig geschont)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9619333/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9619333/small.jpg",
+        "caption": "Mauswiesel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Andreas Stiller, some rights reserved (CC BY) · iNaturalist Beob. 7406699",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8983,7 +9766,17 @@
       ],
       "legalSummary": "FFH-Anhang V; unterliegt dem Jagdrecht."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750375455/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/750375455/small.jpg",
+        "caption": "Europäischer Iltis – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Tim Parker, some rights reserved (CC BY) · iNaturalist Beob. 408233991",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9107,7 +9900,16 @@
       ],
       "legalSummary": "Gebietsfremde Art; in mehreren Ländern dem Jagdrecht unterstellt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Kunawodna3.JPG/1280px-Kunawodna3.JPG",
+        "caption": "Amerikanischer Nerz – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Anna Wójtowicz · Wikimedia Commons File:Kunawodna3.JPG",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9226,7 +10028,17 @@
       ],
       "legalSummary": "FFH II/IV, streng geschützt; CITES I; unterliegt dem Jagdrecht ohne Jagdzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22583509/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/22583509/small.jpg",
+        "caption": "Eurasischer Fischotter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Louis Imbeau, some rights reserved (CC BY) · iNaturalist Beob. 15115447",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9334,7 +10146,17 @@
       "citesAppendix": "II",
       "legalSummary": "FFH II/IV, streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8221329/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8221329/small.jpg",
+        "caption": "Braunbär – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Amber M. King, some rights reserved (CC BY) · iNaturalist Beob. 6496964",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9473,7 +10295,28 @@
       ],
       "legalSummary": "FFH II/V; unterliegt dem Jagdrecht mit ganzjähriger Schonzeit; Robbenjäger betreuen Heuler."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35119145/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35119145/small.jpg",
+        "caption": "Seehund – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 22665884",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9803801/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9803801/small.jpeg",
+          "caption": "Seehund – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) unidentifiedcritter, some rights reserved (CC BY) · iNaturalist Beob. 7519660",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9617,7 +10460,46 @@
       "citesAppendix": null,
       "legalSummary": "FFH II/V; nach Landesrecht (z. B. SH) geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199862726/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199862726/small.jpeg",
+        "caption": "Kegelrobbe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katie Gipson, some rights reserved (CC BY) · iNaturalist Beob. 118302999",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199862726/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199862726/small.jpeg",
+        "caption": "Kegelrobbe ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katie Gipson, some rights reserved (CC BY) · iNaturalist Beob. 118302999",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213856072/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/213856072/small.jpeg",
+        "caption": "Kegelrobbe ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) liam1294, some rights reserved (CC BY) · iNaturalist Beob. 126065546",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226962094/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226962094/small.jpg",
+          "caption": "Kegelrobbe – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Piotr Lukasik, some rights reserved (CC BY) · iNaturalist Beob. 133261487",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9772,7 +10654,46 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Schwarzwild); Jagdzeit ganzjährig für Frischlinge/Überläufer."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605143851/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605143851/small.jpg",
+        "caption": "Wildschwein – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 333334542",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169048256/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169048256/small.jpeg",
+        "caption": "Wildschwein ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ezequiel Racker, some rights reserved (CC BY) · iNaturalist Beob. 101239069",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300649092/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300649092/small.jpg",
+        "caption": "Wildschwein ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) 胡正恆(Jackson Hu), some rights reserved (CC BY) · iNaturalist Beob. 173140836",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462564003/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462564003/small.jpeg",
+          "caption": "Wildschwein – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY) · iNaturalist Beob. 257840407",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -9921,7 +10842,46 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Rotwild); Abschussplan."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341682194/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341682194/small.jpg",
+        "caption": "Rothirsch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Santiago Vitali, some rights reserved (CC BY) · iNaturalist Beob. 194388290",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455676125/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455676125/small.jpg",
+        "caption": "Rothirsch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Diego González Dopico, some rights reserved (CC BY) · iNaturalist Beob. 254402724",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438741310/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438741310/small.jpg",
+        "caption": "Rothirsch ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Diego González Dopico, some rights reserved (CC BY) · iNaturalist Beob. 245835438",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679700179/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/679700179/small.jpg",
+          "caption": "Rothirsch – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Adam Golenia, some rights reserved (CC BY) · iNaturalist Beob. 371990329",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10066,7 +11026,16 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Damwild)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Silz_daim1.jpg/1280px-Silz_daim1.jpg",
+        "caption": "Damhirsch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "unbekannt · Wikimedia Commons File:Silz daim1.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10209,7 +11178,26 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Sikawild)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4533437/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4533437/small.jpeg",
+        "caption": "Sikahirsch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) harum.koh, some rights reserved (CC BY-SA) · iNaturalist Beob. 3867247",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456889916/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/456889916/small.jpeg",
+        "caption": "Sikahirsch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ricky Ng-Adam, some rights reserved (CC BY) · iNaturalist Beob. 255003560",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10355,7 +11343,46 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Rehwild)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205010153/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205010153/small.jpg",
+        "caption": "Reh – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 121167436",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205010153/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205010153/small.jpg",
+        "caption": "Reh ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 121167436",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308148013/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/308148013/small.jpeg",
+        "caption": "Reh ♀",
+        "sexOrStage": "female",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 177196033",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664406159/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/664406159/small.jpg",
+          "caption": "Reh – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Marius K., some rights reserved (CC BY) · iNaturalist Beob. 363961139",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10368,7 +11395,7 @@
         "Jagdschein",
         "BANU Bronze"
       ],
-      "mnemonicTip": "Bock ohne Wedel, Ricke mit 'Schürze'."
+      "mnemonicTip": "Bock mit Pinsel, Ricke mit 'Schürze'."
     }
   },
   {
@@ -10477,7 +11504,35 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Elchwild) mit ganzjähriger Schonzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760412455/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760412455/small.jpg",
+        "caption": "Elch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matt Muir, some rights reserved (CC BY) · iNaturalist Beob. 413182569",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760412455/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760412455/small.jpg",
+        "caption": "Elch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matt Muir, some rights reserved (CC BY) · iNaturalist Beob. 413182569",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221253143/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221253143/small.jpeg",
+        "caption": "Elch ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matt Muir, some rights reserved (CC BY) · iNaturalist Beob. 130131155",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10601,7 +11656,35 @@
       ],
       "legalSummary": "FFH-Anhang V; unterliegt dem Jagdrecht (Gamswild)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74432364/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74432364/small.jpg",
+        "caption": "Gämse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) xulescu_g, some rights reserved (CC BY-SA) · iNaturalist Beob. 46931794",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54238607/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54238607/small.jpeg",
+        "caption": "Gämse ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Борис Георги, some rights reserved (CC BY) · iNaturalist Beob. 34460287",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59909046/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59909046/small.jpeg",
+        "caption": "Gämse ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37750962",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10721,7 +11804,35 @@
       ],
       "legalSummary": "FFH-Anhang V; unterliegt dem Jagdrecht (Steinwild), ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264534564/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264534564/small.jpg",
+        "caption": "Alpensteinbock – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jonathan, some rights reserved (CC BY) · iNaturalist Beob. 153178748",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264534564/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264534564/small.jpg",
+        "caption": "Alpensteinbock ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jonathan, some rights reserved (CC BY) · iNaturalist Beob. 153178748",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423896593/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/423896593/small.jpg",
+        "caption": "Alpensteinbock ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 238129067",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10840,7 +11951,16 @@
       ],
       "legalSummary": "Unterliegt dem Jagdrecht (Muffelwild)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Ovis_orientalis_LC0267.jpg/1280px-Ovis_orientalis_LC0267.jpg",
+        "caption": "Mufflon – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0 de",
+        "attribution": "Jörg Hempel · Wikimedia Commons File:Ovis orientalis LC0267.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -10961,7 +12081,16 @@
       ],
       "legalSummary": "FFH II/IV (prioritär), streng geschützt; unterliegt dem Jagdrecht ohne Jagdzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Bison_bonasus_%28Linnaeus_1758%29.jpg/1280px-Bison_bonasus_%28Linnaeus_1758%29.jpg",
+        "caption": "Wisent – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 3.0",
+        "attribution": "Michael Gäbler · Wikimedia Commons File:Bison bonasus (Linnaeus 1758).jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -11078,7 +12207,17 @@
       ],
       "legalSummary": "FFH II/IV, streng geschützt; ASCOBANS-Abkommen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14268842/large.png",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14268842/small.png",
+        "caption": "Schweinswal – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Nodnarb Nedloh, some rights reserved (CC BY-SA) · iNaturalist Beob. 10301680",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -11191,7 +12330,17 @@
       "citesAppendix": "II",
       "legalSummary": "FFH II/IV, streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1202565/large.",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1202565/small.",
+        "caption": "Großer Tümmler – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Colin Meurk, some rights reserved (CC BY-SA) · iNaturalist Beob. 949362",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -11302,7 +12451,17 @@
       "citesAppendix": "II",
       "legalSummary": "FFH IV, streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537438596/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/537438596/small.jpg",
+        "caption": "Weißschnauzendelfin – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) mbyhower, some rights reserved (CC BY) · iNaturalist Beob. 298369670",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -11407,7 +12566,17 @@
       "citesAppendix": "I",
       "legalSummary": "FFH IV, streng geschützt; CITES I."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576014454/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576014454/small.jpg",
+        "caption": "Zwergwal – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 318695995",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -11518,7 +12687,17 @@
       "citesAppendix": "II",
       "legalSummary": "FFH IV, streng geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29420519/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29420519/small.jpg",
+        "caption": "Gemeiner Delfin – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) wild_wind, some rights reserved (CC BY) · iNaturalist Beob. 19160105",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

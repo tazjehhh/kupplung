@@ -114,7 +114,28 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144311554/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/144311554/small.jpeg",
+        "caption": "Gemeiner Seestern – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 87527651",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679822163/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/679822163/small.jpg",
+          "caption": "Gemeiner Seestern – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Blake Ross, some rights reserved (CC BY) · iNaturalist Beob. 372052043",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -219,7 +240,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394687856/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/394687856/small.jpg",
+        "caption": "Kammseestern – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA) · iNaturalist Beob. 222791994",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -324,7 +355,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595318064/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595318064/small.jpg",
+        "caption": "Großer Schlangenstern – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Roland Gromes, some rights reserved (CC BY) · iNaturalist Beob. 328519752",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -457,7 +498,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535506814/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/535506814/small.jpg",
+        "caption": "Strandseeigel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 297362688",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -564,7 +615,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364135307/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/364135307/small.jpg",
+        "caption": "Herzigel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julia Henning, some rights reserved (CC BY) · iNaturalist Beob. 205908793",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

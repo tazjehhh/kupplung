@@ -1,11 +1,15 @@
 "use client";
+import { ChevronRight } from "lucide-react";
 import Link from "next/link";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import type { Species } from "@/lib/types";
 import { GROUPS } from "@/lib/types";
-import { ALL_SPECIES } from "@/lib/species";
 import { BNAT, RL_LABEL, sizeCm } from "@/lib/format";
 import { useLightbox } from "@/lib/hooks/useLocalList";
+import { useProgress } from "@/lib/hooks/useProgress";
+import { level, LEVEL_LABEL } from "@/lib/progress";
+import { learnHref, exploreHref, compareHref } from "@/lib/routes";
+import { getDB } from "@/lib/db";
 import { MorphViewer } from "./MorphViewer";
 import { FieldNotes } from "./FieldNotes";
 import { RedListBadge, LegalBadges } from "./Badges";
@@ -18,8 +22,17 @@ const PHENO_LABEL: Partial<Record<Species["group"], string>> = { plants: "Blüte
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="font-display mb-2 text-2xl text-primary">{children}</h2>;
 
-export function Dossier({ s }: { s: Species }) {
+export interface ConfusionInfo { name: string; criteria: string; id?: string; thumb?: string }
+export interface Crumb { rank: "class" | "order" | "family"; name: string; label: string }
+
+export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: ConfusionInfo[]; crumbs: Crumb[] }) {
   const lb = useLightbox(); const pinned = lb.list.includes(s.id);
+  const prog = useProgress(); const lvl = prog ? level(prog.get(s.id)) : undefined;
+  const [seen, setSeen] = useState(false); const [noteTick, setNoteTick] = useState(0);
+  const sighted = async () => {
+    await getDB().notes.add({ id: crypto.randomUUID(), speciesId: s.id, kind: "sighting", text: "Gesehen", date: Date.now() });
+    setSeen(true); setNoteTick((n) => n + 1);
+  };
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if ((e.key === "c" || e.key === "C") && !(e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement)) lb.toggle(s.id); };
     addEventListener("keydown", k); return () => removeEventListener("keydown", k);
@@ -27,35 +40,44 @@ export function Dossier({ s }: { s: Species }) {
   const id = s.identification, tx = s.taxonomy, c = s.conservation, size = sizeCm(s);
   const media = [s.media.primaryImage, s.media.maleImage, s.media.femaleImage, ...(s.media.juvenileOrLarvaImages ?? []), ...(s.media.detailImages ?? [])].filter(Boolean);
   const uniqueMedia = media.filter((m, i) => media.findIndex((x) => x!.url === m!.url) === i);
-  const byId = (sid?: string) => (sid ? ALL_SPECIES.find((x) => x.id === sid) : undefined);
   return (
     <article className="space-y-8">
+      <nav aria-label="Einordnung" className="-mx-4 mb-0 flex md:-mx-5 md:px-5 items-center gap-x-1 overflow-x-auto whitespace-nowrap px-4 text-sm text-soft [scrollbar-width:none]">
+        {crumbs.map((c, i) => (<span key={c.rank} className="flex shrink-0 items-center gap-1">{i > 0 && <ChevronRight size={14} strokeWidth={1.5} aria-hidden />}
+          <Link href={exploreHref(c.rank, c.name)} className="inline-flex min-h-11 items-center transition-colors hover:text-ink">{c.label}</Link></span>))}
+      </nav>
       <header className="flex flex-wrap items-end justify-between gap-3 border-b border-line pb-4">
         <div>
-          <p className="mono text-[10px] tracking-widest text-soft">{s.catalogNumber} · {GROUPS[s.group].label.toUpperCase()}</p>
+          <p className="mono text-xs text-soft">{s.catalogNumber} · {GROUPS[s.group].label}</p>
           <h1 className="font-display text-4xl leading-none text-primary md:text-6xl">{s.names.german}</h1>
+          <p className="mono mt-2 text-xs text-soft">Lernstand: <b className={lvl ? "text-accent" : ""}>{prog ? (lvl ? LEVEL_LABEL[lvl] : "Noch nicht gelernt") : "…"}</b></p>
           <p className="mt-1 text-lg"><span className="latin">{s.names.scientific}</span> <span className="text-soft">{s.names.authorYear}</span></p>
           {s.names.germanAliases?.length ? <p className="text-sm text-soft">auch: {s.names.germanAliases.join(", ")}</p> : null}
         </div>
-        <div className="flex flex-col items-end gap-2">
+        <div className="flex flex-col items-start gap-2 md:items-end">
           <div className="flex gap-2"><RedListBadge s={s} /><LegalBadges s={s} /></div>
-          <button onClick={() => lb.toggle(s.id)} aria-pressed={pinned} className={`mono min-h-11 border px-3 text-xs ${pinned ? "border-accent text-accent" : "border-line"}`}>
-            {pinned ? "✓ Auf dem Leuchttisch" : "+ Leuchttisch"} <span className="hidden md:inline">[C]</span></button>
+          <button onClick={() => lb.toggle(s.id)} aria-pressed={pinned} className={`btn ${pinned ? "btn-accent" : ""}`}>
+            {pinned ? "Im Vergleich" : "Vergleichen"} <span className="ml-1 hidden md:inline">[C]</span></button>
         </div>
       </header>
+      <div className="-mt-4 flex flex-wrap items-center gap-2">
+        <Link href={learnHref(`taxon:family:${s.taxonomy.family}`)} className="btn btn-accent">Mit Verwandten lernen</Link>
+        <button onClick={() => void sighted()} disabled={seen} className="btn">{seen ? "Heute gesehen" : "Gesehen"}</button>
+        {seen && <span role="status" className="text-sm text-soft">Sichtung für heute ({new Date().toLocaleDateString("de-DE")}) unten bei deinen Notizen eingetragen</span>}
+      </div>
 
-      <div className="grid gap-8 lg:grid-cols-[3fr_2fr]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <div className="space-y-6">
           <MorphViewer s={s} />
           {s.audio?.songUrl ? <SpectrogramPlayer src={s.audio.songUrl} label={s.names.german} mnemonic={s.audio.mnemonic} />
-            : s.audio && <div className="card p-3 text-sm"><p className="mono text-[10px] text-soft">BIOAKUSTIK · Aufnahme noch nicht hydratisiert</p>
+            : s.audio && <div className="card p-3 text-sm"><p className="mono text-[10px] text-soft">Stimme · keine Aufnahme vorhanden</p>
               {s.audio.mnemonic && <p className="latin mt-1">„{s.audio.mnemonic}“</p>}<p className="mt-1 text-soft">{s.audio.acousticDescription}</p></div>}
           <section><H>Bestimmung</H>
             <p>{id.summary}</p>
             <ol className="mt-3 space-y-1.5">{id.keyDiagnosticTraits.map((t, i) => (
               <li key={i} className="flex gap-3"><span className="mono text-accent">{String(i + 1).padStart(2, "0")}</span><span>{t}</span></li>))}</ol>
             {s.learningMeta.mnemonicTip && <p className="latin mt-3 border-l-2 border-accent pl-3">Eselsbrücke: {s.learningMeta.mnemonicTip}</p>}
-            {s.names.etymology && <p className="mt-3 text-sm text-soft"><span className="mono text-[10px]">ETYMOLOGIE · </span>{s.names.etymology}</p>}
+            {s.names.etymology && <p className="mt-3 text-sm text-soft"><span className="mono text-[10px]">Etymologie · </span>{s.names.etymology}</p>}
           </section>
           {id.sexualDimorphism.hasDimorphism && <section><H>Geschlechtsdimorphismus</H>
             {id.sexualDimorphism.summary && <p className="mb-2">{id.sexualDimorphism.summary}</p>}
@@ -65,13 +87,15 @@ export function Dossier({ s }: { s: Species }) {
             </div></section>}
           {id.developmentalStages.hasDistinctStages && <section><H>Entwicklungsstadien</H>
             <ol className="grid gap-3 sm:grid-cols-2">{id.developmentalStages.stages.map((st, i) => (
-              <li key={i} className="card p-3"><p className="mono text-[10px] text-accent">STADIUM {i + 1}</p><h3 className="font-display text-xl">{st.stageName}</h3>
+              <li key={i} className="card p-3"><p className="mono text-[10px] text-accent">Stadium {i + 1}</p><h3 className="font-display text-xl">{st.stageName}</h3>
                 <p className="text-sm">{st.description}</p>{st.keyTraits.length > 0 && <ul className="mt-1 list-disc pl-5 text-sm text-soft">{st.keyTraits.map((t) => <li key={t}>{t}</li>)}</ul>}</li>))}</ol></section>}
           <section><H>Verwechslungsgefahr</H>
-            <ul className="space-y-2">{id.confusionSpecies.map((cs) => { const o = byId(cs.speciesId); return (
-              <li key={cs.speciesName} className="card p-3"><p className="font-display text-lg">{o ? <Link href={`/art/${o.id}`} className="underline decoration-accent">{cs.speciesName}</Link> : cs.speciesName}</p>
-                <p className="text-sm">{cs.distinctionCriteria}</p>
-                {o && <button onClick={() => { if (!lb.list.includes(s.id)) lb.toggle(s.id); if (!lb.list.includes(o.id)) lb.toggle(o.id); }} className="mono min-h-9 text-[10px] text-accent underline">beide auf den Leuchttisch</button>}</li>); })}</ul></section>
+            <ul className="space-y-2">{confusions.map((cs) => (
+              <li key={cs.name} className="card flex gap-3 p-3">
+                {cs.thumb && /* eslint-disable-next-line @next/next/no-img-element */ <img src={cs.thumb} alt="" loading="lazy" className="h-16 w-16 shrink-0 object-cover" />}
+                <div className="min-w-0"><p className="font-display text-lg">{cs.id ? <Link href={`/art/${cs.id}/`} className="underline decoration-accent">{cs.name}</Link> : cs.name}</p>
+                  <p className="text-sm">{cs.criteria}</p>
+                  {cs.id && <Link href={compareHref([s.id, cs.id])} className="btn btn-accent mt-1">vergleichen</Link>}</div></li>))}</ul></section>
         </div>
 
         <aside className="space-y-6">
@@ -84,9 +108,9 @@ export function Dossier({ s }: { s: Species }) {
           </section>
           <p className="text-sm">{s.ecology.distributionGermany}</p>
           <section className="card p-4 text-sm"><H>Ökologie</H>
-            <dl className="space-y-2"><div><dt className="mono text-[10px] text-soft">LEBENSRAUM</dt><dd>{s.ecology.habitats.join(" · ")}</dd></div>
-              <div><dt className="mono text-[10px] text-soft">ERNÄHRUNG</dt><dd>{s.ecology.dietOrNutrition}</dd></div>
-              <div><dt className="mono text-[10px] text-soft">ROLLE</dt><dd>{s.ecology.ecologicalRole}</dd></div>
+            <dl className="space-y-2"><div><dt className="mono text-[10px] text-soft">Lebensraum</dt><dd>{s.ecology.habitats.join(" · ")}</dd></div>
+              <div><dt className="mono text-[10px] text-soft">Ernährung</dt><dd>{s.ecology.dietOrNutrition}</dd></div>
+              <div><dt className="mono text-[10px] text-soft">Rolle</dt><dd>{s.ecology.ecologicalRole}</dd></div>
               {id.taxonSpecificData && <TaxonData d={id.taxonSpecificData} />}</dl></section>
           <section className="card p-4"><H>Systematik</H>
             <ol className="mono space-y-0.5 text-xs">{(["kingdom", "phylum", "class", "order", "family", "genus"] as const).map((l, i) => (
@@ -101,10 +125,10 @@ export function Dossier({ s }: { s: Species }) {
         </aside>
       </div>
 
-      <FieldNotes speciesId={s.id} />
+      <FieldNotes key={noteTick} speciesId={s.id} />
 
       <footer className="mono border-t border-line pt-3 text-[10px] text-soft">
-        <p>ARCHIV-NACHWEIS · Taxonomie: {s.verification?.taxonomy === "gbif" ? `GBIF Backbone (Key ${s.verification.gbifKey})` : "ungeprüft"}</p>
+        <p>Nachweis · Taxonomie: {s.verification?.taxonomy === "gbif" ? `GBIF Backbone (Key ${s.verification.gbifKey})` : "ungeprüft"}</p>
         {uniqueMedia.map((m) => <p key={m!.url}>{m!.caption}: {m!.attribution} · {m!.license}</p>)}
         {s.audio?.songUrl && <p>Audio: {s.audio.songCredit}</p>}
       </footer>

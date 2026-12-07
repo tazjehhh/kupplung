@@ -18,9 +18,9 @@ export function ThemeToggle() {
   return (
     <button role="switch" aria-checked={night} onClick={flip} aria-label="Nachtlabor-Modus"
       className="mono flex min-h-11 items-center gap-2 text-xs text-soft">
-      <span className="hidden sm:inline">{night ? "NACHTLABOR" : "HERBARIUM"}</span>
-      <span className="relative h-5 w-10 rounded-sm border border-line bg-bg">
-        <span className="absolute top-0.5 h-3.5 w-4 rounded-[1px] bg-accent transition-all"
+      <span className="hidden sm:inline">{night ? "Nacht" : "Tag"}</span>
+      <span className="relative h-5 w-10 rounded-full border border-line bg-bg">
+        <span className="absolute top-0.5 h-3.5 w-4 rounded-full bg-accent transition-[left] duration-150"
           style={{ left: night ? "1.35rem" : "0.2rem" }} />
       </span>
     </button>

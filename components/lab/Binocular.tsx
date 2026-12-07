@@ -66,9 +66,9 @@ export function Binocular({ src, alt, hotspots = [], lensPx = 170 }: {
       <figcaption className="mono mt-2 flex flex-wrap items-center gap-4 text-xs text-soft">
         <button onClick={() => setOn((v) => !v)} aria-pressed={on} className="min-h-11 underline decoration-dotted">Lupe <span className="hidden md:inline">[L] </span>{on ? "an" : "aus"}</button>
         <span className="flex items-center gap-1">Zoom
-          <button aria-label="Weniger Zoom" onClick={() => setZi((i) => Math.max(0, i - 1))} className="grid h-11 w-11 place-items-center border border-line">−</button>
+          <button aria-label="Weniger Zoom" onClick={() => setZi((i) => Math.max(0, i - 1))} className="grid h-11 w-11 place-items-center rounded-lg border border-line">−</button>
           {zoom}×
-          <button aria-label="Mehr Zoom" onClick={() => setZi((i) => Math.min(2, i + 1))} className="grid h-11 w-11 place-items-center border border-line">+</button></span>
+          <button aria-label="Mehr Zoom" onClick={() => setZi((i) => Math.min(2, i + 1))} className="grid h-11 w-11 place-items-center rounded-lg border border-line">+</button></span>
         {hotspots.length > 0 && <button aria-pressed={pins} onClick={() => { setPins((v) => !v); setOpen(null); }} className="min-h-11 underline decoration-dotted">Merkmals-Pins {pins ? "ausblenden" : "aufdecken"}</button>}
       </figcaption>
     </figure>

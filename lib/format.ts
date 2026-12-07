@@ -13,6 +13,9 @@ export const BNAT: Record<Species["conservation"]["bnatschgStatus"], string> = {
   none: "nicht geschützt", besonders_geschuetzt: "besonders geschützt", streng_geschuetzt: "streng geschützt",
 };
 export const MONTHS_DE = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
+export const MONTH_NAMES = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+/** Aktueller Monat 1–12. */
+export const currentMonth = (now = Date.now()) => new Date(now).getMonth() + 1;
 
 /** Länge für den Größenvergleich: Mittelwert aus Länge, sonst Höhe, sonst Spannweite. */
 export function sizeCm(s: Species): number | undefined {
@@ -32,7 +35,7 @@ export function searchText(s: Species): string {
 }
 
 const LEVELS = ["kingdom", "phylum", "class", "order", "family", "genus", "species"] as const;
-const LEVEL_DE: Record<(typeof LEVELS)[number], string> = { kingdom: "Reich", phylum: "Stamm", class: "Klasse", order: "Ordnung", family: "Familie", genus: "Gattung", species: "Art" };
+export const LEVEL_DE: Record<(typeof LEVELS)[number], string> = { kingdom: "Reich", phylum: "Stamm", class: "Klasse", order: "Ordnung", family: "Familie", genus: "Gattung", species: "Art" };
 /** Tiefste gemeinsame taxonomische Ebene und die Ebene, ab der sich die Arten trennen. */
 export function taxonomicSplit(list: Species[]): { shared?: string; sharedName?: string; splitsAt?: string } {
   let last: (typeof LEVELS)[number] | undefined;

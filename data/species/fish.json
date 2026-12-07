@@ -108,7 +108,17 @@
       ],
       "legalSummary": "Fischereirechtlich geregelt (Schonzeit meist Oktober bis Februar, Mindestmaß je Land); kein Artenschutzstatus nach BNatSchG."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181872/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181872/small.jpg",
+        "caption": "Bachforelle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jon Sullivan, some rights reserved (CC BY) · iNaturalist Beob. 944997",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -236,7 +246,17 @@
       ],
       "legalSummary": "FFH Anhang II und V (nur Süßwasserbestände); in den meisten Ländern ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22072307/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/22072307/small.jpg",
+        "caption": "Atlantischer Lachs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 14789258",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -359,7 +379,17 @@
       ],
       "legalSummary": "FFH Anhang V; Schonzeit im Frühjahr (Laichzeit März–Mai), oft ganzjährige Schonung."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566128954/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/566128954/small.jpg",
+        "caption": "Äsche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 313489845",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -479,7 +509,17 @@
       ],
       "legalSummary": "FFH Anhang II; in vielen Ländern ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19555290/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19555290/small.jpeg",
+        "caption": "Groppe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 13344617",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -601,7 +641,26 @@
       ],
       "legalSummary": "Länderrecht teils Fangverbot/Schonzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/small.jpg",
+        "caption": "Elritze – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Justin Schoon, some rights reserved (CC BY) · iNaturalist Beob. 289550409",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/small.jpg",
+        "caption": "Elritze ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Justin Schoon, some rights reserved (CC BY) · iNaturalist Beob. 289550409",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -716,7 +775,17 @@
       ],
       "legalSummary": "Schonzeit meist Februar–April/Mai, Mindestmaß je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711314429/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/711314429/small.jpg",
+        "caption": "Hecht – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Emad Tahaei, some rights reserved (CC BY) · iNaturalist Beob. 388383909",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -832,7 +901,17 @@
       ],
       "legalSummary": "Schonzeit meist April–Mai, Mindestmaß je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459513971/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459513971/small.jpg",
+        "caption": "Zander – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Adi Peter, some rights reserved (CC BY) · iNaturalist Beob. 256308467",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -954,7 +1033,17 @@
       ],
       "legalSummary": "Meist ohne Schonzeit; teils Mindestmaß."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57688133/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57688133/small.jpg",
+        "caption": "Flussbarsch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Possums' End, some rights reserved (CC BY) · iNaturalist Beob. 36490291",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1067,7 +1156,17 @@
       ],
       "legalSummary": "Keine besonderen Schutzbestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646153785/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/646153785/small.jpg",
+        "caption": "Kaulbarsch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) oskar0710, some rights reserved (CC BY) · iNaturalist Beob. 354171848",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1183,7 +1282,17 @@
       ],
       "legalSummary": "Teils Schonzeit im Frühsommer."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659111972/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/659111972/small.jpg",
+        "caption": "Wels – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) gerardbertrand, some rights reserved (CC BY) · iNaturalist Beob. 361168093",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1295,7 +1404,17 @@
       ],
       "legalSummary": "Wildform gilt als gefährdet in Herkunftsgebieten; in DE fischereirechtlich (Mindestmaß)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294880442/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/294880442/small.jpeg",
+        "caption": "Karpfen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) pachips, some rights reserved (CC BY) · iNaturalist Beob. 170115819",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1417,7 +1536,26 @@
       ],
       "legalSummary": "Schonzeit/Mindestmaß je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246038772/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246038772/small.jpeg",
+        "caption": "Schleie – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Genevieve Early, some rights reserved (CC BY) · iNaturalist Beob. 143462725",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194637468/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194637468/small.jpeg",
+        "caption": "Schleie ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michal Honskus, some rights reserved (CC BY) · iNaturalist Beob. 115304389",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1537,7 +1675,35 @@
       ],
       "legalSummary": "FFH Anhang II; in den meisten Ländern ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273384/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273384/small.jpg",
+        "caption": "Bitterling – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 44956812",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503504889/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/503504889/small.jpeg",
+        "caption": "Bitterling ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Nicola Crockford, some rights reserved (CC BY) · iNaturalist Beob. 280350855",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273269/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273269/small.jpg",
+        "caption": "Bitterling ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 44956773",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1662,7 +1828,17 @@
       ],
       "legalSummary": "FFH Anhang II; ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141509972/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/141509972/small.jpeg",
+        "caption": "Schlammpeitzger – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julien Renoult, some rights reserved (CC BY) · iNaturalist Beob. 85953146",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1775,7 +1951,17 @@
       ],
       "legalSummary": "FFH Anhang V; Schonzeit im Frühjahr je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386676621/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/386676621/small.jpg",
+        "caption": "Barbe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 218515332",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -1894,7 +2080,17 @@
       ],
       "legalSummary": "Fischereirecht ohne Besonderheiten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220346637/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220346637/small.jpeg",
+        "caption": "Brachse – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 129642377",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2011,7 +2207,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353575845/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353575845/small.jpeg",
+        "caption": "Rotauge – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katherine King, some rights reserved (CC BY) · iNaturalist Beob. 200407251",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2125,7 +2331,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246089371/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246089371/small.jpeg",
+        "caption": "Rotfeder – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 143488690",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2240,7 +2456,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668755507/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/668755507/small.jpg",
+        "caption": "Döbel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 366251267",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2409,7 +2635,28 @@
       ],
       "legalSummary": "CITES Anhang II / EU-ArtSchVO Anhang B → besonders geschützt; EU-Aalverordnung; Schonzeiten/Fangverbote in Küstengewässern."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7596730/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7596730/small.jpeg",
+        "caption": "Europäischer Aal – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Duarte Frade, some rights reserved (CC BY) · iNaturalist Beob. 6066832",
+        "sourceApi": "inaturalist"
+      },
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635606072/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/635606072/small.jpg",
+          "caption": "Europäischer Aal – Jugendstadium",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Fraser Higgins, some rights reserved (CC BY) · iNaturalist Beob. 348503085",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2519,7 +2766,16 @@
       ],
       "legalSummary": "FFH II/IV, CITES I/EU Anhang A → streng geschützt; ganzjähriges Fangverbot."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/St%C3%B6r_-_Sturgeon.jpg/1280px-St%C3%B6r_-_Sturgeon.jpg",
+        "caption": "Europäischer Stör – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 2.0",
+        "attribution": "Aah-Yeah · Wikimedia Commons File:Stör - Sturgeon.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2636,7 +2892,17 @@
       ],
       "legalSummary": "Schonzeit im Winter (Dez.–Feb.) je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557883401/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557883401/small.jpg",
+        "caption": "Quappe – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) naokitakebayashi, some rights reserved (CC BY-SA) · iNaturalist Beob. 309173859",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2751,7 +3017,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327371129/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327371129/small.jpg",
+        "caption": "Bachschmerle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) F. Bemmerlein-Lux, some rights reserved (CC BY) · iNaturalist Beob. 187224655",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2866,7 +3142,17 @@
       ],
       "legalSummary": "FFH Anhang II; meist ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409803770/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409803770/small.jpeg",
+        "caption": "Steinbeißer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 230781883",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -2978,7 +3264,16 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gobio_gobio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Gründling – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 2.5",
+        "attribution": "Michal Maňas · Wikimedia Commons File:Gobio gobio.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3093,7 +3388,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298014559/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298014559/small.jpeg",
+        "caption": "Ukelei – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Jenni Ly, some rights reserved (CC BY) · iNaturalist Beob. 171721388",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3204,7 +3509,16 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Id%2C_Iduns_kokbok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Hasel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "Public domain",
+        "attribution": "unbekannt · Wikimedia Commons File:Id, Iduns kokbok.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3314,7 +3628,17 @@
       ],
       "legalSummary": "Schonzeit im Frühjahr, teils ganzjährig."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97236214/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97236214/small.jpeg",
+        "caption": "Nase – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 60796104",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3431,7 +3755,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389577291/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/389577291/small.jpeg",
+        "caption": "Aland – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 220070315",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3547,7 +3881,17 @@
       ],
       "legalSummary": "FFH Anhang II und V; Schonzeit je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689107942/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/689107942/small.jpg",
+        "caption": "Rapfen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 376868640",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3660,7 +4004,17 @@
       ],
       "legalSummary": "In einigen Ländern Schonzeit/Fangverbot."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366086427/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366086427/small.jpeg",
+        "caption": "Karausche – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 206971537",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3781,7 +4135,35 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/small.jpg",
+        "caption": "Dreistachliger Stichling – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 373232993",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651354130/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/651354130/small.jpg",
+        "caption": "Dreistachliger Stichling ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) rowan_m, some rights reserved (CC BY) · iNaturalist Beob. 357140862",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/small.jpg",
+        "caption": "Dreistachliger Stichling ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 373232993",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3904,7 +4286,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720018333/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720018333/small.jpg",
+        "caption": "Neunstachliger Stichling – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Matt Berger, some rights reserved (CC BY) · iNaturalist Beob. 392860069",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4014,7 +4406,16 @@
       ],
       "legalSummary": "FFH Anhang II und V; ganzjährig geschont."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Alosa_fallax.jpg/1280px-Alosa_fallax.jpg",
+        "caption": "Maifisch – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hans Hillewaert · Wikimedia Commons File:Alosa fallax.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4128,7 +4529,17 @@
       ],
       "legalSummary": "Fischereirecht der Länder."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214346016/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/214346016/small.jpeg",
+        "caption": "Stint – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY) · iNaturalist Beob. 126334555",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4243,7 +4654,16 @@
       ],
       "legalSummary": "FFH II und V; lange Schonzeit (Feb.–Mai), hohe Mindestmaße."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Donaulax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Huchen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "Public domain",
+        "attribution": "Mladica · Wikimedia Commons File:Donaulax.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4366,7 +4786,17 @@
       ],
       "legalSummary": "Schonzeit/Mindestmaß je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656436678/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656436678/small.jpg",
+        "caption": "Zährte – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Rafael Rosa, some rights reserved (CC BY-SA) · iNaturalist Beob. 359766543",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4481,7 +4911,17 @@
       ],
       "legalSummary": "Fangquoten nach EU-GFP."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587303701/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587303701/small.jpg",
+        "caption": "Atlantischer Hering – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) David Balaban, some rights reserved (CC BY) · iNaturalist Beob. 324478757",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4596,7 +5036,17 @@
       ],
       "legalSummary": "EU-Fangquoten, in der westlichen Ostsee Fangverbot/Freizeitfischerei stark beschränkt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3312268/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3312268/small.jpg",
+        "caption": "Kabeljau – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 2895889",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4727,7 +5177,17 @@
       ],
       "legalSummary": "EU-Mindestreferenzgröße und Quoten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657965446/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657965446/small.jpg",
+        "caption": "Scholle – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 360579051",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4843,7 +5303,17 @@
       ],
       "legalSummary": "Mindestmaß/Schonzeit je Land."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227962409/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/227962409/small.jpeg",
+        "caption": "Flunder – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julien Renoult, some rights reserved (CC BY) · iNaturalist Beob. 133803869",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -4946,7 +5416,17 @@
       ],
       "legalSummary": "EU-Fangquoten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9765109/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9765109/small.jpg",
+        "caption": "Makrele – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Julien Renoult, some rights reserved (CC BY) · iNaturalist Beob. 7496873",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5059,7 +5539,17 @@
       ],
       "legalSummary": "EU-Fangverbot bzw. Nullquote."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243729299/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243729299/small.jpg",
+        "caption": "Dornhai – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY) · iNaturalist Beob. 142185092",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5178,7 +5668,35 @@
       ],
       "legalSummary": "EU-Quotenregelung für Rochen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/small.jpg",
+        "caption": "Nagelrochen – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ella McCausland, some rights reserved (CC BY) · iNaturalist Beob. 191701741",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44221897/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44221897/small.jpg",
+        "caption": "Nagelrochen ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) rmjb, some rights reserved (CC BY) · iNaturalist Beob. 28371268",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/small.jpg",
+        "caption": "Nagelrochen ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Ella McCausland, some rights reserved (CC BY) · iNaturalist Beob. 191701741",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5299,7 +5817,26 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/small.jpg",
+        "caption": "Große Seenadel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) dschigel, some rights reserved (CC BY) · iNaturalist Beob. 11373936",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/small.jpg",
+        "caption": "Große Seenadel ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) dschigel, some rights reserved (CC BY) · iNaturalist Beob. 11373936",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5410,7 +5947,17 @@
       ],
       "legalSummary": "Schonzeit in Küstenfischereiordnungen teils geregelt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274908753/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/274908753/small.jpeg",
+        "caption": "Aalmutter – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 159119920",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5523,7 +6070,17 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488175570/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/488175570/small.jpg",
+        "caption": "Kleiner Sandaal – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Adrien &amp; Lise, some rights reserved (CC BY) · iNaturalist Beob. 271392274",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5636,7 +6193,17 @@
       ],
       "legalSummary": "EU-Quoten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253274195/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253274195/small.jpg",
+        "caption": "Wittling – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) rmjb, some rights reserved (CC BY) · iNaturalist Beob. 147213806",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5750,7 +6317,17 @@
       ],
       "legalSummary": "EU-Quoten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/578778473/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/578778473/small.jpg",
+        "caption": "Sprotte – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) le0p0ld_d, some rights reserved (CC BY) · iNaturalist Beob. 320137177",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -5870,7 +6447,26 @@
       ],
       "legalSummary": "Keine besonderen Bestimmungen."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596816/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596816/small.jpeg",
+        "caption": "Seeskorpion – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 99353761",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211614718/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/211614718/small.jpg",
+        "caption": "Seeskorpion ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Cassidy Best, some rights reserved (CC BY) · iNaturalist Beob. 124824452",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

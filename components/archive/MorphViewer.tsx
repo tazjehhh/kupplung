@@ -22,16 +22,16 @@ export function MorphViewer({ s }: { s: Species }) {
   if (!tabs.length) return (
     <div className="card grid aspect-[3/2] place-items-center p-6 text-center">
       <div><p className="font-display text-6xl text-line">{s.names.german[0]}</p>
-        <p className="mono mt-2 text-xs text-soft">Noch kein Foto hydratisiert · scripts/hydrate-media.ts</p></div></div>);
+        <p className="mono mt-2 text-xs text-soft">Noch kein Foto vorhanden</p></div></div>);
   const detail = m.detailImages?.find((d) => d === t?.asset);
   return (
     <div>
       <div role="tablist" aria-label="Ansicht" className="-mx-1 mb-2 flex gap-1 overflow-x-auto px-1">
         {tabs.map((x) => (
           <button key={x.key} role="tab" aria-selected={cur === x.key} onClick={() => setCur(x.key)}
-            className={`mono min-h-11 shrink-0 border px-3 text-xs ${cur === x.key ? "border-accent bg-surface text-accent" : "border-line text-soft"}`}>{x.label}</button>))}
+            className={`mono min-h-11 shrink-0 rounded-lg border px-3 text-xs transition-colors ${cur === x.key ? "border-accent bg-surface text-accent" : "border-line text-soft"}`}>{x.label}</button>))}
         {canSplit && <button role="tab" aria-selected={cur === "split"} onClick={() => setCur("split")}
-          className={`mono min-h-11 shrink-0 border px-3 text-xs ${cur === "split" ? "border-accent bg-surface text-accent" : "border-line text-soft"}`}>♂ | ♀ Vergleich</button>}
+          className={`mono min-h-11 shrink-0 rounded-lg border px-3 text-xs transition-colors ${cur === "split" ? "border-accent bg-surface text-accent" : "border-line text-soft"}`}>♂ | ♀ Vergleich</button>}
       </div>
       {cur === "split" && canSplit ? (
         <SplitSlider left={/* eslint-disable-next-line @next/next/no-img-element */<img src={m.maleImage!.url} alt={m.maleImage!.caption} className="h-full w-full object-cover" />}

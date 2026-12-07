@@ -96,7 +96,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474174619/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474174619/small.jpeg",
+        "caption": "Alpenstrudelwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 263901127",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -203,7 +213,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5744709/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5744709/small.jpeg",
+        "caption": "Dreieckskopfstrudelwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) purperlibel, some rights reserved (CC BY-SA) · iNaturalist Beob. 4741840",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -308,7 +328,17 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649606462/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/649606462/small.jpg",
+        "caption": "Vielaugenstrudelwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Eresus, some rights reserved (CC BY) · iNaturalist Beob. 356230324",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -469,7 +499,16 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV. Tierseuchenrechtlich relevanter Parasit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fasciola_hepatica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Großer Leberegel – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Flukeman · Wikimedia Commons File:Fasciola hepatica.JPG",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -616,7 +655,16 @@
       "citesAppendix": null,
       "legalSummary": "Keine besonderen Schutzvorschriften nach BNatSchG/BArtSchV. Nachweis beim Menschen nach IfSG meldepflichtig."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cotton_rat_infected_with_Echinococcus_multilocularis_3MG0020_lores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Fuchsbandwurm – Habitus",
+        "sexOrStage": "habitus",
+        "license": "Public domain",
+        "attribution": "CDC/Dr. I. Kagan · Wikimedia Commons File:Cotton rat infected with Echinococcus multilocularis 3MG0020 lores.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

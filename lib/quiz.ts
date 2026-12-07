@@ -129,7 +129,7 @@ export function nextQuestion(pool: Species[], modes: QMode[], stats: Map<string,
 }
 
 /** Verwechslungs-Matrix: (richtig → gewählt) Häufigkeiten. */
-export function confusionPairs(answers: QuizAnswer[], valid: Set<string>): Array<{ truth: string; given: string; n: number }> {
+export function confusionPairs<A extends Pick<QuizAnswer, "speciesId" | "given" | "correct">>(answers: ReadonlyArray<A>, valid: Set<string>): Array<{ truth: string; given: string; n: number }> {
   const m = new Map<string, number>();
   for (const a of answers) if (!a.correct && valid.has(a.given)) m.set(`${a.speciesId}|${a.given}`, (m.get(`${a.speciesId}|${a.given}`) ?? 0) + 1);
   return [...m].map(([k, n]) => { const [truth, given] = k.split("|") as [string, string]; return { truth, given, n }; }).sort((a, b) => b.n - a.n);
