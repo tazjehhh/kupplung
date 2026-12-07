@@ -8,12 +8,13 @@ import type { QuizAnswer, Species } from "@/lib/types";
 import { MODE_INFO, mulberry, nextQuestion, fuzzyMatch, statsFrom, type QMode, type Question } from "@/lib/quiz";
 
 export type AnswerForm = "mc" | "free" | "self";
-export interface QuizConfig { modes: QMode[]; pool: Species[]; length: number; form: AnswerForm; title: string }
+export interface QuizConfig { modes: QMode[]; pool: Species[]; length: number; form: AnswerForm; title: string; passMark?: number }
+export interface QuizResult { right: number; total: number; passed?: boolean }
 
 const BY_ID = new Map(ALL_SPECIES.map((s) => [s.id, s]));
 
 /** Führt eine Quiz-Sitzung aus: adaptiv, gemischte Modalitäten, drei Antwortformen. */
-export function QuizRun({ cfg, onExit }: { cfg: QuizConfig; onExit: () => void }) {
+export function QuizRun({ cfg, onExit }: { cfg: QuizConfig; onExit: (r?: QuizResult) => void }) {
   const rng = useMemo(() => mulberry(Date.now() % 1e9), []);
   const stats = useRef(statsFrom([]));
   const [history, setHistory] = useState<QuizAnswer[]>([]);
@@ -57,13 +58,13 @@ export function QuizRun({ cfg, onExit }: { cfg: QuizConfig; onExit: () => void }
   });
 
   const done = history.length >= cfg.length || !q;
-  if (done) return <Summary answers={history} score={score} onExit={onExit} />;
+  if (done) return <Summary answers={history} score={score} onExit={onExit} pass={cfg.passMark} />;
   const sp = BY_ID.get(q.speciesId)!;
   const form = q.answerType === "option" || q.mode === "doppel" ? "mc" : cfg.form;
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <header className="mono flex items-center justify-between text-xs">
-        <button onClick={onExit} className="min-h-11 shrink-0 whitespace-nowrap underline">← Beenden</button>
+        <button onClick={() => onExit()} className="min-h-11 shrink-0 whitespace-nowrap underline">← Beenden</button>
         <span className="text-right text-soft">{MODE_INFO[q.mode].label} · Frage {history.length + 1}/{cfg.length} · <span className="text-accent">{score} Pkt.</span></span>
       </header>
       <div className="h-1 bg-line"><div className="h-full bg-accent transition-all" style={{ width: `${(history.length / cfg.length) * 100}%` }} /></div>
@@ -119,18 +120,20 @@ export function QuizRun({ cfg, onExit }: { cfg: QuizConfig; onExit: () => void }
   );
 }
 
-function Summary({ answers, score, onExit }: { answers: QuizAnswer[]; score: number; onExit: () => void }) {
+function Summary({ answers, score, onExit, pass }: { answers: QuizAnswer[]; score: number; onExit: (r?: QuizResult) => void; pass?: number }) {
   const right = answers.filter((a) => a.correct).length;
+  const passed = pass == null ? undefined : answers.length > 0 && right / answers.length >= pass;
   const wrong = answers.filter((a) => !a.correct);
   return (
     <div className="mx-auto max-w-xl space-y-4">
       <div className="card p-6 text-center"><p className="stamp">Protokoll abgeschlossen</p>
         <p className="font-display mt-3 text-5xl text-primary">{answers.length ? Math.round((right / answers.length) * 100) : 0} %</p>
-        <p className="mono text-sm text-soft">{right} von {answers.length} richtig · {score} Punkte</p></div>
+        <p className="mono text-sm text-soft">{right} von {answers.length} richtig · {score} Punkte</p>
+        {passed != null && <p className="mt-3 font-display text-xl" style={{ color: passed ? "var(--rlok)" : "var(--rl1)" }}>{passed ? "✓ Bestanden!" : `Noch nicht ganz – ${Math.round(pass! * 100)} % sind nötig.`}</p>}</div>
       {wrong.length > 0 && <div className="card p-4"><h3 className="font-display text-xl">Zum Wiederholen</h3>
         <ul className="mt-2 space-y-1 text-sm">{[...new Set(wrong.map((w) => w.speciesId))].map((id) => { const s = BY_ID.get(id); const g = wrong.find((w) => w.speciesId === id)!.given;
           return <li key={id}><Link href={`/art/${id}`} className="underline decoration-accent">{s?.names.german}</Link>{BY_ID.get(g) ? <span className="text-soft"> – verwechselt mit {BY_ID.get(g)!.names.german}</span> : null}</li>; })}</ul></div>}
-      <button onClick={onExit} className="mono min-h-12 w-full border border-accent text-sm text-accent">Zur Übersicht</button>
+      <button onClick={() => onExit({ right, total: answers.length, passed })} className="mono min-h-12 w-full border border-accent text-sm text-accent">{passed == null ? "Zur Übersicht" : "Weiter"}</button>
     </div>
   );
 }

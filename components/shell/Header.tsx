@@ -4,9 +4,9 @@ import { usePathname } from "next/navigation";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV = [
-  ["/archiv", "Arten"], ["/karteikarten", "Lernen"], ["/quiz", "Quiz"], ["/leuchttisch", "Vergleichen"], ["/baum", "Stammbaum"], ["/tagebuch", "Tagebuch"],
+  ["/lernen", "Lernen"], ["/archiv", "Arten"], ["/karteikarten", "Karteikarten"], ["/quiz", "Quiz"], ["/leuchttisch", "Vergleichen"], ["/baum", "Stammbaum"], ["/tagebuch", "Tagebuch"],
 ] as const;
-const TABS = [["/", "Start", "⌂"], ["/archiv", "Arten", "🔎"], ["/karteikarten", "Lernen", "🗂"], ["/quiz", "Quiz", "❓"], ["/tagebuch", "Notizen", "✎"]] as const;
+const TABS = [["/", "Start", "⌂"], ["/lernen", "Lernen", "🧭"], ["/quiz", "Quiz", "❓"], ["/archiv", "Arten", "🔎"], ["/baum", "Stammbaum", "🌳"]] as const;
 
 /** Desktop: Kopfleiste mit Navigation. Mobil: schlanker Kopf + Tab-Leiste unten (Daumen-Navigation). */
 export function Header() {

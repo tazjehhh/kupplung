@@ -9,15 +9,15 @@ import { CardFace } from "./CardFace";
 const NEW_PER_DAY = 20;
 const LABEL: Record<Rating, string> = { 1: "Nochmal", 2: "Schwer", 3: "Gut", 4: "Leicht" };
 
-export function Study({ deck, byId, onClose, onReviewed }: { deck: Deck; byId: Map<string, Species>; onClose: () => void; onReviewed: (sid: string, lvl: number) => void }) {
+export function Study({ deck, byId, onClose, onReviewed, doneLabel }: { deck: Deck; byId: Map<string, Species>; onClose: () => void; onReviewed: (sid: string, lvl: number) => void; doneLabel?: string }) {
   const [queue, setQueue] = useState<Flashcard[] | null>(null);
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0);
   const x0 = useRef<number | null>(null);
 
-  useEffect(() => { void getDB().cards.where("deckId").equals(deck.id).toArray().then((cs) => { const now = Date.now();
+  useEffect(() => { void (deck.id === "*" ? getDB().cards.toArray() : getDB().cards.where("deckId").equals(deck.id).toArray()).then((cs) => { const now = Date.now();
     const due = cs.filter((c) => c.fsrs.reps > 0 && c.fsrs.due <= now).sort((a, b) => a.fsrs.due - b.fsrs.due);
-    const fresh = cs.filter((c) => c.fsrs.reps === 0).sort(() => Math.random() - 0.5).slice(0, NEW_PER_DAY);
+    const fresh = deck.id === "*" ? [] : cs.filter((c) => c.fsrs.reps === 0).sort(() => Math.random() - 0.5).slice(0, NEW_PER_DAY);
     setQueue([...due, ...fresh]); }); }, [deck.id]);
 
   const card = queue?.[0];
@@ -39,7 +39,8 @@ export function Study({ deck, byId, onClose, onReviewed }: { deck: Deck; byId: M
     <div className="mx-auto max-w-xl space-y-4">
       <header className="flex items-center justify-between"><button onClick={onClose} className="mono min-h-11 text-xs underline">← {deck.name}</button>
         <span className="mono text-xs text-soft">{done} gelernt · {queue.length} offen</span></header>
-      {!card || !s ? <div className="card p-8 text-center"><p className="stamp">Pensum erledigt</p><p className="mt-3 text-soft">Für heute sind keine Karten mehr fällig.</p></div> : (<>
+      {!card || !s ? <div className="card p-8 text-center"><p className="stamp">Pensum erledigt</p><p className="mt-3 text-soft">{done ? `Super – ${done} Karten geschafft!` : "Für heute sind keine Karten mehr fällig."}</p>
+        <button onClick={onClose} className="mono mt-5 min-h-12 w-full border border-accent text-sm text-accent">{doneLabel ?? "Zurück"}</button></div> : (<>
         <div style={{ perspective: 1200 }} className="h-[52vh] max-h-[34rem] min-h-72 md:h-[60vh]"
           onPointerDown={(e) => { x0.current = e.clientX; }}
           onPointerUp={(e) => { const dx = x0.current == null ? 0 : e.clientX - x0.current; x0.current = null;
