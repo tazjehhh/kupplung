@@ -1,4 +1,5 @@
 "use client";
+import { Play, Pause } from "lucide-react";
 import { audioSrc } from "@/lib/media";
 import { useEffect, useRef, useState } from "react";
 import { spectrogram, binToKhz } from "@/lib/lab";
@@ -80,8 +81,8 @@ export function SpectrogramPlayer({ src: rawSrc, mnemonic, label }: { src: strin
       </div>
       <audio ref={audio} src={src} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} />
       <div className="mono mt-2 flex flex-wrap items-center gap-3 text-xs">
-        <button onClick={toggle} className="min-h-11 min-w-11 border border-line px-3 py-1" aria-label={playing ? "Pause" : "Abspielen"}>{playing ? "❚❚" : "▶"} [A]</button>
-        {[0.5, 0.75, 1].map((r) => <button key={r} aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 min-w-11 border px-2 py-1 ${rate === r ? "border-accent text-accent" : "border-line"}`}>{r}×</button>)}
+        <button onClick={toggle} className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg border border-line px-3 py-1" aria-label={playing ? "Pause" : "Abspielen"}>{playing ? <Pause size={16} strokeWidth={1.5} aria-hidden /> : <Play size={16} strokeWidth={1.5} aria-hidden />}<span className="hidden md:inline">[A]</span></button>
+        {[0.5, 0.75, 1].map((r) => <button key={r} aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 rounded-lg min-w-11 border px-2 py-1 ${rate === r ? "border-accent text-accent" : "border-line"}`}>{r}×</button>)}
         <label className="flex min-h-11 items-center gap-1"><input type="checkbox" checked={keepPitch} onChange={(e) => setKeepPitch(e.target.checked)} />Tonhöhe halten</label>
         {loop && <button onClick={() => setLoop(null)} className="min-h-11 underline">Loop löschen</button>}
         <span className="text-soft">{t.toFixed(1)} / {duration.toFixed(1)} s · Strophe ziehen = Loop</span>

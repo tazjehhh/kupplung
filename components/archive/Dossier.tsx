@@ -1,4 +1,5 @@
 "use client";
+import { ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Species } from "@/lib/types";
@@ -41,9 +42,9 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
   const uniqueMedia = media.filter((m, i) => media.findIndex((x) => x!.url === m!.url) === i);
   return (
     <article className="space-y-8">
-      <nav aria-label="Einordnung" className="mono -mb-4 flex flex-wrap items-center gap-x-1 text-xs text-soft">
-        {crumbs.map((c, i) => (<span key={c.rank} className="flex items-center gap-1">{i > 0 && <span aria-hidden>›</span>}
-          <Link href={exploreHref(c.rank, c.name)} className="inline-flex min-h-11 items-center underline decoration-accent">{c.label}</Link></span>))}
+      <nav aria-label="Einordnung" className="-mx-4 mb-0 flex md:-mx-5 md:px-5 items-center gap-x-1 overflow-x-auto whitespace-nowrap px-4 text-sm text-soft [scrollbar-width:none]">
+        {crumbs.map((c, i) => (<span key={c.rank} className="flex shrink-0 items-center gap-1">{i > 0 && <ChevronRight size={14} strokeWidth={1.5} aria-hidden />}
+          <Link href={exploreHref(c.rank, c.name)} className="inline-flex min-h-11 items-center transition-colors hover:text-ink">{c.label}</Link></span>))}
       </nav>
       <header className="flex flex-wrap items-end justify-between gap-3 border-b border-line pb-4">
         <div>
@@ -62,7 +63,7 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
       <div className="-mt-4 flex flex-wrap items-center gap-2">
         <Link href={learnHref(`taxon:family:${s.taxonomy.family}`)} className="btn btn-accent">Mit Verwandten lernen</Link>
         <button onClick={() => void sighted()} disabled={seen} className="btn">{seen ? "Heute gesehen" : "Gesehen"}</button>
-        {seen && <span role="status" className="text-sm text-soft">Sichtung für heute ({new Date().toLocaleDateString("de-DE")}) im Tagebuch unten notiert.</span>}
+        {seen && <span role="status" className="text-sm text-soft">Sichtung für heute ({new Date().toLocaleDateString("de-DE")}) unten bei deinen Notizen eingetragen</span>}
       </div>
 
       <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
