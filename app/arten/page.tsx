@@ -11,6 +11,7 @@ import { exploreHref, learnHref } from "@/lib/routes";
 import { useProgress } from "@/lib/hooks/useProgress";
 import { countLevels, level, LEVEL_LABEL, type Progress } from "@/lib/progress";
 import { SpecimenCard } from "@/components/archive/SpecimenCard";
+import { TreeWheel } from "@/components/explore/TreeWheel";
 
 const INDEX = ALL_SPECIES.map((s) => ({ s, t: searchText(s) }));
 const TREE = indexTree(buildTree(ALL_SPECIES));
@@ -98,7 +99,12 @@ function SpeciesRow({ s, prog }: { s: Species; prog: Prog }) {
   );
 }
 
+const VIEW_KEY = "nk-arten-ansicht";
+
 function Explorer({ p, prog }: { p: string | null; prog: Prog }) {
+  const [view, setView] = useState<"liste" | "rad">("liste");
+  useEffect(() => { if (localStorage.getItem(VIEW_KEY) === "rad") setView("rad"); }, []);
+  const pick = (v: "liste" | "rad") => { setView(v); localStorage.setItem(VIEW_KEY, v); };
   const [rank, name] = useMemo(() => { const i = p?.indexOf(":") ?? -1; return p && i > 0 ? [p.slice(0, i), p.slice(i + 1)] : [undefined, undefined]; }, [p]);
   const node = findNode(TREE, rank, name) ?? TREE.root;
   const isRoot = node === TREE.root;
@@ -126,15 +132,21 @@ function Explorer({ p, prog }: { p: string | null; prog: Prog }) {
         <div className="mt-3"><Bar ids={ids} prog={prog} className="h-3" /><Legend ids={ids} prog={prog} /></div>
         {!isRoot && (
           <div className="mt-4 flex flex-col gap-2 sm:flex-row">
-            <Link href={learnHref(focus)} className="mono min-h-12 flex-1 bg-primary px-4 py-3 text-center text-sm text-bg">Hier lernen</Link>
-            <Link href={learnHref(focus, { practice: true })} className="mono min-h-12 flex-1 border border-line px-4 py-3 text-center text-sm text-primary">Frei üben</Link>
+            <Link href={learnHref(focus)} className="btn flex-1 border-primary bg-primary text-bg">Hier lernen</Link>
+            <Link href={learnHref(focus, { practice: true })} className="btn flex-1">Frei üben</Link>
           </div>)}
       </header>
-      <h3 className="mono mt-6 text-xs text-soft">{nodes.length ? `${LEVEL_DE[(nodes[0] as { node: TaxNode }).node.rank as keyof typeof LEVEL_DE]}: wähle weiter` : "Arten"}</h3>
-      <div className="mt-2 grid gap-2 md:grid-cols-2">
+      <div className="mt-6 flex items-center justify-between gap-2">
+        <h3 className="text-sm text-soft">{nodes.length ? `${LEVEL_DE[(nodes[0] as { node: TaxNode }).node.rank as keyof typeof LEVEL_DE]}: wähle weiter` : "Arten"}</h3>
+        <div role="tablist" aria-label="Ansicht" className="flex rounded-lg border border-line p-0.5 text-sm">
+          {(["liste", "rad"] as const).map((v) => <button key={v} role="tab" aria-selected={view === v} onClick={() => pick(v)}
+            className={`min-h-10 rounded-md px-3 transition-colors ${view === v ? "bg-surface text-ink shadow-sm" : "text-soft"}`}>{v === "liste" ? "Liste" : "Rad"}</button>)}
+        </div>
+      </div>
+      {view === "rad" ? <div className="mt-2"><TreeWheel node={node} items={items} prog={prog} /></div> : <div className="mt-2 grid gap-2 md:grid-cols-2">
         {nodes.map((i) => i.kind === "node" && <NodeCard key={i.node.rank + i.node.name} n={i.node} prog={prog} />)}
         {spec.map((i) => i.kind === "species" && <SpeciesRow key={i.species.id} s={i.species} prog={prog} />)}
-      </div>
+      </div>}
     </div>
   );
 }
