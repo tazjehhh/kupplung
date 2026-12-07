@@ -461,7 +461,16 @@
       "citesAppendix": null,
       "legalSummary": "Nach BArtSchV (Anlage 1) besonders geschützt; Fang und Tötung verboten."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sorex_coronatus.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Schabrackenspitzmaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 3.0",
+        "attribution": "Simon J. Tonge · Wikimedia Commons File:Sorex coronatus.jpeg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -3118,7 +3127,17 @@
       "citesAppendix": null,
       "legalSummary": "Alle Fledermäuse: FFH-Anhang IV; nach BNatSchG streng geschützt (Quartierschutz, Störungsverbot)."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409082323/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409082323/small.jpeg",
+        "caption": "Breitflügelfledermaus – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 230391271",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -8943,7 +8962,17 @@
       ],
       "legalSummary": "FFH II/IV, streng geschützt; unterliegt in einigen Ländern dem Jagdrecht ohne Jagdzeit."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73281346/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73281346/small.jpg",
+        "caption": "Eurasischer Luchs – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Heikki Auvinen, some rights reserved (CC BY) · iNaturalist Beob. 46203063",
+        "sourceApi": "inaturalist"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",

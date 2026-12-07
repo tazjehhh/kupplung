@@ -2766,7 +2766,16 @@
       ],
       "legalSummary": "FFH II/IV, CITES I/EU Anhang A → streng geschützt; ganzjähriges Fangverbot."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/St%C3%B6r_-_Sturgeon.jpg/1280px-St%C3%B6r_-_Sturgeon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Europäischer Stör – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 2.0",
+        "attribution": "Aah-Yeah · Wikimedia Commons File:Stör - Sturgeon.jpg",
+        "sourceApi": "wikimedia"
+      }
+    },
     "verification": {
       "taxonomy": "gbif",
       "conservation": "unverified",
@@ -6391,7 +6400,7 @@
       "confusionSpecies": [
         {
           "speciesName": "Seebull",
-          "distinctionCriteria": "Seebull (Taurulus bubalis) ist kleiner (bis ca. 20 cm) und hat einen auffallend langen oberen Kiemendeckeldorn."
+          "distinctionCriteria": "Seebull (Taurulus bubalis) hat eine Bartel am Maulwinkel und ist kleiner."
         }
       ],
       "taxonSpecificData": {

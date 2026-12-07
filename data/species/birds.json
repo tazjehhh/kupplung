@@ -5836,7 +5836,35 @@
       "citesAppendix": null,
       "legalSummary": "Europäische Vogelart: nach BNatSchG besonders geschützt."
     },
-    "media": {},
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60899348/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60899348/small.jpg",
+        "caption": "Rohrammer – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 31688592",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205765140/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205765140/small.jpg",
+        "caption": "Rohrammer ♂",
+        "sexOrStage": "male",
+        "license": "CC BY 4.0",
+        "attribution": "(c) bristolian, some rights reserved (CC BY) · iNaturalist Beob. 121586737",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384428140/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/384428140/small.jpeg",
+        "caption": "Rohrammer ♀",
+        "sexOrStage": "female",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 217313418",
+        "sourceApi": "inaturalist"
+      }
+    },
     "audio": {
       "songUrl": "",
       "songCredit": "Noch nicht hydratisiert",

@@ -23,16 +23,19 @@ interface INatObs { id: number; photos: INatPhoto[]; place_guess?: string; annot
 const LIC: Record<string, string> = { cc0: "CC0 1.0", "cc-by": "CC BY 4.0", "cc-by-sa": "CC BY-SA 4.0" };
 
 async function inatTaxonId(sci: string): Promise<number | undefined> {
-  const r = await getJson<{ results: Array<{ id: number; name: string; rank: string }> }>(
-    `https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&rank=species,subspecies&per_page=5`);
-  return r.results.find((t) => t.name === sci)?.id;
+  // Mehr Treffer holen (Fuzzy-Suche rankt exakte Binomen teils weit hinten, z.B. Lynx lynx) und
+  // veraltete Synonyme über matched_term auflösen (z.B. Emberiza schoeniclus → Schoeniclus schoeniclus).
+  const r = await getJson<{ results: Array<{ id: number; name: string; rank: string; matched_term?: string; is_active?: boolean }> }>(
+    `https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&rank=species,subspecies&is_active=true&per_page=30`);
+  const lc = sci.toLowerCase();
+  return (r.results.find((t) => t.name === sci) ?? r.results.find((t) => t.rank === "species" && t.matched_term?.toLowerCase() === lc))?.id;
 }
 
 async function inatPhoto(taxon: number, extra: string, caption: string, sexOrStage: MediaAsset["sexOrStage"]): Promise<MediaAsset | undefined> {
   for (const place of [`&place_id=${DE}`, ""]) {
     const r = await getJson<{ results: INatObs[] }>(
       `https://api.inaturalist.org/v1/observations?taxon_id=${taxon}&quality_grade=research&photos=true&photo_license=${LICENSES}` +
-      `${place}${extra}&captive=false&without_term_id=17&without_term_value_id=19&order_by=votes&per_page=5`);
+      `${place}${extra}&captive=false&order_by=votes&per_page=10`);
     await sleep(1100); // iNaturalist: ~1 Anfrage/s
     for (const o of r.results) {
       if (o.annotations?.some((a) => a.controlled_attribute_id === 17 && a.controlled_value_id === 19)) continue; // tot gefunden
@@ -44,14 +47,38 @@ async function inatPhoto(taxon: number, extra: string, caption: string, sexOrSta
   return undefined;
 }
 
-async function commonsPhoto(sci: string, caption: string): Promise<MediaAsset | undefined> {
+// Kuratierte Commons-Dateien für Arten, bei denen weder iNat (nur Totfunde / keine CC-Fotos) noch die Suche ein
+// brauchbares Foto eines lebenden Tieres liefert. Lizenz/Urheber werden trotzdem live aus der Commons-API gelesen.
+const COMMONS_FILES: Record<string, string> = {
+  "DE-FIS-021": "File:Stör - Sturgeon.jpg",
+  "DE-MAM-004": "File:Sorex coronatus.jpeg",
+};
+
+const BAD_COMMONS = /map|area|carte|range|distribution|verbreitung|drawing|illustration|zeichnung|stich|plate|tafel|skull|skelett|skeleton|museum|stuffed|präparat|specimen|dead|fossil|stamp|briefmarke|logo|diagram|cladogram|\.svg|\.tif|aquarium|captive|zoo\b/i;
+
+const BAD_DESC = /\b(dead|totfund|tot\b|corpse|roadkill|road kill|carcass|preserved|mounted|taxiderm|specimen|drawing|illustration|painting|lithograph)/i;
+
+async function commonsPhoto(sci: string, caption: string, curated?: string): Promise<MediaAsset | undefined> {
+  await sleep(5000); // Commons drosselt aggressiv (429)
+  if (curated) {
+    const r = await getJson<{ query?: { pages?: Record<string, { title: string; imageinfo?: Array<{ url: string; thumburl?: string; extmetadata?: Record<string, { value: string }> }> }> } }>(
+      `https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=${encodeURIComponent(curated)}&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1200`);
+    const pg = Object.values(r.query?.pages ?? {})[0]; const ii = pg?.imageinfo?.[0]; const md = ii?.extmetadata ?? {};
+    const lic = md.LicenseShortName?.value ?? "";
+    if (pg && ii && /^(CC0|CC BY(-SA)? \d|Public domain)/i.test(lic))
+      return { url: ii.thumburl ?? ii.url, caption, sexOrStage: "habitus", license: lic,
+        attribution: `${(md.Artist?.value ?? "unbekannt").replace(/<[^>]+>/g, "").trim()} · Wikimedia Commons ${pg.title}`, sourceApi: "wikimedia" };
+  }
   const r = await getJson<{ query?: { pages?: Record<string, { title: string; imageinfo?: Array<{ url: string; thumburl?: string;
     extmetadata?: Record<string, { value: string }> }> }> } }>(
-    `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=5` +
+    `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20` +
     `&gsrsearch=${encodeURIComponent(`"${sci}" filetype:bitmap`)}&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1200`);
   await sleep(1500);
   for (const pg of Object.values(r.query?.pages ?? {})) {
+    if (BAD_COMMONS.test(pg.title)) continue; // Karten, Zeichnungen, Präparate etc. – gesucht: lebendes Wildtier
     const ii = pg.imageinfo?.[0]; const md = ii?.extmetadata ?? {};
+    const desc = (md.ImageDescription?.value ?? "").replace(/<[^>]+>/g, " ");
+    if (BAD_DESC.test(desc) || !(pg.title + " " + desc).toLowerCase().includes(sci.toLowerCase())) continue; // tot / Fehlzuordnung
     const lic = md.LicenseShortName?.value ?? "";
     if (!ii || !/^(CC0|CC BY(-SA)? \d|Public domain)/i.test(lic)) continue;
     const artist = (md.Artist?.value ?? "unbekannt").replace(/<[^>]+>/g, "").trim();
@@ -101,7 +128,7 @@ for (const { file, list } of loadAll()) {
           if (imgs.length) m.juvenileOrLarvaImages = imgs;
         }
       }
-      if (!m.primaryImage) m.primaryImage = await commonsPhoto(sci, `${de} – Habitus`);
+      if (!m.primaryImage) m.primaryImage = await commonsPhoto(sci, `${de} – Habitus`, COMMONS_FILES[s.id]);
       if (s.group === "birds" && (force || !s.audio?.songUrl)) { const a = await xenoCanto(s); if (a) s.audio = a; }
       n++;
       console.log(`${m.primaryImage ? "✓" : "✗"} ${s.id} ${sci}  ♂${m.maleImage ? "✓" : "–"} ♀${m.femaleImage ? "✓" : "–"} ` +
