@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { GROUPS, type GroupId } from "@/lib/types";
 import { ALL_SPECIES, countByGroup } from "@/lib/species";
+import { OfflineAll } from "@/components/shell/OfflineAll";
 
 const MAIN = [
   { href: "/karteikarten", icon: "🗂", title: "Lernen", text: "Karteikarten mit Foto, Merkmalen und Stimme – die App merkt sich, was du schon kannst." },
@@ -47,6 +48,7 @@ export default function Home() {
             </Link>))}
         </div>
       </section>
+      <OfflineAll />
     </div>
   );
 }
