@@ -57,7 +57,7 @@ function Legend({ ids, prog }: { ids: string[]; prog: Prog }) {
 
 function Photos({ list }: { list: Species[] }) {
   return (
-    <div className="grid w-24 shrink-0 grid-cols-3 gap-0.5 sm:w-32">
+    <div className="grid w-28 shrink-0 grid-cols-3 gap-0.5 overflow-hidden rounded-lg sm:w-36">
       {[0, 1, 2].map((i) => {
         const s = list[i], u = s && thumb(s);
         // eslint-disable-next-line @next/next/no-img-element
@@ -119,7 +119,7 @@ function Explorer({ p, prog }: { p: string | null; prog: Prog }) {
         </ol>
       </nav>
       <header className="mt-2">
-        <p className="mono text-[10px] uppercase tracking-widest text-soft">{isRoot ? "Start" : LEVEL_DE[node.rank as keyof typeof LEVEL_DE]}</p>
+        <p className="mono text-xs text-soft">{isRoot ? "Start" : LEVEL_DE[node.rank as keyof typeof LEVEL_DE]}</p>
         <h2 className="font-display text-3xl text-primary">{isRoot ? "Alle Arten" : de(node)}</h2>
         {!isRoot && hasDe(node) && <p className="latin text-soft">{node.name}</p>}
         <p className="mono mt-1 text-xs text-soft">{ids.length} Arten</p>

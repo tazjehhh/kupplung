@@ -9,6 +9,9 @@
 import { loadAll, save, getJson, sleep } from "./common.ts";
 import type { MediaAsset, Species } from "../lib/types.ts";
 
+/** Commons liefert Vorschaubilder teils als thumb.wikimedia.org mit Tracking-Parametern – auf den stabilen upload-Host normalisieren. */
+const commonsUrl = (u: string) => u.replace(/^https:\/\/thumb\.wikimedia\.org\//, "https://upload.wikimedia.org/").replace(/\?utm_[^#]*$/, "");
+
 const LICENSES = "cc0,cc-by,cc-by-sa";
 const DE = 7207; // iNaturalist place_id Deutschland
 const ANN = { sex: 9, male: 11, female: 10, stage: 1, adult: 2, larva: 6, juvenile: 8, pupa: 4, egg: 7 };
@@ -66,7 +69,7 @@ async function commonsPhoto(sci: string, caption: string, curated?: string): Pro
     const pg = Object.values(r.query?.pages ?? {})[0]; const ii = pg?.imageinfo?.[0]; const md = ii?.extmetadata ?? {};
     const lic = md.LicenseShortName?.value ?? "";
     if (pg && ii && /^(CC0|CC BY(-SA)? \d|Public domain)/i.test(lic))
-      return { url: ii.thumburl ?? ii.url, caption, sexOrStage: "habitus", license: lic,
+      return { url: commonsUrl(ii.thumburl ?? ii.url), caption, sexOrStage: "habitus", license: lic,
         attribution: `${(md.Artist?.value ?? "unbekannt").replace(/<[^>]+>/g, "").trim()} · Wikimedia Commons ${pg.title}`, sourceApi: "wikimedia" };
   }
   const r = await getJson<{ query?: { pages?: Record<string, { title: string; imageinfo?: Array<{ url: string; thumburl?: string;
@@ -82,7 +85,7 @@ async function commonsPhoto(sci: string, caption: string, curated?: string): Pro
     const lic = md.LicenseShortName?.value ?? "";
     if (!ii || !/^(CC0|CC BY(-SA)? \d|Public domain)/i.test(lic)) continue;
     const artist = (md.Artist?.value ?? "unbekannt").replace(/<[^>]+>/g, "").trim();
-    return { url: ii.thumburl ?? ii.url, caption, sexOrStage: "habitus", license: lic,
+    return { url: commonsUrl(ii.thumburl ?? ii.url), caption, sexOrStage: "habitus", license: lic,
       attribution: `${artist} · Wikimedia Commons ${pg.title}`, sourceApi: "wikimedia" };
   }
   return undefined;

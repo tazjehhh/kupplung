@@ -24,7 +24,7 @@ export function GermanyMap({ regions, size = 260 }: { regions: RegionId[]; size?
       </g>
       <path d={OUTLINE} fill="none" stroke="var(--ink)" strokeWidth="1.2" />
       {[145, 335].map((y) => <line key={y} x1="30" x2="290" y1={y} y2={y} stroke="var(--line)" strokeDasharray="3 3" clipPath="url(#de)" />)}
-      <text x="8" y="394" fontSize="8" fill="var(--ink-soft)" className="mono">SCHEMATISCH · NATURRÄUME</text>
+      <text x="8" y="394" fontSize="8" fill="var(--ink-soft)" className="mono">Schematisch · Naturräume</text>
     </svg>
   );
 }

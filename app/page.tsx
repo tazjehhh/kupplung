@@ -6,8 +6,8 @@ export default function Home() {
   return (
     <div className="space-y-6">
       <section>
-        <h1 className="font-display text-4xl font-semibold text-primary md:text-5xl">Hallo! 🌿</h1>
-        <p className="mt-2 max-w-2xl text-soft">Lerne {ALL_SPECIES.length} Tier- und Pflanzenarten Deutschlands kennen – ein paar Minuten am Tag reichen.</p>
+        <h1 className="font-display text-4xl font-medium leading-tight text-primary md:text-5xl">Draußen erkennen, was da wächst und singt</h1>
+        <p className="mt-2 max-w-xl text-soft">{ALL_SPECIES.length} Tier- und Pflanzenarten Deutschlands, ein paar Minuten am Tag</p>
       </section>
       <TodayCard />
       <InstallHint />

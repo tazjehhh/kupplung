@@ -1,4 +1,5 @@
 "use client";
+import { X } from "lucide-react";
 import Link from "next/link";
 import { Suspense, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
@@ -32,22 +33,22 @@ function Compare() {
       <header><h1 className="font-display text-3xl text-primary md:text-4xl">Vergleichen</h1>
         <p className="text-sm text-soft">Lege bis zu 4 Arten nebeneinander, um Unterschiede zu sehen. Oder auf der Seite einer Art „+ Vergleichen“ antippen.</p></header>
       {list.length < 4 && <div className="max-w-md"><SpeciesPicker exclude={lb.list} onPick={(id) => lb.toggle(id)} label="Art hinzufügen …" /></div>}
-      {split && <p className="card p-3 text-sm"><span className="mono text-[10px] text-accent">SYSTEMATIK-ABZWEIGUNG · </span>
+      {split && <p className="card p-3 text-sm"><span className="mono text-[10px] text-accent">Systematik-Abzweigung · </span>
         Gemeinsam bis {split.shared ? <><b>{split.shared}</b> <span className="latin">{split.sharedName}</span></> : "zur Domäne"}, getrennt ab <b>{split.splitsAt ?? "–"}</b>.</p>}
       {list.length === 0 ? <p className="mono text-sm text-soft">Noch keine Art ausgewählt.</p> : (
         <div className="-mx-4 overflow-x-auto px-4"><div className="grid min-w-max gap-3" style={{ gridTemplateColumns: `repeat(${list.length}, minmax(15rem, 1fr))` }}>
           {list.map((s) => { const img = s.media.primaryImage; return (
             <div key={s.id} className="card overflow-hidden">
               <div className="relative aspect-[4/3] bg-bg">{img && /* eslint-disable-next-line @next/next/no-img-element */ <img src={img.url} alt={img.caption} className="h-full w-full object-cover" />}
-                <button onClick={() => lb.toggle(s.id)} aria-label={`${s.names.german} entfernen`} className="mono absolute right-1 top-1 grid h-11 w-11 place-items-center bg-surface/90">✕</button></div>
+                <button onClick={() => lb.toggle(s.id)} aria-label={`${s.names.german} entfernen`} className="mono absolute right-1 top-1 grid h-11 w-11 place-items-center rounded-lg bg-surface/90"><X size={18} strokeWidth={1.5} aria-hidden /></button></div>
               <div className="space-y-3 p-3">
                 <Link href={`/art/${s.id}/`}><h2 className="font-display text-2xl leading-none text-primary">{s.names.german}</h2><p className="latin text-soft">{s.names.scientific}</p></Link>
-                <div><p className="mono text-[10px] text-soft">GRÖSSE (GEMEINSAMER MASSSTAB)</p>
+                <div><p className="mono text-[10px] text-soft">Größe (gemeinsamer Maßstab)</p>
                   <div className="mt-1 h-2 bg-line"><div className="h-full bg-primary" style={{ width: `${((sizeCm(s) ?? 0) / maxCm) * 100}%` }} /></div></div>
                 <dl className="space-y-1 text-sm">{rows.map(([k, f]) => { const v = f(s); const differs = new Set(list.map(f)).size > 1; return (
                   <div key={k} className="flex justify-between gap-2"><dt className="mono text-[10px] text-soft">{k}</dt>
-                    <dd className={differs ? "text-right font-semibold" : "text-right text-soft"} style={differs ? { color: "var(--accent)" } : undefined}>{k === "Rote Liste" ? <RedListBadge s={s} /> : v}</dd></div>); })}</dl>
-                <div><p className="mono text-[10px] text-soft">SCHLÜSSELMERKMALE</p><ul className="list-disc pl-4 text-sm">{s.identification.keyDiagnosticTraits.map((t) => <li key={t}>{t}</li>)}</ul></div>
+                    <dd className={differs ? "text-right font-medium" : "text-right text-soft"} style={differs ? { color: "var(--accent)" } : undefined}>{k === "Rote Liste" ? <RedListBadge s={s} /> : v}</dd></div>); })}</dl>
+                <div><p className="mono text-[10px] text-soft">Schlüsselmerkmale</p><ul className="list-disc pl-4 text-sm">{s.identification.keyDiagnosticTraits.map((t) => <li key={t}>{t}</li>)}</ul></div>
                 {s.audio?.songUrl && <SpectrogramPlayer src={s.audio.songUrl} label={s.names.german} mnemonic={s.audio.mnemonic} />}
               </div>
             </div>); })}

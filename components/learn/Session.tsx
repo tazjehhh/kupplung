@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { Check, X, Lightbulb, Link2, PenLine, CircleHelp, Brain, Repeat, Scale, Target, Leaf, type LucideIcon } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ALL_SPECIES, SPECIES_BY_ID } from "@/lib/species";
 import { getDB } from "@/lib/db";
@@ -14,9 +15,9 @@ import type { Species } from "@/lib/types";
 import { DONT_KNOW, focusPool, nextStep, relativeText, type FocusId, type SessionCtx, type Step } from "@/lib/learn";
 
 export const ROUND = 12;
-const KIND: Record<Step["kind"], { label: string; icon: string }> = {
-  pretest: { label: "Kennst du die?", icon: "✨" }, recall: { label: "Festigen", icon: "🧠" },
-  review: { label: "Wiederholen", icon: "🔁" }, contrast: { label: "Doppelgänger", icon: "⚖️" }, practice: { label: "Üben", icon: "🎯" },
+const KIND: Record<Step["kind"], { label: string; icon: LucideIcon }> = {
+  pretest: { label: "Kennst du die?", icon: CircleHelp }, recall: { label: "Festigen", icon: Brain },
+  review: { label: "Wiederholen", icon: Repeat }, contrast: { label: "Doppelgänger", icon: Scale }, practice: { label: "Üben", icon: Target },
 };
 
 /** Eine adaptive Lernrunde. Jede Aufgabe wird erst nach der vorigen Antwort bestimmt. */
@@ -78,11 +79,11 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   return (
     <div className="mx-auto max-w-xl space-y-4 pb-6">
       <header className="flex items-center justify-between gap-3">
-        <button onClick={onExit} className="mono min-h-11 shrink-0 text-xs underline">✕ Beenden</button>
-        <div className="h-1.5 flex-1 bg-line" role="progressbar" aria-valuenow={done} aria-valuemax={ROUND}><div className="h-full bg-accent transition-all" style={{ width: `${(c.log.length / ROUND) * 100}%` }} /></div>
+        <button onClick={onExit} className="inline-flex min-h-11 shrink-0 items-center gap-1 text-sm text-soft"><X size={16} strokeWidth={1.5} aria-hidden />Beenden</button>
+        <div className="h-1.5 flex-1 bg-line" role="progressbar" aria-valuenow={done} aria-valuemax={ROUND}><div className="h-full origin-left bg-accent transition-transform duration-300" style={{ transform: `scaleX(${c.log.length / ROUND})` }} /></div>
         <span className="mono shrink-0 text-xs text-soft">{Math.min(done + 1, ROUND)}/{ROUND}</span>
       </header>
-      <p className="mono text-xs text-accent">{k.icon} {k.label.toUpperCase()}</p>
+      <p className="flex items-center gap-2 text-sm text-soft"><k.icon size={16} strokeWidth={1.5} aria-hidden />{k.label}</p>
       <h2 className="font-display text-2xl leading-tight text-primary">{q.prompt.text}</h2>
 
       {q.prompt.image && (
@@ -103,7 +104,7 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
           className={`card flex w-full items-start gap-3 border p-3 text-left ${dk ? "min-h-12 border-dashed" : "min-h-14"} ${style}`}>
           <span className="mono hidden text-xs text-soft md:inline">{i + 1}</span>
           <span><span className={dk ? "mono text-sm" : q.answerType === "species" ? "font-display text-lg" : "text-sm"}>{o.label}</span>{o.sub && <span className="latin block text-sm text-soft">{o.sub}</span>}</span>
-          {chosen && isRight && <span className="ml-auto" aria-label="richtig">✓</span>}{chosen && isChosen && !isRight && !dk && <span className="ml-auto" aria-label="falsch">✗</span>}</button></li>; })}</ul>
+          {chosen && isRight && <Check size={18} strokeWidth={1.5} className="ml-auto shrink-0" aria-label="richtig" />}{chosen && isChosen && !isRight && !dk && <X size={18} strokeWidth={1.5} className="ml-auto shrink-0" aria-label="falsch" />}</button></li>; })}</ul>
 
       {chosen && <div ref={fb} className="scroll-mb-24 space-y-3">
         {step.kind === "pretest" ? <Reveal step={step} knew={correct} /> : <Feedback step={step} correct={correct} chosen={chosen} />}
@@ -117,18 +118,18 @@ function Reveal({ step, knew }: { step: Step; knew: boolean }) {
   const s = step.species;
   if (knew) return (
     <div className="card space-y-1 border-[color:var(--rlok)] p-4" role="status">
-      <p className="mono text-sm" style={{ color: "var(--rlok)" }}>✓ Kennst du schon!</p>
+      <p className="flex items-center gap-2 text-sm" style={{ color: "var(--rlok)" }}><Check size={16} strokeWidth={1.5} aria-hidden />Kennst du schon</p>
       <p className="text-sm">{s.names.german} kommt direkt in deine Sammlung – ohne Einüben. Später fragen wir sie zur Sicherheit noch mal ab.</p>
     </div>);
   return (
     <div className="card space-y-3 border-accent p-4" role="status">
-      <div><p className="mono text-[11px] text-soft">DAS IST</p>
+      <div><p className="text-sm text-soft">Das ist</p>
         <p className="font-display text-3xl text-primary">{s.names.german}</p>
         <p className="latin text-soft">{s.names.scientific} · {TAXA_DE[s.taxonomy.family] ?? s.taxonomy.family}</p></div>
-      {step.relative && <p className="border-l-4 border-primary pl-3 text-sm">🔗 {relativeText(step.relative, s)}</p>}
-      <div><p className="mono text-[11px] text-soft">WORAN DU SIE ERKENNST</p>
+      {step.relative && <p className="flex gap-2 border-l-2 border-primary pl-3 text-sm"><Link2 size={16} strokeWidth={1.5} className="mt-0.5 shrink-0 text-soft" aria-hidden /><span>{relativeText(step.relative, s)}</span></p>}
+      <div><p className="text-sm text-soft">Woran du sie erkennst</p>
         <ul className="space-y-1 text-sm">{s.identification.keyDiagnosticTraits.slice(0, 3).map((t) => <li key={t}>• {t}</li>)}</ul></div>
-      {s.learningMeta.mnemonicTip && <p className="border-l-4 border-accent pl-3 text-sm">💡 {s.learningMeta.mnemonicTip}</p>}
+      {s.learningMeta.mnemonicTip && <p className="flex gap-2 border-l-2 border-accent pl-3 text-sm"><Lightbulb size={16} strokeWidth={1.5} className="mt-0.5 shrink-0 text-soft" aria-hidden /><span>{s.learningMeta.mnemonicTip}</span></p>}
       {s.audio?.songUrl && <audio controls preload="none" src={audioSrc(s.audio.songUrl)} className="w-full" />}
       <Doppel s={s} />
       <OwnMnemonic s={s} />
@@ -139,15 +140,15 @@ function Reveal({ step, knew }: { step: Step; knew: boolean }) {
 function Doppel({ s }: { s: Species }) {
   const c = s.identification.confusionSpecies.find((x) => x.speciesId && SPECIES_BY_ID.has(x.speciesId));
   if (!c) return null;
-  return <p className="text-sm"><span className="mono text-[11px] text-soft">NICHT VERWECHSELN MIT </span><b>{c.speciesName}</b>: {c.distinctionCriteria}{" "}
+  return <p className="text-sm"><span className="text-soft">Nicht verwechseln mit </span><b>{c.speciesName}</b>: {c.distinctionCriteria}{" "}
     <Link href={compareHref([s.id, c.speciesId!])} className="mono whitespace-nowrap text-xs underline">vergleichen</Link></p>;
 }
 
 /** Eigene Eselsbrücke – Selbstformuliertes bleibt besser hängen. */
 function OwnMnemonic({ s }: { s: Species }) {
   const [open, setOpen] = useState(false); const [text, setText] = useState(""); const [saved, setSaved] = useState(false);
-  if (saved) return <p className="mono text-xs text-soft">✓ Eselsbrücke gespeichert (im Steckbrief)</p>;
-  if (!open) return <button onClick={() => setOpen(true)} className="mono min-h-11 text-xs underline">✎ Eigene Eselsbrücke notieren</button>;
+  if (saved) return <p className="flex items-center gap-2 text-sm text-soft"><Check size={16} strokeWidth={1.5} aria-hidden />Eselsbrücke gespeichert, steht im Steckbrief</p>;
+  if (!open) return <button onClick={() => setOpen(true)} className="inline-flex min-h-11 items-center gap-2 text-sm text-soft underline"><PenLine size={16} strokeWidth={1.5} aria-hidden />Eigene Eselsbrücke notieren</button>;
   const save = async () => { if (!text.trim()) return; await getDB().notes.put({ id: crypto.randomUUID(), speciesId: s.id, kind: "mnemonic", text: text.trim(), date: Date.now() }); setSaved(true); };
   return <div className="flex gap-2"><input autoFocus value={text} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Enter") void save(); }}
     placeholder="Wie merkst du sie dir?" className="min-h-11 min-w-0 flex-1 border border-line bg-bg px-3 text-sm" />
@@ -160,10 +161,10 @@ function Feedback({ step, correct, chosen }: { step: Step; correct: boolean; cho
   const pair = wrongSp ?? step.partner;
   return (
     <div className="card space-y-2 p-4" role="status">
-      <p className="mono text-sm" style={{ color: correct ? "var(--rlok)" : "var(--rl1)" }}>{correct ? "✓ Richtig!" : "✗ Nicht ganz"}</p>
+      <p className="flex items-center gap-2 text-sm" style={{ color: correct ? "var(--rlok)" : "var(--rl1)" }}>{correct ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <X size={16} strokeWidth={1.5} aria-hidden />}{correct ? "Richtig" : "Nicht ganz"}</p>
       <p className="font-display text-2xl text-primary">{s.names.german} <span className="latin text-base text-soft">{s.names.scientific}</span></p>
       {diff ? <p className="text-sm"><b>{wrongSp!.names.german} oder {s.names.german}?</b> {diff.distinctionCriteria}</p> : step.q.explanation && <p className="text-sm">{step.q.explanation}</p>}
-      {!correct && s.learningMeta.mnemonicTip && <p className="border-l-4 border-accent pl-3 text-sm">💡 {s.learningMeta.mnemonicTip}</p>}
+      {!correct && s.learningMeta.mnemonicTip && <p className="flex gap-2 border-l-2 border-accent pl-3 text-sm"><Lightbulb size={16} strokeWidth={1.5} className="mt-0.5 shrink-0 text-soft" aria-hidden /><span>{s.learningMeta.mnemonicTip}</span></p>}
       {!correct && <p className="text-xs text-soft">Kommt in dieser Runde gleich noch mal.</p>}
       <p className="flex flex-wrap gap-x-4 text-xs">
         <Link href={`/art/${s.id}/`} className="mono inline-flex min-h-11 items-center underline">Steckbrief</Link>
@@ -181,7 +182,7 @@ function Summary({ log, prog, practice, onExit, onAgain }: { log: SessionCtx["lo
   const repeated = uniq(log.filter((l) => l.kind === "review" || l.kind === "contrast").map((l) => l.id));
   return (
     <div className="mx-auto max-w-xl space-y-4">
-      <div className="card p-6 text-center"><p className="text-5xl" aria-hidden>🌿</p>
+      <div className="card p-6 text-center"><Leaf size={32} strokeWidth={1.5} className="mx-auto text-accent" aria-hidden />
         <p className="font-display mt-2 text-3xl text-primary">Runde geschafft</p>
         <p className="text-sm text-soft">{prog.size} Arten in deiner Sammlung{repeated.length ? ` · ${repeated.length} aufgefrischt` : ""}</p></div>
       {fresh.length > 0 && <section className="card p-4"><h3 className="font-display text-xl">Neu kennengelernt</h3>

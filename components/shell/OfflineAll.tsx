@@ -32,10 +32,10 @@ export function OfflineAll() {
 
   return (
     <section className="card p-4" aria-live="polite">
-      <h2 className="font-display text-xl text-primary">📥 Offline benutzen</h2>
+      <h2 className="font-display text-xl text-primary">Offline benutzen</h2>
       {state === "done" ? <p className="text-sm text-soft">{failed ? `Fast alles gespeichert – ${failed} Dateien fehlen (Netz?).` : "Alles gespeichert – die App funktioniert jetzt auch ohne Internet."} <button onClick={run} className="inline-flex min-h-11 items-center underline">Erneut laden</button></p>
         : state === "busy" ? (<><p className="text-sm text-soft">Wird geladen … {Math.round(prog * 100)} % – App bitte geöffnet lassen.</p>
-          <div className="mt-2 h-2 bg-line"><div className="h-full bg-accent transition-all" style={{ width: `${prog * 100}%` }} /></div></>)
+          <div className="mt-2 h-2 bg-line"><div className="h-full origin-left bg-accent transition-transform" style={{ transform: `scaleX(${prog})` }} /></div></>)
         : (<><p className="text-sm text-soft">Alle Arten, Fotos und Vogelstimmen aufs Handy laden, z. B. für unterwegs im Wald. Ca. 150 MB – am besten im WLAN.</p>
           <button onClick={run} className="btn mt-3 border-accent text-accent">Alles offline speichern</button></>)}
     </section>

@@ -21,14 +21,14 @@ export function TodayCard() {
     : due ? `${due} ${due === 1 ? "Art will" : "Arten wollen"} aufgefrischt werden, bevor du sie vergisst.`
     : "Alles aufgefrischt – Zeit für neue Arten.";
   const weak = [...prog.values()].some((p) => isWeak(p, now));
-  const chips: Array<[FocusId, string]> = [["season", `🌱 ${focusLabel("season", month)}`], ...(weak ? [["weak", "🎯 Schwachstellen"] as [FocusId, string]] : []), ["habitat:garden", "🏡 Garten & Stadt"], ["group:birds", "🐦 Vögel"]];
+  const chips: Array<[FocusId, string]> = [["season", focusLabel("season", month)], ...(weak ? [["weak", "Schwachstellen"] as [FocusId, string]] : []), ["habitat:garden", "Garten & Stadt"], ["group:birds", "Vögel"]];
   const recent = [...prog.values()].filter((p) => !p.knewIt).sort((a, b) => b.introducedAt - a.introducedAt).slice(0, 6).map((p) => SPECIES_BY_ID.get(p.speciesId)).filter((s) => !!s);
   return (
     <div className="space-y-6">
       <section className="space-y-2" aria-label="Weiterlernen">
         <Link href={learnHref(focus)} className="card flex items-center justify-between gap-3 border-accent bg-accent p-4 text-bg">
-          <span><span className="mono block text-[11px] opacity-80">{fresh ? "LOS GEHT’S" : due ? `${due} FÄLLIG` : "NEUE ARTEN"} · CA. 5 MIN.</span>
-            <span className="font-display block text-2xl">{fresh ? "Erste Lernrunde starten" : "Weiterlernen"}</span>
+          <span><span className="mono block text-xs opacity-80">{fresh ? "Los geht’s" : due ? `${due} fällig` : "Neue Arten"} · ca. 5 Min.</span>
+            <span className="font-display block text-3xl">{fresh ? "Erste Lernrunde starten" : "Weiterlernen"}</span>
             <span className="text-xs opacity-80">Fokus: {focusLabel(focus, month)}</span></span><span aria-hidden className="text-3xl">▶</span></Link>
         <p className="text-sm text-soft">{reason}{!fresh && <> · {known} Arten in deiner Sammlung</>}</p>
       </section>

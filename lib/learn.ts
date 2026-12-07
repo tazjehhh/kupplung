@@ -14,13 +14,13 @@ import { TAXA_DE } from "./taxa-de";
 
 export type FocusId = "all" | "season" | "weak" | `group:${GroupId}` | `habitat:${HabitatId}` | `taxon:${string}:${string}`;
 export type HabitatId = "garden" | "forest" | "meadow" | "water" | "coast" | "mountain";
-export const HABITATS: Record<HabitatId, { label: string; icon: string; re: RegExp }> = {
-  garden: { label: "Garten & Stadt", icon: "🏡", re: /garten|gärten|park|siedlung|dorf|stadt|gebäude|friedhof|hof\b/i },
-  forest: { label: "Wald", icon: "🌲", re: /wald|forst|gehölz|hecke/i },
-  meadow: { label: "Wiese & Feld", icon: "🌾", re: /wiese|weide|acker|feld|brache|rasen|heide|wegrand|ruderal|streuobst/i },
-  water: { label: "Gewässer", icon: "💧", re: /see|teich|fluss|flüsse|bach|graben|gräben|altarm|moor|sumpf|ufer|röhricht|weiher|tümpel|quell/i },
-  coast: { label: "Meer & Küste", icon: "🌊", re: /küste|meer|watt|litoral|ästuar|strand|salzwiese|hafen|nordsee|ostsee/i },
-  mountain: { label: "Berge", icon: "⛰️", re: /berg|alpen|alpin|fels|geröll|schutt|gipfel/i },
+export const HABITATS: Record<HabitatId, { label: string; re: RegExp }> = {
+  garden: { label: "Garten & Stadt", re: /garten|gärten|park|siedlung|dorf|stadt|gebäude|friedhof|hof\b/i },
+  forest: { label: "Wald", re: /wald|forst|gehölz|hecke/i },
+  meadow: { label: "Wiese & Feld", re: /wiese|weide|acker|feld|brache|rasen|heide|wegrand|ruderal|streuobst/i },
+  water: { label: "Gewässer", re: /see|teich|fluss|flüsse|bach|graben|gräben|altarm|moor|sumpf|ufer|röhricht|weiher|tümpel|quell/i },
+  coast: { label: "Meer & Küste", re: /küste|meer|watt|litoral|ästuar|strand|salzwiese|hafen|nordsee|ostsee/i },
+  mountain: { label: "Berge", re: /berg|alpen|alpin|fels|geröll|schutt|gipfel/i },
 };
 
 export function focusLabel(f: FocusId, month: number): string {

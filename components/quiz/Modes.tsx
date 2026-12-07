@@ -30,7 +30,7 @@ export function KeyRun({ onExit }: { onExit: () => void }) {
   return (
     <Shell title="Bestimmungsschlüssel-Parcours" sub={`${key.title} · ${key.scope}`} onExit={onExit}>
       <div className="card p-3">
-        <p className="mono text-[10px] text-soft">UNBEKANNTES PRÄPARAT</p>
+        <p className="mono text-[10px] text-soft">Unbekanntes Präparat</p>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {t.media.primaryImage ? <img src={t.media.primaryImage.url} alt="Unbekanntes Präparat" className="mt-1 aspect-[3/2] w-full object-cover" />
           : <ul className="mt-1 list-disc pl-5 text-sm">{t.identification.keyDiagnosticTraits.map((x) => <li key={x}>{x.replace(new RegExp(t.names.german, "gi"), "▒▒▒")}</li>)}</ul>}

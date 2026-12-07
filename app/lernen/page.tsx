@@ -30,8 +30,8 @@ function Lernen() {
         <p className="text-sm text-soft">Eine Runde dauert ca. 5 Minuten ({ROUND} Aufgaben). Sie mischt neue Arten, Wiederholungen und Doppelgänger – passend zu dem, was du schon kannst.</p></header>
       <div className="space-y-2">
         <button onClick={() => start(focus)} className="card flex w-full items-center justify-between gap-3 border-accent bg-accent p-4 text-left text-bg">
-          <span><span className="mono block text-[11px] opacity-80">RUNDE STARTEN · {due > 0 ? `${due} fällig` : "neue Arten warten"}</span>
-            <span className="font-display block text-2xl">{focusLabel(focus, currentMonth())}</span></span><span aria-hidden className="text-3xl">▶</span></button>
+          <span><span className="mono block text-xs opacity-80">Runde starten · {due > 0 ? `${due} fällig` : "neue Arten warten"}</span>
+            <span className="font-display block text-3xl">{focusLabel(focus, currentMonth())}</span></span><span aria-hidden className="text-3xl">▶</span></button>
         <button onClick={() => start(focus, { practice: true })} className="btn w-full">Frei üben – ohne neue Arten, zählt trotzdem</button>
       </div>
       <section><h2 className="font-display mb-2 text-xl text-primary">Worauf hast du Lust?</h2><FocusPicker value={focus} onChange={setFocus} /></section>

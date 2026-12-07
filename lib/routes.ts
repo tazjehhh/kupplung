@@ -1,8 +1,8 @@
 /** Eine Quelle für Navigation, Offline-Seiten und Links zwischen den Bereichen. */
 export const TABS = [
-  { href: "/", label: "Lernen", icon: "🧭" },
-  { href: "/arten/", label: "Arten", icon: "🔎" },
-  { href: "/meins/", label: "Meins", icon: "🗂" },
+  { href: "/", label: "Lernen" },
+  { href: "/arten/", label: "Arten" },
+  { href: "/meins/", label: "Meins" },
 ] as const;
 
 /** Seiten, die für die Offline-Nutzung vorab gespeichert werden (zusätzlich alle /art/<id>/). */

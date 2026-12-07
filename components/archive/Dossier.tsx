@@ -47,7 +47,7 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
       </nav>
       <header className="flex flex-wrap items-end justify-between gap-3 border-b border-line pb-4">
         <div>
-          <p className="mono text-[10px] tracking-widest text-soft">{s.catalogNumber} · {GROUPS[s.group].label.toUpperCase()}</p>
+          <p className="mono text-xs text-soft">{s.catalogNumber} · {GROUPS[s.group].label}</p>
           <h1 className="font-display text-4xl leading-none text-primary md:text-6xl">{s.names.german}</h1>
           <p className="mono mt-2 text-xs text-soft">Lernstand: <b className={lvl ? "text-accent" : ""}>{prog ? (lvl ? LEVEL_LABEL[lvl] : "Noch nicht gelernt") : "…"}</b></p>
           <p className="mt-1 text-lg"><span className="latin">{s.names.scientific}</span> <span className="text-soft">{s.names.authorYear}</span></p>
@@ -56,12 +56,12 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
         <div className="flex flex-col items-start gap-2 md:items-end">
           <div className="flex gap-2"><RedListBadge s={s} /><LegalBadges s={s} /></div>
           <button onClick={() => lb.toggle(s.id)} aria-pressed={pinned} className={`btn ${pinned ? "btn-accent" : ""}`}>
-            {pinned ? "✓ Im Vergleich" : "+ Vergleichen"} <span className="ml-1 hidden md:inline">[C]</span></button>
+            {pinned ? "Im Vergleich" : "Vergleichen"} <span className="ml-1 hidden md:inline">[C]</span></button>
         </div>
       </header>
       <div className="-mt-4 flex flex-wrap items-center gap-2">
         <Link href={learnHref(`taxon:family:${s.taxonomy.family}`)} className="btn btn-accent">Mit Verwandten lernen</Link>
-        <button onClick={() => void sighted()} disabled={seen} className="btn">{seen ? "✓ Gesehen" : "Gesehen!"}</button>
+        <button onClick={() => void sighted()} disabled={seen} className="btn">{seen ? "Heute gesehen" : "Gesehen"}</button>
         {seen && <span role="status" className="text-sm text-soft">Sichtung für heute ({new Date().toLocaleDateString("de-DE")}) im Tagebuch unten notiert.</span>}
       </div>
 
@@ -69,14 +69,14 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
         <div className="space-y-6">
           <MorphViewer s={s} />
           {s.audio?.songUrl ? <SpectrogramPlayer src={s.audio.songUrl} label={s.names.german} mnemonic={s.audio.mnemonic} />
-            : s.audio && <div className="card p-3 text-sm"><p className="mono text-[10px] text-soft">STIMME · keine Aufnahme vorhanden</p>
+            : s.audio && <div className="card p-3 text-sm"><p className="mono text-[10px] text-soft">Stimme · keine Aufnahme vorhanden</p>
               {s.audio.mnemonic && <p className="latin mt-1">„{s.audio.mnemonic}“</p>}<p className="mt-1 text-soft">{s.audio.acousticDescription}</p></div>}
           <section><H>Bestimmung</H>
             <p>{id.summary}</p>
             <ol className="mt-3 space-y-1.5">{id.keyDiagnosticTraits.map((t, i) => (
               <li key={i} className="flex gap-3"><span className="mono text-accent">{String(i + 1).padStart(2, "0")}</span><span>{t}</span></li>))}</ol>
             {s.learningMeta.mnemonicTip && <p className="latin mt-3 border-l-2 border-accent pl-3">Eselsbrücke: {s.learningMeta.mnemonicTip}</p>}
-            {s.names.etymology && <p className="mt-3 text-sm text-soft"><span className="mono text-[10px]">ETYMOLOGIE · </span>{s.names.etymology}</p>}
+            {s.names.etymology && <p className="mt-3 text-sm text-soft"><span className="mono text-[10px]">Etymologie · </span>{s.names.etymology}</p>}
           </section>
           {id.sexualDimorphism.hasDimorphism && <section><H>Geschlechtsdimorphismus</H>
             {id.sexualDimorphism.summary && <p className="mb-2">{id.sexualDimorphism.summary}</p>}
@@ -86,7 +86,7 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
             </div></section>}
           {id.developmentalStages.hasDistinctStages && <section><H>Entwicklungsstadien</H>
             <ol className="grid gap-3 sm:grid-cols-2">{id.developmentalStages.stages.map((st, i) => (
-              <li key={i} className="card p-3"><p className="mono text-[10px] text-accent">STADIUM {i + 1}</p><h3 className="font-display text-xl">{st.stageName}</h3>
+              <li key={i} className="card p-3"><p className="mono text-[10px] text-accent">Stadium {i + 1}</p><h3 className="font-display text-xl">{st.stageName}</h3>
                 <p className="text-sm">{st.description}</p>{st.keyTraits.length > 0 && <ul className="mt-1 list-disc pl-5 text-sm text-soft">{st.keyTraits.map((t) => <li key={t}>{t}</li>)}</ul>}</li>))}</ol></section>}
           <section><H>Verwechslungsgefahr</H>
             <ul className="space-y-2">{confusions.map((cs) => (
@@ -107,9 +107,9 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
           </section>
           <p className="text-sm">{s.ecology.distributionGermany}</p>
           <section className="card p-4 text-sm"><H>Ökologie</H>
-            <dl className="space-y-2"><div><dt className="mono text-[10px] text-soft">LEBENSRAUM</dt><dd>{s.ecology.habitats.join(" · ")}</dd></div>
-              <div><dt className="mono text-[10px] text-soft">ERNÄHRUNG</dt><dd>{s.ecology.dietOrNutrition}</dd></div>
-              <div><dt className="mono text-[10px] text-soft">ROLLE</dt><dd>{s.ecology.ecologicalRole}</dd></div>
+            <dl className="space-y-2"><div><dt className="mono text-[10px] text-soft">Lebensraum</dt><dd>{s.ecology.habitats.join(" · ")}</dd></div>
+              <div><dt className="mono text-[10px] text-soft">Ernährung</dt><dd>{s.ecology.dietOrNutrition}</dd></div>
+              <div><dt className="mono text-[10px] text-soft">Rolle</dt><dd>{s.ecology.ecologicalRole}</dd></div>
               {id.taxonSpecificData && <TaxonData d={id.taxonSpecificData} />}</dl></section>
           <section className="card p-4"><H>Systematik</H>
             <ol className="mono space-y-0.5 text-xs">{(["kingdom", "phylum", "class", "order", "family", "genus"] as const).map((l, i) => (
@@ -127,7 +127,7 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
       <FieldNotes key={noteTick} speciesId={s.id} />
 
       <footer className="mono border-t border-line pt-3 text-[10px] text-soft">
-        <p>ARCHIV-NACHWEIS · Taxonomie: {s.verification?.taxonomy === "gbif" ? `GBIF Backbone (Key ${s.verification.gbifKey})` : "ungeprüft"}</p>
+        <p>Nachweis · Taxonomie: {s.verification?.taxonomy === "gbif" ? `GBIF Backbone (Key ${s.verification.gbifKey})` : "ungeprüft"}</p>
         {uniqueMedia.map((m) => <p key={m!.url}>{m!.caption}: {m!.attribution} · {m!.license}</p>)}
         {s.audio?.songUrl && <p>Audio: {s.audio.songCredit}</p>}
       </footer>
