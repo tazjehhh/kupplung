@@ -558,7 +558,7 @@
       "species": "pseudoplatanus"
     },
     "identification": {
-      "summary": "Großer Laubbaum mit fünflappigen, grob gesägten Blättern und schuppig abblätternder Borke. Spaltfrüchte mit fast rechtwinklig abstehenden Flügeln.",
+      "summary": "Großer Laubbaum mit fünflappigen, grob gesägten Blättern und schuppig abblätternder Borke. Spaltfrüchte mit spitz- bis rechtwinklig abstehenden Flügeln.",
       "keyDiagnosticTraits": [
         "Blattlappen stumpf gesägt, Buchten spitz",
         "Knospen grün mit dunkelrandigen Schuppen",
@@ -2828,8 +2828,8 @@
           "distinctionCriteria": "Gelbes Windröschen (Anemone ranunculoides) blüht gelb und hat fast sitzende Hochblätter."
         },
         {
-          "speciesName": "Hohe Schlüsselblume",
-          "distinctionCriteria": "Keine Verwechslung im Blühzustand; Blattrosetten unterscheiden sich durch ungeteilte Primelblätter."
+          "speciesName": "Großes Windröschen",
+          "distinctionCriteria": "Großes Windröschen (Anemone sylvestris) hat größere Blüten (3–6 cm) mit meist 5 außen filzig behaarten Perigonblättern, wird 20–50 cm hoch, wächst an trockenwarmen, kalkreichen Waldrändern und hat wollig-flaumige Früchte; das Busch-Windröschen ist niedriger und hat 6–8 kahle Perigonblätter."
         }
       ],
       "taxonSpecificData": {
@@ -4105,7 +4105,7 @@
       "confusionSpecies": [
         {
           "speciesName": "Löwenzahn",
-          "distinctionCriteria": "Löwenzahn hat blattlose, hohle Stängel ohne Schuppen und Milchsaft, während der Huflattich beschuppte Stängel und keinen Milchsaft hat."
+          "distinctionCriteria": "Löwenzahn hat blattlose, hohle, unbeschuppte Stängel mit Milchsaft, während der Huflattich beschuppte, markige Stängel und keinen Milchsaft hat."
         },
         {
           "speciesName": "Pestwurz",
@@ -5839,7 +5839,7 @@
         8
       ],
       "dietOrNutrition": "Photoautotroph",
-      "ecologicalRole": "Hummelblume; Wechselfeuchte- und Kalkzeiger."
+      "ecologicalRole": "Hummelblume; Trockenheits- und Kalkzeiger."
     },
     "conservation": {
       "redListGermany": "*",
@@ -7181,7 +7181,7 @@
         7
       ],
       "dietOrNutrition": "Photoautotroph",
-      "ecologicalRole": "Pionierorchidee; Sexualtäuschblume (Ursprung)."
+      "ecologicalRole": "Pionierorchidee; stammt von sexualtäuschenden Vorfahren ab, bestäubt sich heute meist selbst."
     },
     "conservation": {
       "redListGermany": "*",

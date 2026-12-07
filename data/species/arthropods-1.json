@@ -1253,7 +1253,7 @@
         "stages": [
           {
             "stageName": "Larve",
-            "description": "Schwarze, räuberische Campodea-Larve, jagt ebenfalls Raupen.",
+            "description": "Schwarze, räuberische campodeoide Larve, jagt ebenfalls Raupen.",
             "keyTraits": [
               "schwarz, gestreckt",
               "räuberisch"
@@ -4541,7 +4541,7 @@
       "confusionSpecies": [
         {
           "speciesName": "Schwarzhörniger Totengräber",
-          "distinctionCriteria": "Nicrophorus vespilloides hat schwarze Fühlerkeulen, während N. vespillo orange Keulen hat."
+          "distinctionCriteria": "Nicrophorus vespilloides hat gerade Hinterschienen und eine Fühlerkeule mit schwarzem Basisglied, während N. vespillo deutlich gebogene Hinterschienen und eine ganz orange Fühlerkeule hat."
         }
       ],
       "taxonSpecificData": {
@@ -6307,8 +6307,8 @@
       },
       "confusionSpecies": [
         {
-          "speciesName": "Großer Kohlweißling",
-          "distinctionCriteria": "Kohlweißlinge sind überwiegend weiß ohne Schachbrettmuster."
+          "speciesName": "Weißer Waldportier",
+          "distinctionCriteria": "Brintesia circe ist deutlich größer (Spannweite 6,5–7,5 cm), hat eine breite weiße Binde auf dunkelbraunem Grund statt eines feinen Schachbrettmusters und kommt nur sehr lokal in Wärmegebieten Süd- und Südwestdeutschlands vor."
         }
       ],
       "taxonSpecificData": {
@@ -8538,7 +8538,7 @@
       "species": "phlaeas"
     },
     "identification": {
-      "summary": "Kleiner, kupferroter Bläuling mit schwarzen Flecken; Hinterflügel dunkel mit orangem Saum.",
+      "summary": "Kleiner, kupferroter Feuerfalter mit schwarzen Flecken; Hinterflügel dunkel mit orangem Saum.",
       "keyDiagnosticTraits": [
         "Vorderflügel kupferorange mit schwarzen Punkten",
         "Hinterflügel braun mit orangem Saumband",
@@ -8678,7 +8678,7 @@
       "species": "dispar"
     },
     "identification": {
-      "summary": "Großer kupferroter Bläuling feuchter Standorte; Unterseite hellblaugrau mit orangem Band.",
+      "summary": "Großer kupferroter Feuerfalter feuchter Standorte; Unterseite hellblaugrau mit orangem Band.",
       "keyDiagnosticTraits": [
         "leuchtend kupferorange",
         "Hinterflügelunterseite blaugrau mit orangem Saumband",
