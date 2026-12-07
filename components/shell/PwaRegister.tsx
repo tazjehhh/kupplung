@@ -12,13 +12,9 @@ export function PwaRegister() {
       const t = e.target as HTMLElement;
       if (e.key !== "/" || t.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(t.tagName)) return;
       e.preventDefault(); const box = document.querySelector<HTMLInputElement>('input[aria-label="Volltextsuche"]');
-      if (box) box.focus(); else router.push("/archiv?fokus=1");
+      if (box) box.focus(); else router.push("/arten/?fokus=1");
     };
     addEventListener("keydown", k); return () => removeEventListener("keydown", k);
   }, [router]);
   return null;
-}
-/** Medien vorab in den Offline-Cache laden. */
-export function precacheMedia(urls: string[]) {
-  navigator.serviceWorker?.controller?.postMessage({ type: "precache", urls });
 }

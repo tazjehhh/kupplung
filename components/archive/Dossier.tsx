@@ -1,11 +1,14 @@
 "use client";
 import Link from "next/link";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import type { Species } from "@/lib/types";
 import { GROUPS } from "@/lib/types";
-import { ALL_SPECIES } from "@/lib/species";
 import { BNAT, RL_LABEL, sizeCm } from "@/lib/format";
 import { useLightbox } from "@/lib/hooks/useLocalList";
+import { useProgress } from "@/lib/hooks/useProgress";
+import { level, LEVEL_LABEL } from "@/lib/progress";
+import { learnHref, exploreHref, compareHref } from "@/lib/routes";
+import { getDB } from "@/lib/db";
 import { MorphViewer } from "./MorphViewer";
 import { FieldNotes } from "./FieldNotes";
 import { RedListBadge, LegalBadges } from "./Badges";
@@ -18,8 +21,17 @@ const PHENO_LABEL: Partial<Record<Species["group"], string>> = { plants: "Blüte
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="font-display mb-2 text-2xl text-primary">{children}</h2>;
 
-export function Dossier({ s }: { s: Species }) {
+export interface ConfusionInfo { name: string; criteria: string; id?: string; thumb?: string }
+export interface Crumb { rank: "class" | "order" | "family"; name: string; label: string }
+
+export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: ConfusionInfo[]; crumbs: Crumb[] }) {
   const lb = useLightbox(); const pinned = lb.list.includes(s.id);
+  const prog = useProgress(); const lvl = prog ? level(prog.get(s.id)) : undefined;
+  const [seen, setSeen] = useState(false); const [noteTick, setNoteTick] = useState(0);
+  const sighted = async () => {
+    await getDB().notes.add({ id: crypto.randomUUID(), speciesId: s.id, kind: "sighting", text: "Gesehen", date: Date.now() });
+    setSeen(true); setNoteTick((n) => n + 1);
+  };
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if ((e.key === "c" || e.key === "C") && !(e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement)) lb.toggle(s.id); };
     addEventListener("keydown", k); return () => removeEventListener("keydown", k);
@@ -27,22 +39,31 @@ export function Dossier({ s }: { s: Species }) {
   const id = s.identification, tx = s.taxonomy, c = s.conservation, size = sizeCm(s);
   const media = [s.media.primaryImage, s.media.maleImage, s.media.femaleImage, ...(s.media.juvenileOrLarvaImages ?? []), ...(s.media.detailImages ?? [])].filter(Boolean);
   const uniqueMedia = media.filter((m, i) => media.findIndex((x) => x!.url === m!.url) === i);
-  const byId = (sid?: string) => (sid ? ALL_SPECIES.find((x) => x.id === sid) : undefined);
   return (
     <article className="space-y-8">
+      <nav aria-label="Einordnung" className="mono -mb-4 flex flex-wrap items-center gap-x-1 text-xs text-soft">
+        {crumbs.map((c, i) => (<span key={c.rank} className="flex items-center gap-1">{i > 0 && <span aria-hidden>›</span>}
+          <Link href={exploreHref(c.rank, c.name)} className="inline-flex min-h-11 items-center underline decoration-accent">{c.label}</Link></span>))}
+      </nav>
       <header className="flex flex-wrap items-end justify-between gap-3 border-b border-line pb-4">
         <div>
           <p className="mono text-[10px] tracking-widest text-soft">{s.catalogNumber} · {GROUPS[s.group].label.toUpperCase()}</p>
           <h1 className="font-display text-4xl leading-none text-primary md:text-6xl">{s.names.german}</h1>
+          <p className="mono mt-2 text-xs text-soft">Lernstand: <b className={lvl ? "text-accent" : ""}>{prog ? (lvl ? LEVEL_LABEL[lvl] : "Noch nicht gelernt") : "…"}</b></p>
           <p className="mt-1 text-lg"><span className="latin">{s.names.scientific}</span> <span className="text-soft">{s.names.authorYear}</span></p>
           {s.names.germanAliases?.length ? <p className="text-sm text-soft">auch: {s.names.germanAliases.join(", ")}</p> : null}
         </div>
         <div className="flex flex-col items-start gap-2 md:items-end">
           <div className="flex gap-2"><RedListBadge s={s} /><LegalBadges s={s} /></div>
-          <button onClick={() => lb.toggle(s.id)} aria-pressed={pinned} className={`mono min-h-11 border px-3 text-xs ${pinned ? "border-accent text-accent" : "border-line"}`}>
-            {pinned ? "✓ Im Vergleich" : "+ Vergleichen"} <span className="hidden md:inline">[C]</span></button>
+          <button onClick={() => lb.toggle(s.id)} aria-pressed={pinned} className={`btn ${pinned ? "btn-accent" : ""}`}>
+            {pinned ? "✓ Im Vergleich" : "+ Vergleichen"} <span className="ml-1 hidden md:inline">[C]</span></button>
         </div>
       </header>
+      <div className="-mt-4 flex flex-wrap items-center gap-2">
+        <Link href={learnHref(`taxon:family:${s.taxonomy.family}`)} className="btn btn-accent">Mit Verwandten lernen</Link>
+        <button onClick={() => void sighted()} disabled={seen} className="btn">{seen ? "✓ Gesehen" : "Gesehen!"}</button>
+        {seen && <span role="status" className="text-sm text-soft">Sichtung für heute ({new Date().toLocaleDateString("de-DE")}) im Tagebuch unten notiert.</span>}
+      </div>
 
       <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <div className="space-y-6">
@@ -68,10 +89,12 @@ export function Dossier({ s }: { s: Species }) {
               <li key={i} className="card p-3"><p className="mono text-[10px] text-accent">STADIUM {i + 1}</p><h3 className="font-display text-xl">{st.stageName}</h3>
                 <p className="text-sm">{st.description}</p>{st.keyTraits.length > 0 && <ul className="mt-1 list-disc pl-5 text-sm text-soft">{st.keyTraits.map((t) => <li key={t}>{t}</li>)}</ul>}</li>))}</ol></section>}
           <section><H>Verwechslungsgefahr</H>
-            <ul className="space-y-2">{id.confusionSpecies.map((cs) => { const o = byId(cs.speciesId); return (
-              <li key={cs.speciesName} className="card p-3"><p className="font-display text-lg">{o ? <Link href={`/art/${o.id}`} className="underline decoration-accent">{cs.speciesName}</Link> : cs.speciesName}</p>
-                <p className="text-sm">{cs.distinctionCriteria}</p>
-                {o && <button onClick={() => { if (!lb.list.includes(s.id)) lb.toggle(s.id); if (!lb.list.includes(o.id)) lb.toggle(o.id); }} className="mono min-h-9 text-[10px] text-accent underline">beide vergleichen</button>}</li>); })}</ul></section>
+            <ul className="space-y-2">{confusions.map((cs) => (
+              <li key={cs.name} className="card flex gap-3 p-3">
+                {cs.thumb && /* eslint-disable-next-line @next/next/no-img-element */ <img src={cs.thumb} alt="" loading="lazy" className="h-16 w-16 shrink-0 object-cover" />}
+                <div className="min-w-0"><p className="font-display text-lg">{cs.id ? <Link href={`/art/${cs.id}/`} className="underline decoration-accent">{cs.name}</Link> : cs.name}</p>
+                  <p className="text-sm">{cs.criteria}</p>
+                  {cs.id && <Link href={compareHref([s.id, cs.id])} className="btn btn-accent mt-1">vergleichen</Link>}</div></li>))}</ul></section>
         </div>
 
         <aside className="space-y-6">
@@ -101,7 +124,7 @@ export function Dossier({ s }: { s: Species }) {
         </aside>
       </div>
 
-      <FieldNotes speciesId={s.id} />
+      <FieldNotes key={noteTick} speciesId={s.id} />
 
       <footer className="mono border-t border-line pt-3 text-[10px] text-soft">
         <p>ARCHIV-NACHWEIS · Taxonomie: {s.verification?.taxonomy === "gbif" ? `GBIF Backbone (Key ${s.verification.gbifKey})` : "ungeprüft"}</p>

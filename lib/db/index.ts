@@ -1,48 +1,39 @@
 import Dexie, { type EntityTable } from "dexie";
-import type { Flashcard, Deck, QuizSession, FieldNote } from "@/lib/types";
-import type { LearnState } from "@/lib/learn";
+import type { FieldNote } from "@/lib/types";
+import type { Progress } from "@/lib/progress";
+import type { QMode } from "@/lib/quiz";
 
-export interface Mastery { speciesId: string; level: 0 | 1 | 2 | 3 | 4; updatedAt: number }
+/** Protokoll jeder Antwort (für Verwechslungspaare und Statistik). */
+export interface LoggedAnswer { id?: number; speciesId: string; given: string; correct: boolean; mode: QMode; at: number }
 
 export class KabinettDB extends Dexie {
-  cards!: EntityTable<Flashcard, "id">;
-  decks!: EntityTable<Deck, "id">;
-  sessions!: EntityTable<QuizSession, "id">;
   notes!: EntityTable<FieldNote, "id">;
-  mastery!: EntityTable<Mastery, "speciesId">;
-  learn!: EntityTable<LearnState, "speciesId">;
+  progress!: EntityTable<Progress, "speciesId">;
+  answers!: EntityTable<LoggedAnswer, "id">;
 
   constructor(name = "naturkabinett") {
     super(name);
-    this.version(1).stores({
-      cards: "id, speciesId, deckId, fsrs.due",
-      decks: "id, name",
-      sessions: "id, startedAt",
-      notes: "id, speciesId, kind, date",
-      mastery: "speciesId",
-    });
+    this.version(1).stores({ cards: "id, speciesId, deckId, fsrs.due", decks: "id, name", sessions: "id, startedAt", notes: "id, speciesId, kind, date", mastery: "speciesId" });
     this.version(2).stores({ learn: "speciesId, fsrs.due" });
+    // v3: ein Lernermodell (progress) statt Karteikarten-SRS, Lernstand und Mastery-Cache
+    this.version(3).stores({ cards: null, decks: null, sessions: null, mastery: null, learn: null, progress: "speciesId, due", answers: "++id, speciesId, at" });
   }
 }
 
 let _db: KabinettDB | undefined;
 export const getDB = () => (_db ??= new KabinettDB());
 
-export interface Backup { version: 1; exportedAt: number; cards: Flashcard[]; decks: Deck[];
-  sessions: QuizSession[]; notes: FieldNote[]; mastery: Mastery[]; learn?: LearnState[] }
+export interface Backup { version: 2; exportedAt: number; tables: Record<string, unknown[]> }
 
 export async function exportBackup(db: KabinettDB): Promise<Backup> {
-  const [cards, decks, sessions, notes, mastery, learn] = await Promise.all(
-    [db.cards, db.decks, db.sessions, db.notes, db.mastery, db.learn].map((t) => t.toArray()));
-  return { version: 1, exportedAt: Date.now(), cards, decks, sessions, notes, mastery, learn } as Backup;
+  const tables: Record<string, unknown[]> = {};
+  for (const t of db.tables) tables[t.name] = await t.toArray();
+  return { version: 2, exportedAt: Date.now(), tables };
 }
 
 export async function importBackup(db: KabinettDB, b: Backup): Promise<void> {
-  if (b.version !== 1) throw new Error("Unbekannte Backup-Version");
-  await db.transaction("rw", [db.cards, db.decks, db.sessions, db.notes, db.mastery, db.learn], async () => {
-    await Promise.all([db.cards.clear(), db.decks.clear(), db.sessions.clear(), db.notes.clear(), db.mastery.clear(), db.learn.clear()]);
-    await db.learn.bulkAdd(b.learn ?? []);
-    await db.cards.bulkAdd(b.cards); await db.decks.bulkAdd(b.decks); await db.sessions.bulkAdd(b.sessions);
-    await db.notes.bulkAdd(b.notes); await db.mastery.bulkAdd(b.mastery);
+  if (b.version !== 2) throw new Error("Diese Sicherung stammt aus einer älteren App-Version und kann nicht eingelesen werden.");
+  await db.transaction("rw", db.tables, async () => {
+    for (const t of db.tables) { await t.clear(); const rows = b.tables[t.name]; if (rows?.length) await t.bulkAdd(rows); }
   });
 }

@@ -7,10 +7,8 @@ import type { Species } from "@/lib/types";
 import { KEYS, isSpecies } from "@/lib/keys";
 import { PLATES } from "@/components/illustrations/Plates";
 import { mulberry, shuffle, makeQuestion, availableModes, type Question } from "@/lib/quiz";
-import { getDB } from "@/lib/db";
 
 const BY_ID = new Map(ALL_SPECIES.map((s) => [s.id, s]));
-const btn = "mono min-h-11 border border-line px-3 text-xs";
 const Shell = ({ title, onExit, children, sub }: { title: string; sub?: string; onExit: () => void; children: React.ReactNode }) => (
   <div className="mx-auto max-w-2xl space-y-4">
     <button onClick={onExit} className="mono min-h-11 text-xs underline">← Übersicht</button>
@@ -44,7 +42,7 @@ export function KeyRun({ onExit }: { onExit: () => void }) {
           <span className="mono text-accent">{cur.id}{c}</span><span>{cur[c].text}</span><span className="mono ml-auto text-soft">→ {isSpecies(cur[c].to) ? "Art" : cur[c].to}</span></button>))}</div>}
       {end && <Feedback ok={end === target}>
         <p>{end === target ? "✓ Korrekt bestimmt: " : "✗ Ergebnis: "}<b>{BY_ID.get(end)?.names.german}</b>{end !== target && <> – richtig wäre <b>{t.names.german}</b></>}</p>
-        <div className="mt-2 flex gap-2"><button onClick={restart} className={btn}>Nächstes Präparat</button>{end !== target && <button onClick={() => { setPath([]); setEnd(null); }} className={btn}>Nochmal schlüsseln</button>}</div>
+        <div className="mt-2 flex gap-2"><button onClick={restart} className="btn">Nächstes Präparat</button>{end !== target && <button onClick={() => { setPath([]); setEnd(null); }} className="btn">Nochmal schlüsseln</button>}</div>
       </Feedback>}
     </Shell>);
 }
@@ -60,7 +58,7 @@ export function PinpointRun({ onExit }: { onExit: () => void }) {
       <p className="font-display text-2xl">Markiere: <span className="text-accent">{q.target.label}</span></p>
       <C quiz mark={mark} onPick={(id) => { if (mark) return; const ok = id === q.target.id; setMark({ id, ok }); setScore(([a = 0, b = 0]) => [a + (ok ? 1 : 0), b + 1]); }} />
       {mark && <Feedback ok={mark.ok}><p>{mark.ok ? "✓ Richtig." : `✗ Das war „${q.p.parts.find((x) => x.id === mark.id)?.label}“.`} <b>{q.target.label}</b>: {q.target.note}</p>
-        <button onClick={() => { setQ(draw()); setMark(undefined); }} className={`${btn} mt-2`}>Weiter</button></Feedback>}
+        <button onClick={() => { setQ(draw()); setMark(undefined); }} className={`btn mt-2`}>Weiter</button></Feedback>}
     </Shell>);
 }
 
@@ -81,8 +79,8 @@ export function LifecycleRun({ onExit }: { onExit: () => void }) {
           <span className="mono grid h-8 w-8 shrink-0 place-items-center border border-line text-accent">{pos >= 0 ? pos + 1 : ""}</span>
           <span><b>{st.stageName}</b><span className="block text-soft">{st.description.slice(0, 110)}{st.description.length > 110 ? "…" : ""}</span></span></button></li>); })}</ol>
       {done && <Feedback ok={ok}><p>{ok ? "✓ Richtige Reihenfolge." : "✗ Richtig ist: " + q.s.identification.developmentalStages.stages.map((x) => x.stageName).join(" → ")}</p>
-        <button onClick={() => { setQ(pickOne()); setOrder([]); }} className={`${btn} mt-2`}>Nächste Art</button></Feedback>}
-      {!done && order.length > 0 && <button onClick={() => setOrder([])} className={btn}>Zurücksetzen</button>}
+        <button onClick={() => { setQ(pickOne()); setOrder([]); }} className={`btn mt-2`}>Nächste Art</button></Feedback>}
+      {!done && order.length > 0 && <button onClick={() => setOrder([])} className="btn">Zurücksetzen</button>}
     </Shell>);
 }
 
@@ -97,14 +95,14 @@ export function TaxonomyBuilder({ onExit }: { onExit: () => void }) {
   return (
     <Shell title="Systematik-Baumeister" onExit={onExit} sub="Art antippen, dann die passende Familie.">
       <div className="flex flex-wrap gap-2">{q.sp.filter((s) => !put[s.id]).map((s) => (
-        <button key={s.id} onClick={() => setSel(s.id)} aria-pressed={sel === s.id} className={`${btn} ${sel === s.id ? "border-accent text-accent" : ""}`}>{s.names.german}</button>))}</div>
+        <button key={s.id} onClick={() => setSel(s.id)} aria-pressed={sel === s.id} className={`btn ${sel === s.id ? "border-accent text-accent" : ""}`}>{s.names.german}</button>))}</div>
       <div className="grid gap-2 sm:grid-cols-3">{q.fams.map((f) => (
         <button key={f} onClick={() => { if (sel) { setPut((p) => ({ ...p, [sel]: f })); setSel(null); } }} className="card min-h-28 p-3 text-left">
           <p className="mono text-xs text-accent">{f}</p>
           <ul className="mt-1 text-sm">{q.sp.filter((s) => put[s.id] === f).map((s) => <li key={s.id} style={done ? { color: s.taxonomy.family === f ? "var(--rlok)" : "var(--rl1)" } : undefined}>{s.names.german}</li>)}</ul></button>))}</div>
       {done && <Feedback ok={right === q.sp.length}><p>{right} / {q.sp.length} richtig zugeordnet.</p>
         {right < q.sp.length && <ul className="text-xs">{q.sp.filter((s) => put[s.id] !== s.taxonomy.family).map((s) => <li key={s.id}>{s.names.german} → {s.taxonomy.order} › {s.taxonomy.family}</li>)}</ul>}
-        <button onClick={() => { setQ(make()); setPut({}); }} className={`${btn} mt-2`}>Neue Runde</button></Feedback>}
+        <button onClick={() => { setQ(make()); setPut({}); }} className={`btn mt-2`}>Neue Runde</button></Feedback>}
     </Shell>);
 }
 
@@ -130,11 +128,11 @@ export function MorningConcert({ onExit }: { onExit: () => void }) {
   if (singers.length < 2) return <Shell title="Morgenkonzert" onExit={onExit}><p className="text-sm text-soft">Für das Morgenkonzert werden mindestens zwei Arten mit Tonaufnahme benötigt.</p></Shell>;
   return (
     <Shell title="Morgenkonzert" onExit={onExit} sub="2–3 Arten singen gleichzeitig (Stereo verteilt). Wähle alle aus, die du hörst.">
-      <button onClick={() => void start()} className={`${btn} border-accent text-accent`}>{round.length ? "Neues Konzert" : "Konzert starten"}</button>
+      <button onClick={() => void start()} className={`btn border-accent text-accent`}>{round.length ? "Neues Konzert" : "Konzert starten"}</button>
       {round.length > 0 && <><div className="grid grid-cols-2 gap-2">{options.map((s) => { const on = guess.includes(s.id); const isIn = round.includes(s);
         return <button key={s.id} disabled={checked} onClick={() => setGuess((g) => (on ? g.filter((x) => x !== s.id) : [...g, s.id]))}
-          className={`${btn} ${on ? "border-accent text-accent" : ""}`} style={checked && (isIn || on) ? { color: isIn ? "var(--rlok)" : "var(--rl1)", borderColor: isIn ? "var(--rlok)" : "var(--rl1)" } : undefined}>{s.names.german}</button>; })}</div>
-        {!checked ? <button onClick={() => { setChecked(true); stop(); }} className={`${btn} w-full`}>Auswerten</button>
+          className={`btn ${on ? "border-accent text-accent" : ""}`} style={checked && (isIn || on) ? { color: isIn ? "var(--rlok)" : "var(--rl1)", borderColor: isIn ? "var(--rlok)" : "var(--rl1)" } : undefined}>{s.names.german}</button>; })}</div>
+        {!checked ? <button onClick={() => { setChecked(true); stop(); }} className={`btn w-full`}>Auswerten</button>
           : <Feedback ok={round.every((s) => guess.includes(s.id)) && guess.length === round.length}><p>Es sangen: {round.map((s) => s.names.german).join(", ")}.</p></Feedback>}</>}
     </Shell>);
 }
@@ -163,8 +161,7 @@ export function Excursion({ onExit }: { onExit: () => void }) {
   };
   const done = bio && log.length === stations.length && stations.length > 0;
   useEffect(() => { if (done) { const stamps = JSON.parse(localStorage.getItem("nk-stamps") ?? "[]");
-    localStorage.setItem("nk-stamps", JSON.stringify([...stamps, { biotope: bio!.name, date: Date.now(), score: log.filter((l) => l.ok).length, of: log.length }]));
-    void getDB().notes.add({ id: crypto.randomUUID(), speciesId: "EXKURSION", kind: "note", text: `Exkursion „${bio!.name}“: ${log.filter((l) => l.ok).length}/${log.length} sicher bestimmt.`, date: Date.now(), biotope: bio!.name }); } }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
+    localStorage.setItem("nk-stamps", JSON.stringify([...stamps, { biotope: bio!.name, date: Date.now(), score: log.filter((l) => l.ok).length, of: log.length }])); } }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!bio) return (
     <Shell title="Virtuelle Feldexkursion" onExit={onExit} sub="10 Fundstationen · Kartierungsprotokoll · Exkursionsstempel">
       <div className="grid gap-2 sm:grid-cols-2">{BIOTOPES.map((b) => <button key={b.id} onClick={() => begin(b)} className="card min-h-16 p-3 text-left font-display text-xl">{b.name}</button>)}</div>
@@ -184,7 +181,7 @@ export function Excursion({ onExit }: { onExit: () => void }) {
         <tr key={k} className="border-t border-line"><td className="py-1">{k + 1}</td><td><Link href={`/art/${l.q.speciesId}`} className="underline">{BY_ID.get(l.q.speciesId)?.names.german}</Link></td>
           <td style={{ color: l.ok ? "var(--rlok)" : "var(--rl1)" }}>{l.ok ? "✓" : `✗ ${BY_ID.get(l.given)?.names.german ?? ""}`}</td></tr>))}</tbody></table>}
       {done && <div className="card p-6 text-center"><span className="stamp text-base">Exkursion · {bio.name}</span>
-        <p className="font-display mt-3 text-4xl text-primary">{log.filter((l) => l.ok).length} / {log.length}</p><p className="text-sm text-soft">Stempel im Feld-Tagebuch vermerkt.</p>
-        <button onClick={() => setBio(null)} className={`${btn} mt-3`}>Neue Exkursion</button></div>}
+        <p className="font-display mt-3 text-4xl text-primary">{log.filter((l) => l.ok).length} / {log.length}</p><p className="text-sm text-soft">Stempel auf diesem Gerät gespeichert.</p>
+        <button onClick={() => setBio(null)} className={`btn mt-3`}>Neue Exkursion</button></div>}
     </Shell>);
 }

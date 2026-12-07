@@ -1,82 +1,86 @@
 "use client";
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ALL_SPECIES } from "@/lib/species";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { ALL_SPECIES, SPECIES_BY_ID } from "@/lib/species";
 import { getDB } from "@/lib/db";
 import { audioSrc } from "@/lib/media";
-import { masteryLevel } from "@/lib/srs";
-import { MODE_INFO, mulberry } from "@/lib/quiz";
+import { mulberry } from "@/lib/quiz";
 import { TAXA_DE } from "@/lib/taxa-de";
-import type { QuizAnswer, Species } from "@/lib/types";
-import { applyAnswer, focusPool, nextStep, relativeText, type FocusId, type LearnState, type SessionCtx, type Step } from "@/lib/learn";
+import { currentMonth } from "@/lib/format";
+import { compareHref, exploreHref } from "@/lib/routes";
+import { introduce, recordAnswer, type Progress } from "@/lib/progress";
+import { loadProgress, saveProgress } from "@/lib/hooks/useProgress";
+import type { Species } from "@/lib/types";
+import { DONT_KNOW, focusPool, nextStep, relativeText, type FocusId, type SessionCtx, type Step } from "@/lib/learn";
 
-const BY_ID = new Map(ALL_SPECIES.map((s) => [s.id, s]));
 export const ROUND = 12;
 const KIND: Record<Step["kind"], { label: string; icon: string }> = {
-  discover: { label: "Neue Art", icon: "✨" }, recall: { label: "Festigen", icon: "🧠" },
-  review: { label: "Wiederholen", icon: "🔁" }, contrast: { label: "Doppelgänger", icon: "⚖️" },
+  pretest: { label: "Kennst du die?", icon: "✨" }, recall: { label: "Festigen", icon: "🧠" },
+  review: { label: "Wiederholen", icon: "🔁" }, contrast: { label: "Doppelgänger", icon: "⚖️" }, practice: { label: "Üben", icon: "🎯" },
 };
-const btn = "mono min-h-12 border px-4 text-sm";
 
-/** Eine adaptive Lernrunde (~12 Aufgaben). Jede Aufgabe wird erst nach der vorigen Antwort bestimmt. */
-export function Session({ focus, onExit, onAgain }: { focus: FocusId; onExit: () => void; onAgain: () => void }) {
-  const ctx = useRef<SessionCtx | null>(null);
+/** Eine adaptive Lernrunde. Jede Aufgabe wird erst nach der vorigen Antwort bestimmt. */
+export function Session({ focus, practice = false, onExit, onAgain }: { focus: FocusId; practice?: boolean; onExit: () => void; onAgain: () => void }) {
+  const ctx = useRef<(SessionCtx & { prog: Map<string, Progress>; graded: Set<string> }) | null>(null);
   const [step, setStep] = useState<Step | null | undefined>(undefined);
   const [chosen, setChosen] = useState<string | null>(null);
   const [zoomed, setZoomed] = useState(true);
-  const t0 = useRef(0); const sid = useRef(crypto.randomUUID()); const started = useRef(Date.now());
-  const answers = useRef<QuizAnswer[]>([]);
+  const fb = useRef<HTMLDivElement>(null);
 
   const advance = useCallback(() => {
     const c = ctx.current!; c.now = Date.now();
-    const st = c.log.length >= ROUND ? null : nextStep(c) ?? null;
-    setStep(st); setChosen(null); setZoomed(true); t0.current = Date.now(); scrollTo(0, 0);
+    setStep(nextStep(c) ?? null); setChosen(null); setZoomed(true); scrollTo(0, 0);
   }, []);
 
   useEffect(() => {
-    void getDB().learn.toArray().then((ls) => {
-      const states = new Map(ls.map((l) => [l.speciesId, l]));
-      const now = Date.now();
-      ctx.current = { all: ALL_SPECIES, pool: focusPool(ALL_SPECIES, focus, states, new Date(now).getMonth() + 1), states, now, rng: mulberry(now % 1e9), log: [] };
+    void loadProgress().then((stored) => {
+      const prog = new Map(stored); const now = Date.now(); const month = currentMonth(now);
+      const pool = focusPool(ALL_SPECIES, focus, prog, month, now);
+      ctx.current = { all: ALL_SPECIES, byId: SPECIES_BY_ID, pool, poolIds: new Set(pool.map((s) => s.id)), prog, now, month,
+        rng: mulberry(now % 1e9), round: ROUND, practice, log: [], graded: new Set() };
       advance();
     });
-  }, [focus, advance]);
+  }, [focus, practice, advance]);
 
-  const answer = async (id: string) => {
+  useEffect(() => { if (chosen) fb.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, [chosen]);
+
+  const answer = (id: string) => {
     if (!step || chosen) return;
-    const c = ctx.current!; const correct = id === step.q.correctId; const ms = Date.now() - t0.current; const now = Date.now();
+    const c = ctx.current!; const s = step.species; const correct = id === step.q.correctId; const now = Date.now();
     setChosen(id);
-    const next: LearnState = applyAnswer(c.states.get(step.species.id), step.species.id, step.kind, correct, ms, now);
-    c.states.set(next.speciesId, next); c.log.push({ id: step.species.id, kind: step.kind, correct });
-    const db = getDB(); await db.learn.put(next);
-    if (step.kind !== "discover") {
-      const m = await db.mastery.get(next.speciesId);
-      await db.mastery.put({ speciesId: next.speciesId, level: Math.max(m?.level ?? 0, masteryLevel(next.fsrs)) as 0 | 1 | 2 | 3 | 4, updatedAt: now });
-      answers.current.push({ speciesId: step.species.id, given: id, correct, modality: MODE_INFO[step.q.mode].modality, ms });
-      await db.sessions.put({ id: sid.current, mode: "Lernrunde", startedAt: started.current, answers: answers.current });
+    c.log.push({ id: s.id, kind: step.kind, correct, given: id });
+    let p: Progress;
+    if (step.kind === "pretest") p = correct ? recordAnswer(c.prog.get(s.id), { speciesId: s.id, mode: step.q.mode, correct, now, knewIt: true }) : introduce(s.id, now);
+    else {
+      // Nur die erste Abfrage je Art und Runde zählt für die Planung – Wiederholungen in derselben Runde sagen wenig über das Gedächtnis.
+      const graded = !c.graded.has(s.id);
+      p = recordAnswer(c.prog.get(s.id), { speciesId: s.id, mode: step.q.mode, correct, now, graded });
     }
+    c.graded.add(s.id); c.prog.set(s.id, p);
+    void saveProgress(p, id === DONT_KNOW ? undefined : { speciesId: s.id, given: id, correct, mode: step.q.mode, at: now });
   };
 
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
       if (!step) return;
       if (chosen && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); advance(); }
-      else if (!chosen && "123".includes(e.key)) { const o = step.q.options[+e.key - 1]; if (o) void answer(o.id); }
+      else if (!chosen && "1234".includes(e.key)) { const o = step.q.options[+e.key - 1]; if (o) answer(o.id); }
     };
     addEventListener("keydown", k); return () => removeEventListener("keydown", k);
   });
 
   if (step === undefined) return <p className="mono text-sm">Lade …</p>;
-  if (step === null) return <Summary log={ctx.current!.log} states={ctx.current!.states} onExit={onExit} onAgain={onAgain} />;
-  const c = ctx.current!; const s = step.species; const q = step.q; const k = KIND[step.kind];
-  const correct = chosen === q.correctId;
+  const c = ctx.current!;
+  if (step === null) return <Summary log={c.log} prog={c.prog} practice={practice} onExit={onExit} onAgain={onAgain} />;
+  const q = step.q; const k = KIND[step.kind]; const correct = chosen === q.correctId;
+  const done = c.log.length - (chosen ? 1 : 0);
 
   return (
-    <div className="mx-auto max-w-xl space-y-4">
+    <div className="mx-auto max-w-xl space-y-4 pb-6">
       <header className="flex items-center justify-between gap-3">
         <button onClick={onExit} className="mono min-h-11 shrink-0 text-xs underline">✕ Beenden</button>
-        <div className="h-1.5 flex-1 bg-line" role="progressbar" aria-valuenow={c.log.length} aria-valuemax={ROUND}><div className="h-full bg-accent transition-all" style={{ width: `${(c.log.length / ROUND) * 100}%` }} /></div>
-        <span className="mono shrink-0 text-xs text-soft">{Math.min(c.log.length + (chosen ? 0 : 1), ROUND)}/{ROUND}</span>
+        <div className="h-1.5 flex-1 bg-line" role="progressbar" aria-valuenow={done} aria-valuemax={ROUND}><div className="h-full bg-accent transition-all" style={{ width: `${(c.log.length / ROUND) * 100}%` }} /></div>
+        <span className="mono shrink-0 text-xs text-soft">{Math.min(done + 1, ROUND)}/{ROUND}</span>
       </header>
       <p className="mono text-xs text-accent">{k.icon} {k.label.toUpperCase()}</p>
       <h2 className="font-display text-2xl leading-tight text-primary">{q.prompt.text}</h2>
@@ -93,70 +97,108 @@ export function Session({ focus, onExit, onAgain }: { focus: FocusId; onExit: ()
       {q.prompt.hints && <ul className="card space-y-1 p-4 text-sm">{q.prompt.hints.slice(0, 3).map((h, i) => <li key={i}><span className="mono text-accent">{i + 1} · </span>{h}</li>)}</ul>}
 
       <ul className="grid gap-2">{q.options.map((o, i) => {
-        const isRight = o.id === q.correctId, isChosen = o.id === chosen;
-        const style = !chosen ? "border-line hover:border-accent" : isRight ? "border-[color:var(--rlok)] bg-[color:var(--rlok)]/10" : isChosen ? "border-[color:var(--rl1)] bg-[color:var(--rl1)]/10" : "border-line opacity-50";
-        return <li key={o.id + i}><button disabled={!!chosen} onClick={() => void answer(o.id)} className={`card flex min-h-14 w-full items-start gap-3 border p-3 text-left ${style}`}>
+        const isRight = o.id === q.correctId, isChosen = o.id === chosen, dk = o.id === DONT_KNOW;
+        const style = !chosen ? "border-line hover:border-accent" : isRight ? "border-[color:var(--rlok)] bg-[color:var(--rlok)]/10" : isChosen && !dk ? "border-[color:var(--rl1)] bg-[color:var(--rl1)]/10" : "border-line opacity-50";
+        return <li key={o.id + i}><button disabled={!!chosen} onClick={() => answer(o.id)}
+          className={`card flex w-full items-start gap-3 border p-3 text-left ${dk ? "min-h-12 border-dashed" : "min-h-14"} ${style}`}>
           <span className="mono hidden text-xs text-soft md:inline">{i + 1}</span>
-          <span><span className={q.answerType === "species" ? "font-display text-lg" : "text-sm"}>{o.label}</span>{o.sub && <span className="latin block text-sm text-soft">{o.sub}</span>}</span>
-          {chosen && isRight && <span className="ml-auto" aria-label="richtig">✓</span>}{chosen && isChosen && !isRight && <span className="ml-auto" aria-label="falsch">✗</span>}</button></li>; })}</ul>
+          <span><span className={dk ? "mono text-sm" : q.answerType === "species" ? "font-display text-lg" : "text-sm"}>{o.label}</span>{o.sub && <span className="latin block text-sm text-soft">{o.sub}</span>}</span>
+          {chosen && isRight && <span className="ml-auto" aria-label="richtig">✓</span>}{chosen && isChosen && !isRight && !dk && <span className="ml-auto" aria-label="falsch">✗</span>}</button></li>; })}</ul>
 
-      {chosen && (step.kind === "discover" ? <Reveal step={step} guessedRight={correct} /> : <Feedback s={s} correct={correct} chosen={chosen} explanation={q.explanation} />)}
-      {chosen && <button autoFocus onClick={advance} className={`${btn} sticky bottom-20 w-full border-accent bg-bg text-accent md:bottom-4`}>Weiter →</button>}
+      {chosen && <div ref={fb} className="scroll-mb-24 space-y-3">
+        {step.kind === "pretest" ? <Reveal step={step} knew={correct} /> : <Feedback step={step} correct={correct} chosen={chosen} />}
+        <button autoFocus onClick={advance} className="btn btn-accent w-full">{c.log.length >= ROUND ? "Zur Auswertung →" : "Weiter →"}</button>
+      </div>}
     </div>
   );
 }
 
-function Reveal({ step, guessedRight }: { step: Extract<Step, { kind: "discover" }>; guessedRight: boolean }) {
+function Reveal({ step, knew }: { step: Step; knew: boolean }) {
   const s = step.species;
+  if (knew) return (
+    <div className="card space-y-1 border-[color:var(--rlok)] p-4" role="status">
+      <p className="mono text-sm" style={{ color: "var(--rlok)" }}>✓ Kennst du schon!</p>
+      <p className="text-sm">{s.names.german} kommt direkt in deine Sammlung – ohne Einüben. Später fragen wir sie zur Sicherheit noch mal ab.</p>
+    </div>);
   return (
     <div className="card space-y-3 border-accent p-4" role="status">
-      <p className="text-sm">{guessedRight ? "👀 Gut beobachtet!" : "Nicht ganz – aber jetzt weißt du, worauf du achten musst."}</p>
       <div><p className="mono text-[11px] text-soft">DAS IST</p>
         <p className="font-display text-3xl text-primary">{s.names.german}</p>
         <p className="latin text-soft">{s.names.scientific} · {TAXA_DE[s.taxonomy.family] ?? s.taxonomy.family}</p></div>
       {step.relative && <p className="border-l-4 border-primary pl-3 text-sm">🔗 {relativeText(step.relative, s)}</p>}
-      <ul className="space-y-1 text-sm">{s.identification.keyDiagnosticTraits.slice(0, 3).map((t) => <li key={t}>• {t}</li>)}</ul>
+      <div><p className="mono text-[11px] text-soft">WORAN DU SIE ERKENNST</p>
+        <ul className="space-y-1 text-sm">{s.identification.keyDiagnosticTraits.slice(0, 3).map((t) => <li key={t}>• {t}</li>)}</ul></div>
       {s.learningMeta.mnemonicTip && <p className="border-l-4 border-accent pl-3 text-sm">💡 {s.learningMeta.mnemonicTip}</p>}
       {s.audio?.songUrl && <audio controls preload="none" src={audioSrc(s.audio.songUrl)} className="w-full" />}
-      <p className="text-xs text-soft">Gleich fragen wir dich danach – merk sie dir!</p>
-    </div>
-  );
+      <Doppel s={s} />
+      <OwnMnemonic s={s} />
+      <p className="text-xs text-soft">Gleich fragen wir dich danach – mit einem anderen Bild.</p>
+    </div>);
 }
 
-function Feedback({ s, correct, chosen, explanation }: { s: Species; correct: boolean; chosen: string; explanation: string }) {
-  const wrongSp = !correct ? BY_ID.get(chosen) : undefined;
+function Doppel({ s }: { s: Species }) {
+  const c = s.identification.confusionSpecies.find((x) => x.speciesId && SPECIES_BY_ID.has(x.speciesId));
+  if (!c) return null;
+  return <p className="text-sm"><span className="mono text-[11px] text-soft">NICHT VERWECHSELN MIT </span><b>{c.speciesName}</b>: {c.distinctionCriteria}{" "}
+    <Link href={compareHref([s.id, c.speciesId!])} className="mono whitespace-nowrap text-xs underline">vergleichen</Link></p>;
+}
+
+/** Eigene Eselsbrücke – Selbstformuliertes bleibt besser hängen. */
+function OwnMnemonic({ s }: { s: Species }) {
+  const [open, setOpen] = useState(false); const [text, setText] = useState(""); const [saved, setSaved] = useState(false);
+  if (saved) return <p className="mono text-xs text-soft">✓ Eselsbrücke gespeichert (im Steckbrief)</p>;
+  if (!open) return <button onClick={() => setOpen(true)} className="mono min-h-11 text-xs underline">✎ Eigene Eselsbrücke notieren</button>;
+  const save = async () => { if (!text.trim()) return; await getDB().notes.put({ id: crypto.randomUUID(), speciesId: s.id, kind: "mnemonic", text: text.trim(), date: Date.now() }); setSaved(true); };
+  return <div className="flex gap-2"><input autoFocus value={text} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Enter") void save(); }}
+    placeholder="Wie merkst du sie dir?" className="min-h-11 min-w-0 flex-1 border border-line bg-bg px-3 text-sm" />
+    <button onClick={() => void save()} className="btn">Speichern</button></div>;
+}
+
+function Feedback({ step, correct, chosen }: { step: Step; correct: boolean; chosen: string }) {
+  const s = step.species; const wrongSp = !correct ? SPECIES_BY_ID.get(chosen) : undefined;
   const diff = wrongSp && (s.identification.confusionSpecies.find((c) => c.speciesId === wrongSp.id) ?? wrongSp.identification.confusionSpecies.find((c) => c.speciesId === s.id));
+  const pair = wrongSp ?? step.partner;
   return (
     <div className="card space-y-2 p-4" role="status">
       <p className="mono text-sm" style={{ color: correct ? "var(--rlok)" : "var(--rl1)" }}>{correct ? "✓ Richtig!" : "✗ Nicht ganz"}</p>
       <p className="font-display text-2xl text-primary">{s.names.german} <span className="latin text-base text-soft">{s.names.scientific}</span></p>
-      {diff ? <p className="text-sm"><b>{wrongSp!.names.german} oder {s.names.german}?</b> {diff.distinctionCriteria}</p> : <p className="text-sm">{explanation}</p>}
+      {diff ? <p className="text-sm"><b>{wrongSp!.names.german} oder {s.names.german}?</b> {diff.distinctionCriteria}</p> : step.q.explanation && <p className="text-sm">{step.q.explanation}</p>}
       {!correct && s.learningMeta.mnemonicTip && <p className="border-l-4 border-accent pl-3 text-sm">💡 {s.learningMeta.mnemonicTip}</p>}
-      <Link href={`/art/${s.id}`} className="mono inline-block min-h-11 text-xs underline">Steckbrief ansehen</Link>
-    </div>
-  );
+      {!correct && <p className="text-xs text-soft">Kommt in dieser Runde gleich noch mal.</p>}
+      <p className="flex flex-wrap gap-x-4 text-xs">
+        <Link href={`/art/${s.id}/`} className="mono inline-flex min-h-11 items-center underline">Steckbrief</Link>
+        {pair && <Link href={compareHref([s.id, pair.id])} className="mono inline-flex min-h-11 items-center underline">vergleichen</Link>}
+        <Link href={exploreHref("family", s.taxonomy.family)} className="mono inline-flex min-h-11 items-center underline">Verwandte</Link>
+      </p>
+    </div>);
 }
 
-function Summary({ log, states, onExit, onAgain }: { log: SessionCtx["log"]; states: Map<string, LearnState>; onExit: () => void; onAgain: () => void }) {
-  const qs = log.filter((l) => l.kind !== "discover"); const right = qs.filter((l) => l.correct).length;
-  const fresh = useMemo(() => [...new Set(log.filter((l) => l.kind === "discover").map((l) => l.id))].map((id) => BY_ID.get(id)!), [log]);
-  const tricky = [...new Set(qs.filter((l) => !l.correct).map((l) => l.id))].map((id) => BY_ID.get(id)!);
+function Summary({ log, prog, practice, onExit, onAgain }: { log: SessionCtx["log"]; prog: ReadonlyMap<string, Progress>; practice: boolean; onExit: () => void; onAgain: () => void }) {
+  const uniq = (ids: string[]) => [...new Set(ids)].map((id) => SPECIES_BY_ID.get(id)!).filter(Boolean);
+  const fresh = uniq(log.filter((l) => l.kind === "pretest" && !l.correct).map((l) => l.id));
+  const knew = uniq(log.filter((l) => l.kind === "pretest" && l.correct).map((l) => l.id));
+  const tricky = uniq(log.filter((l) => l.kind !== "pretest" && !l.correct).map((l) => l.id));
+  const repeated = uniq(log.filter((l) => l.kind === "review" || l.kind === "contrast").map((l) => l.id));
   return (
     <div className="mx-auto max-w-xl space-y-4">
-      <div className="card p-6 text-center"><p className="text-5xl" aria-hidden>{qs.length && right / qs.length >= 0.8 ? "🌟" : "🌱"}</p>
-        <p className="font-display mt-2 text-3xl text-primary">Runde geschafft!</p>
-        <p className="mono text-sm text-soft">{right} von {qs.length} richtig · {states.size} Arten in deiner Sammlung</p></div>
+      <div className="card p-6 text-center"><p className="text-5xl" aria-hidden>🌿</p>
+        <p className="font-display mt-2 text-3xl text-primary">Runde geschafft</p>
+        <p className="text-sm text-soft">{prog.size} Arten in deiner Sammlung{repeated.length ? ` · ${repeated.length} aufgefrischt` : ""}</p></div>
       {fresh.length > 0 && <section className="card p-4"><h3 className="font-display text-xl">Neu kennengelernt</h3>
-        <ul className="mt-2 grid grid-cols-2 gap-2">{fresh.map((s) => <li key={s.id}><Link href={`/art/${s.id}`} className="flex items-center gap-2">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          {s.media.primaryImage && <img src={s.media.primaryImage.thumbnailUrl ?? s.media.primaryImage.url} alt="" className="h-12 w-12 shrink-0 object-cover" />}
-          <span className="text-sm leading-tight">{s.names.german}</span></Link></li>)}</ul>
-        <p className="mt-2 text-xs text-soft">Sie kommen in den nächsten Tagen zur Wiederholung – genau dann, wenn du sie sonst vergessen würdest.</p></section>}
+        <SpList list={fresh} />
+        <p className="mt-2 text-xs text-soft">Sie kommen in den nächsten Tagen wieder – genau dann, wenn du sie sonst vergessen würdest.</p></section>}
+      {knew.length > 0 && <section className="card p-4"><h3 className="font-display text-xl">Kanntest du schon</h3><SpList list={knew} /></section>}
       {tricky.length > 0 && <section className="card p-4"><h3 className="font-display text-xl">Knifflig waren</h3>
-        <p className="mt-1 text-sm">{tricky.map((s, i) => <span key={s.id}>{i ? ", " : ""}<Link href={`/art/${s.id}`} className="underline">{s.names.german}</Link></span>)}</p>
+        <p className="mt-1 text-sm">{tricky.map((s, i) => <span key={s.id}>{i ? ", " : ""}<Link href={`/art/${s.id}/`} className="underline">{s.names.german}</Link></span>)}</p>
         <p className="mt-1 text-xs text-soft">Die kommen bald wieder dran.</p></section>}
-      <button onClick={onAgain} className={`${btn} w-full border-accent bg-accent text-bg`}>Noch eine Runde</button>
-      <button onClick={onExit} className={`${btn} w-full border-line`}>Fertig</button>
-    </div>
-  );
+      <button onClick={onAgain} className="btn btn-accent w-full">{practice ? "Weiter üben" : "Noch eine Runde"}</button>
+      <button onClick={onExit} className="btn w-full">Fertig</button>
+    </div>);
+}
+
+function SpList({ list }: { list: Species[] }) {
+  return <ul className="mt-2 grid grid-cols-2 gap-2">{list.map((s) => <li key={s.id}><Link href={`/art/${s.id}/`} className="flex min-h-12 items-center gap-2">
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    {s.media.primaryImage && <img src={s.media.primaryImage.thumbnailUrl ?? s.media.primaryImage.url} alt="" className="h-12 w-12 shrink-0 object-cover" />}
+    <span className="text-sm leading-tight">{s.names.german}</span></Link></li>)}</ul>;
 }

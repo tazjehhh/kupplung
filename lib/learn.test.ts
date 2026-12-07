@@ -1,36 +1,65 @@
 import { describe, expect, it } from "vitest";
-import { ALL_SPECIES } from "./species";
+import { ALL_SPECIES, SPECIES_BY_ID } from "./species";
 import { mulberry } from "./quiz";
-import { applyAnswer, focusPool, nextStep, type LearnState, type SessionCtx } from "./learn";
+import { introduce, recordAnswer, type Progress } from "./progress";
+import { DONT_KNOW, focusPool, nextStep, type FocusId, type SessionCtx } from "./learn";
 
-function simulate(states: Map<string, LearnState>, correct: (i: number) => boolean, n = 14, now = Date.UTC(2026, 4, 10)) {
-  const ctx: SessionCtx = { all: ALL_SPECIES, pool: focusPool(ALL_SPECIES, "group:birds", states, 5), states, now, rng: mulberry(7), log: [] };
-  const kinds: string[] = [];
-  for (let i = 0; i < n; i++) {
-    const st = nextStep(ctx); if (!st) break; kinds.push(st.kind);
-    const ok = st.kind === "discover" ? true : correct(i);
-    states.set(st.species.id, applyAnswer(states.get(st.species.id), st.species.id, st.kind, ok, 3000, now));
-    ctx.log.push({ id: st.species.id, kind: st.kind, correct: ok });
+const NOW = Date.UTC(2026, 4, 10);
+function ctxFor(prog: Map<string, Progress>, focus: FocusId = "all", practice = false): SessionCtx {
+  const pool = focusPool(ALL_SPECIES, focus, prog, 5, NOW);
+  return { all: ALL_SPECIES, byId: SPECIES_BY_ID, pool, poolIds: new Set(pool.map((s) => s.id)), prog, now: NOW, month: 5, rng: mulberry(7), round: 12, practice, log: [] };
+}
+/** Spielt eine Runde; `answer` entscheidet je Schritt richtig/falsch; Vortests: `knows`. */
+function play(ctx: SessionCtx, answer: (i: number) => boolean, knows = () => false) {
+  const prog = ctx.prog as Map<string, Progress>;
+  for (let i = 0; i < 20; i++) {
+    const st = nextStep(ctx); if (!st) break;
     expect(st.q.options.some((o) => o.id === st.q.correctId)).toBe(true);
+    if (st.kind === "pretest") {
+      const k = knows(); ctx.log.push({ id: st.species.id, kind: "pretest", correct: k, given: k ? st.species.id : DONT_KNOW });
+      prog.set(st.species.id, k ? recordAnswer(undefined, { speciesId: st.species.id, mode: "image", correct: true, now: NOW, knewIt: true }) : introduce(st.species.id, NOW));
+    } else {
+      const ok = answer(i); const wrong = st.q.options.find((o) => o.id !== st.q.correctId)!.id;
+      ctx.log.push({ id: st.species.id, kind: st.kind, correct: ok, given: ok ? st.species.id : wrong });
+      prog.set(st.species.id, recordAnswer(prog.get(st.species.id), { speciesId: st.species.id, mode: st.q.mode, correct: ok, now: NOW }));
+    }
   }
-  return { kinds, ctx };
+  return ctx.log;
 }
 
 describe("Lernrunde", () => {
-  it("startet mit Entdecken, fragt Neues später wieder ab, max. 4 neue", () => {
-    const { kinds, ctx } = simulate(new Map(), () => true);
-    expect(kinds[0]).toBe("discover");
-    expect(kinds.filter((k) => k === "discover").length).toBeLessThanOrEqual(4);
-    expect(kinds).toContain("recall");
-    const first = ctx.log[0]!.id; expect(ctx.log.filter((l) => l.id === first).length).toBeGreaterThanOrEqual(2);
+  it("führt neue Arten per Vortest ein, festigt sie und endet ohne neue Art am Schluss", () => {
+    const log = play(ctxFor(new Map()), () => true);
+    expect(log.length).toBe(12);
+    expect(log[0]!.kind).toBe("pretest");
+    expect(log.filter((l) => l.kind === "pretest").length).toBeLessThanOrEqual(3);
+    expect(log.slice(-3).some((l) => l.kind === "pretest")).toBe(false);
+    for (let i = 2; i < log.length; i++) expect(log.slice(i - 2, i + 1).every((l) => l.kind === "pretest")).toBe(false);
+    const first = log[0]!.id; expect(log.filter((l) => l.id === first && l.kind !== "pretest").length).toBeGreaterThanOrEqual(2);
   });
-  it("bremst neue Arten bei vielen Fehlern", () => {
-    const good = simulate(new Map(), () => true).kinds.filter((k) => k === "discover").length;
-    const bad = simulate(new Map(), () => false).kinds.filter((k) => k === "discover").length;
-    expect(bad).toBeLessThan(good);
+  it("beginnt mit vertrauten Arten (Wirbeltiere/Pflanzen)", () => {
+    const log = play(ctxFor(new Map()), () => true);
+    const g = SPECIES_BY_ID.get(log[0]!.id)!.group; expect(["birds", "mammals", "plants", "amphibians"]).toContain(g);
   });
-  it("Fokus „Jetzt draußen“ filtert nach Monat", () => {
-    const dec = focusPool(ALL_SPECIES, "season", new Map(), 12), jun = focusPool(ALL_SPECIES, "season", new Map(), 6);
-    expect(jun.length).toBeGreaterThan(dec.length);
+  it("wer die Art kennt, muss sie nicht einüben", () => {
+    const log = play(ctxFor(new Map()), () => true, () => true);
+    const first = log[0]!.id; expect(log.filter((l) => l.id === first).length).toBe(1);
+  });
+  it("bremst neue Arten bei Fehlern und fragt Fehler erneut ab", () => {
+    const log = play(ctxFor(new Map()), () => false);
+    expect(log.filter((l) => l.kind === "pretest" && !l.correct).length).toBeLessThan(3);
+  });
+  it("bei großem Rückstand keine neuen Arten", () => {
+    const prog = new Map<string, Progress>();
+    for (const s of ALL_SPECIES.slice(0, 40)) prog.set(s.id, recordAnswer(undefined, { speciesId: s.id, mode: "image", correct: true, now: NOW - 1e10 }));
+    const log = play(ctxFor(prog), () => true);
+    expect(log.some((l) => l.kind === "pretest")).toBe(false);
+  });
+  it("„Jetzt draußen“ enthält auch Ganzjahresarten im Winter", () => {
+    expect(focusPool(ALL_SPECIES, "season", new Map(), 12).length).toBeGreaterThan(150);
+  });
+  it("Übungsmodus führt keine neuen Arten ein", () => {
+    const log = play(ctxFor(new Map(), "group:amphibians", true), () => true);
+    expect(log.length).toBeGreaterThan(0); expect(log.some((l) => l.kind === "pretest")).toBe(false);
   });
 });
