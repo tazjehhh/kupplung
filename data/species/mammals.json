@@ -497,7 +497,7 @@
       "species": "alpinus"
     },
     "identification": {
-      "summary": "Großer, fast einfarbig schiefergrauer Rotzahnspitzmaus der Gebirge mit sehr langem Schwanz.",
+      "summary": "Große, fast einfarbig schiefergraue Rotzahnspitzmaus der Gebirge mit sehr langem Schwanz.",
       "keyDiagnosticTraits": [
         "Fell einfarbig schiefergrau",
         "Schwanz fast so lang wie Kopf-Rumpf, unterseits hell",
@@ -4636,7 +4636,7 @@
         }
       ],
       "taxonSpecificData": {
-        "dentalFormula": "1.0.1.3/1.0.1.3 = 20",
+        "dentalFormula": "1.0.2.3/1.0.1.3 = 22",
         "tracksAndSigns": "Erdbaue mit unauffälligem Eingang.",
         "activityPattern": "diurnal"
       }
@@ -6635,7 +6635,7 @@
       "species": "sylvaticus"
     },
     "identification": {
-      "summary": "Langschwänzige Springmaus mit großen Augen und Ohren; häufig in Gärten und Wäldern.",
+      "summary": "Langschwänzige Maus mit großen Augen und Ohren; häufig in Gärten und Wäldern.",
       "keyDiagnosticTraits": [
         "Große Augen und Ohren",
         "Schwanz etwa körperlang",
@@ -8246,9 +8246,9 @@
       },
       "sexualDimorphism": {
         "hasDimorphism": true,
-        "summary": "Männchen deutlich größer und schwerer.",
+        "summary": "Rüden etwas größer und schwerer.",
         "maleTraits": [
-          "bis ca. 1,5–2× schwerer",
+          "ca. 20–30 % schwerer",
           "breiterer Kopf"
         ],
         "femaleTraits": [
@@ -11366,7 +11366,7 @@
         "Jagdschein",
         "BANU Bronze"
       ],
-      "mnemonicTip": "Bock ohne Wedel, Ricke mit 'Schürze'."
+      "mnemonicTip": "Bock mit Pinsel, Ricke mit 'Schürze'."
     }
   },
   {

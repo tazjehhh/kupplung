@@ -49,7 +49,7 @@
         "stages": [
           {
             "stageName": "Larvengeburt",
-            "description": "Ovovivipar: Das Weibchen setzt im Frühjahr 20–70 fertige Larven in Quellbächen und Kolke ab (kein freier Laich).",
+            "description": "Ovovivipar: Das Weibchen setzt im Frühjahr 20–70 fertige Larven in Quellbäche und Kolke ab (kein freier Laich).",
             "keyTraits": [
               "kein Laich im Gewässer",
               "Larven bei Geburt ca. 25–35 mm"
@@ -2116,7 +2116,7 @@
         "waagerechte Pupille, Iris kupferrot-orange",
         "große, schräg nach hinten auseinanderlaufende Parotiden",
         "Oberseite einheitlich braun, warzig",
-        "läuft eher als zu springen"
+        "läuft eher, statt zu springen"
       ],
       "measurements": {
         "lengthCm": [
