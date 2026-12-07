@@ -22,8 +22,8 @@ export default function Leuchttisch() {
   return (
     <div className="space-y-6">
       <header><h1 className="font-display text-3xl text-primary md:text-4xl">Leuchttisch</h1>
-        <p className="text-sm text-soft">Lege bis zu 4 Arten nebeneinander, um Unterschiede zu sehen. Auf der Seite einer Art „+ Leuchttisch“ antippen.</p></header>
-      {list.length < 4 && <div className="max-w-md"><SpeciesPicker exclude={lb.list} onPick={(id) => lb.toggle(id)} label="Präparat auflegen …" /></div>}
+        <p className="text-sm text-soft">Lege bis zu 4 Arten nebeneinander, um Unterschiede zu sehen. Oder auf der Seite einer Art „+ Vergleichen“ antippen.</p></header>
+      {list.length < 4 && <div className="max-w-md"><SpeciesPicker exclude={lb.list} onPick={(id) => lb.toggle(id)} label="Art hinzufügen …" /></div>}
       {split && <p className="card p-3 text-sm"><span className="mono text-[10px] text-accent">SYSTEMATIK-ABZWEIGUNG · </span>
         Gemeinsam bis {split.shared ? <><b>{split.shared}</b> <span className="latin">{split.sharedName}</span></> : "zur Domäne"}, getrennt ab <b>{split.splitsAt ?? "–"}</b>.</p>}
       {list.length === 0 ? <p className="mono text-sm text-soft">Der Tisch ist leer.</p> : (

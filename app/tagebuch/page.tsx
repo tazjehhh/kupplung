@@ -21,7 +21,7 @@ export default function Tagebuch() {
   return (
     <div className="space-y-6">
       <header className="flex flex-wrap items-end justify-between gap-3"><div><h1 className="font-display text-3xl text-primary md:text-4xl">Feld-Tagebuch</h1>
-        <p className="text-sm text-soft">Alle eigenen Eselsbrücken, Notizen und Sichtungen. Einträge legst du im Dossier einer Art an.</p></div>
+        <p className="text-sm text-soft">Alle eigenen Eselsbrücken, Notizen und Sichtungen. Neue Einträge legst du unten auf der Seite einer Art an.</p></div>
         <div className="mono flex gap-2 text-xs"><button onClick={dl} className="min-h-11 border border-line px-3">Backup exportieren</button>
           <label className="flex min-h-11 cursor-pointer items-center border border-line px-3">Backup importieren<input type="file" accept="application/json" className="sr-only" onChange={(e) => void up(e.target.files?.[0])} /></label></div></header>
       {msg && <p role="status" className="mono text-xs text-accent">{msg}</p>}

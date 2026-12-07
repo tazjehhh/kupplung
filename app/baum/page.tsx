@@ -44,7 +44,7 @@ export default function Baum() {
     <div className="space-y-3">
       <header className="flex flex-wrap items-end justify-between gap-2">
         <div><h1 className="font-display text-3xl text-primary md:text-4xl">Baum des Lebens</h1>
-          <p className="text-sm text-soft">{total} Arten · {mastered} gemeistert · Ziehen = verschieben, Mausrad/Zwei Finger = zoomen, Art antippen = Dossier</p></div>
+          <p className="text-sm text-soft">{total} Arten · {mastered} gemeistert · Mit zwei Fingern zoomen, Art antippen öffnet ihre Seite</p></div>
         <div className="mono flex gap-1 text-sm">
           <button onClick={() => zoom(1.4)} aria-label="Hineinzoomen" className="h-11 w-11 border border-line">+</button>
           <button onClick={() => zoom(1 / 1.4)} aria-label="Herauszoomen" className="h-11 w-11 border border-line">−</button>

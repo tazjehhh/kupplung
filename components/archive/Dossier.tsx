@@ -37,10 +37,10 @@ export function Dossier({ s }: { s: Species }) {
           <p className="mt-1 text-lg"><span className="latin">{s.names.scientific}</span> <span className="text-soft">{s.names.authorYear}</span></p>
           {s.names.germanAliases?.length ? <p className="text-sm text-soft">auch: {s.names.germanAliases.join(", ")}</p> : null}
         </div>
-        <div className="flex flex-col items-end gap-2">
+        <div className="flex flex-col items-start gap-2 md:items-end">
           <div className="flex gap-2"><RedListBadge s={s} /><LegalBadges s={s} /></div>
           <button onClick={() => lb.toggle(s.id)} aria-pressed={pinned} className={`mono min-h-11 border px-3 text-xs ${pinned ? "border-accent text-accent" : "border-line"}`}>
-            {pinned ? "✓ Auf dem Leuchttisch" : "+ Leuchttisch"} <span className="hidden md:inline">[C]</span></button>
+            {pinned ? "✓ Im Vergleich" : "+ Vergleichen"} <span className="hidden md:inline">[C]</span></button>
         </div>
       </header>
 
@@ -71,7 +71,7 @@ export function Dossier({ s }: { s: Species }) {
             <ul className="space-y-2">{id.confusionSpecies.map((cs) => { const o = byId(cs.speciesId); return (
               <li key={cs.speciesName} className="card p-3"><p className="font-display text-lg">{o ? <Link href={`/art/${o.id}`} className="underline decoration-accent">{cs.speciesName}</Link> : cs.speciesName}</p>
                 <p className="text-sm">{cs.distinctionCriteria}</p>
-                {o && <button onClick={() => { if (!lb.list.includes(s.id)) lb.toggle(s.id); if (!lb.list.includes(o.id)) lb.toggle(o.id); }} className="mono min-h-9 text-[10px] text-accent underline">beide auf den Leuchttisch</button>}</li>); })}</ul></section>
+                {o && <button onClick={() => { if (!lb.list.includes(s.id)) lb.toggle(s.id); if (!lb.list.includes(o.id)) lb.toggle(o.id); }} className="mono min-h-9 text-[10px] text-accent underline">beide vergleichen</button>}</li>); })}</ul></section>
         </div>
 
         <aside className="space-y-6">

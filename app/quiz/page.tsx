@@ -10,13 +10,13 @@ import { KeyRun, PinpointRun, LifecycleRun, TaxonomyBuilder, MorningConcert, Exc
 const BY_ID = new Map(ALL_SPECIES.map((s) => [s.id, s]));
 const btn = "mono min-h-11 border border-line px-3 text-xs";
 const PRESETS: Array<{ id: string; title: string; desc: string; modes: QMode[] }> = [
-  { id: "all", title: "All-in-One Master-Quiz", desc: "Bild, Stimme, Steckbrief, ♂/♀ & Larven, Systematik, Recht – adaptiv gemischt", modes: ["image", "sex", "stage", "audio", "traits", "taxonomy", "legal", "doppel"] },
-  { id: "img", title: "Bild- & Detail-Bestimmung", desc: "Habitus, ♂/♀, Jugendstadien und Extreme-Zoom", modes: ["image", "sex", "stage", "zoom"] },
-  { id: "audio", title: "Bioakustik-Quiz", desc: "Gesänge und Rufe erkennen", modes: ["audio"] },
-  { id: "who", title: "Wer bin ich?", desc: "5 Hinweise vom Allgemeinen zum Schlüsselmerkmal", modes: ["hints", "traits"] },
-  { id: "doppel", title: "Doppelgänger-Arena", desc: "Verwechslungspaare und ihre sicheren Trennmerkmale", modes: ["doppel", "doppelTrait"] },
-  { id: "legal", title: "Naturschutzrecht-Blitzrunde", desc: "Rote Liste, BNatSchG, FFH-Anhänge", modes: ["legal"] },
-  { id: "tax", title: "Systematik-Fragen", desc: "Familie und Ordnung", modes: ["taxonomy"] },
+  { id: "all", title: "Gemischtes Quiz", desc: "Von allem etwas: Fotos, Stimmen, Merkmale – der beste Einstieg", modes: ["image", "sex", "stage", "audio", "traits", "taxonomy", "legal", "doppel"] },
+  { id: "img", title: "Fotos erkennen", desc: "Ganzes Tier, Männchen/Weibchen, Jungtiere und Nahaufnahmen", modes: ["image", "sex", "stage", "zoom"] },
+  { id: "audio", title: "Vogelstimmen", desc: "Welcher Vogel singt da?", modes: ["audio"] },
+  { id: "who", title: "Wer bin ich?", desc: "Rate die Art mit möglichst wenigen Hinweisen", modes: ["hints", "traits"] },
+  { id: "doppel", title: "Doppelgänger", desc: "Arten, die leicht verwechselt werden – und wie man sie unterscheidet", modes: ["doppel", "doppelTrait"] },
+  { id: "legal", title: "Naturschutz", desc: "Wie gefährdet, wie geschützt? (Rote Liste, Gesetze)", modes: ["legal"] },
+  { id: "tax", title: "Verwandtschaft", desc: "Zu welcher Familie und Ordnung gehört die Art?", modes: ["taxonomy"] },
 ];
 const SPECIAL = [
   { id: "key", title: "Bestimmungsschlüssel-Parcours", desc: "Echt dichotom schlüsseln: Froschlurche", C: KeyRun },
@@ -46,28 +46,28 @@ export default function Quiz() {
     setRun({ title: "Doppelgänger-Kur", modes: ["image", "traits", "doppel", "doppelTrait", "audio"], pool: ALL_SPECIES.filter((s) => ids.has(s.id)), length: Math.max(8, ids.size * 2), form }); };
   return (
     <div className="space-y-8">
-      <header><h1 className="font-display text-3xl text-primary md:text-4xl">Quiz & Übungsmodi</h1>
+      <header><h1 className="font-display text-3xl text-primary md:text-4xl">Quiz</h1>
         <p className="text-sm text-soft">Einfach unten ein Quiz antippen. Arten, die du verwechselst, kommen öfter dran.</p></header>
 
-      <section className="card space-y-3 p-4">
-        <h2 className="font-display text-xl">Einstellungen</h2>
-        <div className="flex flex-wrap gap-1">{(Object.keys(GROUPS) as GroupId[]).map((g) => { const on = groups.includes(g); return (
-          <button key={g} aria-pressed={on} onClick={() => setGroups((x) => (on ? x.filter((y) => y !== g) : [...x, g]))} className={`${btn} ${on ? "border-accent text-accent" : ""}`}>{GROUPS[g].label}</button>); })}</div>
-        <p className="mono text-[10px] text-soft">{groups.length ? `${pool.length} Arten ausgewählt` : `Alle ${ALL_SPECIES.length} Arten`}</p>
-        <div className="flex flex-wrap items-center gap-2">
-          {([["mc", "Multiple Choice"], ["free", "Freitext (fehlertolerant)"], ["self", "Selbstbewertung"]] as const).map(([k, l]) => (
-            <button key={k} aria-pressed={form === k} onClick={() => setForm(k)} className={`${btn} ${form === k ? "border-accent text-accent" : ""}`}>{l}</button>))}
-          <label className="mono flex min-h-11 items-center gap-2 text-xs">Fragen<select value={length} onChange={(e) => setLength(+e.target.value)} className="min-h-11 border border-line bg-surface px-2">
-            {[10, 15, 25, 50].map((n) => <option key={n}>{n}</option>)}</select></label>
-        </div>
-      </section>
-
-      <section><h2 className="font-display mb-3 text-2xl text-primary">Quiz-Modi</h2>
+      <section><h2 className="font-display mb-3 text-2xl text-primary">Quiz starten</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{PRESETS.map((p) => (
           <button key={p.id} onClick={() => setRun({ title: p.title, modes: p.modes, pool, length, form })} className="card min-h-24 p-4 text-left hover:border-accent">
             <span className="font-display block text-xl text-primary">{p.title}</span><span className="text-sm text-soft">{p.desc}</span></button>))}</div></section>
 
-      <section><h2 className="font-display mb-3 text-2xl text-primary">Werkstatt-Übungen</h2>
+      <details className="card space-y-3 p-4">
+        <summary className="font-display min-h-11 cursor-pointer text-xl">Einstellungen <span className="mono text-xs text-soft">· {groups.length ? `${pool.length} Arten` : "alle Arten"} · {form === "mc" ? "Antworten zur Auswahl" : form === "free" ? "Name eintippen" : "selbst bewerten"} · {length} Fragen</span></summary>
+        <div className="flex flex-wrap gap-1">{(Object.keys(GROUPS) as GroupId[]).map((g) => { const on = groups.includes(g); return (
+          <button key={g} aria-pressed={on} onClick={() => setGroups((x) => (on ? x.filter((y) => y !== g) : [...x, g]))} className={`${btn} ${on ? "border-accent text-accent" : ""}`}>{GROUPS[g].label}</button>); })}</div>
+        <p className="mono text-[10px] text-soft">{groups.length ? `${pool.length} Arten ausgewählt` : `Alle ${ALL_SPECIES.length} Arten`}</p>
+        <div className="flex flex-wrap items-center gap-2">
+          {([["mc", "Antworten zur Auswahl"], ["free", "Name eintippen"], ["self", "Selbst bewerten"]] as const).map(([k, l]) => (
+            <button key={k} aria-pressed={form === k} onClick={() => setForm(k)} className={`${btn} ${form === k ? "border-accent text-accent" : ""}`}>{l}</button>))}
+          <label className="mono flex min-h-11 items-center gap-2 text-xs">Fragen<select value={length} onChange={(e) => setLength(+e.target.value)} className="min-h-11 border border-line bg-surface px-2">
+            {[10, 15, 25, 50].map((n) => <option key={n}>{n}</option>)}</select></label>
+        </div>
+      </details>
+
+      <section><h2 className="font-display mb-3 text-2xl text-primary">Besondere Übungen</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{SPECIAL.map((p) => (
           <button key={p.id} onClick={() => setSpecial(p)} className="card min-h-24 p-4 text-left hover:border-accent">
             <span className="font-display block text-xl text-primary">{p.title}</span><span className="text-sm text-soft">{p.desc}</span></button>))}</div></section>

@@ -63,8 +63,8 @@ export function QuizRun({ cfg, onExit }: { cfg: QuizConfig; onExit: () => void }
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <header className="mono flex items-center justify-between text-xs">
-        <button onClick={onExit} className="min-h-11 underline">← Beenden</button>
-        <span className="text-soft">{MODE_INFO[q.mode].label} · Frage {history.length + 1}/{cfg.length} · <span className="text-accent">{score} Pkt.</span></span>
+        <button onClick={onExit} className="min-h-11 shrink-0 whitespace-nowrap underline">← Beenden</button>
+        <span className="text-right text-soft">{MODE_INFO[q.mode].label} · Frage {history.length + 1}/{cfg.length} · <span className="text-accent">{score} Pkt.</span></span>
       </header>
       <div className="h-1 bg-line"><div className="h-full bg-accent transition-all" style={{ width: `${(history.length / cfg.length) * 100}%` }} /></div>
       <h2 className="font-display text-2xl text-primary">{q.prompt.text}</h2>
