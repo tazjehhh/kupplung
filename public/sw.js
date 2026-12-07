@@ -2,7 +2,7 @@
  * Seiten/JS/CSS: stale-while-revalidate · Fotos/Audio: cache-first (max. Einträge begrenzt) */
 const VERSION = "nk-v4";
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
-const SHELL = ["/", "/archiv/", "/karteikarten/", "/quiz/", "/leuchttisch/", "/baum/", "/tagebuch/", "/manifest.webmanifest", "/icon.svg"].map((p) => BASE + p);
+const SHELL = ["/", "/archiv/", "/karteikarten/", "/quiz/", "/leuchttisch/", "/baum/", "/tagebuch/", "/manifest.webmanifest", "/icon.svg", "/icon-192.png"].map((p) => BASE + p);
 const MEDIA = "nk-media", MAX_MEDIA = 4000;
 
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });

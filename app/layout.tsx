@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description: "Artenkenntnis Deutschland lernen, vergleichen und trainieren.",
   manifest: `${BASE}/manifest.webmanifest`,
   appleWebApp: { capable: true, title: "Naturkabinett", statusBarStyle: "default" },
-  icons: { icon: `${BASE}/icon.svg`, apple: `${BASE}/icon.svg` },
+  icons: { icon: `${BASE}/icon.svg`, apple: `${BASE}/icon-180.png` },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F4EFE6" }, { media: "(prefers-color-scheme: dark)", color: "#0C1210" }] };

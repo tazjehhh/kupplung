@@ -2,6 +2,7 @@ import Link from "next/link";
 import { GROUPS, type GroupId } from "@/lib/types";
 import { ALL_SPECIES, countByGroup } from "@/lib/species";
 import { OfflineAll } from "@/components/shell/OfflineAll";
+import { InstallHint } from "@/components/shell/InstallHint";
 
 const MAIN = [
   { href: "/karteikarten", icon: "🗂", title: "Lernen", text: "Karteikarten mit Foto, Merkmalen und Stimme – die App merkt sich, was du schon kannst." },
@@ -22,6 +23,7 @@ export default function Home() {
         <h1 className="font-display text-4xl font-semibold text-primary md:text-5xl">Hallo! 🌿</h1>
         <p className="mt-2 max-w-2xl text-soft">Lerne {ALL_SPECIES.length} Tier- und Pflanzenarten Deutschlands kennen. Was möchtest du tun?</p>
       </section>
+      <InstallHint />
       <section className="grid gap-3 md:grid-cols-3" aria-label="Hauptfunktionen">
         {MAIN.map((m) => (
           <Link key={m.href} href={m.href} className="card flex items-center gap-4 p-4 hover:border-accent active:scale-[.99]">
