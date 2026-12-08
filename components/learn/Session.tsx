@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
-import { Check, X, Lightbulb, Link2, PenLine, CircleHelp, Brain, Repeat, Scale, Target, Leaf, type LucideIcon } from "lucide-react";
+import { Check, X, Lightbulb, Link2, PenLine, Keyboard, MousePointerClick, CircleHelp, Brain, Repeat, Scale, Target, Leaf, type LucideIcon } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ALL_SPECIES, SPECIES_BY_ID } from "@/lib/species";
 import { getDB } from "@/lib/db";
 import { audioSrc } from "@/lib/media";
 import { mulberry } from "@/lib/quiz";
+import { matchTyped } from "@/lib/answer";
 import { TAXA_DE } from "@/lib/taxa-de";
 import { currentMonth } from "@/lib/format";
 import { compareHref, exploreHref } from "@/lib/routes";
@@ -15,6 +16,8 @@ import type { Species } from "@/lib/types";
 import { DONT_KNOW, focusPool, nextStep, relativeText, type FocusId, type SessionCtx, type Step } from "@/lib/learn";
 
 export const ROUND = 12;
+/** Gespeicherte Vorliebe: Artnamen eintippen statt auswählen. */
+const TYPE_KEY = "nk-eintippen";
 const KIND: Record<Step["kind"], { label: string; icon: LucideIcon }> = {
   pretest: { label: "Kennst du die?", icon: CircleHelp }, recall: { label: "Festigen", icon: Brain },
   review: { label: "Wiederholen", icon: Repeat }, contrast: { label: "Doppelgänger", icon: Scale }, practice: { label: "Üben", icon: Target },
@@ -26,11 +29,15 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   const [step, setStep] = useState<Step | null | undefined>(undefined);
   const [chosen, setChosen] = useState<string | null>(null);
   const [zoomed, setZoomed] = useState(true);
+  const [typing, setTyping] = useState(false);
+  const [typed, setTyped] = useState<{ text: string; exact: boolean } | null>(null);
+  useEffect(() => { setTyping(localStorage.getItem(TYPE_KEY) === "1"); }, []);
+  const toggleTyping = () => setTyping((v) => { localStorage.setItem(TYPE_KEY, v ? "0" : "1"); return !v; });
   const fb = useRef<HTMLDivElement>(null);
 
   const advance = useCallback(() => {
     const c = ctx.current!; c.now = Date.now();
-    setStep(nextStep(c) ?? null); setChosen(null); setZoomed(true); scrollTo(0, 0);
+    setStep(nextStep(c) ?? null); setChosen(null); setTyped(null); setZoomed(true); scrollTo(0, 0);
   }, []);
 
   useEffect(() => {
@@ -61,9 +68,16 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
     void saveProgress(p, id === DONT_KNOW ? undefined : { speciesId: s.id, given: id, correct, mode: step.q.mode, at: now });
   };
 
+  const submitTyped = (text: string) => {
+    if (!step || chosen || !text.trim()) return;
+    const m = matchTyped(text, step.species, ALL_SPECIES);
+    setTyped({ text: text.trim(), exact: m.exact });
+    answer(m.correct ? step.q.correctId : m.species?.id ?? `getippt:${text.trim()}`);
+  };
+
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
-      if (!step) return;
+      if (!step || e.target instanceof HTMLInputElement) return;
       if (chosen && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); advance(); }
       else if (!chosen && "1234".includes(e.key)) { const o = step.q.options[+e.key - 1]; if (o) answer(o.id); }
     };
@@ -75,6 +89,10 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   if (step === null) return <Summary log={c.log} prog={c.prog} practice={practice} onExit={onExit} onAgain={onAgain} />;
   const q = step.q; const k = KIND[step.kind]; const correct = chosen === q.correctId;
   const done = c.log.length - (chosen ? 1 : 0);
+  // Eintippen nur, wo ein Artname gefragt ist; beim Doppelgänger-Paar verrät die Frage die Namen ohnehin.
+  const canType = q.answerType === "species" && step.kind !== "contrast";
+  const typeMode = typing && canType;
+  const dontKnow = q.options.some((o) => o.id === DONT_KNOW);
 
   return (
     <div className="mx-auto max-w-xl space-y-4 pb-6">
@@ -83,7 +101,11 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
         <div className="h-1.5 flex-1 bg-line" role="progressbar" aria-valuenow={done} aria-valuemax={ROUND}><div className="h-full origin-left bg-accent transition-transform duration-300" style={{ transform: `scaleX(${c.log.length / ROUND})` }} /></div>
         <span className="mono shrink-0 text-xs text-soft">{Math.min(done + 1, ROUND)}/{ROUND}</span>
       </header>
-      <p className="flex items-center gap-2 text-sm text-soft"><k.icon size={16} strokeWidth={1.5} aria-hidden />{k.label}</p>
+      <div className="flex items-center justify-between gap-3">
+        <p className="flex items-center gap-2 text-sm text-soft"><k.icon size={16} strokeWidth={1.5} aria-hidden />{k.label}</p>
+        {canType && !chosen && <button onClick={toggleTyping} aria-pressed={typing} className="inline-flex min-h-11 items-center gap-1.5 text-sm text-soft underline-offset-4 hover:underline">
+          {typing ? <><MousePointerClick size={16} strokeWidth={1.5} aria-hidden />Auswählen</> : <><Keyboard size={16} strokeWidth={1.5} aria-hidden />Eintippen</>}</button>}
+      </div>
       <h2 className="font-display text-2xl leading-tight text-primary">{q.prompt.text}</h2>
 
       {q.prompt.image && (
@@ -97,14 +119,18 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
       {q.prompt.lines && <ul className="card space-y-1 p-4 text-sm">{q.prompt.lines.map((l, i) => <li key={i}>· {l}</li>)}</ul>}
       {q.prompt.hints && <ul className="card space-y-1 p-4 text-sm">{q.prompt.hints.slice(0, 3).map((h, i) => <li key={i}><span className="mono text-accent">{i + 1} · </span>{h}</li>)}</ul>}
 
-      <ul className="grid gap-2">{q.options.map((o, i) => {
+      {typeMode && !chosen && <TypedAnswer key={q.key} onSubmit={submitTyped} onDontKnow={dontKnow ? () => answer(DONT_KNOW) : undefined} />}
+      {typeMode && chosen && typed && <p className="card border p-3 text-sm" style={{ borderColor: correct ? "var(--rlok)" : "var(--rl1)" }}>
+        Deine Antwort: <b>{typed.text}</b>{correct && !typed.exact && <span className="text-soft"> · richtig geschrieben: {step.species.names.german}</span>}</p>}
+
+      {!typeMode && <ul className="grid gap-2">{q.options.map((o, i) => {
         const isRight = o.id === q.correctId, isChosen = o.id === chosen, dk = o.id === DONT_KNOW;
         const style = !chosen ? "border-line hover:border-accent" : isRight ? "border-[color:var(--rlok)] bg-[color:var(--rlok)]/10" : isChosen && !dk ? "border-[color:var(--rl1)] bg-[color:var(--rl1)]/10" : "border-line opacity-50";
         return <li key={o.id + i}><button disabled={!!chosen} onClick={() => answer(o.id)}
           className={`card flex w-full items-start gap-3 border p-3 text-left ${dk ? "min-h-12 border-dashed" : "min-h-14"} ${style}`}>
           <span className="mono hidden text-xs text-soft md:inline">{i + 1}</span>
           <span><span className={dk ? "mono text-sm" : q.answerType === "species" ? "font-display text-lg" : "text-sm"}>{o.label}</span>{o.sub && <span className="latin block text-sm text-soft">{o.sub}</span>}</span>
-          {chosen && isRight && <Check size={18} strokeWidth={1.5} className="ml-auto shrink-0" aria-label="richtig" />}{chosen && isChosen && !isRight && !dk && <X size={18} strokeWidth={1.5} className="ml-auto shrink-0" aria-label="falsch" />}</button></li>; })}</ul>
+          {chosen && isRight && <Check size={18} strokeWidth={1.5} className="ml-auto shrink-0" aria-label="richtig" />}{chosen && isChosen && !isRight && !dk && <X size={18} strokeWidth={1.5} className="ml-auto shrink-0" aria-label="falsch" />}</button></li>; })}</ul>}
 
       {chosen && <div ref={fb} className="scroll-mb-24 space-y-3">
         {step.kind === "pretest" ? <Reveal step={step} knew={correct} /> : <Feedback step={step} correct={correct} chosen={chosen} />}
@@ -112,6 +138,21 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
       </div>}
     </div>
   );
+}
+
+function TypedAnswer({ onSubmit, onDontKnow }: { onSubmit: (t: string) => void; onDontKnow?: () => void }) {
+  const [v, setV] = useState("");
+  return (
+    <form onSubmit={(e) => { e.preventDefault(); onSubmit(v); }} className="space-y-2">
+      <label className="sr-only" htmlFor="typed-answer">Artname</label>
+      <div className="flex gap-2">
+        <input id="typed-answer" value={v} onChange={(e) => setV(e.target.value)} placeholder="Deutscher oder wissenschaftlicher Name"
+          autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} enterKeyHint="done"
+          className="card min-h-12 w-full flex-1 border border-line bg-surface px-3 text-base outline-none focus:border-accent" />
+        <button type="submit" disabled={!v.trim()} className="btn btn-accent shrink-0 disabled:opacity-50">Prüfen</button>
+      </div>
+      {onDontKnow && <button type="button" onClick={onDontKnow} className="card mono min-h-12 w-full border border-dashed border-line text-sm">Weiß ich nicht</button>}
+    </form>);
 }
 
 function Reveal({ step, knew }: { step: Step; knew: boolean }) {
