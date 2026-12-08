@@ -1,6 +1,6 @@
 export type GroupId =
   | "plants" | "mammals" | "amphibians" | "reptiles" | "birds" | "arthropods" | "fish"
-  | "lampreys" | "mollusks" | "annelids" | "cnidarians" | "platyhelminthes" | "echinoderms";
+  | "lampreys" | "mollusks" | "annelids" | "cnidarians" | "platyhelminthes" | "echinoderms" | "fungi";
 
 export type RedList = "0" | "1" | "2" | "3" | "G" | "R" | "V" | "*" | "D" | "nb" | "♦";
 
@@ -94,4 +94,5 @@ export const GROUPS: Record<GroupId, { label: string; latin: string; target: num
   cnidarians: { label: "Nesseltiere", latin: "Cnidaria", target: 10 },
   platyhelminthes: { label: "Plattwürmer", latin: "Platyhelminthes", target: 5 },
   echinoderms: { label: "Stachelhäuter", latin: "Echinodermata", target: 5 },
+  fungi: { label: "Pilze", latin: "Fungi", target: 30 },
 };

@@ -1,0 +1,2852 @@
+[
+ {
+  "id": "DE-FUN-001",
+  "catalogNumber": "NK-DE-FUN-001",
+  "group": "fungi",
+  "names": {
+   "german": "Fliegenpilz",
+   "scientific": "Amanita muscaria",
+   "authorYear": "(L.) Lam.",
+   "english": "Fly Agaric"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Amanitaceae",
+   "genus": "Amanita",
+   "species": "muscaria"
+  },
+  "identification": {
+   "summary": "Großer Lamellenpilz mit rotem Hut und weißen, abwischbaren Velumflocken; Mykorrhizapilz v. a. von Birke und Fichte.",
+   "keyDiagnosticTraits": [
+    "Hut leuchtend rot bis orange, mit weißen Hüllresten (Flocken)",
+    "Lamellen und Stiel weiß, Ring hängend",
+    "Stielbasis knollig, mit warzigen Gürteln aus Velumresten"
+   ],
+   "measurements": {
+    "heightCm": [
+     8,
+     25
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-002",
+     "speciesName": "Pantherpilz",
+     "distinctionCriteria": "Pantherpilz: Hut braun mit reinweißen Flocken, Stielknolle mit scharf gerandetem Rand (Bergsteigersöckchen)."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "toxic"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Nadelwald",
+    "Laubwald",
+    "Birkenbestände"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Birke, Fichte, Kiefer",
+   "ecologicalRole": "Ektomykorrhizapartner; giftig durch Ibotensäure und Muscimol."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24894179/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24894179/small.jpeg",
+    "caption": "Fliegenpilz – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Marc Hermann, some rights reserved (CC BY) · iNaturalist Beob. 16535658",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 8168319,
+   "gbifAcceptedName": "Amanita muscaria"
+  },
+  "learningMeta": {
+   "difficulty": 1,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-002",
+  "catalogNumber": "NK-DE-FUN-002",
+  "group": "fungi",
+  "names": {
+   "german": "Pantherpilz",
+   "scientific": "Amanita pantherina",
+   "authorYear": "(DC.) Krombh.",
+   "english": "Panther Cap"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Amanitaceae",
+   "genus": "Amanita",
+   "species": "pantherina"
+  },
+  "identification": {
+   "summary": "Brauner Wulstling mit reinweißen Flocken; giftig (Pantherina-Syndrom).",
+   "keyDiagnosticTraits": [
+    "Hut graubraun bis olivbraun, mit reinweißen Flocken",
+    "Hutrand gerieft",
+    "Ring ungerieft; Knolle mit abgesetztem Rand"
+   ],
+   "measurements": {
+    "heightCm": [
+     6,
+     12
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-004",
+     "speciesName": "Perlpilz",
+     "distinctionCriteria": "Perlpilz: Fleisch und Fraßstellen rötend, Ring oberseits gerieft, Flocken grau-rosa statt reinweiß."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "toxic"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Nadelwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Buche, Eiche, Fichte, Kiefer",
+   "ecologicalRole": "Ektomykorrhizapartner."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580232438/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580232438/small.jpg",
+    "caption": "Pantherpilz – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 320880292",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 8961574,
+   "gbifAcceptedName": "Amanita pantherina"
+  },
+  "learningMeta": {
+   "difficulty": 3,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-003",
+  "catalogNumber": "NK-DE-FUN-003",
+  "group": "fungi",
+  "names": {
+   "german": "Grüner Knollenblätterpilz",
+   "scientific": "Amanita phalloides",
+   "authorYear": "(Vaill. ex Fr.) Link",
+   "english": "Death Cap"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Amanitaceae",
+   "genus": "Amanita",
+   "species": "phalloides"
+  },
+  "identification": {
+   "summary": "Häufigster tödlicher Giftpilz Mitteleuropas; Amatoxine verursachen Leberversagen.",
+   "keyDiagnosticTraits": [
+    "Hut olivgrün bis gelbgrün, eingewachsen faserig",
+    "Lamellen immer weiß",
+    "Häutige, sackartige Volva an knolliger Stielbasis",
+    "Stiel oft grünlich genattert, Ring hängend"
+   ],
+   "measurements": {
+    "heightCm": [
+     8,
+     15
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Grünblättriger Täubling / Grüner Speise-Täubling",
+     "distinctionCriteria": "Täublinge haben keine Volva und keinen Ring; Stiel bricht wie Kreide."
+    },
+    {
+     "speciesName": "Wiesen-Champignon",
+     "distinctionCriteria": "Champignons haben rosa bis braune Lamellen und keine Volva."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "deadly"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Eichenwald",
+    "Parks"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Mykorrhiza v. a. mit Eiche und Buche",
+   "ecologicalRole": "Ektomykorrhizapartner."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574608077/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/574608077/small.jpg",
+    "caption": "Grüner Knollenblätterpilz – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC0 1.0",
+    "attribution": "no rights reserved · iNaturalist Beob. 317960715",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5240325,
+   "gbifAcceptedName": "Amanita phalloides"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-004",
+  "catalogNumber": "NK-DE-FUN-004",
+  "group": "fungi",
+  "names": {
+   "german": "Perlpilz",
+   "scientific": "Amanita rubescens",
+   "authorYear": "Pers.",
+   "english": "Blusher"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Amanitaceae",
+   "genus": "Amanita",
+   "species": "rubescens"
+  },
+  "identification": {
+   "summary": "Wulstling mit rötendem Fleisch; roh giftig, gegart essbar.",
+   "keyDiagnosticTraits": [
+    "Fleisch und Fraßstellen weinrötlich anlaufend",
+    "Hut fleischbraun mit grauen bis rosalichen Flocken",
+    "Ring oberseits deutlich gerieft"
+   ],
+   "measurements": {
+    "heightCm": [
+     6,
+     15
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-002",
+     "speciesName": "Pantherpilz",
+     "distinctionCriteria": "Pantherpilz rötet nicht, hat reinweiße Flocken und einen ungerieften Ring."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "mild"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Nadelwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Laub- und Nadelbäumen",
+   "ecologicalRole": "Ektomykorrhizapartner."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326981714/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/326981714/small.jpg",
+    "caption": "Perlpilz – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC0 1.0",
+    "attribution": "no rights reserved · iNaturalist Beob. 187028349",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 7496350,
+   "gbifAcceptedName": "Amanita rubescens"
+  },
+  "learningMeta": {
+   "difficulty": 3,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-005",
+  "catalogNumber": "NK-DE-FUN-005",
+  "group": "fungi",
+  "names": {
+   "german": "Parasol",
+   "scientific": "Macrolepiota procera",
+   "authorYear": "(Scop.) Singer",
+   "english": "Parasol Mushroom"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Agaricaceae",
+   "genus": "Macrolepiota",
+   "species": "procera"
+  },
+  "identification": {
+   "summary": "Sehr großer Schirmling mit genattertem Stiel und verschiebbarem Doppelring.",
+   "keyDiagnosticTraits": [
+    "Hut bis 30 cm, mit groben braunen Schuppen und dunkler Mitte",
+    "Stiel braun genattert, schlank, mit Knolle",
+    "Ring doppelt, am Stiel verschiebbar"
+   ],
+   "measurements": {
+    "heightCm": [
+     15,
+     40
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Gift-Safranschirmling",
+     "distinctionCriteria": "Gift-Safranschirmling hat keinen genatterten Stiel und rötet beim Anschneiden."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Waldrand",
+    "Lichtungen",
+    "Magerwiesen"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Saprobiont (Streuzersetzer)",
+   "ecologicalRole": "Streuzersetzer an Waldrändern und auf Lichtungen."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591942730/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/591942730/small.jpg",
+    "caption": "Parasol – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 326800707",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 8914748,
+   "gbifAcceptedName": "Macrolepiota procera"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-006",
+  "catalogNumber": "NK-DE-FUN-006",
+  "group": "fungi",
+  "names": {
+   "german": "Hallimasch",
+   "scientific": "Armillaria mellea",
+   "authorYear": "(Vahl) P.Kumm.",
+   "english": "Honey Fungus"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Physalacriaceae",
+   "genus": "Armillaria",
+   "species": "mellea"
+  },
+  "identification": {
+   "summary": "Büschelig an Holz wachsender Parasit und Saprobiont; bildet schwarze Rhizomorphen (Schuhbänder).",
+   "keyDiagnosticTraits": [
+    "Büschelig an Stümpfen und lebenden Bäumen",
+    "Hut honiggelb mit feinen dunklen Schüppchen",
+    "Weißer, häutiger Ring; Sporenpulver weiß",
+    "Schwarze Rhizomorphen unter der Rinde"
+   ],
+   "measurements": {
+    "heightCm": [
+     5,
+     15
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-008",
+     "speciesName": "Grünblättriger Schwefelkopf",
+     "distinctionCriteria": "Schwefelkopf hat schwefelgelbe Hüte, grünliche Lamellen, keinen Ring und ist bitter."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "mild"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Nadelwald",
+    "Gärten"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Parasit und Saprobiont an Holz",
+   "ecologicalRole": "Erreger von Weißfäule und Wurzelfäule; bedeutender Forstschädling."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580236386/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580236386/small.jpg",
+    "caption": "Hallimasch – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 320882290",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 2536891,
+   "gbifAcceptedName": "Armillaria mellea"
+  },
+  "learningMeta": {
+   "difficulty": 3,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-007",
+  "catalogNumber": "NK-DE-FUN-007",
+  "group": "fungi",
+  "names": {
+   "german": "Schopftintling",
+   "scientific": "Coprinus comatus",
+   "authorYear": "(O.F.Müll.) Pers.",
+   "english": "Shaggy Ink Cap"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Agaricaceae",
+   "genus": "Coprinus",
+   "species": "comatus"
+  },
+  "identification": {
+   "summary": "Walzenförmiger, weißer, schuppiger Pilz, dessen Lamellen sich zu schwarzer Tinte auflösen.",
+   "keyDiagnosticTraits": [
+    "Hut walzenförmig, weiß mit abstehenden Schuppen",
+    "Lamellen weiß, dann rosa, dann schwarz zerfließend",
+    "Auf gestörten, nährstoffreichen Böden, Wegränder"
+   ],
+   "measurements": {
+    "heightCm": [
+     10,
+     30
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Grauer Faltentintling",
+     "distinctionCriteria": "Faltentintling: Hut grau, glatt und faltig; mit Alkohol giftig (Coprin)."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Wegränder",
+    "Rasen",
+    "Ruderalflächen"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Saprobiont",
+   "ecologicalRole": "Zersetzer auf gedüngten und gestörten Böden; nematophag (fängt Fadenwürmer)."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443488243/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443488243/small.jpeg",
+    "caption": "Schopftintling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 248227953",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 7987658,
+   "gbifAcceptedName": "Coprinus comatus"
+  },
+  "learningMeta": {
+   "difficulty": 1,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-008",
+  "catalogNumber": "NK-DE-FUN-008",
+  "group": "fungi",
+  "names": {
+   "german": "Grünblättriger Schwefelkopf",
+   "scientific": "Hypholoma fasciculare",
+   "authorYear": "(Huds.) P.Kumm.",
+   "english": "Sulphur Tuft"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Strophariaceae",
+   "genus": "Hypholoma",
+   "species": "fasciculare"
+  },
+  "identification": {
+   "summary": "Sehr häufiger, büschelig auf Totholz wachsender, bitterer Giftpilz.",
+   "keyDiagnosticTraits": [
+    "Hut schwefelgelb, Mitte orange",
+    "Lamellen schwefelgelb bis grünlich, später olivschwarz",
+    "Büschelig auf Laub- und Nadelholzstümpfen",
+    "Geschmack stark bitter"
+   ],
+   "measurements": {
+    "heightCm": [
+     4,
+     12
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-006",
+     "speciesName": "Hallimasch",
+     "distinctionCriteria": "Hallimasch hat weiße Lamellen, einen Ring und schwarze Rhizomorphen."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "toxic"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Nadelwald",
+    "Totholz"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "dietOrNutrition": "Saprobiont an Holz",
+   "ecologicalRole": "Weißfäuleerreger an Totholz."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446060676/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446060676/small.jpg",
+    "caption": "Grünblättriger Schwefelkopf – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC0 1.0",
+    "attribution": "no rights reserved · iNaturalist Beob. 249523035",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 3293632,
+   "gbifAcceptedName": "Hypholoma fasciculare"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-009",
+  "catalogNumber": "NK-DE-FUN-009",
+  "group": "fungi",
+  "names": {
+   "german": "Austernseitling",
+   "scientific": "Pleurotus ostreatus",
+   "authorYear": "(Jacq.) P.Kumm.",
+   "english": "Oyster Mushroom"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Pleurotaceae",
+   "genus": "Pleurotus",
+   "species": "ostreatus"
+  },
+  "identification": {
+   "summary": "Muschelförmiger, dachziegelig an Laubholz wachsender Winterpilz.",
+   "keyDiagnosticTraits": [
+    "Hut muschel- bis zungenförmig, grau bis blaugrau",
+    "Lamellen weiß, am kurzen seitlichen Stiel herablaufend",
+    "Dachziegelig an Laubholz, v. a. Buche; oft nach Frost"
+   ],
+   "measurements": {
+    "heightCm": [
+     5,
+     15
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Gelbstieliger Muschelseitling",
+     "distinctionCriteria": "Muschelseitling: kleiner, gelbgrüner Hut, Stiel gelb, wächst im Herbst."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Auwald",
+    "Totholz"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "dietOrNutrition": "Saprobiont und Schwächeparasit an Laubholz",
+   "ecologicalRole": "Weißfäuleerreger; nematophag."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337069800/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337069800/small.jpeg",
+    "caption": "Austernseitling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Patrick Bayan, some rights reserved (CC BY) · iNaturalist Beob. 192055198",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 2526530,
+   "gbifAcceptedName": "Pleurotus ostreatus"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-010",
+  "catalogNumber": "NK-DE-FUN-010",
+  "group": "fungi",
+  "names": {
+   "german": "Steinpilz",
+   "scientific": "Boletus edulis",
+   "authorYear": "Bull.",
+   "english": "Penny Bun"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Boletales",
+   "family": "Boletaceae",
+   "genus": "Boletus",
+   "species": "edulis"
+  },
+  "identification": {
+   "summary": "Großer Röhrling mit hellem Netz am bauchigen Stiel; bekanntester Speisepilz.",
+   "keyDiagnosticTraits": [
+    "Hut hell- bis dunkelbraun, Rand oft heller",
+    "Röhren weiß, dann gelb bis olivgrün, nicht blauend",
+    "Stiel bauchig, oben mit weißem Netz",
+    "Fleisch weiß, unveränderlich, mild"
+   ],
+   "measurements": {
+    "heightCm": [
+     8,
+     25
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-012",
+     "speciesName": "Gallenröhrling",
+     "distinctionCriteria": "Gallenröhrling: Röhren rosa, Netz am Stiel dunkel auf hellem Grund, Geschmack gallebitter."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Nadelwald",
+    "Laubwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Fichte, Buche, Eiche, Kiefer",
+   "ecologicalRole": "Ektomykorrhizapartner."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "besonders_geschuetzt",
+   "bartschv": true,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Besonders geschützt nach BArtSchV (Anlage 1). Sammeln geringer Mengen für den eigenen Bedarf ist zulässig, gewerbliches Sammeln nicht."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96239042/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96239042/small.jpeg",
+    "caption": "Steinpilz – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Felicia Seichter, some rights reserved (CC BY) · iNaturalist Beob. 60205772",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5954958,
+   "gbifAcceptedName": "Boletus edulis"
+  },
+  "learningMeta": {
+   "difficulty": 1,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-011",
+  "catalogNumber": "NK-DE-FUN-011",
+  "group": "fungi",
+  "names": {
+   "german": "Maronenröhrling",
+   "scientific": "Imleria badia",
+   "authorYear": "(Fr.) Vizzini",
+   "english": "Bay Bolete"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Boletales",
+   "family": "Boletaceae",
+   "genus": "Imleria",
+   "species": "badia"
+  },
+  "identification": {
+   "summary": "Kastanienbrauner Röhrling saurer Nadelwälder mit auf Druck blauenden Röhren.",
+   "keyDiagnosticTraits": [
+    "Hut kastanienbraun, feucht schmierig",
+    "Röhren gelb, auf Druck blauend",
+    "Stiel ohne Netz, braun längsfaserig",
+    "Fleisch schwach blauend"
+   ],
+   "measurements": {
+    "heightCm": [
+     6,
+     15
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-010",
+     "speciesName": "Steinpilz",
+     "distinctionCriteria": "Steinpilz hat weiße bis olivgelbe, nicht blauende Röhren und ein weißes Stielnetz."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Nadelwald",
+    "Kiefernwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Fichte und Kiefer",
+   "ecologicalRole": "Ektomykorrhizapartner; reichert Radiocäsium stark an."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727764579/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727764579/small.jpg",
+    "caption": "Maronenröhrling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Enrico Tomschke, some rights reserved (CC BY) · iNaturalist Beob. 396832272",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 7832732,
+   "gbifAcceptedName": "Imleria badia"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-012",
+  "catalogNumber": "NK-DE-FUN-012",
+  "group": "fungi",
+  "names": {
+   "german": "Gallenröhrling",
+   "scientific": "Tylopilus felleus",
+   "authorYear": "(Bull.) P.Karst.",
+   "english": "Bitter Bolete"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Boletales",
+   "family": "Boletaceae",
+   "genus": "Tylopilus",
+   "species": "felleus"
+  },
+  "identification": {
+   "summary": "Dem Steinpilz ähnlicher, ungenießbar bitterer Röhrling mit rosa Röhren.",
+   "keyDiagnosticTraits": [
+    "Röhren weiß, dann rosa",
+    "Stiel mit grobem, dunkelbraunem Netz",
+    "Geschmack gallebitter (Zungenprobe)"
+   ],
+   "measurements": {
+    "heightCm": [
+     8,
+     15
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-010",
+     "speciesName": "Steinpilz",
+     "distinctionCriteria": "Steinpilz: Röhren nie rosa, Netz weiß, Geschmack mild."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Nadelwald",
+    "Laubwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Fichte, Kiefer, Buche",
+   "ecologicalRole": "Ektomykorrhizapartner."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556464924/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556464924/small.jpg",
+    "caption": "Gallenröhrling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC0 1.0",
+    "attribution": "no rights reserved · iNaturalist Beob. 308439283",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 2524910,
+   "gbifAcceptedName": "Tylopilus felleus"
+  },
+  "learningMeta": {
+   "difficulty": 3,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-013",
+  "catalogNumber": "NK-DE-FUN-013",
+  "group": "fungi",
+  "names": {
+   "german": "Gemeiner Birkenpilz",
+   "scientific": "Leccinum scabrum",
+   "authorYear": "(Bull.) Gray",
+   "english": "Brown Birch Bolete"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Boletales",
+   "family": "Boletaceae",
+   "genus": "Leccinum",
+   "species": "scabrum"
+  },
+  "identification": {
+   "summary": "Röhrling mit schwarzbraun geschupptem, schlankem Stiel; strikt an Birke gebunden.",
+   "keyDiagnosticTraits": [
+    "Hut graubraun bis hellbraun",
+    "Stiel weißlich mit schwarzen Schüppchen",
+    "Röhren schmutzig weiß; Fleisch kaum verfärbend",
+    "Immer unter Birken"
+   ],
+   "measurements": {
+    "heightCm": [
+     8,
+     15
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Rotkappen (Leccinum spp.)",
+     "distinctionCriteria": "Rotkappen haben orangerote Hüte; Fleisch läuft grau bis schwarz an."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Birkenbestände",
+    "Moore",
+    "Parks"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Birke",
+   "ecologicalRole": "Ektomykorrhizapartner der Birke."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "besonders_geschuetzt",
+   "bartschv": true,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Besonders geschützt nach BArtSchV (Anlage 1). Sammeln geringer Mengen für den eigenen Bedarf ist zulässig, gewerbliches Sammeln nicht."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/142662226/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/142662226/small.jpeg",
+    "caption": "Gemeiner Birkenpilz – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC0 1.0",
+    "attribution": "no rights reserved · iNaturalist Beob. 86584736",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 9141390,
+   "gbifAcceptedName": "Leccinum scabrum"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-014",
+  "catalogNumber": "NK-DE-FUN-014",
+  "group": "fungi",
+  "names": {
+   "german": "Echter Pfifferling",
+   "scientific": "Cantharellus cibarius",
+   "authorYear": "Fr.",
+   "english": "Chanterelle"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Cantharellales",
+   "family": "Hydnaceae",
+   "genus": "Cantharellus",
+   "species": "cibarius"
+  },
+  "identification": {
+   "summary": "Dottergelber Speisepilz mit Leisten statt Lamellen.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper ganz dottergelb",
+    "Unterseite mit gegabelten, am Stiel herablaufenden Leisten",
+    "Fleisch weiß, faserig, Geruch fruchtig nach Aprikose"
+   ],
+   "measurements": {
+    "heightCm": [
+     3,
+     10
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Falscher Pfifferling",
+     "distinctionCriteria": "Falscher Pfifferling (Hygrophoropsis aurantiaca): echte, dünne Lamellen, orange, Fleisch weich; wächst auf Nadelstreu und Holz."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Nadelwald",
+    "Laubwald",
+    "saure Böden"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Fichte, Kiefer, Buche, Eiche",
+   "ecologicalRole": "Ektomykorrhizapartner; empfindlich gegen Stickstoffeintrag."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "besonders_geschuetzt",
+   "bartschv": true,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Besonders geschützt nach BArtSchV (Anlage 1). Sammeln geringer Mengen für den eigenen Bedarf ist zulässig, gewerbliches Sammeln nicht."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307765290/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/307765290/small.jpeg",
+    "caption": "Echter Pfifferling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 176987569",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5249504,
+   "gbifAcceptedName": "Cantharellus cibarius"
+  },
+  "learningMeta": {
+   "difficulty": 1,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-015",
+  "catalogNumber": "NK-DE-FUN-015",
+  "group": "fungi",
+  "names": {
+   "german": "Schwefelporling",
+   "scientific": "Laetiporus sulphureus",
+   "authorYear": "(Bull.) Murrill",
+   "english": "Chicken of the Woods"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Polyporales",
+   "family": "Laetiporaceae",
+   "genus": "Laetiporus",
+   "species": "sulphureus"
+  },
+  "identification": {
+   "summary": "Leuchtend schwefelgelb-oranger, konsolenförmiger Porling an Laubbäumen.",
+   "keyDiagnosticTraits": [
+    "Dachziegelige, fleischige Konsolen",
+    "Oberseite orange, Rand und Unterseite schwefelgelb",
+    "Poren fein, gelb; Alterung kreidig weiß"
+   ],
+   "measurements": {
+    "heightCm": [
+     10,
+     40
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Riesenporling",
+     "distinctionCriteria": "Riesenporling: braune Hüte, Fleisch schwärzend, an Buchenbasen."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "mild"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Parks",
+    "Streuobstwiesen",
+    "Auwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "dietOrNutrition": "Parasit und Saprobiont an Laubholz (Eiche, Weide, Robinie)",
+   "ecologicalRole": "Erreger von Braunfäule im Kernholz."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572789475/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/572789475/small.jpg",
+    "caption": "Schwefelporling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 317007014",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 9072021,
+   "gbifAcceptedName": "Laetiporus sulphureus"
+  },
+  "learningMeta": {
+   "difficulty": 1,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-016",
+  "catalogNumber": "NK-DE-FUN-016",
+  "group": "fungi",
+  "names": {
+   "german": "Zunderschwamm",
+   "scientific": "Fomes fomentarius",
+   "authorYear": "(L.) Fr.",
+   "english": "Tinder Fungus"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Polyporales",
+   "family": "Polyporaceae",
+   "genus": "Fomes",
+   "species": "fomentarius"
+  },
+  "identification": {
+   "summary": "Mehrjähriger, hufförmiger Porling an Buche und Birke; historisch als Zunder genutzt.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper hufförmig, hart, mehrjährig",
+    "Oberseite grau, konzentrisch gezont",
+    "Poren graubraun; Kruste hart"
+   ],
+   "measurements": {
+    "heightCm": [
+     10,
+     40
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Rotrandiger Baumschwamm",
+     "distinctionCriteria": "Rotrandiger Baumschwamm: Rand oft orangerot, verursacht Braunfäule, häufig an Nadelholz."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Buchenwald",
+    "Birkenbestände",
+    "Totholz"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "dietOrNutrition": "Schwächeparasit und Saprobiont an Laubholz",
+   "ecologicalRole": "Weißfäuleerreger; wichtig für Höhlenbildung im Totholz."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136023328/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/136023328/small.jpg",
+    "caption": "Zunderschwamm – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) richyfourtytwo, some rights reserved (CC BY) · iNaturalist Beob. 82856223",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 8068867,
+   "gbifAcceptedName": "Fomes fomentarius"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-017",
+  "catalogNumber": "NK-DE-FUN-017",
+  "group": "fungi",
+  "names": {
+   "german": "Birkenporling",
+   "scientific": "Fomitopsis betulina",
+   "authorYear": "(Bull.) B.K.Cui, M.L.Han & Y.C.Dai",
+   "english": "Birch Polypore"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Polyporales",
+   "family": "Fomitopsidaceae",
+   "genus": "Fomitopsis",
+   "species": "betulina"
+  },
+  "identification": {
+   "summary": "Einjähriger, nierenförmiger Porling ausschließlich an Birke.",
+   "keyDiagnosticTraits": [
+    "Nur an Birke",
+    "Hut nierenförmig, glatt, hellbraun bis weiß",
+    "Rand wulstig, Poren weiß"
+   ],
+   "measurements": {
+    "heightCm": [
+     10,
+     25
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-016",
+     "speciesName": "Zunderschwamm",
+     "distinctionCriteria": "Zunderschwamm ist hufförmig, mehrjährig, grau und gezont."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Birkenbestände",
+    "Moore"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "dietOrNutrition": "Parasit und Saprobiont an Birke",
+   "ecologicalRole": "Braunfäuleerreger an Birke."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235196602/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/235196602/small.jpeg",
+    "caption": "Birkenporling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Niko Ioannidis, some rights reserved (CC BY) · iNaturalist Beob. 137685912",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 9819973,
+   "gbifAcceptedName": "Fomitopsis betulina"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-018",
+  "catalogNumber": "NK-DE-FUN-018",
+  "group": "fungi",
+  "names": {
+   "german": "Schmetterlingstramete",
+   "scientific": "Trametes versicolor",
+   "authorYear": "(L.) Lloyd",
+   "english": "Turkey Tail"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Polyporales",
+   "family": "Polyporaceae",
+   "genus": "Trametes",
+   "species": "versicolor"
+  },
+  "identification": {
+   "summary": "Dünne, bunt gezonte Konsolen in Rosetten an Laubtotholz.",
+   "keyDiagnosticTraits": [
+    "Hüte dünn, ledrig, samtig",
+    "Oberseite bunt konzentrisch gezont (grau, braun, blau)",
+    "Unterseite weiß mit feinen Poren"
+   ],
+   "measurements": {
+    "heightCm": [
+     3,
+     8
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Striegelige Tramete",
+     "distinctionCriteria": "Striegelige Tramete: Oberseite grob striegelig behaart, grau, dicker."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Totholz",
+    "Gärten"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "dietOrNutrition": "Saprobiont an Laubholz",
+   "ecologicalRole": "Weißfäuleerreger, häufigster Holzzersetzer an Laubtotholz."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109004481/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109004481/small.jpeg",
+    "caption": "Schmetterlingstramete – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) bemma, some rights reserved (CC BY) · iNaturalist Beob. 67464291",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 2548311,
+   "gbifAcceptedName": "Trametes versicolor"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-019",
+  "catalogNumber": "NK-DE-FUN-019",
+  "group": "fungi",
+  "names": {
+   "german": "Krause Glucke",
+   "scientific": "Sparassis crispa",
+   "authorYear": "(Wulfen) Fr.",
+   "english": "Cauliflower Fungus"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Polyporales",
+   "family": "Sparassidaceae",
+   "genus": "Sparassis",
+   "species": "crispa"
+  },
+  "identification": {
+   "summary": "Badeschwammartiger, krauser Fruchtkörper am Fuß von Kiefern.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper kugelig, aus zahlreichen krausen Lappen",
+    "Cremeweiß bis ockerlich",
+    "Am Stammfuß oder Wurzeln von Kiefern"
+   ],
+   "measurements": {
+    "heightCm": [
+     15,
+     40
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Breitblättrige Glucke",
+     "distinctionCriteria": "Breitblättrige Glucke: breite, flache Lappen, an Eiche."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Kiefernwald",
+    "Nadelwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Parasit an Kiefernwurzeln",
+   "ecologicalRole": "Braunfäuleerreger im Stammfuß von Kiefern."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469261878/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469261878/small.jpeg",
+    "caption": "Krause Glucke – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC0 1.0",
+    "attribution": "no rights reserved · iNaturalist Beob. 261223758",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 2550247,
+   "gbifAcceptedName": "Sparassis crispa"
+  },
+  "learningMeta": {
+   "difficulty": 3,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-020",
+  "catalogNumber": "NK-DE-FUN-020",
+  "group": "fungi",
+  "names": {
+   "german": "Judasohr",
+   "scientific": "Auricularia auricula-judae",
+   "authorYear": "(Bull.) Quél.",
+   "english": "Jelly Ear"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Auriculariales",
+   "family": "Auriculariaceae",
+   "genus": "Auricularia",
+   "species": "auricula-judae"
+  },
+  "identification": {
+   "summary": "Ohrförmiger, gallertig-elastischer Pilz v. a. an Schwarzem Holunder.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper ohrförmig, gallertig-knorpelig",
+    "Außen samtig braun, innen glatt oder geadert",
+    "Meist an Schwarzem Holunder"
+   ],
+   "measurements": {
+    "heightCm": [
+     3,
+     10
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Gezonter Ohrlappenpilz",
+     "distinctionCriteria": "Gezonter Ohrlappenpilz: Oberseite grob filzig, gezont; nicht an Holunder gebunden."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Auwald",
+    "Hecken",
+    "Gärten"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "dietOrNutrition": "Saprobiont und Schwächeparasit an Laubholz",
+   "ecologicalRole": "Holzzersetzer; trocknet aus und lebt bei Regen wieder auf."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61770562/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61770562/small.jpg",
+    "caption": "Judasohr – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC0 1.0",
+    "attribution": "no rights reserved · iNaturalist Beob. 38832338",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5249271,
+   "gbifAcceptedName": "Auricularia auricula-judae"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-021",
+  "catalogNumber": "NK-DE-FUN-021",
+  "group": "fungi",
+  "names": {
+   "german": "Stinkmorchel",
+   "scientific": "Phallus impudicus",
+   "authorYear": "L.",
+   "english": "Common Stinkhorn"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Phallales",
+   "family": "Phallaceae",
+   "genus": "Phallus",
+   "species": "impudicus"
+  },
+  "identification": {
+   "summary": "Aus einem Hexenei wachsender, phallusförmiger Pilz mit aasartigem Geruch.",
+   "keyDiagnosticTraits": [
+    "Weißer, hohler, schwammiger Stiel",
+    "Kopf mit olivschwarzer, stinkender Sporenmasse (Gleba)",
+    "Jung als weißes, gallertiges Hexenei",
+    "Geruch nach Aas, lockt Fliegen"
+   ],
+   "measurements": {
+    "heightCm": [
+     10,
+     25
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": true,
+    "stages": [
+     {
+      "stageName": "Hexenei",
+      "description": "Weiße, eiförmige, gallertige Jugendform, halb im Boden; im Schnitt mit grünlicher Gleba und weißer Stielanlage.",
+      "keyTraits": [
+       "eiförmig, weiß, elastisch",
+       "Rhizomorphe an der Basis"
+      ],
+      "seasonMonths": [
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/288999130/large.jpeg",
+      "imageCredit": "(c) Lorenz Wenner, CC BY 4.0 · iNaturalist Beob. 166868850"
+     }
+    ]
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Hundsrute",
+     "distinctionCriteria": "Hundsrute: viel kleiner, Spitze orangerot, Geruch schwächer."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Nadelwald",
+    "Gärten"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Saprobiont",
+   "ecologicalRole": "Zersetzer; Sporenausbreitung durch Fliegen."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163076364/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163076364/small.jpeg",
+    "caption": "Stinkmorchel – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY-SA 4.0",
+    "attribution": "(c) Björn Sothmann, some rights reserved (CC BY-SA) · iNaturalist Beob. 97997837",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 3314876,
+   "gbifAcceptedName": "Phallus impudicus"
+  },
+  "learningMeta": {
+   "difficulty": 1,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-022",
+  "catalogNumber": "NK-DE-FUN-022",
+  "group": "fungi",
+  "names": {
+   "german": "Flaschenstäubling",
+   "scientific": "Lycoperdon perlatum",
+   "authorYear": "Pers.",
+   "english": "Common Puffball"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Lycoperdaceae",
+   "genus": "Lycoperdon",
+   "species": "perlatum"
+  },
+  "identification": {
+   "summary": "Birnenförmiger Bovist mit abwischbaren Stachelwarzen; reif stäubt er aus einer Scheitelöffnung.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper birnen- bis flaschenförmig, weiß bis bräunlich",
+    "Oberfläche mit kegeligen, abwischbaren Warzen",
+    "Reif mit Scheitelloch, braunes Sporenpulver"
+   ],
+   "measurements": {
+    "heightCm": [
+     3,
+     8
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-023",
+     "speciesName": "Kartoffelbovist",
+     "distinctionCriteria": "Kartoffelbovist: derbe, gefelderte, gelbliche Haut; innen früh schwarzviolett; giftig."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Nadelwald"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Saprobiont",
+   "ecologicalRole": "Streuzersetzer."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236311219/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/236311219/small.jpg",
+    "caption": "Flaschenstäubling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Felicia Seichter, some rights reserved (CC BY) · iNaturalist Beob. 138277297",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5243258,
+   "gbifAcceptedName": "Lycoperdon perlatum"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-023",
+  "catalogNumber": "NK-DE-FUN-023",
+  "group": "fungi",
+  "names": {
+   "german": "Kartoffelbovist",
+   "scientific": "Scleroderma citrinum",
+   "authorYear": "Pers.",
+   "english": "Common Earthball"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Boletales",
+   "family": "Sclerodermataceae",
+   "genus": "Scleroderma",
+   "species": "citrinum"
+  },
+  "identification": {
+   "summary": "Knolliger Hartbovist mit dicker, gefelderter Haut und früh schwarzvioletter Innenmasse.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper knollig, ohne Stiel",
+    "Haut dick, gelblich, schollig gefeldert",
+    "Innen früh schwarzviolett, marmoriert"
+   ],
+   "measurements": {
+    "heightCm": [
+     3,
+     10
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-022",
+     "speciesName": "Flaschenstäubling",
+     "distinctionCriteria": "Flaschenstäubling: dünne, warzige Haut, jung innen weiß, stäubt aus Scheitelloch."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "toxic"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Nadelwald",
+    "saure Böden"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Mykorrhiza mit Laub- und Nadelbäumen",
+   "ecologicalRole": "Ektomykorrhizapartner; Wirt des Schmarotzerröhrlings."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442605448/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/442605448/small.jpeg",
+    "caption": "Kartoffelbovist – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Malte Krömer, some rights reserved (CC BY) · iNaturalist Beob. 247778517",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5239982,
+   "gbifAcceptedName": "Scleroderma citrinum"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-024",
+  "catalogNumber": "NK-DE-FUN-024",
+  "group": "fungi",
+  "names": {
+   "german": "Riesenbovist",
+   "scientific": "Calvatia gigantea",
+   "authorYear": "(Batsch) Lloyd",
+   "english": "Giant Puffball"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Basidiomycota",
+   "class": "Agaricomycetes",
+   "order": "Agaricales",
+   "family": "Lycoperdaceae",
+   "genus": "Calvatia",
+   "species": "gigantea"
+  },
+  "identification": {
+   "summary": "Kugeliger, bis über 50 cm großer weißer Bovist nährstoffreicher Wiesen.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper kugelig, bis über 50 cm",
+    "Außen glatt, weiß, lederartig",
+    "Jung innen rein weiß, später olivbraun"
+   ],
+   "measurements": {
+    "heightCm": [
+     20,
+     60
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesId": "DE-FUN-022",
+     "speciesName": "Flaschenstäubling",
+     "distinctionCriteria": "Flaschenstäubling ist viel kleiner, birnenförmig und warzig."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Wiesen",
+    "Weiden",
+    "Gärten"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "dietOrNutrition": "Saprobiont",
+   "ecologicalRole": "Zersetzer auf stickstoffreichen Böden."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93809734/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/93809734/small.jpeg",
+    "caption": "Riesenbovist – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY) · iNaturalist Beob. 58745596",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 2536058,
+   "gbifAcceptedName": "Calvatia gigantea"
+  },
+  "learningMeta": {
+   "difficulty": 1,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-025",
+  "catalogNumber": "NK-DE-FUN-025",
+  "group": "fungi",
+  "names": {
+   "german": "Orangeroter Becherling",
+   "scientific": "Aleuria aurantia",
+   "authorYear": "(Pers.) Fuckel",
+   "english": "Orange Peel Fungus"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Ascomycota",
+   "class": "Pezizomycetes",
+   "order": "Pezizales",
+   "family": "Pyronemataceae",
+   "genus": "Aleuria",
+   "species": "aurantia"
+  },
+  "identification": {
+   "summary": "Leuchtend orange, schalenförmige Becherlinge auf nacktem Boden.",
+   "keyDiagnosticTraits": [
+    "Schalen- bis becherförmig, ohne Stiel",
+    "Innenseite leuchtend orange",
+    "Außenseite blasser, weißlich bereift",
+    "Auf verdichtetem, nacktem Boden (Wege)"
+   ],
+   "measurements": {
+    "heightCm": [
+     2,
+     8
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Schildborstling",
+     "distinctionCriteria": "Schildborstlinge sind kleiner und tragen dunkle Randborsten."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Wegränder",
+    "Böschungen",
+    "Ruderalflächen"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "dietOrNutrition": "Saprobiont",
+   "ecologicalRole": "Zersetzer auf offenem Mineralboden."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331881279/large.jpeg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/331881279/small.jpeg",
+    "caption": "Orangeroter Becherling – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY-SA 4.0",
+    "attribution": "(c) Björn Sothmann, some rights reserved (CC BY-SA) · iNaturalist Beob. 189450517",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5258678,
+   "gbifAcceptedName": "Aleuria aurantia"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ },
+ {
+  "id": "DE-FUN-026",
+  "catalogNumber": "NK-DE-FUN-026",
+  "group": "fungi",
+  "names": {
+   "german": "Geweihförmige Holzkeule",
+   "scientific": "Xylaria hypoxylon",
+   "authorYear": "(L.) Grev.",
+   "english": "Candlesnuff Fungus"
+  },
+  "taxonomy": {
+   "domain": "Eukaryota",
+   "kingdom": "Fungi",
+   "phylum": "Ascomycota",
+   "class": "Sordariomycetes",
+   "order": "Xylariales",
+   "family": "Xylariaceae",
+   "genus": "Xylaria",
+   "species": "hypoxylon"
+  },
+  "identification": {
+   "summary": "Kleine, geweihartig verzweigte, schwarz-weiße Fruchtkörper an Laubtotholz.",
+   "keyDiagnosticTraits": [
+    "Fruchtkörper geweihartig verzweigt, zäh",
+    "Basis schwarz, Spitzen weiß bepudert (Konidien)",
+    "An Laubholzstümpfen"
+   ],
+   "measurements": {
+    "heightCm": [
+     2,
+     7
+    ],
+    "scaleReference": "hand"
+   },
+   "sexualDimorphism": {
+    "hasDimorphism": false
+   },
+   "developmentalStages": {
+    "hasDistinctStages": false,
+    "stages": []
+   },
+   "confusionSpecies": [
+    {
+     "speciesName": "Vielgestaltige Holzkeule",
+     "distinctionCriteria": "Vielgestaltige Holzkeule: keulig, unverzweigt, ganz schwarz."
+    }
+   ],
+   "taxonSpecificData": {
+    "toxicity": "none"
+   }
+  },
+  "ecology": {
+   "habitats": [
+    "Laubwald",
+    "Totholz"
+   ],
+   "distributionGermany": "In ganz Deutschland verbreitet.",
+   "distributionRegions": [
+    "tiefland",
+    "mittelgebirge",
+    "alpen"
+   ],
+   "phenologyMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "dietOrNutrition": "Saprobiont an Laubholz",
+   "ecologicalRole": "Weißfäuleerreger an Totholz."
+  },
+  "conservation": {
+   "redListGermany": "*",
+   "bnatschgStatus": "none",
+   "bartschv": false,
+   "ffhDirective": [],
+   "euBirdsDirective": false,
+   "citesAppendix": null,
+   "legalSummary": "Kein gesetzlicher Schutzstatus nach BNatSchG/BArtSchV."
+  },
+  "media": {
+   "primaryImage": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591944755/large.jpg",
+    "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/591944755/small.jpg",
+    "caption": "Geweihförmige Holzkeule – Habitus",
+    "sexOrStage": "habitus",
+    "license": "CC BY 4.0",
+    "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 326801698",
+    "sourceApi": "inaturalist"
+   }
+  },
+  "verification": {
+   "taxonomy": "gbif",
+   "conservation": "unverified",
+   "gbifKey": 5255147,
+   "gbifAcceptedName": "Xylaria hypoxylon"
+  },
+  "learningMeta": {
+   "difficulty": 2,
+   "examTags": [
+    "Pilzkunde",
+    "Uni-Grundpraktikum"
+   ]
+  }
+ }
+]

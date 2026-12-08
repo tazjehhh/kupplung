@@ -2,7 +2,7 @@ import type { Species } from "./types.ts";
 
 const PREFIX: Record<Species["group"], string> = {
   plants: "PLA", mammals: "MAM", amphibians: "AMP", reptiles: "REP", birds: "AVE", arthropods: "ART", fish: "FIS",
-  lampreys: "LAM", mollusks: "MOL", annelids: "ANN", cnidarians: "CNI", platyhelminthes: "PLH", echinoderms: "ECH",
+  lampreys: "LAM", mollusks: "MOL", annelids: "ANN", cnidarians: "CNI", platyhelminthes: "PLH", echinoderms: "ECH", fungi: "FUN",
 };
 const RL = ["0", "1", "2", "3", "G", "R", "V", "*", "D", "nb", "♦"];
 const nonEmpty = (v: unknown) => typeof v === "string" ? v.trim().length > 0 : Array.isArray(v) ? v.length > 0 : v != null;

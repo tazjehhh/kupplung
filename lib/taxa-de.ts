@@ -3,10 +3,13 @@
 // Squamata und Testudines kommen als Klasse und Ordnung vor und stehen nur unter den Klassen.
 export const TAXA_DE: Record<string, string> = {
   // Reiche
+  "Fungi": "Pilze",
   "Animalia": "Tiere",
   "Plantae": "Pflanzen",
 
   // Stämme
+  "Ascomycota": "Schlauchpilze",
+  "Basidiomycota": "Ständerpilze",
   "Annelida": "Ringelwürmer",
   "Arthropoda": "Gliederfüßer",
   "Bryophyta": "Moose",
@@ -18,6 +21,9 @@ export const TAXA_DE: Record<string, string> = {
   "Tracheophyta": "Gefäßpflanzen",
 
   // Klassen
+  "Agaricomycetes": "Hutpilze und Porlinge",
+  "Pezizomycetes": "Becherlingsartige",
+  "Sordariomycetes": "Kernpilze",
   "Actinopterygii": "Strahlenflosser",
   "Amphibia": "Lurche",
   "Anthozoa": "Blumentiere",
@@ -55,6 +61,14 @@ export const TAXA_DE: Record<string, string> = {
   "Trematoda": "Saugwürmer",
 
   // Ordnungen
+  "Agaricales": "Champignonartige",
+  "Auriculariales": "Ohrlappenpilzartige",
+  "Boletales": "Dickröhrlingsartige",
+  "Cantharellales": "Pfifferlingsartige",
+  "Pezizales": "Becherlingsartige",
+  "Phallales": "Stinkmorchelartige",
+  "Polyporales": "Stielporlingsartige",
+  "Xylariales": "Holzkeulenartige",
   "Accipitriformes": "Greifvögel",
   "Acipenseriformes": "Störartige",
   "Actiniaria": "Seeanemonen",
@@ -185,6 +199,23 @@ export const TAXA_DE: Record<string, string> = {
   "Venerida": "Venusmuschelartige",
 
   // Familien
+  "Agaricaceae": "Champignonverwandte",
+  "Amanitaceae": "Wulstlingsverwandte",
+  "Auriculariaceae": "Ohrlappenpilzverwandte",
+  "Boletaceae": "Dickröhrlingsverwandte",
+  "Fomitopsidaceae": "Baumschwammverwandte",
+  "Hydnaceae": "Stoppelpilzverwandte",
+  "Laetiporaceae": "Schwefelporlingsverwandte",
+  "Lycoperdaceae": "Stäublingsverwandte",
+  "Phallaceae": "Stinkmorchelverwandte",
+  "Physalacriaceae": "Rindenschwammverwandte",
+  "Pleurotaceae": "Seitlingsverwandte",
+  "Polyporaceae": "Stielporlingsverwandte",
+  "Pyronemataceae": "Feuerkissenverwandte",
+  "Sclerodermataceae": "Hartbovistverwandte",
+  "Sparassidaceae": "Glucken",
+  "Strophariaceae": "Träuschlingsverwandte",
+  "Xylariaceae": "Holzkeulenverwandte",
   "Accipitridae": "Habichtartige",
   "Acipenseridae": "Störe",
   "Acrididae": "Feldheuschrecken",

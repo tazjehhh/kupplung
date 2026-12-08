@@ -18,7 +18,7 @@ import { GermanyMap, type RegionId } from "@/components/lab/GermanyMap";
 import { PhenologyWheel } from "@/components/lab/PhenologyWheel";
 import { SpectrogramPlayer } from "@/components/lab/SpectrogramPlayer";
 
-const PHENO_LABEL: Partial<Record<Species["group"], string>> = { plants: "Blütezeit", arthropods: "Flug-/Aktivzeit", birds: "Anwesenheit", amphibians: "Aktivität", fish: "Laichzeit" };
+const PHENO_LABEL: Partial<Record<Species["group"], string>> = { plants: "Blütezeit", arthropods: "Flug-/Aktivzeit", birds: "Anwesenheit", amphibians: "Aktivität", fish: "Laichzeit", fungi: "Fruchtkörper" };
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="font-display mb-2 text-2xl text-primary">{children}</h2>;
 
