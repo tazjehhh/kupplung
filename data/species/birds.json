@@ -104,30 +104,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496766010/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/496766010/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759972634/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/759972634/small.jpg",
         "caption": "Mönchsgrasmücke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Marco Lipka, some rights reserved (CC BY) · iNaturalist Beob. 276629321",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390781127/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390781127/small.jpeg",
-        "caption": "Mönchsgrasmücke ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Roman Akberov, some rights reserved (CC BY) · iNaturalist Beob. 220705119",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119613155/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119613155/small.jpg",
-        "caption": "Mönchsgrasmücke ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Manuel Schwarz, some rights reserved (CC BY) · iNaturalist Beob. 73278909",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 412963064",
         "sourceApi": "inaturalist"
       }
     },
@@ -292,30 +274,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2973004/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2973004/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31623386/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31623386/small.jpeg",
         "caption": "Amsel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Eric Knight, some rights reserved (CC BY) · iNaturalist Beob. 2647582",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 20490738",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250814617/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250814617/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186757278/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/186757278/small.jpeg",
         "caption": "Amsel ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 145952013",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 110684075",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295311755/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/295311755/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271414865/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/271414865/small.jpg",
         "caption": "Amsel ♀",
         "sexOrStage": "female",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 170279015",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Bruno Peixoto, some rights reserved (CC BY) · iNaturalist Beob. 156938351",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -457,12 +439,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18768278/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18768278/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637572517/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/637572517/small.jpg",
         "caption": "Singdrossel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Jacqui Geux, some rights reserved (CC BY) · iNaturalist Beob. 12919481",
+        "attribution": "(c) Jo Roberts, some rights reserved (CC BY) · iNaturalist Beob. 349505204",
         "sourceApi": "inaturalist"
       }
     },
@@ -594,12 +576,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73629949/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73629949/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177614002/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177614002/small.jpeg",
         "caption": "Misteldrossel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 46427518",
+        "attribution": "no rights reserved · iNaturalist Beob. 105807170",
         "sourceApi": "inaturalist"
       }
     },
@@ -731,12 +713,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33782819/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33782819/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171598598/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171598598/small.jpg",
         "caption": "Wacholderdrossel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Rodrigo Salvador, some rights reserved (CC BY) · iNaturalist Beob. 21808753",
+        "attribution": "(c) Михаил Голомысов, some rights reserved (CC BY) · iNaturalist Beob. 102627922",
         "sourceApi": "inaturalist"
       }
     },
@@ -886,12 +868,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33435218/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33435218/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30476100/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30476100/small.jpeg",
         "caption": "Rotkehlchen – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21600026",
+        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 19776476",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1031,12 +1013,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39807132/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39807132/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279121865/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/279121865/small.jpg",
         "caption": "Nachtigall – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 25683225",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 161483028",
         "sourceApi": "inaturalist"
       }
     },
@@ -1176,30 +1158,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46623924/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46623924/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628848727/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628848727/small.jpg",
         "caption": "Hausrotschwanz – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 29859218",
+        "license": "CC BY 4.0",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 345090569",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46623924/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46623924/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626010790/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/626010790/small.jpg",
         "caption": "Hausrotschwanz ♂",
         "sexOrStage": "male",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 29859218",
+        "license": "CC BY 4.0",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 343636642",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149649503/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/149649503/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331881067/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/331881067/small.jpg",
         "caption": "Hausrotschwanz ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Marco Mussita, some rights reserved (CC BY) · iNaturalist Beob. 90541198",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 189450325",
         "sourceApi": "inaturalist"
       }
     },
@@ -1337,30 +1319,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275932405/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/275932405/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199166519/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199166519/small.jpeg",
         "caption": "Gartenrotschwanz – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 159700300",
+        "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY) · iNaturalist Beob. 117909615",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204245542/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204245542/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212464778/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/212464778/small.jpg",
         "caption": "Gartenrotschwanz ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 120741803",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 125291563",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275932405/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/275932405/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500460150/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/500460150/small.jpg",
         "caption": "Gartenrotschwanz ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 159700300",
+        "attribution": "(c) Frank Sengpiel, some rights reserved (CC BY) · iNaturalist Beob. 278712574",
         "sourceApi": "inaturalist"
       }
     },
@@ -1501,30 +1483,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117762879/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117762879/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243041006/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243041006/small.jpeg",
         "caption": "Schwarzkehlchen – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 72248464",
+        "attribution": "(c) bitsnbirds, some rights reserved (CC BY) · iNaturalist Beob. 141832310",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606865647/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/606865647/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114669325/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114669325/small.jpg",
         "caption": "Schwarzkehlchen ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY) · iNaturalist Beob. 334207418",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 70526018",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101567116/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101567116/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451118072/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451118072/small.jpg",
         "caption": "Schwarzkehlchen ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 63299765",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 252049139",
         "sourceApi": "inaturalist"
       }
     },
@@ -1658,30 +1640,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13487922/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13487922/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171076876/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171076876/small.jpg",
         "caption": "Braunkehlchen – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 9847077",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171076876/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171076876/small.jpg",
-        "caption": "Braunkehlchen ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
         "attribution": "(c) Сергей Неклюдов, some rights reserved (CC BY) · iNaturalist Beob. 102357067",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13487922/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13487922/small.jpeg",
-        "caption": "Braunkehlchen ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 9847077",
         "sourceApi": "inaturalist"
       }
     },
@@ -1827,30 +1791,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39195443/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39195443/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339051675/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339051675/small.jpg",
         "caption": "Kohlmeise – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Attila Oláh, some rights reserved (CC BY) · iNaturalist Beob. 25314242",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362331714/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/362331714/small.jpeg",
-        "caption": "Kohlmeise ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Matt Muir, some rights reserved (CC BY) · iNaturalist Beob. 204956625",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347300052/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347300052/small.jpg",
-        "caption": "Kohlmeise ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 197219200",
+        "attribution": "(c) Sylvain Montagner, some rights reserved (CC BY) · iNaturalist Beob. 193052158",
         "sourceApi": "inaturalist"
       }
     },
@@ -1983,12 +1929,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32048442/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32048442/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599468850/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599468850/small.jpg",
         "caption": "Blaumeise – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 20781337",
+        "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY) · iNaturalist Beob. 330569928",
         "sourceApi": "inaturalist"
       }
     },
@@ -2123,12 +2069,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34732337/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34732337/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123425023/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123425023/small.jpeg",
         "caption": "Tannenmeise – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY) · iNaturalist Beob. 22424256",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) xulescu_g, some rights reserved (CC BY-SA) · iNaturalist Beob. 75443020",
         "sourceApi": "inaturalist"
       }
     },
@@ -2263,12 +2209,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33240458/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33240458/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640339237/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/640339237/small.jpg",
         "caption": "Sumpfmeise – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21481796",
+        "attribution": "(c) Dave Hernon, some rights reserved (CC BY) · iNaturalist Beob. 350929245",
         "sourceApi": "inaturalist"
       }
     },
@@ -2400,12 +2346,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587172102/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587172102/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345206855/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345206855/small.jpg",
         "caption": "Schwanzmeise – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Maciej Boenisch, some rights reserved (CC BY) · iNaturalist Beob. 324414988",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 196123851",
         "sourceApi": "inaturalist"
       }
     },
@@ -2550,30 +2496,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36954574/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36954574/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/729609564/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/729609564/small.jpg",
         "caption": "Buchfink – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Gaiar Baimuratov, some rights reserved (CC BY) · iNaturalist Beob. 23884130",
+        "attribution": "(c) Павел Кунгуров, some rights reserved (CC BY) · iNaturalist Beob. 397779576",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637656337/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/637656337/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136408520/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/136408520/small.jpg",
         "caption": "Buchfink ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Nathan Sarrazin, some rights reserved (CC BY) · iNaturalist Beob. 349547645",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14946305/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14946305/small.jpg",
-        "caption": "Buchfink ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Andreas Stiller, some rights reserved (CC BY) · iNaturalist Beob. 10701578",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 83075710",
         "sourceApi": "inaturalist"
       }
     },
@@ -2720,30 +2657,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142847/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142847/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170108911/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170108911/small.jpeg",
         "caption": "Grünfink – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21424517",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77404592/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/77404592/small.jpg",
-        "caption": "Grünfink ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 48772045",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Paulo Martins, some rights reserved (CC BY-SA) · iNaturalist Beob. 101832289",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77404621/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/77404621/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247335048/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247335048/small.jpeg",
         "caption": "Grünfink ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 48772047",
+        "attribution": "(c) Roy Lowry, some rights reserved (CC BY) · iNaturalist Beob. 144141972",
         "sourceApi": "inaturalist"
       }
     },
@@ -2896,12 +2824,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38950325/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38950325/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382463385/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/382463385/small.jpg",
         "caption": "Stieglitz – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 25164478",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 216266086",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -3055,30 +2983,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20171323/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20171323/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477052590/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/477052590/small.jpg",
         "caption": "Gimpel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 13693466",
+        "attribution": "(c) Dave, some rights reserved (CC BY) · iNaturalist Beob. 265578163",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175175910/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175175910/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279954264/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/279954264/small.jpeg",
         "caption": "Gimpel ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 104533484",
+        "attribution": "(c) E. A., some rights reserved (CC BY) · iNaturalist Beob. 161936107",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186703898/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/186703898/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599453180/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599453180/small.jpg",
         "caption": "Gimpel ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 110654574",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 330562004",
         "sourceApi": "inaturalist"
       }
     },
@@ -3221,30 +3149,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534577390/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/534577390/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470962011/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470962011/small.jpeg",
         "caption": "Bluthänfling – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 296869869",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534577390/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/534577390/small.jpg",
-        "caption": "Bluthänfling ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 296869869",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 262110578",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76360148/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76360148/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268841142/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268841142/small.jpg",
         "caption": "Bluthänfling ♀",
         "sexOrStage": "female",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 48136130",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 155526550",
         "sourceApi": "inaturalist"
       }
     },
@@ -3387,30 +3306,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29406825/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29406825/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121130768/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121130768/small.jpg",
         "caption": "Haussperling – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 19152520",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71841549/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71841549/small.jpg",
-        "caption": "Haussperling ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY) · iNaturalist Beob. 45312812",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33363066/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33363066/small.jpeg",
-        "caption": "Haussperling ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21557623",
+        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 74135777",
         "sourceApi": "inaturalist"
       }
     },
@@ -3543,12 +3444,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44897315/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44897315/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608112754/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608112754/small.jpg",
         "caption": "Feldsperling – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 28786401",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY) · iNaturalist Beob. 334819518",
         "sourceApi": "inaturalist"
       }
     },
@@ -3678,12 +3579,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12930757/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12930757/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515636719/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/515636719/small.jpg",
         "caption": "Gartengrasmücke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA) · iNaturalist Beob. 9493855",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Fyodor Pudovikov, some rights reserved (CC BY) · iNaturalist Beob. 286800968",
         "sourceApi": "inaturalist"
       }
     },
@@ -3955,12 +3856,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55709950/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55709950/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278371867/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/278371867/small.jpeg",
         "caption": "Zilpzalp – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Mike Kerry, some rights reserved (CC BY) · iNaturalist Beob. 35335096",
+        "attribution": "(c) Roy Lowry, some rights reserved (CC BY) · iNaturalist Beob. 161063758",
         "sourceApi": "inaturalist"
       }
     },
@@ -4088,12 +3989,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504057611/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/504057611/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369623292/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/369623292/small.jpg",
         "caption": "Fitis – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Phil James, some rights reserved (CC BY) · iNaturalist Beob. 280640578",
+        "attribution": "(c) Dave, some rights reserved (CC BY) · iNaturalist Beob. 208885466",
         "sourceApi": "inaturalist"
       }
     },
@@ -4222,12 +4123,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245677484/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245677484/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519753305/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/519753305/small.jpg",
         "caption": "Teichrohrsänger – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 143262702",
+        "attribution": "(c) Sophie Hale, some rights reserved (CC BY) · iNaturalist Beob. 288993435",
         "sourceApi": "inaturalist"
       }
     },
@@ -4349,12 +4250,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533857480/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/533857480/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/521291235/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/521291235/small.jpg",
         "caption": "Sumpfrohrsänger – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) agujaceratops, some rights reserved (CC BY) · iNaturalist Beob. 296484885",
+        "attribution": "(c) Paolo Zucca, some rights reserved (CC BY) · iNaturalist Beob. 289812135",
         "sourceApi": "inaturalist"
       }
     },
@@ -4494,12 +4395,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522612354/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/522612354/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600566319/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/600566319/small.jpg",
         "caption": "Rabenkrähe – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Letizia Weichgrebe, some rights reserved (CC BY) · iNaturalist Beob. 290506367",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 331101104",
         "sourceApi": "inaturalist"
       }
     },
@@ -4635,12 +4536,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27803613/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27803613/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285183883/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/285183883/small.jpeg",
         "caption": "Kolkrabe – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) CK2AZ, some rights reserved (CC BY) · iNaturalist Beob. 18191917",
+        "attribution": "(c) Roy Lowry, some rights reserved (CC BY) · iNaturalist Beob. 164797315",
         "sourceApi": "inaturalist"
       }
     },
@@ -4775,12 +4676,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32769348/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32769348/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199815492/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199815492/small.jpeg",
         "caption": "Elster – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 21200004",
+        "license": "CC BY 4.0",
+        "attribution": "(c) bitsnbirds, some rights reserved (CC BY) · iNaturalist Beob. 118281033",
         "sourceApi": "inaturalist"
       }
     },
@@ -4920,12 +4821,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53638751/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53638751/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619241958/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/619241958/small.jpg",
         "caption": "Eichelhäher – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 34107840",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 340296971",
         "sourceApi": "inaturalist"
       }
     },
@@ -5060,12 +4961,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34603664/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34603664/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620283278/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/620283278/small.jpg",
         "caption": "Dohle – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY) · iNaturalist Beob. 22342518",
+        "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY) · iNaturalist Beob. 340812653",
         "sourceApi": "inaturalist"
       }
     },
@@ -5204,30 +5105,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45456075/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45456075/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575999585/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/575999585/small.jpg",
         "caption": "Rauchschwalbe – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 29134469",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Diego González Dopico, some rights reserved (CC BY) · iNaturalist Beob. 239048645",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540060154/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540060154/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365307746/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/365307746/small.jpg",
         "caption": "Rauchschwalbe ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Diego González Dopico, some rights reserved (CC BY) · iNaturalist Beob. 299758905",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72338125/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72338125/small.jpg",
-        "caption": "Rauchschwalbe ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY) · iNaturalist Beob. 45616443",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 206576697",
         "sourceApi": "inaturalist"
       }
     },
@@ -5358,12 +5250,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44896850/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44896850/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500944231/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/500944231/small.jpeg",
         "caption": "Mehlschwalbe – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 28786097",
+        "license": "CC BY 4.0",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 278977018",
         "sourceApi": "inaturalist"
       }
     },
@@ -5506,30 +5398,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489347294/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/489347294/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122039984/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/122039984/small.jpg",
         "caption": "Bachstelze – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Jenni Ly, some rights reserved (CC BY) · iNaturalist Beob. 272014340",
+        "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY) · iNaturalist Beob. 74657457",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188596309/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/188596309/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734909757/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/734909757/small.jpg",
         "caption": "Bachstelze ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 111703522",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 400477114",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114412207/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114412207/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114711655/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114711655/small.jpg",
         "caption": "Bachstelze ♀",
         "sexOrStage": "female",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Zinogre, some rights reserved (CC BY-SA) · iNaturalist Beob. 70385291",
+        "license": "CC BY 4.0",
+        "attribution": "(c) euqirneto, some rights reserved (CC BY) · iNaturalist Beob. 70548212",
         "sourceApi": "inaturalist"
       }
     },
@@ -5673,30 +5565,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33283421/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33283421/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203542182/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203542182/small.jpg",
         "caption": "Goldammer – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21508343",
+        "attribution": "(c) Patrick Meurin, some rights reserved (CC BY) · iNaturalist Beob. 120350793",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31221068/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31221068/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470959834/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470959834/small.jpeg",
         "caption": "Goldammer ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Wolfgang Jauch, some rights reserved (CC BY) · iNaturalist Beob. 20230348",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 262109792",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708901590/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/708901590/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470962289/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470962289/small.jpeg",
         "caption": "Goldammer ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 387150967",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 262110687",
         "sourceApi": "inaturalist"
       }
     },
@@ -5853,15 +5745,6 @@
         "sexOrStage": "male",
         "license": "CC BY 4.0",
         "attribution": "(c) bristolian, some rights reserved (CC BY) · iNaturalist Beob. 121586737",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384428140/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/384428140/small.jpeg",
-        "caption": "Rohrammer ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 217313418",
         "sourceApi": "inaturalist"
       }
     },
@@ -6036,21 +5919,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33363211/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33363211/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118675313/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118675313/small.jpg",
         "caption": "Star – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21557638",
+        "attribution": "(c) egorbirder, some rights reserved (CC BY) · iNaturalist Beob. 72752929",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246537016/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246537016/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637646987/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/637646987/small.jpg",
         "caption": "Star ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 143724548",
+        "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY) · iNaturalist Beob. 349540612",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
@@ -6199,12 +6082,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33434936/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33434936/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513065446/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513065446/small.jpg",
         "caption": "Feldlerche – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21599992",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gianluca Congi🪶🦆🌲, some rights reserved (CC BY-SA) · iNaturalist Beob. 285442747",
         "sourceApi": "inaturalist"
       }
     },
@@ -6474,12 +6357,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647777438/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/647777438/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256611283/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256611283/small.jpg",
         "caption": "Heckenbraunelle – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 355138756",
+        "attribution": "(c) Dave, some rights reserved (CC BY) · iNaturalist Beob. 148959933",
         "sourceApi": "inaturalist"
       }
     },
@@ -6609,12 +6492,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142768/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142768/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28510014/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28510014/small.jpg",
         "caption": "Kleiber – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21424507",
+        "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY) · iNaturalist Beob. 18627217",
         "sourceApi": "inaturalist"
       }
     },
@@ -6744,12 +6627,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615497216/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/615497216/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96931395/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96931395/small.jpeg",
         "caption": "Gartenbaumläufer – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Bernd De Bosscher, some rights reserved (CC BY) · iNaturalist Beob. 338447821",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Paulo Martins, some rights reserved (CC BY-SA) · iNaturalist Beob. 60610856",
         "sourceApi": "inaturalist"
       }
     },
@@ -6887,30 +6770,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586003549/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/586003549/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64936950/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64936950/small.jpg",
         "caption": "Wintergoldhähnchen – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Phil James, some rights reserved (CC BY) · iNaturalist Beob. 323824773",
+        "attribution": "(c) Andrey Gulivanov, some rights reserved (CC BY) · iNaturalist Beob. 40955058",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738178647/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738178647/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337852492/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337852492/small.jpeg",
         "caption": "Wintergoldhähnchen ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Edoardo Nardelli, some rights reserved (CC BY) · iNaturalist Beob. 402128657",
+        "attribution": "(c) Roy Lowry, some rights reserved (CC BY) · iNaturalist Beob. 192455085",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339748958/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339748958/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588681982/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588681982/small.jpg",
         "caption": "Wintergoldhähnchen ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Yves Bas, some rights reserved (CC BY) · iNaturalist Beob. 193406017",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 325164113",
         "sourceApi": "inaturalist"
       }
     },
@@ -7061,30 +6944,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300877548/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300877548/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311234722/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/311234722/small.jpg",
         "caption": "Neuntöter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Jan Vršovský, some rights reserved (CC BY-SA) · iNaturalist Beob. 173267905",
+        "license": "CC BY 4.0",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 178822066",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300877548/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300877548/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424066109/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/424066109/small.jpg",
         "caption": "Neuntöter ♂",
         "sexOrStage": "male",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Jan Vršovský, some rights reserved (CC BY-SA) · iNaturalist Beob. 173267905",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208245714/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/208245714/small.jpg",
-        "caption": "Neuntöter ♀",
-        "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 122960050",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 238212871",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -7221,12 +7095,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91052467/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91052467/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721725547/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/721725547/small.jpg",
         "caption": "Grauschnäpper – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 57099652",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 393733021",
         "sourceApi": "inaturalist"
       }
     },
@@ -7363,21 +7237,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105619808/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105619808/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470829640/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470829640/small.jpeg",
         "caption": "Gebirgsstelze – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) rober025, some rights reserved (CC BY) · iNaturalist Beob. 65603355",
+        "attribution": "(c) Stefan Wolmarans, some rights reserved (CC BY) · iNaturalist Beob. 262027377",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296026270/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/296026270/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188092531/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/188092531/small.jpeg",
         "caption": "Gebirgsstelze ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY) · iNaturalist Beob. 170678011",
+        "attribution": "(c) Dave Hernon, some rights reserved (CC BY) · iNaturalist Beob. 111422694",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
@@ -7525,12 +7399,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91056883/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91056883/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188313744/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/188313744/small.jpeg",
         "caption": "Mäusebussard – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 57101931",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 111545924",
         "sourceApi": "inaturalist"
       }
     },
@@ -7657,12 +7531,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208298809/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/208298809/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605408737/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605408737/small.jpg",
         "caption": "Rotmilan – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Eli Bel, some rights reserved (CC BY) · iNaturalist Beob. 122988254",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Romain Boisseau, some rights reserved (CC BY-SA) · iNaturalist Beob. 333464940",
         "sourceApi": "inaturalist"
       }
     },
@@ -7787,12 +7661,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583585529/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/583585529/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197784429/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/197784429/small.jpg",
         "caption": "Schwarzmilan – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Lifa Nkosi, some rights reserved (CC BY) · iNaturalist Beob. 322583480",
+        "attribution": "(c) Sem Khatov, some rights reserved (CC BY) · iNaturalist Beob. 117134648",
         "sourceApi": "inaturalist"
       }
     },
@@ -8115,30 +7989,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72090141/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72090141/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117234831/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117234831/small.jpg",
         "caption": "Sperber – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY) · iNaturalist Beob. 45465021",
+        "attribution": "(c) egorbirder, some rights reserved (CC BY) · iNaturalist Beob. 71955281",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13856144/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13856144/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19906041/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19906041/small.jpg",
         "caption": "Sperber ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 10064853",
+        "attribution": "(c) Paul Lewis, some rights reserved (CC BY) · iNaturalist Beob. 13542723",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72090141/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72090141/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459632427/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459632427/small.jpeg",
         "caption": "Sperber ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY) · iNaturalist Beob. 45465021",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 256365307",
         "sourceApi": "inaturalist"
       }
     },
@@ -8289,30 +8163,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173286107/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173286107/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255957127/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255957127/small.jpeg",
         "caption": "Turmfalke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 103525346",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 148613413",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164616244/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164616244/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187660947/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187660947/small.jpeg",
         "caption": "Turmfalke ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 98821874",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240886597/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/240886597/small.jpeg",
-        "caption": "Turmfalke ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 140707299",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 111181813",
         "sourceApi": "inaturalist"
       }
     },
@@ -8478,30 +8343,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105565541/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105565541/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55981295/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55981295/small.jpg",
         "caption": "Wanderfalke – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 65573824",
+        "attribution": "(c) Mike Kerry, some rights reserved (CC BY) · iNaturalist Beob. 35499744",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755309521/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/755309521/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414567658/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/414567658/small.jpg",
         "caption": "Wanderfalke ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Sunny Joseph, some rights reserved (CC BY) · iNaturalist Beob. 410657897",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90928270/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/90928270/small.jpeg",
-        "caption": "Wanderfalke ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 57028955",
+        "attribution": "(c) egorbirder, some rights reserved (CC BY) · iNaturalist Beob. 233282981",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -8668,12 +8524,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503965178/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/503965178/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65764449/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/65764449/small.jpeg",
         "caption": "Seeadler – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 280592262",
+        "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY) · iNaturalist Beob. 41454534",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -8820,30 +8676,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361316406/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/361316406/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267879947/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/267879947/small.jpg",
         "caption": "Rohrweihe – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 204415944",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 155002204",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657963299/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657963299/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283322176/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/283322176/small.jpeg",
         "caption": "Rohrweihe ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 360578274",
+        "attribution": "(c) Roy Lowry, some rights reserved (CC BY) · iNaturalist Beob. 163784184",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296998501/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/296998501/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267771331/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/267771331/small.jpeg",
         "caption": "Rohrweihe ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 171171771",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 154939848",
         "sourceApi": "inaturalist"
       }
     },
@@ -8989,12 +8845,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35636231/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35636231/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/495660102/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/495660102/small.jpg",
         "caption": "Waldkauz – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 22988150",
+        "attribution": "(c) Lasse W., some rights reserved (CC BY) · iNaturalist Beob. 275935407",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -9156,12 +9012,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608093941/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608093941/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39615950/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39615950/small.jpg",
         "caption": "Waldohreule – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 334810259",
+        "attribution": "(c) GrahamC57, some rights reserved (CC BY) · iNaturalist Beob. 25566865",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -9301,12 +9157,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3656637/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3656637/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173213305/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173213305/small.jpg",
         "caption": "Schleiereule – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Nigel Voaden, some rights reserved (CC BY) · iNaturalist Beob. 3162587",
+        "attribution": "(c) Frank Sengpiel, some rights reserved (CC BY) · iNaturalist Beob. 103487807",
         "sourceApi": "inaturalist"
       }
     },
@@ -9571,12 +9427,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29990308/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29990308/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260698292/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260698292/small.jpg",
         "caption": "Steinkauz – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Nicholas Moray Williams, some rights reserved (CC BY) · iNaturalist Beob. 19490511",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 151119696",
         "sourceApi": "inaturalist"
       }
     },
@@ -9731,30 +9587,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29372709/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29372709/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610446871/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/610446871/small.jpg",
         "caption": "Buntspecht – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 19133564",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 335973910",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169916085/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169916085/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351209552/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351209552/small.jpg",
         "caption": "Buntspecht ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 101727203",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 199177159",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351402888/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351402888/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37761858/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37761858/small.jpg",
         "caption": "Buntspecht ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) ingridaltmann, some rights reserved (CC BY) · iNaturalist Beob. 199274345",
+        "attribution": "(c) Andy, some rights reserved (CC BY) · iNaturalist Beob. 24421187",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -9903,30 +9759,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471385811/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/471385811/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242668015/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242668015/small.jpg",
         "caption": "Grünspecht – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Jochen Essig, some rights reserved (CC BY) · iNaturalist Beob. 262384082",
+        "attribution": "(c) Andrea Poggi, some rights reserved (CC BY) · iNaturalist Beob. 141624066",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42702453/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42702453/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597294952/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597294952/small.jpg",
         "caption": "Grünspecht ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Ulf Liebal, some rights reserved (CC BY) · iNaturalist Beob. 27444362",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Stephen M., some rights reserved (CC BY-SA) · iNaturalist Beob. 329502960",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260785524/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260785524/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352730939/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352730939/small.jpg",
         "caption": "Grünspecht ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY) · iNaturalist Beob. 151168005",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 199975809",
         "sourceApi": "inaturalist"
       }
     },
@@ -10063,30 +9919,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91052521/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91052521/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117816375/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117816375/small.jpg",
         "caption": "Schwarzspecht – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 57099657",
+        "attribution": "(c) Сергей Неклюдов, some rights reserved (CC BY) · iNaturalist Beob. 72279666",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358221526/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/358221526/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361645525/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/361645525/small.jpg",
         "caption": "Schwarzspecht ♂",
         "sexOrStage": "male",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 202802159",
+        "license": "CC BY 4.0",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 204591714",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616068198/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/616068198/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117520669/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117520669/small.jpeg",
         "caption": "Schwarzspecht ♀",
         "sexOrStage": "female",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 338729022",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Tomas Broucek, some rights reserved (CC BY) · iNaturalist Beob. 72114384",
         "sourceApi": "inaturalist"
       }
     },
@@ -10217,12 +10073,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142782/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142782/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182695461/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182695461/small.jpeg",
         "caption": "Mittelspecht – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21424508",
+        "attribution": "(c) Fyodor Pudovikov, some rights reserved (CC BY) · iNaturalist Beob. 108503679",
         "sourceApi": "inaturalist"
       }
     },
@@ -10368,30 +10224,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568130292/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/568130292/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61061200/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61061200/small.jpeg",
         "caption": "Stockente – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Johannes Schlagbauer, some rights reserved (CC BY) · iNaturalist Beob. 314548390",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 38422077",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29911095/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29911095/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177479326/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177479326/small.jpeg",
         "caption": "Stockente ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 19442930",
+        "attribution": "(c) Codrin Bucur, some rights reserved (CC BY) · iNaturalist Beob. 105737491",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568130292/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/568130292/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126405965/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/126405965/small.jpeg",
         "caption": "Stockente ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Johannes Schlagbauer, some rights reserved (CC BY) · iNaturalist Beob. 314548390",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 77299726",
         "sourceApi": "inaturalist"
       }
     },
@@ -10534,30 +10390,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30432949/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30432949/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5537306/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5537306/small.jpg",
         "caption": "Reiherente – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 19750866",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356227517/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/356227517/small.jpeg",
-        "caption": "Reiherente ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Cindy Chapman, some rights reserved (CC BY) · iNaturalist Beob. 201768360",
+        "attribution": "(c) Justin Johnsen, some rights reserved (CC BY) · iNaturalist Beob. 4583753",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155145229/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155145229/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765310100/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765310100/small.jpg",
         "caption": "Reiherente ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Marco Mussita, some rights reserved (CC BY) · iNaturalist Beob. 93595788",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 415603789",
         "sourceApi": "inaturalist"
       }
     },
@@ -10698,30 +10545,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622857082/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/622857082/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622643020/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/622643020/small.jpg",
         "caption": "Tafelente – Habitus",
         "sexOrStage": "habitus",
         "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 342071907",
+        "attribution": "no rights reserved · iNaturalist Beob. 341967525",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560178764/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/560178764/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590450027/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590450027/small.jpg",
         "caption": "Tafelente ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Marco Mussita, some rights reserved (CC BY) · iNaturalist Beob. 310382858",
+        "attribution": "(c) Alexis Lours, some rights reserved (CC BY) · iNaturalist Beob. 326054386",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301115010/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/301115010/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187727645/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187727645/small.jpg",
         "caption": "Tafelente ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 173392081",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 111221126",
         "sourceApi": "inaturalist"
       }
     },
@@ -10862,30 +10709,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35345366/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35345366/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762119969/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/762119969/small.jpg",
         "caption": "Krickente – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 22805413",
+        "attribution": "(c) Ирина Хохрякова, some rights reserved (CC BY) · iNaturalist Beob. 414031398",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691063/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691063/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482360195/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482360195/small.jpg",
         "caption": "Krickente ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Manuel Schwarz, some rights reserved (CC BY) · iNaturalist Beob. 68371796",
+        "attribution": "(c) Dave, some rights reserved (CC BY) · iNaturalist Beob. 268355184",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247370729/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247370729/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773534885/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773534885/small.jpg",
         "caption": "Krickente ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 144160415",
+        "attribution": "(c) Heather Alice-Grace Orchard, some rights reserved (CC BY) · iNaturalist Beob. 419705913",
         "sourceApi": "inaturalist"
       }
     },
@@ -11052,30 +10899,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26331044/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26331044/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329173591/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/329173591/small.jpg",
         "caption": "Höckerschwan – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 17343544",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192903862/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192903862/small.jpg",
-        "caption": "Höckerschwan ♂",
-        "sexOrStage": "male",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 114220714",
+        "attribution": "(c) Joseph Rojas, some rights reserved (CC BY) · iNaturalist Beob. 188128354",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517189852/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/517189852/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687016180/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/687016180/small.jpg",
         "caption": "Höckerschwan ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Robyn Armstrong, some rights reserved (CC BY) · iNaturalist Beob. 287632576",
+        "attribution": "(c) Dave, some rights reserved (CC BY) · iNaturalist Beob. 375785890",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -11220,12 +11058,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166925142/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/166925142/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505938650/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/505938650/small.jpg",
         "caption": "Graugans – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Jan Vršovský, some rights reserved (CC BY-SA) · iNaturalist Beob. 100049380",
+        "license": "CC BY 4.0",
+        "attribution": "(c) olmagon, some rights reserved (CC BY) · iNaturalist Beob. 281640151",
         "sourceApi": "inaturalist"
       }
     },
@@ -11371,12 +11209,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253534333/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253534333/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613274236/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613274236/small.jpg",
         "caption": "Blässgans – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 147348964",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Stephen M., some rights reserved (CC BY-SA) · iNaturalist Beob. 337368956",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -11549,12 +11387,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299867349/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/299867349/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192304354/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192304354/small.jpg",
         "caption": "Haubentaucher – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Jan Vršovský, some rights reserved (CC BY-SA) · iNaturalist Beob. 172719960",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Safina Rezeda, some rights reserved (CC BY) · iNaturalist Beob. 113850682",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -11694,12 +11532,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719583285/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/719583285/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106166321/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106166321/small.jpeg",
         "caption": "Zwergtaucher – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Mattis, some rights reserved (CC BY) · iNaturalist Beob. 392641051",
+        "attribution": "(c) rober025, some rights reserved (CC BY) · iNaturalist Beob. 65912619",
         "sourceApi": "inaturalist"
       }
     },
@@ -11852,12 +11690,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294037211/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/294037211/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524130502/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524130502/small.jpg",
         "caption": "Blässhuhn – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Laura Liedtke, some rights reserved (CC BY) · iNaturalist Beob. 169589938",
+        "attribution": "(c) Alexis Lours, some rights reserved (CC BY) · iNaturalist Beob. 291316043",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -12016,12 +11854,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556512742/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556512742/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620282104/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/620282104/small.jpg",
         "caption": "Teichhuhn – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 308466540",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY) · iNaturalist Beob. 340812069",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -12180,12 +12018,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520735379/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/520735379/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279615651/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/279615651/small.jpg",
         "caption": "Kranich – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Fyodor Pudovikov, some rights reserved (CC BY) · iNaturalist Beob. 289516241",
+        "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY) · iNaturalist Beob. 161752235",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -12332,12 +12170,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767478239/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767478239/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82054557/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/82054557/small.jpeg",
         "caption": "Kiebitz – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Phil James, some rights reserved (CC BY) · iNaturalist Beob. 416707940",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 51637192",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -12350,12 +12188,12 @@
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266862193/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/266862193/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545796431/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/545796431/small.jpg",
         "caption": "Kiebitz ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY) · iNaturalist Beob. 154447862",
+        "attribution": "(c) euqirneto, some rights reserved (CC BY) · iNaturalist Beob. 302839014",
         "sourceApi": "inaturalist"
       }
     },
@@ -12485,12 +12323,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703238295/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/703238295/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282093870/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/282093870/small.jpg",
         "caption": "Austernfischer – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 384185868",
+        "attribution": "(c) Teemu Kurppa, some rights reserved (CC BY) · iNaturalist Beob. 163115908",
         "sourceApi": "inaturalist"
       }
     },
@@ -12621,12 +12459,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137417487/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/137417487/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212545693/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/212545693/small.jpg",
         "caption": "Großer Brachvogel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Николай Гнездилов, some rights reserved (CC BY) · iNaturalist Beob. 83658429",
+        "attribution": "(c) Dave, some rights reserved (CC BY) · iNaturalist Beob. 125339557",
         "sourceApi": "inaturalist"
       }
     },
@@ -12758,12 +12596,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759176338/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/759176338/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423405705/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/423405705/small.jpeg",
         "caption": "Bekassine – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Caroline Quinn, some rights reserved (CC BY) · iNaturalist Beob. 412569365",
+        "attribution": "(c) Gabriele Vaudano, some rights reserved (CC BY) · iNaturalist Beob. 237878735",
         "sourceApi": "inaturalist"
       }
     },
@@ -13063,12 +12901,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300777790/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300777790/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675350279/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/675350279/small.jpg",
         "caption": "Lachmöwe – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Jan Vršovský, some rights reserved (CC BY-SA) · iNaturalist Beob. 173215151",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Diego González Dopico, some rights reserved (CC BY) · iNaturalist Beob. 369715830",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -13252,12 +13090,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325230292/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/325230292/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97052556/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97052556/small.jpg",
         "caption": "Silbermöwe – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY) · iNaturalist Beob. 186140597",
+        "attribution": "(c) raibums, some rights reserved (CC BY) · iNaturalist Beob. 60683366",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -13392,12 +13230,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72246887/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72246887/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668346243/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/668346243/small.jpg",
         "caption": "Flussseeschwalbe – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY) · iNaturalist Beob. 45560200",
+        "attribution": "(c) Fyodor Pudovikov, some rights reserved (CC BY) · iNaturalist Beob. 366037986",
         "sourceApi": "inaturalist"
       }
     },
@@ -13537,12 +13375,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81337658/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/81337658/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601229857/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601229857/small.jpg",
         "caption": "Weißstorch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 51202882",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY) · iNaturalist Beob. 331422707",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -13679,12 +13517,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762012988/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/762012988/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/526532130/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/526532130/small.jpg",
         "caption": "Schwarzstorch – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Diego González Dopico, some rights reserved (CC BY) · iNaturalist Beob. 413979926",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 292578766",
         "sourceApi": "inaturalist"
       }
     },
@@ -13839,12 +13677,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11241414/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11241414/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185566301/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185566301/small.jpeg",
         "caption": "Graureiher – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Ewgenij Belzmann, some rights reserved (CC BY-SA) · iNaturalist Beob. 8439053",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 110040450",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -14011,12 +13849,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142732/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33142732/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114168983/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114168983/small.jpeg",
         "caption": "Kormoran – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 21424499",
+        "attribution": "(c) rowan_m, some rights reserved (CC BY) · iNaturalist Beob. 70246533",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -14161,12 +13999,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287803518/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287803518/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667062846/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/667062846/small.jpg",
         "caption": "Ringeltaube – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Bin Aden, some rights reserved (CC BY) · iNaturalist Beob. 166209334",
+        "attribution": "(c) Nick Butcher, some rights reserved (CC BY) · iNaturalist Beob. 365362792",
         "sourceApi": "inaturalist"
       }
     },
@@ -14301,12 +14139,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26288024/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26288024/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614430450/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614430450/small.jpg",
         "caption": "Türkentaube – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 17318656",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY) · iNaturalist Beob. 337930388",
         "sourceApi": "inaturalist"
       }
     },
@@ -14429,12 +14267,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/514280672/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/514280672/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71200683/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71200683/small.jpeg",
         "caption": "Turteltaube – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Sheelagh Halsey, some rights reserved (CC BY) · iNaturalist Beob. 286093348",
+        "attribution": "(c) Gergely Nigg, some rights reserved (CC BY) · iNaturalist Beob. 44915224",
         "sourceApi": "inaturalist"
       }
     },
@@ -14571,21 +14409,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258491325/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258491325/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174817493/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174817493/small.jpg",
         "caption": "Rebhuhn – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY) · iNaturalist Beob. 149960804",
+        "attribution": "(c) Сергей Неклюдов, some rights reserved (CC BY) · iNaturalist Beob. 104342199",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258491325/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258491325/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697457490/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/697457490/small.jpg",
         "caption": "Rebhuhn ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY) · iNaturalist Beob. 149960804",
+        "attribution": "(c) Dietmar K. L. Moser, some rights reserved (CC BY) · iNaturalist Beob. 381189677",
         "sourceApi": "inaturalist"
       }
     },
@@ -14723,30 +14561,21 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628550059/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628550059/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62692356/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62692356/small.jpg",
         "caption": "Fasan – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 344940928",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628550059/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628550059/small.jpg",
-        "caption": "Fasan ♂",
-        "sexOrStage": "male",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 344940928",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 39509809",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229746249/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/229746249/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122449142/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/122449142/small.jpg",
         "caption": "Fasan ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Marius K., some rights reserved (CC BY) · iNaturalist Beob. 134754766",
+        "attribution": "(c) Donald Davesne, some rights reserved (CC BY) · iNaturalist Beob. 74887864",
         "sourceApi": "inaturalist"
       }
     },
@@ -14894,30 +14723,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118792322/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118792322/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738906486/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738906486/small.jpg",
         "caption": "Kuckuck – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) melinach, some rights reserved (CC BY-SA) · iNaturalist Beob. 72816882",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 402501055",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127387731/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127387731/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686416748/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686416748/small.jpg",
         "caption": "Kuckuck ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Марат Адиев, some rights reserved (CC BY) · iNaturalist Beob. 77871367",
+        "attribution": "(c) euqirneto, some rights reserved (CC BY) · iNaturalist Beob. 375473110",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306034873/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306034873/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305431856/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/305431856/small.jpeg",
         "caption": "Kuckuck ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Cole Wolf, some rights reserved (CC BY) · iNaturalist Beob. 176055070",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved · iNaturalist Beob. 175731954",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -15063,30 +14892,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172045716/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172045716/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347327856/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347327856/small.jpg",
         "caption": "Eisvogel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY) · iNaturalist Beob. 102866230",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 197233516",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327761356/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327761356/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163772236/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163772236/small.jpg",
         "caption": "Eisvogel ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 187423620",
+        "attribution": "(c) Alexis Lours, some rights reserved (CC BY) · iNaturalist Beob. 98375354",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559282465/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/559282465/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319013669/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/319013669/small.jpg",
         "caption": "Eisvogel ♀",
         "sexOrStage": "female",
         "license": "CC BY 4.0",
-        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 309903315",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 182911525",
         "sourceApi": "inaturalist"
       }
     },
@@ -15210,12 +15039,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395996714/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/395996714/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282703050/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/282703050/small.jpg",
         "caption": "Mauersegler – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Justin Bull, some rights reserved (CC BY) · iNaturalist Beob. 223486353",
+        "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY) · iNaturalist Beob. 163450373",
         "sourceApi": "inaturalist"
       }
     },
@@ -15337,12 +15166,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705422366/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/705422366/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270783620/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270783620/small.jpg",
         "caption": "Wiedehopf – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 385375979",
+        "attribution": "(c) SteveM4560, some rights reserved (CC BY) · iNaturalist Beob. 156586231",
         "sourceApi": "inaturalist"
       }
     },

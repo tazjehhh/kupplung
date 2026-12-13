@@ -1,50 +1,47 @@
 import type { Species } from "./types.ts";
+import { normalize } from "./format.ts";
+import { levenshtein } from "./quiz.ts";
 
-/** Vergleichsform: klein, Umlaute ausgeschrieben, ohne Leer-/Satzzeichen ("Grüner Knollenblätterpilz" → "gruenerknollenblaetterpilz"). */
-export const norm = (t: string) => t.toLowerCase().trim()
-  .replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
-  .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z]/g, "");
-
-function lev(a: string, b: string, max: number): number {
-  if (Math.abs(a.length - b.length) > max) return max + 1;
-  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
-  for (let i = 1; i <= a.length; i++) {
-    const cur = [i]; let rowMin = i;
-    for (let j = 1; j <= b.length; j++) {
-      const v = Math.min(prev[j]! + 1, cur[j - 1]! + 1, prev[j - 1]! + (a[i - 1] === b[j - 1] ? 0 : 1));
-      cur[j] = v; rowMin = Math.min(rowMin, v);
-    }
-    if (rowMin > max) return max + 1;
-    prev = cur;
-  }
-  return prev[b.length]!;
-}
+/** Vergleichsform: wie normalize, aber Umlaute ausgeschrieben und ohne Leerzeichen ("Grüner Knollenblätterpilz" → "gruenerknollenblaetterpilz"). */
+export const norm = (t: string) =>
+  normalize(t.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue")).replace(/[^a-z]/g, "");
 
 /** Erlaubte Tippfehler je nach Länge: kurze Namen exakt, lange großzügiger. */
 const tolerance = (n: number) => (n < 5 ? 0 : n < 10 ? 1 : 2);
 
-const namesOf = (s: Species) => [s.names.german, ...(s.names.germanAliases ?? []), s.names.scientific, ...(s.names.synonyms ?? [])].map(norm).filter(Boolean);
+const NAMES = new WeakMap<Species, string[]>();
+const namesOf = (s: Species) => {
+  let n = NAMES.get(s);
+  if (!n) NAMES.set(s, (n = [s.names.german, ...(s.names.germanAliases ?? []), s.names.scientific, ...(s.names.synonyms ?? [])].map(norm).filter(Boolean)));
+  return n;
+};
 
-/** Abstand der Eingabe zum nächstliegenden Namen der Art, oder undefined, wenn außerhalb der Toleranz. */
-export function nameDistance(input: string, s: Species): number | undefined {
-  const x = norm(input); if (!x) return undefined;
+/** Abstand der (normalisierten) Eingabe zum nächstliegenden Namen der Art, oder undefined, wenn außerhalb der Toleranz. */
+function distance(x: string, s: Species): number | undefined {
   let best: number | undefined;
   for (const n of namesOf(s)) {
-    const d = lev(x, n, tolerance(n.length));
-    if (d <= tolerance(n.length) && (best === undefined || d < best)) best = d;
+    const tol = tolerance(n.length);
+    if (Math.abs(x.length - n.length) > tol) continue;
+    const d = x === n ? 0 : levenshtein(x, n);
+    if (d <= tol && (best === undefined || d < best)) best = d;
   }
   return best;
 }
 
-/** Ordnet eine getippte Antwort einer Art zu: erst die gesuchte, sonst die nächstliegende andere (für den Doppelgänger-Hinweis). */
+/**
+ * Ordnet eine getippte Antwort einer Art zu. Richtig ist sie, wenn sie (bis auf Tippfehler) die gesuchte Art nennt –
+ * außer sie nennt exakt eine andere Art. Sonst wird die nächstliegende Art geliefert (für den Doppelgänger-Hinweis).
+ */
 export function matchTyped(input: string, target: Species, all: Species[]): { correct: boolean; species?: Species; exact: boolean } {
-  const d = nameDistance(input, target);
-  if (d === 0) return { correct: true, species: target, exact: true };
-  // Ein exakt getippter Name einer anderen Art zählt nicht als Tippfehler der gesuchten.
-  const other = all.find((s) => s.id !== target.id && nameDistance(input, s) === 0);
-  if (other) return { correct: false, species: other, exact: true };
-  if (d !== undefined) return { correct: true, species: target, exact: false };
-  let best: { s: Species; d: number } | undefined;
-  for (const s of all) { const e = nameDistance(input, s); if (e !== undefined && (!best || e < best.d)) best = { s, d: e }; if (best?.d === 0) break; }
-  return { correct: false, species: best?.s, exact: best?.d === 0 };
+  const x = norm(input); if (!x) return { correct: false, exact: false };
+  const d = distance(x, target);
+  let other: { s: Species; d: number } | undefined;
+  for (const s of all) {
+    if (s.id === target.id) continue;
+    const e = distance(x, s);
+    if (e !== undefined && (!other || e < other.d)) other = { s, d: e };
+    if (other?.d === 0) break;
+  }
+  if (d !== undefined && (d === 0 || other?.d !== 0)) return { correct: true, species: target, exact: d === 0 };
+  return { correct: false, species: other?.s, exact: other?.d === 0 };
 }

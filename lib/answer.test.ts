@@ -23,6 +23,12 @@ describe("getippte Antworten", () => {
     expect(r.correct).toBe(false);
     expect(r.species?.names.german).toBe("Gallenröhrling");
   });
+  it("Umlaute ausgeschrieben, Binomen mit Tippfehler", () => {
+    const s = by("Mönchsgrasmücke");
+    expect(matchTyped("monchsgrasmuecke", s, ALL_SPECIES).correct).toBe(true);
+    expect(matchTyped("sylvia atricapila", s, ALL_SPECIES).correct).toBe(true);
+    expect(matchTyped("Amsel", s, ALL_SPECIES).correct).toBe(false);
+  });
   it("Unsinn bleibt falsch", () => {
     expect(matchTyped("xyz", by("Steinpilz"), ALL_SPECIES)).toMatchObject({ correct: false, species: undefined });
   });

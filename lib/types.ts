@@ -33,6 +33,10 @@ export interface Species {
       stageType?: "larva_pupa" | "tadpole_spawn" | "juvenile_plumage" | "nymph" | "ammocoete" | "seedling_winter" | "juvenile_coat" | "polyp_medusa";
       stages: Stage[] };
     confusionSpecies: Array<{ speciesId?: string; speciesName: string; distinctionCriteria: string }>;
+    /** Sicher mit bloßem Auge bestimmbar bis … (fehlt = Art). Bei "genus"/"family" fragt das Quiz nur diese Stufe ab. */
+    fieldId?: { level: "species" | "genus" | "family"; note: string };
+    /** Merkmale, die nur mit Lupe/Binokular/Präparat sichtbar sind – getrennt von keyDiagnosticTraits (bloßes Auge). */
+    loupeTraits?: string[];
     taxonSpecificData?: {
       floralFormula?: string; ellenbergIndicators?: { L?: number; T?: number; F?: number; R?: number; N?: number };
       toxicity?: "none" | "mild" | "toxic" | "deadly"; dentalFormula?: string; tracksAndSigns?: string;

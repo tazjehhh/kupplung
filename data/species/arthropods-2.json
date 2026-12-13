@@ -83,6 +83,10 @@
           "distinctionCriteria": "Mittlere Wespe (Dolichovespula media) hat einen schwarzen, gelb gezeichneten Thorax, die Hornisse einen rotbraun gezeichneten."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rotbraun-gelbe Färbung und Größe unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -200,7 +204,6 @@
       "summary": "Häufigste Kurzkopfwespe, oft an Kuchentafeln. Nester meist unterirdisch oder in dunklen Hohlräumen.",
       "keyDiagnosticTraits": [
         "Kopfschild (Clypeus) mit ankerförmigem schwarzem Strich",
-        "Wangenraum kurz (Kurzkopfwespe)",
         "Hinterleib schwarz-gelb gebändert",
         "Nestpapier aus morschem Holz, beige"
       ],
@@ -253,6 +256,13 @@
           "speciesName": "Deutsche Wespe",
           "distinctionCriteria": "Deutsche Wespe (Vespula germanica) hat auf dem Kopfschild 1–3 schwarze Punkte, die Gemeine Wespe einen ankerförmigen Strich."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Ankerzeichnung im Gesicht bei Nahsicht oder Foto erkennbar"
+      },
+      "loupeTraits": [
+        "Wangenraum kurz (Kurzkopfwespe)"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -362,7 +372,6 @@
       "summary": "Sehr häufige Kurzkopfwespe, Zwillingsart der Gemeinen Wespe. Nestpapier grau, aus verwittertem Holz.",
       "keyDiagnosticTraits": [
         "Kopfschild mit 1–3 isolierten schwarzen Punkten",
-        "Wangenraum kurz",
         "Nestpapier grau",
         "Hinterleib mit schwarzen Punkten in den gelben Binden"
       ],
@@ -415,6 +424,13 @@
           "speciesName": "Gemeine Wespe",
           "distinctionCriteria": "Gemeine Wespe (Vespula vulgaris) hat einen ankerförmigen Clypeusstrich und beiges Nestpapier, die Deutsche Wespe Punkte und graues Papier."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Isolierte schwarze Punkte im Gesicht bei Nahsicht oder Foto erkennbar"
+      },
+      "loupeTraits": [
+        "Wangenraum kurz"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -578,6 +594,10 @@
           "distinctionCriteria": "Gemeine Wespe (Vespula vulgaris) hat einen abrupt abgestutzten Hinterleibsansatz und baut umhüllte Nester; die Feldwespe ist spindelförmig mit offener Wabe."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Spindelförmige Taille, orange Fühlerspitzen und offenes Nest"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -694,8 +714,7 @@
       "keyDiagnosticTraits": [
         "Kopf und Thorax rotbraun, Hinterleib schwarz",
         "großer Nesthügel aus Nadelstreu",
-        "Stielchen mit einer Schuppe (Petiolus)",
-        "Pronotum mit schwacher Behaarung"
+        "Stielchen mit einer Schuppe (Petiolus)"
       ],
       "measurements": {
         "lengthCm": [
@@ -746,6 +765,13 @@
           "speciesName": "Kahlrückige Waldameise",
           "distinctionCriteria": "Kahlrückige Waldameise (Formica polyctena) hat ein fast unbehaartes Pronotum, F. rufa einige abstehende Haare; Trennung nur mit Lupe."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Rufa-Gruppe (rufa/polyctena/pratensis/lugubris) nur über Behaarung von Stirn und Pronotum (Lupe) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Pronotum mit schwacher Behaarung"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -837,7 +863,6 @@
       "keyDiagnosticTraits": [
         "dunkelbraun bis schwarz, 3–5 mm (Arbeiterin)",
         "Stielchen einknotig mit Schuppe",
-        "Fühlerschaft mit abstehenden Haaren",
         "kein Stachel"
       ],
       "measurements": {
@@ -889,6 +914,13 @@
           "speciesName": "Rotgelbe Knotenameise",
           "distinctionCriteria": "Rotgelbe Knotenameise (Myrmica rubra) ist rotbraun mit zweiknotigem Stielchen und Stachel, die Wegameise schwarz mit einer Schuppe."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Lasius niger/platythorax/alienus nur über Fühlerschaft- und Schienenbehaarung (Lupe) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Fühlerschaft mit abstehenden Haaren"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -973,7 +1005,7 @@
       "synonyms": [
         "Camponotus ligniperda"
       ],
-      "scientific": "Camponotus ligniperdus",
+      "scientific": "Camponotus ligniperda",
       "authorYear": "(Latreille, 1802)",
       "english": "Carpenter Ant"
     },
@@ -986,7 +1018,7 @@
       "order": "Hymenoptera",
       "family": "Formicidae",
       "genus": "Camponotus",
-      "species": "ligniperdus"
+      "species": "ligniperda"
     },
     "identification": {
       "summary": "Größte heimische Ameise; nistet in Baumstümpfen und totem Holz, das sie ausnagt.",
@@ -1050,6 +1082,10 @@
           "distinctionCriteria": "C. herculeanus hat einen matten Hinterleib, C. ligniperda einen glänzenden."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Camponotus ligniperdus/herculeanus nur über Behaarung und Färbung mit Lupe sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -1188,6 +1224,10 @@
           "distinctionCriteria": "Wegwespen (Pompilidae) haben keinen langen Stiel und tragen Spinnen, die Sandwespe Raupen."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Ammophila sabulosa/pubescens nur über Behaarung und Kopfmerkmale (Lupe) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1344,6 +1384,10 @@
           "distinctionCriteria": "Riesenholzwespe (Urocerus gigas) ist schwarz-gelb ohne Taille und hat einen kurzen Legebohrer, Rhyssa eine Wespentaille und einen sehr langen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Sehr großer Legebohrer und weiße Flecken; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1504,6 +1548,10 @@
           "distinctionCriteria": "Spitzenfleck (Libellula fulva) hat dunkle Flecken an den Flügelspitzen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Breiter, flacher Hinterleib und dunkle Flügelbasen"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1652,6 +1700,10 @@
           "distinctionCriteria": "Plattbauch (Libellula depressa) hat keine Nodusflecken und einen viel breiteren Hinterleib."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dunkle Nodusflecken auf allen vier Flügeln"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1793,6 +1845,10 @@
           "distinctionCriteria": "Kleiner Blaupfeil (O. coerulescens) hat gelbes Pterostigma."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Blaubereifter Hinterleib mit schwarzer Spitze"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1896,9 +1952,9 @@
     "identification": {
       "summary": "Häufige Heidelibelle, bis in den November fliegend. Männchen orangerot, Beine mit gelbem Längsstreif.",
       "keyDiagnosticTraits": [
-        "Beine schwarz mit gelbem Längsstreifen",
         "Thoraxseiten mit gelben Feldern",
-        "Stirn oben ohne schwarzen Rand an den Seiten"
+        "♂ Hinterleib ocker bis rötlich, ♀ gelbbraun",
+        "Flugzeit bis in den November"
       ],
       "measurements": {
         "lengthCm": [
@@ -1951,6 +2007,14 @@
           "speciesName": "Gemeine Heidelibelle",
           "distinctionCriteria": "S. vulgatum hat einen schwarzen Strich, der seitlich an den Augen herabläuft."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Sympetrum striolatum/vulgatum/fonscolombii nur über Beinzeichnung und Stirnmerkmale (Lupe/Foto) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Beine schwarz mit gelbem Längsstreifen",
+        "Stirn oben ohne schwarzen Rand an den Seiten"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -2109,6 +2173,10 @@
           "distinctionCriteria": "Große Heidelibelle (S. striolatum) hat gelb gestreifte Beine."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ blutrot mit ganz schwarzen Beinen"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2266,6 +2334,10 @@
           "distinctionCriteria": "Große Königslibelle (Anax imperator) hat einen durchgehend blauen Hinterleib mit schwarzem Rückenstrich."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große Mosaikjungfer mit grünen Thoraxstreifen; im Foto bestimmbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2422,6 +2494,10 @@
           "distinctionCriteria": "Mosaikjungfer (Aeshna cyanea) hat gefleckten Hinterleib und gestreiften Thorax."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große grüne Libelle mit blauem Hinterleib; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2575,6 +2651,10 @@
           "distinctionCriteria": "Gestreifte Quelljungfer (C. bidentata) hat ein schwarzes Hinterhauptsdreieck, C. boltonii ein gelbes."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarz-gelb geringelt, große Art; im Foto bestimmbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2727,6 +2807,10 @@
           "distinctionCriteria": "Quelljungfer (Cordulegaster boltonii) ist größer, Augen berühren sich."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Keulig verbreitertes Hinterleibsende, weit getrennte Augen"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2880,6 +2964,10 @@
           "distinctionCriteria": "Blauflügel-Prachtlibelle (C. virgo) hat beim ♂ fast vollständig dunkle Flügel."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ mit dunkler Flügelbinde; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3033,6 +3121,10 @@
           "distinctionCriteria": "C. splendens hat nur eine Binde."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ Flügel fast ganz dunkel; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3183,6 +3275,10 @@
           "distinctionCriteria": "Ischnura pumilio hat das Blau auf Segment 9 statt 8."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ Segment 8 blau, im Foto erkennbar; Verwechslung mit Kleiner Pechlibelle möglich"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3343,6 +3439,10 @@
           "distinctionCriteria": "Enallagma cyathigerum hat einen pilzförmigen Fleck und nur einen Antehumeralstreif ohne Schulterstrich."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "S2-Zeichnung als Hufeisen im Nahfokus-Fernglas oder Foto erkennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3496,6 +3596,10 @@
           "distinctionCriteria": "L. dryas hat beim ♂ andere Hinterleibsanhänge (Innenzangen gebogen)."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Lestes sponsa/dryas/virens nur über Thoraxzeichnung, Pterostigma und Hinterleibsanhänge (Lupe/Foto) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3649,6 +3753,10 @@
           "distinctionCriteria": "Azurjungfer (Coenagrion puella) hat keine verbreiterten Schienen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weiß verbreiterte Schienen unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3804,6 +3912,10 @@
           "distinctionCriteria": "Zwitscherschrecke (T. cantans) hat Flügel, die die Legeröhre nicht überragen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große grüne Laubheuschrecke; Trennung von T. cantans über Flügel und Gesang"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -3969,6 +4081,10 @@
           "distinctionCriteria": "Roesels Beißschrecke hat einen hellen Rand des Halsschilds."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelbe Unterseite und Flügelstummel"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4129,6 +4245,10 @@
           "distinctionCriteria": "Strauchschrecke hat keinen hellen Halsschildrand und eine gelbe Unterseite."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Helle Halsschildumrandung, im Feld bestimmbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -4290,6 +4410,10 @@
           "distinctionCriteria": "Eichenschrecke (Meconema thalassinum) ist voll geflügelt und nicht punktiert."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarz punktierte kleine Laubheuschrecke"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -4450,6 +4574,10 @@
           "distinctionCriteria": "Zartschrecke ist stummelflügelig und punktiert."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Voll geflügelt, grün mit gelbem Rückenstreif"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -4611,6 +4739,10 @@
           "distinctionCriteria": "Heupferd (Tettigonia viridissima) ist schlanker, ungefleckt und hat keinen Halsschildkiel."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Massig mit Fleckung auf den Flügeln"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -4773,6 +4905,10 @@
           "distinctionCriteria": "Maulwurfsgrille hat Grabschaufeln an den Vorderbeinen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarze Grille mit gelber Flügelbasis"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4932,6 +5068,10 @@
           "distinctionCriteria": "Feldgrille ist schwarz ohne Grabbeine."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schaufelartige Vorderbeine; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -5076,6 +5216,10 @@
           "distinctionCriteria": "C. brunneus hat schmalere Vorderflügel und singt kurze Einzellaute."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Chorthippus biguttulus/brunneus/mollis nur über Gesang oder Lupenmerkmale (Vorderflügel, Stridulationsleiste) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5237,6 +5381,10 @@
           "distinctionCriteria": "C. biguttulus hat geknickte Seitenkiele."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Parallele Halsschildkiele, ♀ mit stark verkürzten Flügeln"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5397,6 +5545,10 @@
           "distinctionCriteria": "Psophus stridulus hat rote Hinterflügel."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Hinterflügel blau mit schwarzer Binde"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5558,6 +5710,10 @@
           "distinctionCriteria": "Gemeiner Grashüpfer hat keine rot-gelben Beine."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rote Hinterschenkel unterseits, auffällige Art"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5666,7 +5822,6 @@
       "summary": "Kosmopolitische Fliege menschlicher Siedlungen; Larven in Mist und Abfällen.",
       "keyDiagnosticTraits": [
         "Thorax grau mit vier dunklen Längsstreifen",
-        "Flügelader M1 knickt scharf nach vorn",
         "Hinterleib gelblich an den Seiten"
       ],
       "measurements": {
@@ -5719,6 +5874,13 @@
           "speciesName": "Kleine Stubenfliege",
           "distinctionCriteria": "Fannia canicularis ist schlanker und hat eine gerade Flügelader M1."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Musca domestica von M. autumnalis und ähnlichen Fliegen nur über Hinterleibszeichnung, Augenabstand und Aderung (Lupe) sicher"
+      },
+      "loupeTraits": [
+        "Flügelader M1 knickt scharf nach vorn"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -5831,7 +5993,6 @@
       "summary": "Metallisch blaue Fliege, legt Eier an Aas; forensisch bedeutsam.",
       "keyDiagnosticTraits": [
         "Hinterleib metallisch blau",
-        "Wangen orangerot",
         "Thorax grau bestäubt"
       ],
       "measurements": {
@@ -5881,6 +6042,13 @@
           "speciesName": "Goldfliege",
           "distinctionCriteria": "Lucilia sericata ist metallisch grün."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Calliphora vicina/vomitoria/loewi nur über Wangenfarbe und Behaarung (Lupe) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Wangen orangerot"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -5975,8 +6143,7 @@
       "summary": "Metallisch grüngoldene Fliege an Aas und Kot; Larven werden in der Madentherapie genutzt.",
       "keyDiagnosticTraits": [
         "metallisch grün glänzend",
-        "Beine schwarz",
-        "Fühlerborste gefiedert"
+        "Beine schwarz"
       ],
       "measurements": {
         "lengthCm": [
@@ -6020,6 +6187,13 @@
           "speciesName": "Lucilia caesar",
           "distinctionCriteria": "L. caesar ist nur mikroskopisch an Borsten des Thorax unterscheidbar."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Lucilia sericata/caesar/illustris nur über Borsten und Kopfmerkmale (Lupe/Binokular) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Fühlerborste gefiedert"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -6108,8 +6282,7 @@
       "summary": "Große Schnake mit sehr langen Beinen; sticht nicht. Larven (Tipula-Larven) fressen Wurzeln.",
       "keyDiagnosticTraits": [
         "Beine extrem lang, brechen leicht ab",
-        "Schwingkölbchen deutlich",
-        "Fühler 13-gliedrig (♂)"
+        "Schwingkölbchen deutlich"
       ],
       "measurements": {
         "lengthCm": [
@@ -6161,6 +6334,13 @@
           "speciesName": "Wiesenschnake",
           "distinctionCriteria": "Tipula paludosa hat beim ♀ kürzere Flügel als der Hinterleib."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Tipula oleracea/paludosa nur über Genitalien und Flügelzeichnung (Lupe/Binokular) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Fühler 13-gliedrig (♂)"
       ],
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
@@ -6320,6 +6500,10 @@
           "distinctionCriteria": "Anopheles hält den Körper schräg zur Unterlage und hat gefleckte Flügel."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Culex pipiens/torrentium nur über Genitalpräparat bei ♂ sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -6485,6 +6669,10 @@
           "distinctionCriteria": "Haematopota pluvialis ist kleiner und hat gefleckte Flügel."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Tabanus bovinus/sudeticus/bromius nur über Augenbänder, Fühler und Hinterleibszeichnung (Lupe) sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6629,6 +6817,10 @@
           "distinctionCriteria": "Hummeln haben vier Flügel und keinen starren Rüssel."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dichter brauner Pelz und langer Rüssel"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6730,7 +6922,6 @@
       "summary": "Häufigste Schwebfliege; Larven fressen Blattläuse. Zieht in großer Zahl.",
       "keyDiagnosticTraits": [
         "Hinterleib orange mit doppelten schwarzen Binden",
-        "Flügel mit Spurader (Vena spuria, Familienmerkmal der Schwebfliegen)",
         "steht in der Luft"
       ],
       "measurements": {
@@ -6783,6 +6974,13 @@
           "speciesName": "Gemeine Wespe",
           "distinctionCriteria": "Wespen haben vier Flügel und Wespentaille."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Orange Hinterleib mit doppelten Binden; unverwechselbar"
+      },
+      "loupeTraits": [
+        "Flügel mit Spurader (Vena spuria, Familienmerkmal der Schwebfliegen)"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -6903,7 +7101,6 @@
       "summary": "Honigbienen-Nachahmerin; Larve ist die Rattenschwanzlarve in fauligem Wasser.",
       "keyDiagnosticTraits": [
         "breiter, dunkler Gesichtsstreif",
-        "Augen mit zwei Haarbinden",
         "Hinterschienen verdickt"
       ],
       "measurements": {
@@ -6955,6 +7152,13 @@
           "speciesName": "Honigbiene",
           "distinctionCriteria": "Honigbiene hat vier Flügel und gekniete Fühler."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Verwechslung mit E. pertinax nur über Vordertarsenfarbe im Foto"
+      },
+      "loupeTraits": [
+        "Augen mit zwei Haarbinden"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -7075,8 +7279,7 @@
       "summary": "Größte heimische Schwebfliege, hornissenähnlich. Larven leben in Wespennestern.",
       "keyDiagnosticTraits": [
         "Hinterleib gelb mit braunen Binden",
-        "Thorax rotbraun",
-        "Fühlerborste gefiedert"
+        "Thorax rotbraun"
       ],
       "measurements": {
         "lengthCm": [
@@ -7128,6 +7331,13 @@
           "speciesName": "Hornisse",
           "distinctionCriteria": "Hornisse hat vier Flügel und Wespentaille."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große gelb-braune Schwebfliege; auffällig"
+      },
+      "loupeTraits": [
+        "Fühlerborste gefiedert"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -7283,6 +7493,10 @@
           "distinctionCriteria": "Stubenfliege ist grau mit Thoraxstreifen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Goldgelber Pelz des ♂; auffällig"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7430,6 +7644,10 @@
           "distinctionCriteria": "Ritterwanze (Lygaeus) hat eine vollständige Membran."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rot-schwarze Wanze; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7557,6 +7775,10 @@
           "distinctionCriteria": "Feuerwanze hat Flecken statt Streifen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rot-schwarz gestreift; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7680,6 +7902,10 @@
           "distinctionCriteria": "Nezara viridula hat drei helle Punkte am Schildchenvorderrand."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Palomena prasina/viridissima nur über Pronotumrand, Connexivum und Genital (Lupe/Binokular) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7810,6 +8036,10 @@
           "distinctionCriteria": "Hydrometra hat einen stabförmigen Körper."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Gerris lacustris/argentatus/thoracicus nur über Hinterleibsende und Konnexivum (Lupe) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7937,6 +8167,10 @@
           "distinctionCriteria": "Corixidae schwimmen mit dem Rücken nach oben."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Notonecta glauca/maculata/obliqua nur über Hemielytrenzeichnung, Augenabstand und Bauchkiel (Lupe) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8067,6 +8301,10 @@
           "distinctionCriteria": "Ranatra linearis ist stabförmig."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Atemrohr und Fangbeine unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8198,6 +8436,10 @@
           "distinctionCriteria": "Philaenus spumarius ist braun gemustert."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarz mit roten Flecken; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8320,6 +8562,10 @@
           "distinctionCriteria": "Blutzikade ist schwarz-rot."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Adulte Aphrophoridae (Philaenus/Aphrophora/Neophilaenus) 5–7 mm: Gattung nur über Kopfform und Aderung (Lupe); Larvenschaum nur als Hinweis"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8451,6 +8697,10 @@
           "distinctionCriteria": "C. perla ist blaugrün mit schwarzer Zeichnung."
         }
       ],
+      "fieldId": {
+        "level": "family",
+        "note": "Chrysopidae: Gattung und Art (C. carnea-Komplex) nur über Gesang, Genital und Kopfzeichnung (Lupe/Binokular)"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -8589,6 +8839,10 @@
           "distinctionCriteria": "Ephemera vulgata ist sehr ähnlich; eine sichere Trennung gelingt nur anhand der Zeichnung von Hinterleib und Flügeln unter der Lupe."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Ephemera danica/vulgata nur über Hinterleibszeichnung und Genital (Lupe/Binokular) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -8671,7 +8925,6 @@
     "identification": {
       "summary": "Größte heimische Köcherfliege; Larven bauen Köcher aus spiralig angeordneten Pflanzenstücken.",
       "keyDiagnosticTraits": [
-        "Flügel behaart",
         "Flügel graubraun mit dunklem Längsstreif",
         "Fühler lang"
       ],
@@ -8717,6 +8970,13 @@
           "speciesName": "Schmetterlinge",
           "distinctionCriteria": "Schmetterlinge haben Schuppen statt Haaren."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Phryganea grandis/bipunctata nur über Genital und Flügelzeichnung (Lupe) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Flügel behaart"
       ],
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
@@ -8846,6 +9106,10 @@
           "distinctionCriteria": "Eintagsfliegen haben drei Schwanzfäden."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Perla marginata/grandis/burmeisteriana nur über Kopfzeichnung und Genital (Binokular) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8964,10 +9228,14 @@
           "distinctionCriteria": "Araneus quadratus ist größer und kugelig (♀ bis 2 cm), gelbgrün bis rötlich mit vier hellen Punkten im Viereck und lebt in Wiesen und Hochstauden, nicht an Gebäuden und Hecken."
         },
         {
-          "speciesName": "Kürbisspinne",
+          "speciesName": "Marmorierte Kreuzspinne",
           "distinctionCriteria": "Araneus marmoreus hat einen orange- bis gelb-marmorierten Hinterleib ohne Kreuzzeichnung und sitzt meist in einem Blattversteck neben dem Netz."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weißes Fleckenkreuz und Radnetz; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -9105,6 +9373,10 @@
           "distinctionCriteria": "Gartenkreuzspinne (Araneus diadematus) ist braun mit weißem Fleckenkreuz auf dem rundlichen Hinterleib und baut kein Zickzack-Band."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Quergebänderter Hinterleib; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -9241,6 +9513,10 @@
           "distinctionCriteria": "Dolomedes fimbriatus ist größer (♀ bis 2,2 cm), hat ein helles Seitenband am Körper und lebt an Moorgewässern."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Heller Mittelstreifen und Eikokon in den Kieferklauen"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -9346,7 +9622,6 @@
       "keyDiagnosticTraits": [
         "Körper 10–18 mm, Beinspannweite bis über 7 cm; Beine lang, behaart und dunkel geringelt",
         "Vorderkörper hellbraun mit dunklem Muster, Hinterleib graubraun mit hellen Winkelflecken",
-        "Hinterspinnwarzen deutlich verlängert (charakteristisch für Trichterspinnen)",
         "Flaches Deckengespinst mit Trichter als Wohnröhre, ohne Klebfäden"
       ],
       "measurements": {
@@ -9379,6 +9654,13 @@
           "speciesName": "Riesen-Winkelspinne",
           "distinctionCriteria": "Eratigena duellica ist sehr ähnlich, meist etwas größer; eine sichere Trennung gelingt nur über die Geschlechtsorgane (Epigyne bzw. Taster)."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Eratigena atrica und E. duellica nur über Epigyne bzw. Taster sicher trennbar; Gattung an Größe, Bänderung und Hausfund erkennbar."
+      },
+      "loupeTraits": [
+        "Hinterspinnwarzen deutlich verlängert (charakteristisch für Trichterspinnen)"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -9523,6 +9805,10 @@
           "distinctionCriteria": "Weberknechte (Opiliones) haben einen ungegliederten Körper ohne Taille, nur zwei Augen auf einem Augenhügel, keine Spinnwarzen und bauen kein Netz; die Zitterspinne hat eine deutliche Taille und ein Netz."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Extrem dünne Beine, Zitterverhalten, typische Haltung"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -9664,6 +9950,10 @@
           "distinctionCriteria": "Xysticus-Arten (Krabbenspinnen) sind graubraun mit Blattmuster auf dem Hinterleib, wechseln die Farbe nicht und jagen am Boden und in der Streu."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weißer/gelber Hinterleib und krabbenartige Beine"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -9797,6 +10087,10 @@
           "distinctionCriteria": "Zitterspinne (Pholcus phalangioides) hat eine deutliche Taille zwischen Vorder- und Hinterkörper, mehrere Augen und baut ein lockeres Netz; der Weberknecht hat einen ungegliederten Körper und zwei Augen."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Phalangium/Opilio-Arten nur über Augenhügel, Palpen und Genital (Lupe/Binokular) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -9901,9 +10195,7 @@
       "summary": "Häufigste Zecke Mitteleuropas. Sie lauert in Gräsern und Sträuchern bis etwa 1,5 m Höhe und überträgt Borreliose (Lyme-Borreliose) und FSME-Viren. Für die Entwicklung braucht sie in jedem Stadium (Larve, Nymphe, Adulttier) eine mehrtägige Blutmahlzeit.",
       "keyDiagnosticTraits": [
         "Augenlos, Körper oval und abgeflacht; ♀ nüchtern 3–4 mm, vollgesogen bis ca. 11 mm und grau",
-        "Rückenschild (Scutum) dunkelbraun: beim ♂ ganzer Rücken, beim ♀ nur das vordere Drittel",
-        "Mundwerkzeuge (Taster, Hypostom) von oben vorn sichtbar",
-        "Larven 6 Beine (0,5–1 mm), Nymphen und Adulte 8 Beine"
+        "Rückenschild (Scutum) dunkelbraun: beim ♂ ganzer Rücken, beim ♀ nur das vordere Drittel"
       ],
       "measurements": {
         "lengthCm": [
@@ -9954,6 +10246,14 @@
           "speciesName": "Auwaldzecke",
           "distinctionCriteria": "Dermacentor reticulatus ist größer, hat ein marmoriert weiß-braunes Schild und breitere Mundwerkzeuge und ist schon bei niedrigen Temperaturen im Frühjahr und Herbst aktiv."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Ixodes ricinus/hexagonus/inopinatus nur über Palpen, Coxen und Ventralschild (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Mundwerkzeuge (Taster, Hypostom) von oben vorn sichtbar",
+        "Larven 6 Beine (0,5–1 mm), Nymphen und Adulte 8 Beine"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -10074,7 +10374,6 @@
       "summary": "Häufigste Landassel in Gebäuden und Gärten, graubraun mit raugekörnter Oberfläche. Asseln sind Krebstiere (Isopoda), die an Land leben; die Kellerassel kann sich nicht einrollen, sondern flüchtet.",
       "keyDiagnosticTraits": [
         "Körper länglich-oval, 10–17 mm, grau bis schiefergrau, Oberseite deutlich gekörnt (rau)",
-        "Fühlergeißel nur 2-gliedrig",
         "Rollt sich nicht zur Kugel ein; ein Paar Uropoden („Schwanzanhänge“) ragt am Hinterende hervor",
         "Hinterleib (Pleon) setzt sich schmaler vom Rumpf ab"
       ],
@@ -10102,6 +10401,13 @@
           "speciesName": "Gemeine Rollassel",
           "distinctionCriteria": "Armadillidium vulgare rollt sich vollständig zur Kugel ein, ist stärker gewölbt und glatter; die Kellerassel rollt sich nicht ein."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Porcellio scaber/spinicornis/dilatatus nur über Fühlergeißel und Körperskulptur (Lupe) sicher"
+      },
+      "loupeTraits": [
+        "Fühlergeißel nur 2-gliedrig"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -10196,7 +10502,6 @@
       "keyDiagnosticTraits": [
         "Körper flach-oval, 12–18 mm, glatte, glänzende Oberseite",
         "Graubraun bis schwärzlich-grau mit hell gelblichen Flecken",
-        "Fühlergeißel 3-gliedrig (bei der Kellerassel nur 2-gliedrig)",
         "Rollt sich nicht ein; Körperumriss vom Rumpf zum Hinterleib fast ohne Absatz"
       ],
       "measurements": {
@@ -10223,6 +10528,13 @@
           "speciesName": "Gemeine Rollassel",
           "distinctionCriteria": "Armadillidium vulgare rollt sich zur Kugel ein und ist stärker gewölbt."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Glatt-glänzende, gefleckte Assel; Verwechslung mit Philoscia im Foto prüfbar"
+      },
+      "loupeTraits": [
+        "Fühlergeißel 3-gliedrig (bei der Kellerassel nur 2-gliedrig)"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -10317,7 +10629,6 @@
       "keyDiagnosticTraits": [
         "Länge 8–16 cm (bis ca. 20 cm); oliv- bis dunkelbraun",
         "Scherenunterseite rot, Scheren kräftig und rau gekörnt, ohne hellen Fleck am Scherengelenk",
-        "Hinter der Augenleiste zwei Paar Postorbitalleisten („Kopfleisten doppelt“)",
         "Spitzes Rostrum mit Seitendornen; Panzer mit Dornen hinter der Nackenfurche"
       ],
       "measurements": {
@@ -10351,6 +10662,13 @@
           "speciesName": "Kamberkrebs",
           "distinctionCriteria": "Faxonius limosus ist kleiner (8–12 cm), graubraun mit orangefarbenen Querbändern am Hinterleib und Dornen seitlich am Vorderpanzer."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rote Scherenunterseite, raue Scheren; Verwechslung mit Stein-/Galizierkrebs über Leisten prüfbar"
+      },
+      "loupeTraits": [
+        "Hinter der Augenleiste zwei Paar Postorbitalleisten („Kopfleisten doppelt“)"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -10501,6 +10819,10 @@
           "distinctionCriteria": "Faxonius limosus ist kleiner mit orangefarbenen Querbändern am Hinterleib und Dornen am Vorderpanzer."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weißer Signalfleck am Scherengelenk"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -10675,6 +10997,10 @@
           "distinctionCriteria": "Cancer pagurus wird bis 25 cm breit, ist rötlich-braun mit wellig gerandetem „Pastetenrand“ und schwarz gespitzten Scheren."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Fünf Seitenzähne und Größe; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -10794,7 +11120,6 @@
       "summary": "Häufigster Flohkrebs der Bäche; seitlich abgeflachter, bogig gekrümmter, graubrauner Krebs, der auf der Seite liegend schwimmt. Er zerkleinert Falllaub und gilt als Zeiger sauberer, sauerstoffreicher Gewässer.",
       "keyDiagnosticTraits": [
         "Körper seitlich abgeflacht, bogig gekrümmt, 10–24 mm, graubraun und leicht durchscheinend",
-        "Zwei Fühlerpaare, 1. Paar deutlich länger; zwei Greifbeinpaare (Gnathopoden)",
         "Schwimmt auf der Seite liegend und bewegt sich seitlich zwischen Steinen",
         "Hinterleib mit kräftigen Sprungbeinen (Uropoden)"
       ],
@@ -10828,6 +11153,13 @@
           "speciesName": "Höckerflohkrebs",
           "distinctionCriteria": "Dikerogammarus villosus (Neozoon) ist größer, kräftig gezeichnet mit Höckern auf dem Hinterleibsrücken und lebt in großen Flüssen und Kanälen."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Gammarus pulex/fossarum/roeselii nur über Epimeren, Uropoden und Stacheln (Lupe/Binokular) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Zwei Fühlerpaare, 1. Paar deutlich länger; zwei Greifbeinpaare (Gnathopoden)"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -10919,7 +11251,6 @@
       "summary": "Tausendfüßer (Diplopoda) der Laubstreu, der sich bei Gefahr zur Kugel einrollt und dadurch wie eine Rollassel aussieht. Er hat aber zwei Beinpaare je Segment und ist kein Krebstier.",
       "keyDiagnosticTraits": [
         "Schwarz glänzend, Hinterränder der Rückenplatten hell gesäumt",
-        "17 (♀) bzw. 19 (♂) Beinpaare, zwei Beinpaare je Doppelsegment",
         "12 Rückenplatten (Tergite); rollt sich bei Gefahr zur Kugel ein",
         "Länge 7–20 mm; Abwehrsekret (Glomerine) wirkt auf Fressfeinde unangenehm, ist für Menschen harmlos"
       ],
@@ -10949,6 +11280,13 @@
           "speciesName": "Rollassel",
           "distinctionCriteria": "Gemeine Rollassel (Armadillidium vulgare) ist ein Krebstier mit 7 Beinpaaren, grauer, matter Oberfläche und zwei langen Fühlern; der Saftkugler ist glänzend schwarz mit hellem Rand und hat 17–19 Beinpaare."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarz-glänzende Kugler mit hell gesäumten Platten"
+      },
+      "loupeTraits": [
+        "17 (♀) bzw. 19 (♂) Beinpaare, zwei Beinpaare je Doppelsegment"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -11067,6 +11405,10 @@
           "distinctionCriteria": "Tausendfüßer (Diplopoda) haben zwei Beinpaare pro Segment, wirken walzig und besitzen keine Giftklauen."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Lithobius forficatus/melanops/mutabilis nur über Coxalporen, Bedornung und Tarsen (Lupe/Binokular) sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }

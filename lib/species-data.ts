@@ -4,6 +4,7 @@ import d_amphibians_json from "@/data/species/amphibians.json";
 import d_annelids_json from "@/data/species/annelids.json";
 import d_arthropods_1_json from "@/data/species/arthropods-1.json";
 import d_arthropods_2_json from "@/data/species/arthropods-2.json";
+import d_arthropods_3_json from "@/data/species/arthropods-3.json";
 import d_birds_json from "@/data/species/birds.json";
 import d_cnidarians_json from "@/data/species/cnidarians.json";
 import d_echinoderms_json from "@/data/species/echinoderms.json";
@@ -21,6 +22,7 @@ export const SPECIES_DATA = [
   ...(d_annelids_json as unknown as Species[]),
   ...(d_arthropods_1_json as unknown as Species[]),
   ...(d_arthropods_2_json as unknown as Species[]),
+  ...(d_arthropods_3_json as unknown as Species[]),
   ...(d_birds_json as unknown as Species[]),
   ...(d_cnidarians_json as unknown as Species[]),
   ...(d_echinoderms_json as unknown as Species[]),

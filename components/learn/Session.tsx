@@ -5,8 +5,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ALL_SPECIES, SPECIES_BY_ID } from "@/lib/species";
 import { getDB } from "@/lib/db";
 import { audioSrc } from "@/lib/media";
-import { mulberry } from "@/lib/quiz";
+import { mulberry, revealImage } from "@/lib/quiz";
 import { matchTyped } from "@/lib/answer";
+import { FlagPhoto } from "./FlagPhoto";
 import { TAXA_DE } from "@/lib/taxa-de";
 import { currentMonth } from "@/lib/format";
 import { compareHref, exploreHref } from "@/lib/routes";
@@ -32,7 +33,7 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   const [typing, setTyping] = useState(false);
   const [typed, setTyped] = useState<{ text: string; exact: boolean } | null>(null);
   useEffect(() => { setTyping(localStorage.getItem(TYPE_KEY) === "1"); }, []);
-  const toggleTyping = () => setTyping((v) => { localStorage.setItem(TYPE_KEY, v ? "0" : "1"); return !v; });
+  const toggleTyping = () => { const next = !typing; setTyping(next); localStorage.setItem(TYPE_KEY, next ? "1" : "0"); };
   const fb = useRef<HTMLDivElement>(null);
 
   const advance = useCallback(() => {
@@ -50,6 +51,8 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
     });
   }, [focus, practice, advance]);
 
+  // Auflösungsfoto schon während der Frage laden, damit es nach der Antwort sofort da ist.
+  useEffect(() => { const img = step && revealImage(step.species, step.q); if (img) new Image().src = img.url; }, [step]);
   useEffect(() => { if (chosen) fb.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, [chosen]);
 
   const answer = (id: string) => {
@@ -78,6 +81,7 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
       if (!step || e.target instanceof HTMLInputElement) return;
+      if (!chosen && typing && canTypeFor(step)) return; // Antwortknöpfe sind im Tippmodus ausgeblendet
       if (chosen && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); advance(); }
       else if (!chosen && "1234".includes(e.key)) { const o = step.q.options[+e.key - 1]; if (o) answer(o.id); }
     };
@@ -89,8 +93,7 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   if (step === null) return <Summary log={c.log} prog={c.prog} practice={practice} onExit={onExit} onAgain={onAgain} />;
   const q = step.q; const k = KIND[step.kind]; const correct = chosen === q.correctId;
   const done = c.log.length - (chosen ? 1 : 0);
-  // Eintippen nur, wo ein Artname gefragt ist; beim Doppelgänger-Paar verrät die Frage die Namen ohnehin.
-  const canType = q.answerType === "species" && step.kind !== "contrast";
+  const canType = canTypeFor(step);
   const typeMode = typing && canType;
   const dontKnow = q.options.some((o) => o.id === DONT_KNOW);
 
@@ -115,9 +118,10 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
             style={q.mode === "zoom" && zoomed && !chosen ? { transform: "scale(3)", transformOrigin: "45% 45%" } : undefined} />
           {q.mode === "zoom" && zoomed && !chosen && <button onClick={() => setZoomed(false)} className="mono absolute bottom-2 right-2 min-h-11 bg-surface/90 px-3 text-xs">Ganzes Bild</button>}
         </div>)}
+      {q.prompt.image && chosen && <FlagPhoto key={q.key} speciesId={step.species.id} image={q.prompt.image} />}
       {q.prompt.audioUrl && <audio key={q.key} src={audioSrc(q.prompt.audioUrl)} controls autoPlay className="w-full" />}
       {q.prompt.lines && <ul className="card space-y-1 p-4 text-sm">{q.prompt.lines.map((l, i) => <li key={i}>· {l}</li>)}</ul>}
-      {q.prompt.hints && <ul className="card space-y-1 p-4 text-sm">{q.prompt.hints.slice(0, 3).map((h, i) => <li key={i}><span className="mono text-accent">{i + 1} · </span>{h}</li>)}</ul>}
+      {q.prompt.hints && <ul className="card space-y-1 p-4 text-sm">{q.prompt.hints.map((h, i) => <li key={i}><span className="mono text-accent">{i + 1} · </span>{h}</li>)}</ul>}
 
       {typeMode && !chosen && <TypedAnswer key={q.key} onSubmit={submitTyped} onDontKnow={dontKnow ? () => answer(DONT_KNOW) : undefined} />}
       {typeMode && chosen && typed && <p className="card border p-3 text-sm" style={{ borderColor: correct ? "var(--rlok)" : "var(--rl1)" }}>
@@ -140,6 +144,9 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   );
 }
 
+/** Eintippen nur, wo ein Artname gefragt ist; beim Doppelgänger-Paar verrät die Frage die Namen ohnehin. */
+const canTypeFor = (step: Step) => step.q.answerType === "species" && step.kind !== "contrast";
+
 function TypedAnswer({ onSubmit, onDontKnow }: { onSubmit: (t: string) => void; onDontKnow?: () => void }) {
   const [v, setV] = useState("");
   return (
@@ -155,6 +162,13 @@ function TypedAnswer({ onSubmit, onDontKnow }: { onSubmit: (t: string) => void; 
     </form>);
 }
 
+function RevealPhoto({ step }: { step: Step }) {
+  const img = revealImage(step.species, step.q);
+  if (!img) return null;
+  // eslint-disable-next-line @next/next/no-img-element
+  return <div><img src={img.url} alt={img.caption} className="aspect-[4/3] w-full rounded-lg object-cover" /><FlagPhoto key={step.q.key} speciesId={step.species.id} image={img} /></div>;
+}
+
 function Reveal({ step, knew }: { step: Step; knew: boolean }) {
   const s = step.species;
   if (knew) return (
@@ -164,6 +178,7 @@ function Reveal({ step, knew }: { step: Step; knew: boolean }) {
     </div>);
   return (
     <div className="card space-y-3 border-accent p-4" role="status">
+      <RevealPhoto step={step} />
       <div><p className="text-sm text-soft">Das ist</p>
         <p className="font-display text-3xl text-primary">{s.names.german}</p>
         <p className="latin text-soft">{s.names.scientific} · {TAXA_DE[s.taxonomy.family] ?? s.taxonomy.family}</p></div>
@@ -202,6 +217,7 @@ function Feedback({ step, correct, chosen }: { step: Step; correct: boolean; cho
   const pair = wrongSp ?? step.partner;
   return (
     <div className="card space-y-2 p-4" role="status">
+      <RevealPhoto step={step} />
       <p className="flex items-center gap-2 text-sm" style={{ color: correct ? "var(--rlok)" : "var(--rl1)" }}>{correct ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <X size={16} strokeWidth={1.5} aria-hidden />}{correct ? "Richtig" : "Nicht ganz"}</p>
       <p className="font-display text-2xl text-primary">{s.names.german} <span className="latin text-base text-soft">{s.names.scientific}</span></p>
       {diff ? <p className="text-sm"><b>{wrongSp!.names.german} oder {s.names.german}?</b> {diff.distinctionCriteria}</p> : step.q.explanation && <p className="text-sm">{step.q.explanation}</p>}
