@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Species } from "@/lib/types";
 import { GROUPS } from "@/lib/types";
-import { BNAT, RL_LABEL, sizeCm } from "@/lib/format";
+import { BNAT, LEVEL_DE, RL_LABEL, sizeCm } from "@/lib/format";
 import { useLightbox } from "@/lib/hooks/useLocalList";
 import { useProgress } from "@/lib/hooks/useProgress";
 import { level, LEVEL_LABEL } from "@/lib/progress";
@@ -18,7 +18,7 @@ import { GermanyMap, type RegionId } from "@/components/lab/GermanyMap";
 import { PhenologyWheel } from "@/components/lab/PhenologyWheel";
 import { SpectrogramPlayer } from "@/components/lab/SpectrogramPlayer";
 
-const PHENO_LABEL: Partial<Record<Species["group"], string>> = { plants: "Blütezeit", arthropods: "Flug-/Aktivzeit", birds: "Anwesenheit", amphibians: "Aktivität", fish: "Laichzeit" };
+const PHENO_LABEL: Partial<Record<Species["group"], string>> = { plants: "Blütezeit", arthropods: "Flug-/Aktivzeit", birds: "Anwesenheit", amphibians: "Aktivität", fish: "Laichzeit", fungi: "Fruchtkörper" };
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="font-display mb-2 text-2xl text-primary">{children}</h2>;
 
@@ -76,6 +76,10 @@ export function Dossier({ s, confusions, crumbs }: { s: Species; confusions: Con
             <p>{id.summary}</p>
             <ol className="mt-3 space-y-1.5">{id.keyDiagnosticTraits.map((t, i) => (
               <li key={i} className="flex gap-3"><span className="mono text-accent">{String(i + 1).padStart(2, "0")}</span><span>{t}</span></li>))}</ol>
+            {id.loupeTraits?.length ? <div className="mt-3"><p className="text-sm text-soft">Nur mit Lupe/Binokular</p>
+              <ul className="space-y-1 text-sm">{id.loupeTraits.map((t) => <li key={t}>· {t}</li>)}</ul></div> : null}
+            {id.fieldId && id.fieldId.level !== "species" && <p className="mt-3 border-l-2 border-primary pl-3 text-sm">
+              Mit bloßem Auge sicher nur bis zur {LEVEL_DE[id.fieldId.level]} ({s.taxonomy[id.fieldId.level]}). {id.fieldId.note}</p>}
             {s.learningMeta.mnemonicTip && <p className="latin mt-3 border-l-2 border-accent pl-3">Eselsbrücke: {s.learningMeta.mnemonicTip}</p>}
             {s.names.etymology && <p className="mt-3 text-sm text-soft"><span className="mono text-[10px]">Etymologie · </span>{s.names.etymology}</p>}
           </section>

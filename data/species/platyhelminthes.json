@@ -24,7 +24,6 @@
       "summary": "Dunkle Quellplanarie mit zwei seitlichen Kopftentakeln und zwei Augen. Eiszeitrelikt sauerstoffreicher, kalter Quellen und Oberläufe.",
       "keyDiagnosticTraits": [
         "Vorderende gerade abgestutzt mit 2 seitlichen, kurzen Öhrchen/Tentakeln",
-        "2 Augen",
         "Grau bis schwarz, 1–1,6 cm",
         "Nur in Wasser < 12 °C"
       ],
@@ -53,6 +52,13 @@
           "distinctionCriteria": "Polycelis felina hat viele Augen am Kopfrand.",
           "speciesId": "DE-PLH-003"
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gerade abgestutzter Kopf mit Öhrchen; Kaltwasser-Art; Lupe hilfreich"
+      },
+      "loupeTraits": [
+        "2 Augen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -146,7 +152,6 @@
       "summary": "Braune Fließgewässerplanarie mit deutlich dreieckigem Kopf und spitzen seitlichen Öhrchen. Häufig unter Steinen in Bächen.",
       "keyDiagnosticTraits": [
         "Kopf dreieckig mit spitzen, seitlich abstehenden Öhrchen",
-        "2 Augen in hellen Feldern ('schielender Blick')",
         "Braun, 1,5–2,5 cm",
         "Bachunterläufe/Mittelläufe"
       ],
@@ -170,6 +175,13 @@
           "distinctionCriteria": "Alpenstrudelwurm hat einen abgestutzten Kopf mit kleinen Tentakeln, keinen dreieckigen.",
           "speciesId": "DE-PLH-001"
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Dugesia gonocephala/lugubris/polychroa nur über Kopulationsapparat sicher trennbar"
+      },
+      "loupeTraits": [
+        "2 Augen in hellen Feldern ('schielender Blick')"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -263,7 +275,6 @@
     "identification": {
       "summary": "Dunkle Bachplanarie mit zahlreichen kleinen Augen entlang des Kopfrandes und zwei deutlichen Kopftentakeln. Bewohnt die Zone zwischen Crenobia und Dugesia.",
       "keyDiagnosticTraits": [
-        "Viele (oft >50) Augen in einer Reihe am Kopfrand",
         "2 deutliche Kopftentakel",
         "Grau-schwarz, 1–1,8 cm"
       ],
@@ -286,6 +297,13 @@
           "speciesName": "Polycelis nigra",
           "distinctionCriteria": "Polycelis nigra hat keine Kopftentakel, Kopfrand gerade."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Polycelis felina/nigra/tenuis nur über Augenzahl und Tentakel (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Viele (oft >50) Augen in einer Reihe am Kopfrand"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -378,8 +396,6 @@
       "summary": "Blattförmiger Saugwurm in den Gallengängen von Rind und Schaf, selten Mensch. Zwischenwirt ist die Kleine Sumpfschnecke Galba truncatula.",
       "keyDiagnosticTraits": [
         "Blattförmig, 2–3 cm, mit kegelförmigem 'Kopfzapfen'",
-        "Mund- und Bauchsaugnapf",
-        "Stark verzweigter Darm und Hoden",
         "Zwischenwirt Galba truncatula"
       ],
       "measurements": {
@@ -455,6 +471,14 @@
           "speciesName": "Kleiner Leberegel",
           "distinctionCriteria": "Kleiner Leberegel (Dicrocoelium dendriticum) ist lanzettförmig, nur ~1 cm und nutzt Landschnecken und Ameisen als Zwischenwirte."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Blattförmiger Saugwurm mit Kopfzapfen; F. magna größer ohne Zapfen"
+      },
+      "loupeTraits": [
+        "Mund- und Bauchsaugnapf",
+        "Stark verzweigter Darm und Hoden"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -549,9 +573,7 @@
       "summary": "Winziger Bandwurm im Dünndarm von Fuchs, Marderhund und Hund. Seine Finne verursacht beim Menschen als Fehlwirt die gefährliche Alveoläre Echinokokkose.",
       "keyDiagnosticTraits": [
         "Adult nur 2–4 mm mit 3–5 Gliedern",
-        "Skolex mit 4 Saugnäpfen und Hakenkranz",
-        "Finne in Leber von Kleinnagern, tumorartig infiltrierend",
-        "Eier mikroskopisch, im Fuchskot"
+        "Finne in Leber von Kleinnagern, tumorartig infiltrierend"
       ],
       "measurements": {
         "lengthCm": [
@@ -611,6 +633,14 @@
           "speciesName": "Hundebandwurm",
           "distinctionCriteria": "Hundebandwurm (Echinococcus granulosus) bildet beim Zwischenwirt eine große, einkammerige Hydatide; E. multilocularis eine vielkammerige, infiltrierende Finne."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Taeniidae: Art nur über Skolexhaken/Eimorphologie (Mikroskop) oder PCR sicher; Eier nicht artspezifisch"
+      },
+      "loupeTraits": [
+        "Skolex mit 4 Saugnäpfen und Hakenkranz",
+        "Eier mikroskopisch, im Fuchskot"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral",

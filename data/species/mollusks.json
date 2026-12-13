@@ -51,6 +51,10 @@
           "distinctionCriteria": "Cornu aspersum ist kleiner (25–40 mm), runzelig mit dunklen Fleckenbändern und weißer, umgeschlagener Mündungslippe, während Helix pomatia glatter und blass gebändert ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große kugelige Schnecke mit Kalkdeckel im Winter; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -172,6 +176,10 @@
           "distinctionCriteria": "Helix pomatia ist größer, glatter, blass gebändert und hat keine weiße Lippe, während Cornu aspersum runzelig und dunkel gefleckt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gerunzeltes Gehäuse mit weißer Mündungslippe; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -287,6 +295,10 @@
           "distinctionCriteria": "Cepaea hortensis hat meist eine weiße Mündungslippe und ist kleiner, während C. nemoralis eine dunkelbraune Lippe hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dunkle Mündungslippe; Ausnahmen nur anatomisch klärbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -403,6 +415,10 @@
           "distinctionCriteria": "Cepaea nemoralis hat eine dunkle Mündungslippe, während C. hortensis eine weiße Lippe hat (Ausnahmen kommen vor)."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weiße Mündungslippe; Ausnahmen nur anatomisch klärbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -521,6 +537,10 @@
           "distinctionCriteria": "Cepaea nemoralis hat glatte, einfarbige Grundfarbe mit mehreren Bändern, während Arianta braun gesprenkelt mit nur einem Band ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Braun mit gelben Flecken; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -614,8 +634,7 @@
       "summary": "Häufigste Schließmundschnecke Mitteleuropas mit spindelförmigem, linksgewundenem Gehäuse. Die Mündung wird durch ein federndes Kalkplättchen (Clausilium) verschlossen.",
       "keyDiagnosticTraits": [
         "Gehäuse 16–18 mm, schlank spindelförmig, linksgewunden",
-        "Feine, regelmäßige Rippenstreifung",
-        "Mündung mit Lamellen und Clausilium"
+        "Feine, regelmäßige Rippenstreifung"
       ],
       "measurements": {
         "lengthCm": [
@@ -637,6 +656,13 @@
           "speciesName": "Glatte Schließmundschnecke",
           "distinctionCriteria": "Cochlodina laminata hat ein glänzend glattes, rotbraunes Gehäuse, während Alinda biplicata deutlich gerippt ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Clausiliidae: Gattung/Art nur über Mündungslamellen, Clausilium und Rippung (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Mündung mit Lamellen und Clausilium"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -726,8 +752,7 @@
       "summary": "Schließmundschnecke mit glänzendem, rotbraunem und glattem Gehäuse. Steigt bei Regen an Buchenstämmen auf.",
       "keyDiagnosticTraits": [
         "Gehäuse 15–17 mm, linksgewunden",
-        "Glatt und glänzend hornbraun",
-        "Mündung birnförmig mit Lamellen"
+        "Glatt und glänzend hornbraun"
       ],
       "measurements": {
         "lengthCm": [
@@ -749,6 +774,13 @@
           "speciesName": "Gemeine Schließmundschnecke",
           "distinctionCriteria": "Alinda biplicata ist matt und deutlich gerippt, während Cochlodina laminata glatt und glänzend ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Clausiliidae: Gattung/Art nur über Mündungslamellen, Clausilium und Rippung (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Mündung birnförmig mit Lamellen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -863,6 +895,10 @@
           "distinctionCriteria": "Oxyloma elegans ist schlanker mit spitzerem Gewinde und schmalerer Mündung, während Succinea putris bauchiger ist (sichere Trennung oft nur anatomisch)."
         }
       ],
+      "fieldId": {
+        "level": "family",
+        "note": "Succineidae: Art putris/elegans/Succinella nur über Genitalanatomie (Präparat) oder DNA sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -974,6 +1010,10 @@
           "distinctionCriteria": "Succinea putris ist bauchiger mit breiterer Mündung, während Oxyloma elegans schlanker ist (Genitalanatomie entscheidet)."
         }
       ],
+      "fieldId": {
+        "level": "family",
+        "note": "Succineidae: Art putris/elegans/Succinella nur über Genitalanatomie (Präparat) oder DNA sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1059,7 +1099,6 @@
       "summary": "Kleine, flache Schnecke mit behaartem Gehäuse (Periostrakum-Haare). Häufig in Krautsäumen und Gärten.",
       "keyDiagnosticTraits": [
         "Gehäuse 5–11 mm, flach gedrückt",
-        "Kurze, gebogene Haare (bei Altschalen abgerieben)",
         "Weiter Nabel"
       ],
       "measurements": {
@@ -1082,6 +1121,13 @@
           "speciesName": "Gefleckte Schüsselschnecke",
           "distinctionCriteria": "Discus rotundatus ist unbehaart, gerippt und rotbraun gefleckt, während Trochulus hispidus behaart ist."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Trochulus hispidus-Komplex (hispidus/sericeus/plebeius) nur über Genitalanatomie und Haare unter Lupe sicher"
+      },
+      "loupeTraits": [
+        "Kurze, gebogene Haare (bei Altschalen abgerieben)"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1172,7 +1218,6 @@
       "summary": "Kleine, scheibenförmige Schnecke mit dichter Rippung und rotbraunen Querflecken. Sehr häufig unter Totholz und Steinen.",
       "keyDiagnosticTraits": [
         "Gehäuse 5–7 mm, flach, weit genabelt",
-        "Dichte, regelmäßige Querrippen",
         "Rotbraune Flammenflecken auf hellem Grund"
       ],
       "measurements": {
@@ -1195,6 +1240,13 @@
           "speciesName": "Gemeine Haarschnecke",
           "distinctionCriteria": "Trochulus hispidus ist behaart und ungefleckt, während Discus rotundatus kahl, gerippt und gefleckt ist."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Flaches Gehäuse mit Rotbraun-Flammen; Querrippung nur mit Lupe"
+      },
+      "loupeTraits": [
+        "Dichte, regelmäßige Querrippen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1314,6 +1366,10 @@
           "distinctionCriteria": "Arianta arbustorum hat einen bedeckten Nabel und gelbe Sprenkel, während Fruticicola fruticum einen weiten Nabel hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große Strauchschnecke mit weitem Nabel; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1403,8 +1459,7 @@
       "keyDiagnosticTraits": [
         "Gehäuse 15–20 mm breit, linsenförmig",
         "Scharfer Peripheriekiel",
-        "Mündung mit weißer, frei abgelöster Lippe",
-        "Fein gekörnelte Oberfläche"
+        "Mündung mit weißer, frei abgelöster Lippe"
       ],
       "measurements": {
         "lengthCm": [
@@ -1426,6 +1481,13 @@
           "speciesName": "Gefleckte Schüsselschnecke",
           "distinctionCriteria": "Discus rotundatus ist viel kleiner und gerippt ohne scharfen Kiel, während Helicigona lapicida einen schneidenden Kiel hat."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Linsenförmig mit scharfem Kiel; im Feld sicher"
+      },
+      "loupeTraits": [
+        "Fein gekörnelte Oberfläche"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1516,7 +1578,6 @@
       "summary": "Winzige, linksgewundene Windelschnecke kalkreicher Feuchtwiesen. FFH-Anhang-II-Art und Indikator für ungestörte Seggenriede.",
       "keyDiagnosticTraits": [
         "Gehäuse 1,6–1,9 mm, linksgewunden",
-        "Mündung mit mehreren Zähnchen und Einschnürung",
         "Rotbraun, fein gestreift"
       ],
       "measurements": {
@@ -1539,6 +1600,13 @@
           "speciesName": "Bauchige Windelschnecke",
           "distinctionCriteria": "Vertigo moulinsiana ist rechtsgewunden und größer (2,2–2,7 mm), während V. angustior linksgewunden ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Vertiginidae: Mikroschnecken (<2 mm) nur mit Binokular (Mündungszähnchen, Streifung) bestimmbar"
+      },
+      "loupeTraits": [
+        "Mündung mit mehreren Zähnchen und Einschnürung"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1628,8 +1696,7 @@
       "summary": "Rechtsgewundene, bauchige Windelschnecke, die an Seggen- und Schilfhalmen hochklettert. FFH-Anhang-II-Art.",
       "keyDiagnosticTraits": [
         "Gehäuse 2,2–2,7 mm, eiförmig, rechtsgewunden",
-        "Glänzend gelbbraun",
-        "Mündung mit 4 Zähnchen"
+        "Glänzend gelbbraun"
       ],
       "measurements": {
         "lengthCm": [
@@ -1651,6 +1718,13 @@
           "speciesName": "Schmale Windelschnecke",
           "distinctionCriteria": "Vertigo angustior ist linksgewunden und kleiner, während V. moulinsiana rechtsgewunden und bauchig ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Vertiginidae: Mikroschnecken (<3 mm) nur mit Binokular (Mündungszähnchen) bestimmbar"
+      },
+      "loupeTraits": [
+        "Mündung mit 4 Zähnchen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1765,6 +1839,10 @@
           "distinctionCriteria": "Alinda biplicata ist linksgewunden und schlanker, während Ena montana rechtsgewunden ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Turmförmiges Gehäuse mit weißer Mündungslippe; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1884,6 +1962,10 @@
           "distinctionCriteria": "Helix pomatia hat keinen dauerhaften Deckel und ist viel größer, während Pomatias elegans einen festen Operculum trägt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kegeliges Gehäuse mit Deckel; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1994,6 +2076,10 @@
           "distinctionCriteria": "Oxychilus alliarius riecht bei Störung nach Knoblauch und ist dunkler, während O. cellarius geruchlos ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Oxychilus cellarius/draparnaudi/helveticus nur über Gehäusemaße, Nabelweite und Tierfärbung (Lupe) sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2111,6 +2197,10 @@
           "distinctionCriteria": "Arion vulgaris ist kleiner (7–12 cm), meist ohne Sohlenrandstriche und mit orangem Schleim; sichere Trennung nur genitalanatomisch."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Arion rufus/vulgaris/ater/lusitanicus nur über Genitalanatomie sicher trennbar; Färbung variabel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2227,6 +2317,10 @@
           "distinctionCriteria": "Arion rufus ist größer und hat dunkle Querstriche am Sohlenrand, während A. vulgaris kleiner ist (Genitalanatomie entscheidet)."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Arion vulgaris/rufus/lusitanicus nur über Genitalanatomie sicher trennbar; Färbung variabel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2267,12 +2361,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315440405/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/315440405/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759228166/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/759228166/small.jpg",
         "caption": "Spanische Wegschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 181027773",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Eliass Tāre, some rights reserved (CC BY) · iNaturalist Beob. 412595380",
         "sourceApi": "inaturalist"
       }
     },
@@ -2338,6 +2432,10 @@
           "distinctionCriteria": "Limax cinereoniger hat einen Rückenkiel und das Atemloch hinten im Mantelschild, während Arion ater kiellos ist und das Atemloch vorn hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Arion ater/rufus/vulgaris nur über Genitalanatomie sicher trennbar; Färbung variabel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2451,6 +2549,10 @@
           "distinctionCriteria": "Limax cinereoniger ist dunkler, größer und hat eine dreigeteilte Sohle mit hellem Mittelfeld, während L. maximus eine einfarbige Sohle hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Tigermuster und Größe; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2564,6 +2666,10 @@
           "distinctionCriteria": "Limax maximus hat eine einfarbige Sohle und gefleckten Körper, während L. cinereoniger eine dreigeteilte Sohle hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dreigeteilte Sohle und Größe"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2674,6 +2780,10 @@
           "distinctionCriteria": "Lehmannia marginata hat zwei dunkle Längsbinden auf dem Mantel und wässrigen Schleim, während Deroceras reticulatum genetzt ist und milchigen Schleim hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Deroceras reticulatum/agreste/invadens nur über Genitalanatomie sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2790,6 +2900,10 @@
           "distinctionCriteria": "Deroceras reticulatum ist kleiner, genetzt und hat milchigen Schleim, während Lehmannia marginata Mantelbinden trägt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Zwei Längsbänder auf dem Mantel, Baumbewohner"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2903,6 +3017,10 @@
           "distinctionCriteria": "Radix auricularia hat ein kurzes, spitzes Gewinde und ohrförmig erweiterte Mündung, während Lymnaea stagnalis ein langes, spitzes Gewinde hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Sehr große Schlammschnecke mit spitzem Gewinde"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3019,6 +3137,10 @@
           "distinctionCriteria": "Planorbis planorbis ist viel kleiner (bis 17 mm) und hat einen Kiel, während Planorbarius corneus groß und kiellos ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Planspirale dunkle Schnecke; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3138,6 +3260,10 @@
           "distinctionCriteria": "Lymnaea stagnalis hat ein langes, spitzes Gewinde, während Ampullaceana balthica ein kurzes Gewinde hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Radix/Ampullaceana balthica/auricularia/labiata nur über Genitalanatomie oder DNA sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3262,6 +3388,10 @@
           "distinctionCriteria": "Viviparus contectus hat ein spitzes Gewinde und einen offenen Nabel, während V. viviparus stumpf und eng genabelt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Stumpfe Form mit drei Bändern; Abgrenzung zu V. contectus über Gewindewinkel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3374,6 +3504,10 @@
           "distinctionCriteria": "Viviparus viviparus ist doppelt so groß und gebändert mit hornigem Deckel, während Bithynia tentaculata einen Kalkdeckel hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kegelig glänzend mit Deckel; Abgrenzung zu B. leachii über Windungsform"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3484,6 +3618,10 @@
           "distinctionCriteria": "Aplexa hypnorum ist schlanker und ohne Mantelfortsätze, während Physella acuta Mantelfinger zeigt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Linksgewundenes Gehäuse und Mantelfortsätze am lebenden Tier"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3571,7 +3709,6 @@
       "summary": "Winzige Deckelschnecke aus Neuseeland, in Europa fast nur parthenogenetische Weibchen. Erreicht extrem hohe Dichten.",
       "keyDiagnosticTraits": [
         "Gehäuse 4–6 mm, schlank kegelig",
-        "Teils mit Kiel oder Borstenkranz",
         "Horniger Deckel",
         "Lebendgebärend"
       ],
@@ -3595,6 +3732,13 @@
           "speciesName": "Gemeine Schnauzenschnecke",
           "distinctionCriteria": "Bithynia tentaculata ist größer mit Kalkdeckel, während Potamopyrgus antipodarum klein und hornig gedeckelt ist."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kleine kegelige Schnecke mit Deckel; Lupe hilfreich"
+      },
+      "loupeTraits": [
+        "Teils mit Kiel oder Borstenkranz"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -3718,6 +3862,10 @@
           "distinctionCriteria": "Ancylus fluviatilis hat ein mützenförmiges, ungewundenes Gehäuse ohne Deckel, während Theodoxus gewunden und gedeckelt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Halbkugelig mit Netzmuster und Kalkdeckel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3827,6 +3975,10 @@
           "distinctionCriteria": "Acroloxus lacustris hat die Spitze nach links geneigt und lebt in Stillgewässern, während Ancylus fluviatilis rechts geneigt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Napfförmig mit Spitze nach hinten rechts"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3972,6 +4124,10 @@
           "distinctionCriteria": "Unio pictorum ist schlanker, gelblich-braun und hat Seitenleisten am Schloss, während Margaritifera nierenförmig und schwarz ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große dunkle Muschel in Bachläufen; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4105,6 +4261,10 @@
           "distinctionCriteria": "Anodonta cygnea hat ein zahnloses Schloss und dünne Schale, während Unio pictorum Schlosszähne hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Unio pictorum/tumidus nur über Wirbelskulptur, Schalenumriss und Schloss sicher; Mischformen"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4248,6 +4408,10 @@
           "distinctionCriteria": "Anodonta anatina ist kleiner mit kräftigerem Wirbel und höherem Hinterrand; Trennung schwierig."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Anodonta cygnea/anatina/Sinanodonta nur über Schalenhöhe, Wirbel und Ligament sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4353,8 +4517,7 @@
       "keyDiagnosticTraits": [
         "Schale 2–4 cm, dreikantig",
         "Zickzack-Zebrastreifen",
-        "Byssusfäden",
-        "Freischwimmende Veliger-Larve"
+        "Byssusfäden"
       ],
       "measurements": {
         "lengthCm": [
@@ -4397,6 +4560,13 @@
           "speciesName": "Quagga-Muschel",
           "distinctionCriteria": "Dreissena bugensis ist rundlicher ohne scharfe Bauchkante, während D. polymorpha eine scharfe Kante hat."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dreikantige Muschel mit Zebrastreifen; Quagga-Muschel am Foto prüfen"
+      },
+      "loupeTraits": [
+        "Freischwimmende Veliger-Larve"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -4515,6 +4685,10 @@
           "distinctionCriteria": "Corbicula fluminalis hat dichtere, feinere Rippen und eine höhere Schale, während C. fluminea grob gerippt ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Corbicula fluminea/fluminalis nur über Rippendichte, Schalenform und Färbung (Lupe) sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4651,6 +4825,10 @@
           "distinctionCriteria": "Unio pictorum ist länger, zungenförmig und gelbbraun, während Unio crassus kurz, oval und dunkel ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gedrungen, dunkel, kräftige Zähne; Unterscheidung zu U. tumidus/pictorum bei Jungtieren über Wirbelskulptur"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4746,8 +4924,7 @@
       "summary": "Kleine, kugelige Süßwassermuschel, die Jungtiere in Bruttaschen austrägt. Sehr häufig in Gräben und Flüssen.",
       "keyDiagnosticTraits": [
         "Schale 8–14 mm, kugelig",
-        "Hornfarben, fein gestreift",
-        "Wirbel mittig"
+        "Hornfarben, fein gestreift"
       ],
       "measurements": {
         "lengthCm": [
@@ -4768,6 +4945,13 @@
           "speciesName": "Erbsenmuscheln",
           "distinctionCriteria": "Pisidium-Arten sind kleiner (meist < 6 mm) mit nach hinten verschobenem Wirbel, während Sphaerium den Wirbel mittig hat."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Sphaeriidae: Gattung Sphaerium/Musculium/Pisidium nur über Wirbelform und Schloss (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Wirbel mittig"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -4909,6 +5093,10 @@
           "distinctionCriteria": "Magallana gigas ist unregelmäßig, grau und plattig ohne Byssus, während Mytilus edulis glatt keilförmig mit Byssus ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Mytilus edulis/trossulus/galloprovincialis nur genetisch sicher (Hybridzone)"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5026,6 +5214,10 @@
           "distinctionCriteria": "Cerastoderma glaucum ist dünnschaliger mit weniger Rippen und lebt im Brackwasser, während C. edule im Watt lebt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rippige Herzmuschel im Watt; C. glaucum im Brackwasser dünnschaliger"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5145,6 +5337,10 @@
           "distinctionCriteria": "Ostrea edulis ist rundlich-flach mit feineren Lamellen und in Deutschland nahezu ausgestorben, während Magallana gigas länglich und grob ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große unregelmäßige blättrige Auster; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5258,6 +5454,10 @@
           "distinctionCriteria": "Littorina littorea ist viel kleiner und hat keinen Siphonalkanal, während Buccinum einen Kanal hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große Meeresschnecke mit Wellenrippen"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -5374,6 +5574,10 @@
           "distinctionCriteria": "Buccinum undatum ist viel größer mit Siphonalkanal, während Littorina littorea keinen Kanal hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Größte Strandschnecke, kreiselförmig mit Spirallinien"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -5493,6 +5697,10 @@
           "distinctionCriteria": "Ensis siliqua ist gerade und größer, während Ensis leei gebogen ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Ensis leei/magnus/siliqua nur über Krümmung, Muskelnarben und Schloss sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5608,6 +5816,10 @@
           "distinctionCriteria": "Mya truncata hat ein hinten wie abgeschnitten wirkendes (gestutztes) Ende und klafft hinten weiter, während Mya arenaria hinten gerundet-oval ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Klafft hinten, Hinterende gerundet (M. truncata abgestutzt)"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5733,6 +5945,10 @@
           "distinctionCriteria": "Loligo forbesii ist schlank-torpedoförmig mit Endflossen, während Sepia breit oval mit Saum ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Innerer Schulp und Flossensaum; Nordsee praktisch nur S. officinalis"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -5849,6 +6065,10 @@
           "distinctionCriteria": "Sepia officinalis hat einen Kalkschulp und Flossensaum, während Loligo forbesii Endflossen und Gladius hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Loligo forbesii/vulgaris nur über Saugnapfringe und Tentakelkeule (Lupe) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }

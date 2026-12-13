@@ -1,5 +1,7 @@
 import type { Species, QuizAnswer, MediaAsset } from "./types";
-import { normalize, RL_LABEL, BNAT } from "./format";
+import { normalize, RL_LABEL, BNAT, LEVEL_DE } from "./format";
+import { TAXA_DE } from "./taxa-de";
+import { ALL_SPECIES } from "./species";
 
 export type Modality = QuizAnswer["modality"];
 export type QMode = "image" | "sex" | "stage" | "zoom" | "audio" | "traits" | "hints" | "doppel" | "doppelTrait" | "taxonomy" | "legal";
@@ -36,18 +38,53 @@ export function distractors(s: Species, pool: Species[], n: number, r: Rng, filt
 }
 const sp = (x: Species): Option => ({ id: x.id, label: x.names.german, sub: x.names.scientific });
 
+/** Foto zur Auflösung, wenn die Frage selbst keins zeigte – bei ♂-Merkmalen bevorzugt das Männchen. */
+export function revealImage(s: Species, q: Question): MediaAsset | undefined {
+  if (q.prompt.image) return undefined;
+  const text = [...(q.prompt.lines ?? []), ...(q.prompt.hints ?? [])].join(" ");
+  return (text.includes("♂") && s.media.maleImage) || s.media.primaryImage;
+}
+
 /** Welche Modi sind für eine Art möglich? */
 export function availableModes(s: Species, pool: Species[]): QMode[] {
   const m = s.media, out: QMode[] = ["traits", "hints", "taxonomy", "legal"];
   if (m.primaryImage) out.push("image", "zoom");
   if (m.maleImage && m.femaleImage) out.push("sex");
-  if (m.juvenileOrLarvaImages?.length) out.push("stage");
+  // Arthropoden-Larven taugen kaum zur Artbestimmung – Stadienfragen nur bei Wirbeltieren/Pflanzen.
+  if (m.juvenileOrLarvaImages?.length && s.group !== "arthropods") out.push("stage");
   if (s.audio?.songUrl) out.push("audio");
-  if (s.identification.confusionSpecies.some((c) => pool.some((x) => x.id === c.speciesId))) out.push("doppelTrait", ...(m.primaryImage ? ["doppel" as const] : []));
+  if (s.identification.confusionSpecies.some((c) => pool.some((x) => x.id === c.speciesId))) out.push("doppelTrait", ...(m.primaryImage && doppelPartner(s, pool) ? ["doppel" as const] : []));
   return out;
 }
 
+/** Bildpaar-Partner: eine Verwechslungsart im Pool – nur wenn beide mit bloßem Auge trennbar sind. */
+const doppelPartner = (s: Species, pool: Species[]) => fieldLevel(s) !== "species" ? undefined
+  : pool.find((x) => fieldLevel(x) === "species" && s.identification.confusionSpecies.some((c) => c.speciesId === x.id));
+
+/** Bis zu welcher Stufe die Art mit bloßem Auge sicher bestimmbar ist. */
+export const fieldLevel = (s: Species) => s.identification.fieldId?.level ?? "species";
+/** Modi, die nach dem Namen fragen – bei nur gattungs-/familiengenau bestimmbaren Arten wird daraus eine Taxonfrage. */
+const NAME_MODES = new Set<QMode>(["image", "zoom", "sex", "stage", "traits", "hints"]);
+
+/** Fragt Gattung oder Familie statt Art ab (Arttrennung bräuchte Lupe/Präparat). */
+export function toTaxonQuestion(q: Question, s: Species, lvl: "genus" | "family", pool: Species[], r: Rng): Question {
+  const correct = s.taxonomy[lvl];
+  const taxa = (p: Species[]) => distractors(s, p, 15, r).map((x) => x.taxonomy[lvl]).filter((x) => x !== correct);
+  // Enger Fokus (z. B. nur eine Gattung) liefert keine Alternativen – dann aus dem Gesamtbestand auffüllen.
+  const others = [...new Set([...taxa(pool), ...taxa(ALL_SPECIES)])].slice(0, 3);
+  const opt = (x: string) => (TAXA_DE[x] ? { id: x, label: TAXA_DE[x], sub: x } : { id: x, label: x });
+  const word = LEVEL_DE[lvl];
+  const text = q.mode === "traits" ? `Steckbrief – welche ${word}?` : q.mode === "hints" ? `Wer bin ich? (${word})` : `Welche ${word} ist das?`;
+  return { ...q, answerType: "option", correctId: correct, options: shuffle([correct, ...others], r).map(opt), prompt: { ...q.prompt, text },
+    explanation: `${word} ${TAXA_DE[correct] ?? correct} – hier: ${s.names.german} (${s.names.scientific}). Bis zur Art: ${s.identification.fieldId!.note}` };
+}
+
 export function makeQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): Question {
+  const q = speciesQuestion(s, mode, pool, r); const lvl = fieldLevel(s);
+  return lvl !== "species" && NAME_MODES.has(mode) ? toTaxonQuestion(q, s, lvl, pool, r) : q;
+}
+
+function speciesQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): Question {
   const key = `${s.id}:${mode}:${Math.floor(r() * 1e9)}`;
   const opts = () => shuffle([sp(s), ...distractors(s, pool, 3, r).map(sp)], r);
   const base = { key, mode, speciesId: s.id, answerType: "species" as const, correctId: s.id };
@@ -64,11 +101,12 @@ export function makeQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): 
     case "audio": return { ...base, prompt: { text: "Wer singt/ruft hier?", audioUrl: s.audio!.songUrl }, options: shuffle([sp(s), ...distractors(s, pool, 3, r, (x) => !!x.audio?.songUrl).map(sp)], r),
       explanation: `${s.names.german}: ${s.audio!.acousticDescription}${s.audio!.mnemonic ? ` – „${s.audio!.mnemonic}“` : ""}` };
     case "traits": return { ...base, prompt: { text: "Steckbrief – welche Art?", lines: [s.identification.summary.replaceAll(s.names.german, "Diese Art"), ...s.identification.keyDiagnosticTraits].map((l) => redact(l, s)) }, options: opts(), explanation: why };
-    case "hints": return { ...base, prompt: { text: "Wer bin ich?", hints: [
-      `Ich gehöre zur Klasse ${s.taxonomy.class}, Ordnung ${s.taxonomy.order}.`, `Man findet mich in: ${s.ecology.habitats.join(", ")}.`,
-      redact(`${s.ecology.dietOrNutrition} ${s.ecology.ecologicalRole}`, s), `Familie ${s.taxonomy.family}. ${redact(s.identification.keyDiagnosticTraits[0] ?? "", s)}`,
-      redact(s.identification.keyDiagnosticTraits.slice(1).join(" · "), s)] }, options: opts(), explanation: why };
-    case "doppel": { const o = pool.find((x) => s.identification.confusionSpecies.some((c) => c.speciesId === x.id))!;
+    case "hints": { const de = (x: string) => TAXA_DE[x] ? `${TAXA_DE[x]} (${x})` : x; const tr = s.identification.keyDiagnosticTraits.map((l) => redact(l, s));
+      return { ...base, prompt: { text: "Wer bin ich?", hints: [
+        // Bei nur familiengenau bestimmbaren Arten wird die Familie gefragt – dann nicht im Hinweis verraten.
+        fieldLevel(s) === "family" ? `${de(s.taxonomy.order)}.` : `${de(s.taxonomy.order)}, Familie ${de(s.taxonomy.family)}.`, `Lebensraum: ${s.ecology.habitats.join(", ")}.`,
+        `Aussehen: ${tr.slice(0, 2).join(" · ")}`, ...(tr.length > 2 ? [tr.slice(2).join(" · ")] : [])] }, options: opts(), explanation: why }; }
+    case "doppel": { const o = doppelPartner(s, pool)!;
       return { ...base, prompt: { text: `Doppelgänger-Arena: ${s.names.german} oder ${o.names.german}?`, image: s.media.primaryImage, pair: [s.id, o.id] },
         options: shuffle([sp(s), sp(o)], r), explanation: s.identification.confusionSpecies.find((c) => c.speciesId === o.id)!.distinctionCriteria }; }
     case "doppelTrait": { const c = pick(s.identification.confusionSpecies.filter((c) => pool.some((x) => x.id === c.speciesId)), r);
@@ -102,14 +140,6 @@ export function levenshtein(a: string, b: string): number {
     for (let j = 1; j <= b.length; j++) { const tmp = d[j]!; d[j] = Math.min(d[j]! + 1, d[j - 1]! + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = tmp; } }
   return d[b.length]!;
 }
-/** Freitext mit Fehlertoleranz gegen deutschen/wissenschaftlichen Namen und Aliase. */
-export function fuzzyMatch(input: string, s: Species): "exact" | "close" | false {
-  const a = normalize(input).trim().replace(/\s+/g, " "); if (!a) return false;
-  const names = [s.names.german, s.names.scientific, ...(s.names.germanAliases ?? []), ...(s.names.synonyms ?? [])].map((n) => normalize(n).trim().replace(/\s+/g, " "));
-  if (names.includes(a)) return "exact";
-  return names.some((n) => levenshtein(a, n) <= Math.max(1, Math.floor(n.length * 0.15))) ? "close" : false;
-}
-
 export interface SpeciesStat { seen: number; wrong: number; lastModes: QMode[] }
 export function statsFrom(answers: QuizAnswer[]): Map<string, SpeciesStat> {
   const m = new Map<string, SpeciesStat>();

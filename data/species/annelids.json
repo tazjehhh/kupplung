@@ -25,8 +25,7 @@
       "keyDiagnosticTraits": [
         "Länge 9–30 cm, Vorderende kräftig rotviolett pigmentiert",
         "Hinterende paddelförmig abgeflacht",
-        "Clitellum orange, Segmente 31/32–37",
-        "Prostomium tanylob (Kopflappen teilt Segment 1 vollständig)"
+        "Clitellum orange, Segmente 31/32–37"
       ],
       "measurements": {
         "lengthCm": [
@@ -56,6 +55,13 @@
           "speciesName": "Lumbricus rubellus",
           "distinctionCriteria": "Lumbricus rubellus bleibt kleiner (6–15 cm), hat das Clitellum auf Segment 26/27–32 und kein abgeflachtes Hinterende."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Lumbricus terrestris/herculeus/rubellus nur über Clitellumlage, Prostomium und Borsten (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Prostomium tanylob (Kopflappen teilt Segment 1 vollständig)"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -177,6 +183,10 @@
           "distinctionCriteria": "Eisenia andrei ist einheitlich dunkelrot ohne helle Bänderung; Trennung oft nur molekular sicher."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gebänderter roter Kompostwurm (E. andrei einfarbig rot)"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -272,7 +282,6 @@
       "keyDiagnosticTraits": [
         "Rücken olivgrün mit 6 rotbraunen, schwarz gefleckten Längsbinden",
         "Bauch grünlich mit schwarzen Randflecken",
-        "3 Kiefer mit je ca. 80 Zähnchen (Y-förmiger Biss)",
         "Länge gestreckt bis 15 cm, 5 Paar Augen"
       ],
       "measurements": {
@@ -299,6 +308,13 @@
           "speciesName": "Hirudo verbana",
           "distinctionCriteria": "Hirudo verbana hat einen ungefleckten, gelblichen Bauch und orange Längsbinden; Hirudo medicinalis einen schwarz gefleckten Bauch."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Hirudo medicinalis/verbana nur über Bauchfärbung und Genitalanatomie sicher trennbar"
+      },
+      "loupeTraits": [
+        "3 Kiefer mit je ca. 80 Zähnchen (Y-förmiger Biss)"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -391,7 +407,6 @@
       "keyDiagnosticTraits": [
         "Oberseite einfarbig grau bis schwarzgrün, oft unregelmäßig dunkel gefleckt",
         "Bauch heller, oft orange-gelblich",
-        "Kiefer schwach mit wenigen stumpfen Zähnen",
         "Länge bis 15 cm, 5 Augenpaare"
       ],
       "measurements": {
@@ -419,6 +434,13 @@
           "distinctionCriteria": "Rollegel (Erpobdella octoculata) ist kleiner (bis 6 cm), hat 4 Augenpaare und keine Kiefer.",
           "speciesId": "DE-ANN-005"
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Großer einfarbig dunkler Egel ohne Längsbinden"
+      },
+      "loupeTraits": [
+        "Kiefer schwach mit wenigen stumpfen Zähnen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -508,9 +530,7 @@
     "identification": {
       "summary": "Häufigster Egel unserer Gewässer, braun mit gelblichen Querflecken, kieferlos. Verschluckt kleine Wirbellose im Ganzen.",
       "keyDiagnosticTraits": [
-        "4 Augenpaare (2 Gruppen am Vorderrand)",
         "Braun mit unregelmäßigen gelben Flecken/Querreihen",
-        "Keine Kiefer, kein Rüssel",
         "Kokons flach, braun-oval an Steinen"
       ],
       "measurements": {
@@ -537,6 +557,14 @@
           "speciesName": "Erpobdella testacea",
           "distinctionCriteria": "Erpobdella testacea ist ungefleckt hellbraun, E. octoculata gelb gefleckt."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Erpobdella octoculata/testacea/nigricollis nur über Augenzahl, Pigmentierung und Genitalöffnung (Binokular) sicher"
+      },
+      "loupeTraits": [
+        "4 Augenpaare (2 Gruppen am Vorderrand)",
+        "Keine Kiefer, kein Rüssel"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -634,8 +662,7 @@
       "keyDiagnosticTraits": [
         "Körper zylindrisch, schlank, 2–5 cm",
         "Vorder- und Hintersaugnapf deutlich abgesetzt, hinterer größer als Körperbreite",
-        "Graugrün mit hellen Flecken und Querbändern",
-        "Rüssel statt Kiefer"
+        "Graugrün mit hellen Flecken und Querbändern"
       ],
       "measurements": {
         "lengthCm": [
@@ -657,6 +684,13 @@
           "distinctionCriteria": "Rollegel ist abgeflacht, braun-gelb gefleckt und hat keine abgesetzten großen Saugnäpfe.",
           "speciesId": "DE-ANN-005"
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Piscicola geometra/Cystobranchus nur über Saugnäpfe, Augen und Pulsationsbläschen (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Rüssel statt Kiefer"
       ],
       "taxonSpecificData": {
         "fishZone": "Ektoparasit in allen Fischregionen, v. a. Brachsen- bis Äschenregion",
@@ -753,7 +787,6 @@
       "keyDiagnosticTraits": [
         "Fadendünn, rot (Hämoglobin), 2–8 cm",
         "Kopf im Sediment, Hinterende schwingt frei im Wasser",
-        "Haarborsten und gegabelte Hakenborsten in den Rückenbündeln",
         "Massenvorkommen als rote Rasen"
       ],
       "measurements": {
@@ -775,6 +808,13 @@
           "speciesName": "Limnodrilus hoffmeisteri",
           "distinctionCriteria": "Limnodrilus hoffmeisteri hat dorsal nur Hakenborsten ohne Haarborsten; Tubifex besitzt Haarborsten."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Tubificidae: Art nur mikroskopisch (Borsten, Genitalorgane) sicher bestimmbar"
+      },
+      "loupeTraits": [
+        "Haarborsten und gegabelte Hakenborsten in den Rückenbündeln"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -895,6 +935,10 @@
           "speciesId": "DE-ANN-009"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kothäufchen mit Fresstrichter; Schwesterart A. defodiens kaum trennbar"
+      },
       "taxonSpecificData": {
         "tracksAndSigns": "Geringelte Kotschnüre und flache Trichter im Watt.",
         "activityPattern": "cathemeral"
@@ -987,8 +1031,6 @@
     "identification": {
       "summary": "Vielborster mit deutlichem Kopf, Fühlern und Kiefern, schlängelt mit seitlichen Parapodien. Lebt in Schlickröhren auch im Brackwasser.",
       "keyDiagnosticTraits": [
-        "Kopf mit 4 Augen, Antennen und Palpen sowie 4 Paar Fühlercirren",
-        "Ausstülpbarer Rüssel mit 2 schwarzen Kiefern",
         "Roter Rückenblutgefäßstreifen, Körper grünlich bis rotbraun",
         "Länge 6–12 cm, Parapodien an allen Segmenten"
       ],
@@ -1012,6 +1054,14 @@
           "distinctionCriteria": "Wattwurm hat keinen abgesetzten Kopf, aber rote Kiemenbüschel am Mittelkörper und hinterlässt Kothäufchen.",
           "speciesId": "DE-ANN-008"
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Nereididae: Gattung/Art nur über Paragnathen, Cirren und Parapodien (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Kopf mit 4 Augen, Antennen und Palpen sowie 4 Paar Fühlercirren",
+        "Ausstülpbarer Rüssel mit 2 schwarzen Kiefern"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1131,6 +1181,10 @@
           "speciesId": "DE-ANN-008"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Fransige Röhre im Sand unverwechselbar"
+      },
       "taxonSpecificData": {
         "tracksAndSigns": "Bäumchenförmige Röhrenkronen, oft in dichten Feldern.",
         "activityPattern": "cathemeral"

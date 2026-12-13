@@ -84,6 +84,10 @@
           "speciesId": "DE-ART-002"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Geweihartige Oberkiefer des ♂ und Größe unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -256,6 +260,10 @@
           "distinctionCriteria": "Das Hirschkäfer-♀ hat braune Flügeldecken, während der Balkenschröter einheitlich mattschwarz ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Mattschwarzer, flacher Schröter ohne Kopfhorn; in Mitteleuropa kaum verwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -426,6 +434,10 @@
           "speciesId": "DE-ART-001"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kastanienbrauner Käfer, ♂ mit Kopfhorn; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -544,8 +556,7 @@
       "keyDiagnosticTraits": [
         "Flügeldecken braun, Halsschild schwarz",
         "weiße Dreiecke an den Hinterleibsseiten",
-        "Hinterleibsspitze (Pygidium) lang, allmählich verjüngt",
-        "Fühlerfächer: ♂ 7, ♀ 6 Lamellen"
+        "Hinterleibsspitze (Pygidium) lang, allmählich verjüngt"
       ],
       "measurements": {
         "lengthCm": [
@@ -596,6 +607,13 @@
           "speciesName": "Waldmaikäfer",
           "distinctionCriteria": "Der Waldmaikäfer (M. hippocastani) hat ein kurzes, am Ende knopfartig verdicktes Pygidium, während es beim Feldmaikäfer lang und gleichmäßig verjüngt ist."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Pygidium und Färbung im Feld erkennbar (Abgrenzung zum Waldmaikäfer)"
+      },
+      "loupeTraits": [
+        "Fühlerfächer: ♂ 7, ♀ 6 Lamellen"
       ],
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
@@ -755,6 +773,10 @@
           "speciesId": "DE-ART-004"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelbbraun, lang abstehend behaart, Flug im Hochsommer"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -881,6 +903,10 @@
           "speciesId": "DE-ART-005"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Metallisch blaugrüner Vorderkörper mit brauner Flügeldeckung unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1010,6 +1036,10 @@
           "distinctionCriteria": "Protaetia aeruginosa ist größer und ohne weiße Flecken, während Cetonia aurata weiße Querflecken trägt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Metallisch goldgrün, Flug mit geschlossenen Flügeldecken"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1147,6 +1177,10 @@
           "distinctionCriteria": "Anoplotrupes stercorosus hat glatte, kaum gestreifte Flügeldecken, während G. stercorarius tief gestreift ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Geotrupes stercorarius/spiniger/mutator/stercorosus nur über Schienenbedornung, Flügeldeckenfurchen und Halsschild (Lupe) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -1275,6 +1309,10 @@
           "speciesId": "DE-ART-010"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große metallisch grüne Art mit rötlichem Rand; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1412,6 +1450,10 @@
           "speciesId": "DE-ART-009"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Goldgrün mit rotgelben Beinen; Abgrenzung zu C. auronitens über Beinfarbe"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1535,6 +1577,10 @@
           "speciesId": "DE-ART-012"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Bronzefarben mit violettem Rand; Skulptur der Flügeldecken im Feld erkennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1662,6 +1708,10 @@
           "speciesId": "DE-ART-011"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Mattschwarz mit grob runzeligen Flügeldecken; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1799,6 +1849,10 @@
           "distinctionCriteria": "Cicindela hybrida ist bronzebraun mit gebogener Binde, während C. campestris grün ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Grün mit hellen Flecken, auffällige Lauf-/Flugweise"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -1937,6 +1991,10 @@
           "distinctionCriteria": "Brachinus explodens ist kleiner und hat ein schwarz gefärbtes drittes Fühlerglied, während B. crepitans einfarbig gelbe Fühler hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Brachinus crepitans/explodens/psephophorus nur über Flügeldeckenskulptur und -behaarung sowie Tarsen (Lupe/Binokular) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2067,6 +2125,10 @@
           "speciesId": "DE-ART-017"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rot mit 7 Punkten und weißen Halsschildflecken; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2209,6 +2271,10 @@
           "speciesId": "DE-ART-017"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Typische Formen mit schwarzen Beinen im Feld erkennbar; Melaninformen nur mit Vorsicht"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2309,7 +2375,6 @@
       "keyDiagnosticTraits": [
         "Färbung variabel (orange mit 0–19 Punkten oder schwarz mit roten Flecken)",
         "weißer Halsschild meist mit schwarzem 'M'/'W'",
-        "Querwulst am Ende der Flügeldecken",
         "0,5–0,8 cm"
       ],
       "measurements": {
@@ -2349,6 +2414,13 @@
           "distinctionCriteria": "Der Siebenpunkt hat stets 7 Punkte und einen schwarzen Halsschild mit weißen Ecken.",
           "speciesId": "DE-ART-015"
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Variabel, aber Halsschildzeichnung und Größe meist im Foto erkennbar"
+      },
+      "loupeTraits": [
+        "Querwulst am Ende der Flügeldecken"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -2494,6 +2566,10 @@
           "distinctionCriteria": "Psyllobora vigintiduopunctata hat runde, getrennte Punkte, während die Flecken beim Vierzehnpunkt eckig und verschmolzen sind."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelb mit rechteckigen, oft verschmolzenen schwarzen Flecken"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -2634,6 +2710,10 @@
           "speciesId": "DE-ART-020"
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Dytiscus marginalis/circumcinctus/semisulcatus nur über Halsschildsaum, Flügeldeckenfurchung (♀) und Bauchzeichnung mit Lupe sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -2791,6 +2871,10 @@
           "speciesId": "DE-ART-019"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Seitlich verbreiterte, gelb gesäumte Flügeldecken; sehr große Art"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -2935,6 +3019,10 @@
           "speciesId": "DE-ART-019"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Sehr große, glänzend schwarze Art mit Brustdorn; unverwechselbar bei adulten Tieren"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3030,7 +3118,6 @@
       "summary": "Kleiner, glänzend schwarzer Käfer, der in Gruppen kreiselnd auf der Wasseroberfläche schwimmt. Geteilte Augen für Blick über und unter Wasser.",
       "keyDiagnosticTraits": [
         "glänzend schwarz, oval",
-        "Augen zweigeteilt",
         "kreisende Gruppen an der Oberfläche",
         "0,5–0,7 cm"
       ],
@@ -3069,6 +3156,13 @@
           "speciesName": "Andere Gyrinus-Arten",
           "distinctionCriteria": "Artbestimmung nur über Unterseitenfärbung und Elytrenskulptur möglich."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Gyrinus-Arten nur über Flügeldeckenstreifung, Unterseitenfärbung und Genital (Lupe/Binokular) trennbar"
+      },
+      "loupeTraits": [
+        "Augen zweigeteilt"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -3212,6 +3306,10 @@
           "distinctionCriteria": "Cerambyx scopolii ist kleiner (1,8–2,8 cm), ganz schwarz, ohne rötliches Elytrenende."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Sehr große, schwarzbraune Bockkäfer-Art, ♂ mit extrem langen Fühlern"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -3363,6 +3461,10 @@
           "distinctionCriteria": "Die blaugraue Färbung mit schwarzen Flecken und Haarbüscheln ist in Deutschland unverwechselbar."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Blaugrau mit schwarzen Samtflecken; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3514,6 +3616,10 @@
           "speciesId": "DE-ART-007"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Metallisch grüner/blauer Bockkäfer mit Moschusgeruch"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3649,6 +3755,10 @@
           "distinctionCriteria": "Der Widderbock hat schwarz-gelbe Querbinden auf schwarzem Grund und kurze Fühler, während der Schmalbock gelbgrundig mit langen, geringelten Fühlern ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelb-schwarz gebänderte Art mit geringelten Fühlern, im Feld gut erkennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3771,6 +3881,10 @@
           "distinctionCriteria": "Wespen haben vier häutige Flügel und eine Taille, während der Widderbock harte Flügeldecken besitzt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Wespenartige Bänderung und kurze Fühler"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -3893,6 +4007,10 @@
           "distinctionCriteria": "Saperda populnea ist viel kleiner und hat gelbe Haarflecken, während S. carcharias groß und gleichmäßig filzig ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dicht gelbgrau filzig mit schwarzen Körnchen; große Art"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -4015,6 +4133,10 @@
           "distinctionCriteria": "Rhagium inquisitor hat graue Flecken ohne gelbe Binden und lebt an Nadelholz."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Rhagium mordax/bifasciatum/inquisitor mit bloßem Auge nur grob; sichere Art über Halsschild- und Fühlermerkmale mit Lupe"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -4149,6 +4271,10 @@
           "distinctionCriteria": "Die Längsstreifung ist bei heimischen Blattkäfern unverwechselbar."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelb mit 10 schwarzen Längsstreifen; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -4285,6 +4411,10 @@
           "distinctionCriteria": "Oulema gallaeciana hat schwarze Beine, während O. melanopus rote Beine hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Oulema melanopus/duftschmidi/gallaeciana nur über Halsschildpunktierung und Genitalpräparat sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -4409,6 +4539,10 @@
           "distinctionCriteria": "Lilioceris merdigera hat roten Kopf und Beine, während beim Lilienhähnchen Kopf und Beine schwarz sind."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Leuchtend roter Käfer mit schwarzem Kopf; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -4505,7 +4639,6 @@
       "keyDiagnosticTraits": [
         "schwarz mit 2 orangen Zackenbinden",
         "Fühlerkeule orange",
-        "Hinterschienen gebogen",
         "1,2–2,2 cm"
       ],
       "measurements": {
@@ -4543,6 +4676,13 @@
           "speciesName": "Schwarzhörniger Totengräber",
           "distinctionCriteria": "Nicrophorus vespilloides hat gerade Hinterschienen und eine Fühlerkeule mit schwarzem Basisglied, während N. vespillo deutlich gebogene Hinterschienen und eine ganz orange Fühlerkeule hat."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Nicrophorus vespillo/vestigator/investigator nur über Hinterschienen, Fühlerkeule und Behaarung (Lupe) sicher trennbar"
+      },
+      "loupeTraits": [
+        "Hinterschienen gebogen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -4669,6 +4809,10 @@
           "distinctionCriteria": "Cantharis fusca hat schwarze Flügeldecken."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Orangerot mit schwarzen Flügeldeckenspitzen"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -4762,7 +4906,6 @@
       "summary": "Kleiner Borkenkäfer der Fichte; Massenvermehrungen nach Dürre und Sturm. Typisches Brutbild mit Längsgängen.",
       "keyDiagnosticTraits": [
         "braun, walzenförmig",
-        "Flügeldeckenabsturz mit 4 Zähnchen je Seite",
         "0,4–0,55 cm",
         "Brutbild: Muttergang längs, Larvengänge quer"
       ],
@@ -4801,6 +4944,13 @@
           "speciesName": "Kupferstecher",
           "distinctionCriteria": "Pityogenes chalcographus ist nur 2 mm groß mit sternförmigem Brutbild."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Ips typographus von verwandten Borkenkäfern nur über Absturzzähnchen am Flügeldeckenende (Lupe) sicher; Brutbild an Fichte als Hinweis"
+      },
+      "loupeTraits": [
+        "Flügeldeckenabsturz mit 4 Zähnchen je Seite"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"
@@ -4944,6 +5094,10 @@
           "speciesId": "DE-ART-037"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Augenflecken auf allen Flügeln unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5090,6 +5244,10 @@
           "distinctionCriteria": "Nymphalis polychloros ist größer, trüber orange und ohne weißen Fleck an der Vorderflügelspitze."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Orange mit schwarz-gelben Vorderrandflecken"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5239,6 +5397,10 @@
           "speciesId": "DE-ART-039"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarzer Flügel mit roter Binde, unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5388,6 +5550,10 @@
           "speciesId": "DE-ART-038"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Orange mit schwarzer Flügelspitze, weiße Apikalflecken"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5534,6 +5700,10 @@
           "speciesId": "DE-ART-037"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gezackte Flügelränder, weißes C auf der Unterseite"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5679,6 +5849,10 @@
           "speciesId": "DE-ART-042"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dunkelbraun mit hellgelbem Saum; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5835,6 +6009,10 @@
           "distinctionCriteria": "Apatura ilia hat einen Augenfleck auch im Vorderflügel, während A. iris dort keinen hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weiße Binde und blauer Schiller des ♂"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -5999,6 +6177,10 @@
           "distinctionCriteria": "Speyeria aglaja hat runde Silberflecken statt Silberstreifen auf der Unterseite."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große orange Art mit silbernen Streifen auf der Hinterflügelunterseite"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6157,6 +6339,10 @@
           "distinctionCriteria": "Limenitis camilla ist größer, ohne Netzmuster unten."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Netzmuster der Unterseite, saisonaler Dimorphismus"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6311,6 +6497,10 @@
           "distinctionCriteria": "Brintesia circe ist deutlich größer (Spannweite 6,5–7,5 cm), hat eine breite weiße Binde auf dunkelbraunem Grund statt eines feinen Schachbrettmusters und kommt nur sehr lokal in Wärmegebieten Süd- und Südwestdeutschlands vor."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schachbrettmuster unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6476,6 +6666,10 @@
           "speciesId": "DE-ART-047"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Brauner Augenfalter mit gelbem Fleck; im Feld bestimmbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6637,6 +6831,10 @@
           "speciesId": "DE-ART-046"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Fast schwarzbraun mit gelb umringten Augen auf der Unterseite"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6777,6 +6975,10 @@
           "distinctionCriteria": "Lasiommata megera ist orange gefleckt statt cremefarben."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dunkelbraun mit cremegelben Flecken und Augenflecken"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -6932,6 +7134,10 @@
           "speciesId": "DE-ART-046"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kleiner ockergelber Augenfalter; Foto der Unterseite hilft"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7069,6 +7275,10 @@
           "speciesId": "DE-ART-051"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelb mit schwarzer Zeichnung und kurzem Schwanz; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7213,6 +7423,10 @@
           "speciesId": "DE-ART-050"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Blassgelb mit langen Schwänzen; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7361,6 +7575,10 @@
           "distinctionCriteria": "Parnassius mnemosyne hat keine roten Flecken."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weißlich mit roten Augenflecken; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7526,6 +7744,10 @@
           "distinctionCriteria": "Das Zitronenfalter-♀ hat Flügelzipfel und keine schwarzen Flecken."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Blattähnliche gelbe Falter; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7694,6 +7916,10 @@
           "speciesId": "DE-ART-055"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ mit orangen Flügelspitzen, Unterseite grün marmoriert"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -7860,6 +8086,10 @@
           "distinctionCriteria": "P. brassicae ist größer und hat eine ausgedehnte, bis zum Rand herablaufende schwarze Spitze."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weißling mit grau-schwarzer Spitze; Trennung von P. napi am Foto der Hinterflügelunterseite"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8034,6 +8264,10 @@
           "speciesId": "DE-ART-057"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ blau, Unterseite mit Wurzelaugen; ♀ braun nur mit Unterseitenfoto"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8193,6 +8427,10 @@
           "speciesId": "DE-ART-056"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ intensiv himmelblau; ♀ nur mit Foto der Unterseite"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8326,6 +8564,10 @@
           "speciesId": "DE-ART-057"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♂ silbrig-blau; ♀ nur mit Foto der Unterseite"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8459,6 +8701,10 @@
           "distinctionCriteria": "Phengaris teleius hat zwei Punktreihen auf der hellen Unterseite."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dunkle Unterseite mit Punktreihe; Trennung von P. teleius am Foto"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8595,6 +8841,10 @@
           "speciesId": "DE-ART-061"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kupferorange mit schwarzen Punkten; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8737,6 +8987,10 @@
           "speciesId": "DE-ART-060"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große kupferorange Art; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -8898,6 +9152,10 @@
           "distinctionCriteria": "Hemaris-Arten haben glasige, unbeschuppte Flügel."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwirrflug vor Blüten, unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -9040,6 +9298,10 @@
           "distinctionCriteria": "D. porcellus ist kleiner, gelblich-rosa ohne Olivgrün."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Olivgrün mit rosa Binden; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -9182,6 +9444,10 @@
           "distinctionCriteria": "Callimorpha dominula hat schwarzblaue Vorderflügel mit weißen Flecken."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Braun-weißes Muster und rote Hinterflügel; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -9333,6 +9599,10 @@
           "distinctionCriteria": "Saturnia pyri ist sehr viel größer (bis 15 cm)."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Vier große Augenflecken; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -9492,6 +9762,10 @@
           "distinctionCriteria": "Bombus lucorum hat zitronengelbe Binden und reinweißes Ende."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Bombus terrestris/lucorum/cryptarum/magnus bei Arbeiterinnen und Männchen nur über Genetik, Genitalien oder Haarfärbung unter Lupe sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -9648,6 +9922,10 @@
           "distinctionCriteria": "Bombus rupestris hat dunkle, rauchige Flügel und keine Pollenkörbchen."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarz mit rotem Hinterleibsende; Verwechslung mit ruderarius-Gruppe im Foto prüfen"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -9800,6 +10078,10 @@
           "speciesId": "DE-ART-069"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Fuchsroter Thorax mit gemischt behaartem Hinterleib; ähnliche Carder-Hummeln im Foto prüfen"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -9954,6 +10236,10 @@
           "speciesId": "DE-ART-068"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rotbrauner Thorax, schwarzer Hinterleib mit weißem Ende; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -10106,6 +10392,10 @@
           "speciesId": "DE-ART-067"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelber Kragen mit orangerotem Hinterleibsende; im Foto bestimmbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -10259,6 +10549,10 @@
           "speciesId": "DE-ART-072"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rostrot behaarter Hinterleib mit Bauchbürste"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -10409,6 +10703,10 @@
           "speciesId": "DE-ART-071"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Fuchsroter Hinterleib mit schwarzem Kopf und Thorax"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -10555,6 +10853,10 @@
           "distinctionCriteria": "Xylocopa valga: ♂ ohne orange Fühlerglieder."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große blauschwarze Biene mit violett schimmernden Flügeln; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -10706,6 +11008,10 @@
           "speciesId": "DE-ART-071"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "♀ fuchsrot mit schwarzer Unterseite; ♂ unscheinbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "diurnal"
       }
@@ -10807,8 +11113,7 @@
       "summary": "Wespenartig gelb gezeichnete Biene; Weibchen sammeln Pflanzenwolle (Woll-Ziest), Männchen verteidigen Reviere.",
       "keyDiagnosticTraits": [
         "schwarz mit gelben Seitenflecken am Hinterleib",
-        "Weibchen schaben Pflanzenhaare ab",
-        "Männchen mit Dornen am Hinterleibsende"
+        "Weibchen schaben Pflanzenhaare ab"
       ],
       "measurements": {
         "lengthCm": [
@@ -10853,6 +11158,13 @@
           "speciesName": "Gemeine Wespe",
           "distinctionCriteria": "Wespen haben schmale Taille und gelbe Binden, nicht Seitenflecken."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gelbe Seitenflecken am Hinterleib; Männchen mit Hinterleibsdornen"
+      },
+      "loupeTraits": [
+        "Männchen mit Dornen am Hinterleibsende"
       ],
       "taxonSpecificData": {
         "activityPattern": "diurnal"

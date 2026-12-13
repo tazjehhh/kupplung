@@ -1,6 +1,6 @@
 export type GroupId =
   | "plants" | "mammals" | "amphibians" | "reptiles" | "birds" | "arthropods" | "fish"
-  | "lampreys" | "mollusks" | "annelids" | "cnidarians" | "platyhelminthes" | "echinoderms";
+  | "lampreys" | "mollusks" | "annelids" | "cnidarians" | "platyhelminthes" | "echinoderms" | "fungi";
 
 export type RedList = "0" | "1" | "2" | "3" | "G" | "R" | "V" | "*" | "D" | "nb" | "♦";
 
@@ -33,6 +33,10 @@ export interface Species {
       stageType?: "larva_pupa" | "tadpole_spawn" | "juvenile_plumage" | "nymph" | "ammocoete" | "seedling_winter" | "juvenile_coat" | "polyp_medusa";
       stages: Stage[] };
     confusionSpecies: Array<{ speciesId?: string; speciesName: string; distinctionCriteria: string }>;
+    /** Sicher mit bloßem Auge bestimmbar bis … (fehlt = Art). Bei "genus"/"family" fragt das Quiz nur diese Stufe ab. */
+    fieldId?: { level: "species" | "genus" | "family"; note: string };
+    /** Merkmale, die nur mit Lupe/Binokular/Präparat sichtbar sind – getrennt von keyDiagnosticTraits (bloßes Auge). */
+    loupeTraits?: string[];
     taxonSpecificData?: {
       floralFormula?: string; ellenbergIndicators?: { L?: number; T?: number; F?: number; R?: number; N?: number };
       toxicity?: "none" | "mild" | "toxic" | "deadly"; dentalFormula?: string; tracksAndSigns?: string;
@@ -94,4 +98,5 @@ export const GROUPS: Record<GroupId, { label: string; latin: string; target: num
   cnidarians: { label: "Nesseltiere", latin: "Cnidaria", target: 10 },
   platyhelminthes: { label: "Plattwürmer", latin: "Platyhelminthes", target: 5 },
   echinoderms: { label: "Stachelhäuter", latin: "Echinodermata", target: 5 },
+  fungi: { label: "Pilze", latin: "Fungi", target: 30 },
 };
