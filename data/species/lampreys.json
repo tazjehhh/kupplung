@@ -124,14 +124,40 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668328099/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/668328099/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201307629/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201307629/small.jpg",
         "caption": "Bachneunauge – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Demian Hiß, some rights reserved (CC BY) · iNaturalist Beob. 366033750",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Prat, some rights reserved (CC BY-NC) · iNaturalist Beob. 119106875",
+        "focus": [
+          40,
+          42
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76210056/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76210056/small.jpg",
+          "caption": "Bachneunauge – Kopf und Kiemenöffnungen",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult · iNaturalist Foto 76210056",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf und Kiemenöffnungen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63470110/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63470110/small.jpeg",
+          "caption": "Bachneunauge – Vorderkörper",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Tom Kirschey, some rights reserved (CC BY-NC), uploaded by Tom Kirschey · iNaturalist Foto 63470110",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderkörper"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -287,14 +313,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77674487/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/77674487/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322844834/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/322844834/small.jpg",
         "caption": "Flussneunauge – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY) · iNaturalist Beob. 48940591",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Tiit Hunt, some rights reserved (CC BY-SA) · iNaturalist Foto 322844834",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322844821/large.png",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/322844821/small.png",
+          "caption": "Flussneunauge – Saugscheibe",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) DUCKies plz, some rights reserved (CC BY-SA) · iNaturalist Foto 322844821",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Saugscheibe"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -439,14 +477,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3074887/large.JPG",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3074887/small.JPG",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535884664/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/535884664/small.jpg",
         "caption": "Meerneunauge – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jessica Newbern, some rights reserved (CC BY) · iNaturalist Beob. 2726682",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Conall, some rights reserved (CC BY-NC) · iNaturalist Beob. 297551139",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535884717/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/535884717/small.jpg",
+          "caption": "Meerneunauge – Kiemenöffnungen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Conall, some rights reserved (CC BY-NC) · iNaturalist Beob. 297551139",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kiemenöffnungen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449162/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449162/small.jpg",
+          "caption": "Meerneunauge – Saugscheibe",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) NOAA Great Lakes Environmental Research Laboratory, some rights reserved (CC BY-NC) · iNaturalist Foto 449162",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Saugscheibe"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269747518/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/269747518/small.jpg",
+          "caption": "Meerneunauge – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Thomas Menut, some rights reserved (CC BY-NC) · iNaturalist Beob. 156019756",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",

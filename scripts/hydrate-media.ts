@@ -1,10 +1,11 @@
 /**
  * Medien-Hydration: holt frei lizenzierte Medien per Binomen und schreibt sie mit Attribution in data/species/*.json.
- *   Fotos:  iNaturalist (Research Grade, CC0/CC BY/CC BY-SA, bevorzugt Deutschland) mit Annotationen
- *           Geschlecht (♂/♀) und Lebensstadium (Larve/Juvenil) – Fallback: Wikimedia Commons.
+ *   Fotos:  Hauptfoto aus der kuratierten iNaturalist-Artgalerie (taxon_photos); ♂/♀ und Jugendstadien nach Annotation,
+ *           Fallback: Wikimedia Commons. Einzelne „beliebte“ Beobachtungen taugen nicht als Hauptfoto (Kurioses, Fernaufnahmen).
+ *           Jedes neue Foto vor dem Commit ansehen!
  *   Audio:  Xeno-canto API v3 (Qualität A/B, bevorzugt Deutschland), nur mit XC_KEY (Schlüssel: xeno-canto.org/account).
  * Aufruf: NODE_USE_ENV_PROXY=1 node scripts/hydrate-media.ts [--only DE-AVE-001] [--force]
- * Bereits gefüllte Felder bleiben erhalten (außer --force). Keine Dummy-URLs: Fehlt etwas, bleibt das Feld leer.
+ * Bearbeitet nur Arten ohne Hauptfoto – die vorhandenen Fotos sind von Hand gesichtet (Ausnahme: --only, --force). Keine Dummy-URLs: Fehlt etwas, bleibt das Feld leer.
  */
 import { loadAll, save, getJson, sleep } from "./common.ts";
 import type { MediaAsset, Species } from "../lib/types.ts";
@@ -12,7 +13,7 @@ import type { MediaAsset, Species } from "../lib/types.ts";
 /** Commons liefert Vorschaubilder teils als thumb.wikimedia.org mit Tracking-Parametern – auf den stabilen upload-Host normalisieren. */
 const commonsUrl = (u: string) => u.replace(/^https:\/\/thumb\.wikimedia\.org\//, "https://upload.wikimedia.org/").replace(/\?utm_[^#]*$/, "");
 
-const LICENSES = "cc0,cc-by,cc-by-sa";
+const LICENSES = "cc0,cc-by,cc-by-sa,cc-by-nc,cc-by-nc-sa"; // NC: App ist nicht-kommerziell (wie die Xeno-canto-Aufnahmen)
 const DE = 7207; // iNaturalist place_id Deutschland
 const ANN = { sex: 9, male: 11, female: 10, stage: 1, adult: 2, larva: 6, juvenile: 8, pupa: 4, egg: 7 };
 const args = process.argv.slice(2);
@@ -23,7 +24,7 @@ const XC_KEY = process.env.XC_KEY;
 interface INatPhoto { url: string; license_code: string; attribution: string }
 interface INatObs { id: number; photos: INatPhoto[]; place_guess?: string; annotations?: Array<{ controlled_attribute_id: number; controlled_value_id: number }> }
 
-const LIC: Record<string, string> = { cc0: "CC0 1.0", "cc-by": "CC BY 4.0", "cc-by-sa": "CC BY-SA 4.0" };
+const LIC: Record<string, string> = { cc0: "CC0 1.0", "cc-by": "CC BY 4.0", "cc-by-sa": "CC BY-SA 4.0", "cc-by-nc": "CC BY-NC 4.0", "cc-by-nc-sa": "CC BY-NC-SA 4.0" };
 
 async function inatTaxonId(sci: string): Promise<number | undefined> {
   // Mehr Treffer holen (Fuzzy-Suche rankt exakte Binomen teils weit hinten, z.B. Lynx lynx) und
@@ -32,6 +33,15 @@ async function inatTaxonId(sci: string): Promise<number | undefined> {
     `https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&rank=species,subspecies&is_active=true&per_page=30`);
   const lc = sci.toLowerCase();
   return (r.results.find((t) => t.name === sci) ?? r.results.find((t) => t.rank === "species" && t.matched_term?.toLowerCase() === lc))?.id;
+}
+
+/** Erstes frei lizenziertes Foto der von der Community gepflegten Artgalerie – typische, gut erkennbare Exemplare. */
+async function galleryPhoto(taxon: number, caption: string): Promise<MediaAsset | undefined> {
+  const r = await getJson<{ results: Array<{ taxon_photos?: Array<{ photo: INatPhoto & { id: number } }> }> }>(`https://api.inaturalist.org/v1/taxa/${taxon}`);
+  await sleep(1100);
+  const p = r.results[0]?.taxon_photos?.map((x) => x.photo).find((x) => LIC[x.license_code]);
+  return p && { url: p.url.replace("/square.", "/large."), thumbnailUrl: p.url.replace("/square.", "/small."), caption, sexOrStage: "habitus",
+    license: LIC[p.license_code]!, attribution: `${p.attribution} · iNaturalist Foto ${p.id}`, sourceApi: "inaturalist" };
 }
 
 async function inatPhoto(taxon: number, extra: string, caption: string, sexOrStage: MediaAsset["sexOrStage"]): Promise<MediaAsset | undefined> {
@@ -111,13 +121,14 @@ async function xenoCanto(s: Species): Promise<Species["audio"] | undefined> {
 let n = 0;
 for (const { file, list } of loadAll()) {
   for (const s of list) {
-    if (only && s.id !== only) continue;
+    if (only ? s.id !== only : !force && s.media.primaryImage) continue;
     const sci = s.names.scientific, de = s.names.german;
     try {
       const tid = await inatTaxonId(sci); await sleep(1100);
       const m = s.media;
       if (tid) {
-        if (force || !m.primaryImage) m.primaryImage = await inatPhoto(tid, `&term_id=${ANN.stage}&term_value_id=${ANN.adult}`, `${de} – Habitus`, "habitus")
+        if (force || !m.primaryImage) m.primaryImage = await galleryPhoto(tid, `${de} – Habitus`)
+          ?? await inatPhoto(tid, `&term_id=${ANN.stage}&term_value_id=${ANN.adult}`, `${de} – Habitus`, "habitus")
           ?? await inatPhoto(tid, "", `${de} – Habitus`, "habitus");
         if (s.identification.sexualDimorphism.hasDimorphism) {
           if (force || !m.maleImage) m.maleImage = await inatPhoto(tid, `&term_id=${ANN.sex}&term_value_id=${ANN.male}`, `${de} ♂`, "male");

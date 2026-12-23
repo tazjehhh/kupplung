@@ -108,14 +108,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61016756/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61016756/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10503092/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10503092/small.jpeg",
         "caption": "Vierfleck-Kreuzspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) ajott, some rights reserved (CC BY) · iNaturalist Beob. 38396945",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 10503092",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29830415/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29830415/small.jpg",
+          "caption": "Vierfleck-Kreuzspinne – gelbe Farbform",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Andrea Peterlongo, some rights reserved (CC BY-NC), uploaded by Andrea Peterlongo · iNaturalist Foto 29830415",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gelbe Farbform"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11412582/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11412582/small.jpeg",
+          "caption": "Vierfleck-Kreuzspinne – helle Farbform",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos · iNaturalist Foto 11412582",
+          "sourceApi": "inaturalist",
+          "detailLabel": "helle Farbform"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585080612/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/585080612/small.jpg",
+          "caption": "Vierfleck-Kreuzspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Luke D Chambers, some rights reserved (CC BY-NC) · iNaturalist Beob. 323357672",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -243,9 +275,41 @@
         "caption": "Eichblatt-Radspinne – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY) · iNaturalist Beob. 8106878",
+        "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos · iNaturalist Foto 10754799",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11032809/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11032809/small.jpeg",
+          "caption": "Eichblatt-Radspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos · iNaturalist Foto 11032809",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45155995/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45155995/small.jpeg",
+          "caption": "Eichblatt-Radspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Zdeňka Nováková, some rights reserved (CC BY-NC), uploaded by Zdeňka Nováková · iNaturalist Foto 45155995",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287887189/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287887189/small.jpg",
+          "caption": "Eichblatt-Radspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) rythiel, some rights reserved (CC BY-NC), uploaded by rythiel · iNaturalist Foto 287887189",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -369,14 +433,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72833088/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72833088/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287732617/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287732617/small.jpg",
         "caption": "Schilfradspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Tone Killick, some rights reserved (CC BY) · iNaturalist Beob. 45922621",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille · iNaturalist Foto 287732617",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14485344/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14485344/small.jpg",
+          "caption": "Schilfradspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Meghan Cassidy, some rights reserved (CC BY-SA), uploaded by Meghan Cassidy · iNaturalist Foto 14485344",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180070024/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180070024/small.jpeg",
+          "caption": "Schilfradspinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Julien Bottinelli, some rights reserved (CC BY-NC) · iNaturalist Beob. 107103981",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4996278/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4996278/small.jpg",
+          "caption": "Schilfradspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by Jesse Rorabaugh · iNaturalist Foto 4996278",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -498,14 +594,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732025152/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/732025152/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386814465/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/386814465/small.jpeg",
         "caption": "Spaltenkreuzspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA) · iNaturalist Beob. 399015073",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Axel Gosseries, some rights reserved (CC BY-NC) · iNaturalist Beob. 218584289",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608962484/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608962484/small.jpg",
+          "caption": "Spaltenkreuzspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Wayne Sayers, some rights reserved (CC BY-NC) · iNaturalist Beob. 335235121",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580366237/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580366237/small.jpg",
+          "caption": "Spaltenkreuzspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Luke D Chambers, some rights reserved (CC BY-NC) · iNaturalist Beob. 320947752",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -629,14 +747,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739578765/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/739578765/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100099152/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100099152/small.jpg",
         "caption": "Herbstspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jordon-Jack Williams, some rights reserved (CC BY) · iNaturalist Beob. 402847924",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Rasmus Allesoee, some rights reserved (CC BY-NC), uploaded by Rasmus Allesoee · iNaturalist Foto 100099152",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11176257/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11176257/small.jpg",
+          "caption": "Herbstspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jon J. Laysell, some rights reserved (CC BY-NC), uploaded by Jon J. Laysell · iNaturalist Foto 11176257",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11186194/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11186194/small.jpg",
+          "caption": "Herbstspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jon J. Laysell, some rights reserved (CC BY-NC), uploaded by Jon J. Laysell · iNaturalist Foto 11186194",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -758,14 +898,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536568151/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536568151/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110491940/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110491940/small.jpeg",
         "caption": "Gemeine Streckerspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA) · iNaturalist Beob. 297916618",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 110491940",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513843948/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513843948/small.jpg",
+          "caption": "Gemeine Streckerspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Supii Lake Explore Center, some rights reserved (CC BY-NC), uploaded by Supii Lake Explore Center · iNaturalist Foto 513843948",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396188187/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/396188187/small.jpeg",
+          "caption": "Gemeine Streckerspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Maxime VASSEUR, some rights reserved (CC BY-NC) · iNaturalist Beob. 223604572",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -891,14 +1053,44 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510158773/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/510158773/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/small.jpeg",
         "caption": "Zebraspringspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Leon Haag-Fank, some rights reserved (CC BY) · iNaturalist Beob. 283898021",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 17760703",
         "sourceApi": "inaturalist"
-      }
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/small.jpeg",
+        "caption": "Zebraspringspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 17760703",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430239/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430239/small.jpg",
+        "caption": "Zebraspringspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Анатолий Озерной /Anatoly Ozernoy, some rights reserved (CC BY-SA), uploaded by Анатолий Озерной /Anatoly Ozernoy · iNaturalist Foto 306430239",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430245/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430245/small.jpg",
+          "caption": "Zebraspringspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Анатолий Озерной /Anatoly Ozernoy, some rights reserved (CC BY-SA), uploaded by Анатолий Озерной /Anatoly Ozernoy · iNaturalist Foto 306430245",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1022,14 +1214,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72504131/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72504131/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374681/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374681/small.jpg",
         "caption": "Labyrinthspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Tone Killick, some rights reserved (CC BY) · iNaturalist Beob. 45717264",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alejandro Ocampo, some rights reserved (CC BY-NC), uploaded by Alejandro Ocampo · iNaturalist Foto 277374681",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374692/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374692/small.jpg",
+          "caption": "Labyrinthspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Alejandro Ocampo, some rights reserved (CC BY-NC), uploaded by Alejandro Ocampo · iNaturalist Foto 277374692",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72504131/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72504131/small.jpg",
+          "caption": "Labyrinthspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Tone Killick, some rights reserved (CC BY), uploaded by Tone Killick · iNaturalist Foto 72504131",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85363347/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85363347/small.jpg",
+          "caption": "Labyrinthspinne – am Wohntrichter",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Rasmus Allesoee, some rights reserved (CC BY-NC), uploaded by Rasmus Allesoee · iNaturalist Foto 85363347",
+          "sourceApi": "inaturalist",
+          "detailLabel": "am Wohntrichter"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1155,14 +1379,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287608853/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287608853/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36643279/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36643279/small.jpeg",
         "caption": "Gemeine Wolfspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Julien Tchilinguirian, some rights reserved (CC BY) · iNaturalist Beob. 166110204",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) pavouk, some rights reserved (CC BY-NC) · iNaturalist Foto 36643279",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475202269/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475202269/small.jpeg",
+          "caption": "Gemeine Wolfspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY), uploaded by Radu Teodoreanu · iNaturalist Foto 475202269",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121520588/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121520588/small.jpeg",
+          "caption": "Gemeine Wolfspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Lina Kaminskaitė, some rights reserved (CC BY-NC) · iNaturalist Beob. 74358781",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460259833/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460259833/small.jpeg",
+          "caption": "Gemeine Wolfspinne – mit Eikokon",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) lastovka, some rights reserved (CC BY-NC) · iNaturalist Beob. 256673614",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Eikokon"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1278,14 +1534,55 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28134208/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28134208/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/small.jpg",
         "caption": "Grüne Huschspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 18406286",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 32835364",
         "sourceApi": "inaturalist"
-      }
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155116826/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155116826/small.jpg",
+        "caption": "Grüne Huschspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Bogdan V. Kryzhatyuk, some rights reserved (CC BY-NC-SA), uploaded by Bogdan V. Kryzhatyuk · iNaturalist Foto 155116826",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/small.jpg",
+        "caption": "Grüne Huschspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 32835364",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298045001/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298045001/small.jpg",
+          "caption": "Grüne Huschspinne – Nahaufnahme",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) bugzone, some rights reserved (CC BY-NC) · iNaturalist Foto 298045001",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Nahaufnahme"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535025/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535025/small.jpg",
+          "caption": "Grüne Huschspinne – Jungspinne (Herbstfärbung)",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Marcello Consolo, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1535025",
+          "sourceApi": "inaturalist"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1411,9 +1708,41 @@
         "caption": "Kürbisspinne – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
-        "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA) · iNaturalist Beob. 103481436",
+        "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA), uploaded by Emanuele Santarelli · iNaturalist Foto 173202320",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147277256/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/147277256/small.jpeg",
+          "caption": "Kürbisspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Rafael Carbonell Font, some rights reserved (CC BY), uploaded by Rafael Carbonell Font · iNaturalist Foto 147277256",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2252538/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2252538/small.jpg",
+          "caption": "Kürbisspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Antonio Sicuro, some rights reserved (CC BY-NC), uploaded by Antonio Sicuro · iNaturalist Foto 2252538",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213077244/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/213077244/small.jpg",
+          "caption": "Kürbisspinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Samuli Siltanen, some rights reserved (CC BY-SA), uploaded by Samuli Siltanen · iNaturalist Foto 213077244",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1535,14 +1864,54 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555617415/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/555617415/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/small.jpg",
         "caption": "Fettspinne (Zweipunkt-Kugelspinne) – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Pyry Liedes, some rights reserved (CC BY) · iNaturalist Beob. 307997491",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Mick Talbot, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1009323",
         "sourceApi": "inaturalist"
-      }
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434399199/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434399199/small.jpg",
+        "caption": "Fettspinne (Zweipunkt-Kugelspinne) ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Mandy Howe, some rights reserved (CC BY-SA) · iNaturalist Foto 434399199",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/small.jpg",
+        "caption": "Fettspinne (Zweipunkt-Kugelspinne) ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Mick Talbot, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1009323",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009326/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009326/small.jpg",
+          "caption": "Fettspinne (Zweipunkt-Kugelspinne) – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Mick Talbot, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1009326",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498931856/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498931856/small.jpeg",
+          "caption": "Fettspinne (Zweipunkt-Kugelspinne) – mit Gelege",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Luke D Chambers, some rights reserved (CC BY-NC) · iNaturalist Beob. 277867659",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Gelege"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1656,14 +2025,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740902150/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/740902150/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352211973/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352211973/small.jpeg",
         "caption": "Speispinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA) · iNaturalist Beob. 403521742",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Nataël Adam, some rights reserved (CC BY-NC) · iNaturalist Beob. 199697884",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41890560/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41890560/small.jpg",
+          "caption": "Speispinne – Habitus",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) bscrl, some rights reserved (CC BY-NC), uploaded by bscrl · iNaturalist Foto 41890560",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Habitus"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415361071/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/415361071/small.jpeg",
+          "caption": "Speispinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Alaric P, some rights reserved (CC BY-NC) · iNaturalist Beob. 233700528",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52877863/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52877863/small.jpeg",
+          "caption": "Speispinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 33652770",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1787,14 +2188,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165958519/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165958519/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263633/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263633/small.jpg",
         "caption": "Gemeine Baldachinspinne – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Evgenii Iaitskii, some rights reserved (CC BY) · iNaturalist Beob. 99540663",
+        "attribution": "(c) Line Sabroe, some rights reserved (CC BY) · iNaturalist Foto 11263633",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101908872/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101908872/small.jpg",
+          "caption": "Gemeine Baldachinspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Paolo Soldani, some rights reserved (CC BY-NC) · iNaturalist Beob. 63495168",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10221073/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10221073/small.jpeg",
+          "caption": "Gemeine Baldachinspinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 10221073",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263632/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263632/small.jpg",
+          "caption": "Gemeine Baldachinspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Philippe  Garcelon, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 11263632",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1924,7 +2357,29 @@
         "license": "CC BY 4.0",
         "attribution": "(c) Colin Legg, some rights reserved (CC BY) · iNaturalist Beob. 242684800",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64860362/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64860362/small.jpeg",
+          "caption": "Gemeine Krabbenspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Pascal Dubois, some rights reserved (CC BY-NC) · iNaturalist Beob. 40910878",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408162228/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408162228/small.jpg",
+          "caption": "Gemeine Krabbenspinne – mit Beute",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bøje Rauff, some rights reserved (CC BY-NC) · iNaturalist Beob. 229911434",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Beute"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2043,14 +2498,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74396878/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74396878/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155689209/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155689209/small.jpg",
         "caption": "Fensterspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 46912983",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Lours, some rights reserved (CC BY), uploaded by Alexis Lours · iNaturalist Foto 155689209",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335277046/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/335277046/small.jpg",
+          "caption": "Fensterspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Tony Iwane, some rights reserved (CC BY-NC), uploaded by Tony Iwane · iNaturalist Foto 335277046",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191047103/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/191047103/small.jpg",
+          "caption": "Fensterspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Robert Briggs, some rights reserved (CC BY-SA), uploaded by Robert Briggs · iNaturalist Foto 191047103",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2167,14 +2644,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294350425/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/294350425/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404265094/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404265094/small.jpg",
         "caption": "Gemeine Kugelspinne – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Yvonne Engmann, some rights reserved (CC BY) · iNaturalist Beob. 169763248",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alexander Skevington, some rights reserved (CC BY-NC), uploaded by Alexander Skevington · iNaturalist Foto 404265094",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3833619/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3833619/small.JPG",
+          "caption": "Gemeine Kugelspinne – Form ohne Rot (lineata)",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) molanic, some rights reserved (CC BY-NC), uploaded by molanic · iNaturalist Foto 3833619",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Form ohne Rot (lineata)"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303038257/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/303038257/small.jpeg",
+          "caption": "Gemeine Kugelspinne – Form mit rotem Hinterleib (ovata)",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Nadja Baumgartner, some rights reserved (CC BY-NC) · iNaturalist Beob. 174431594",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Form mit rotem Hinterleib (ovata)"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",

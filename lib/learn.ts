@@ -5,7 +5,7 @@
  * Alles schreibt in ein Lernermodell (lib/progress.ts).
  */
 import type { GroupId, MediaAsset, Species } from "./types";
-import { makeQuestion, availableModes, fieldLevel, toTaxonQuestion, distractors, shuffle, type QMode, type Question, type Rng } from "./quiz";
+import { makeQuestion, availableModes, fieldLevel, larvaeUnfit, toTaxonQuestion, distractors, shuffle, type QMode, type Question, type Rng } from "./quiz";
 import { FACET_OF, isWeak, stability, type Progress } from "./progress";
 import { LEVEL_DE, MONTH_NAMES } from "./format";
 import { TAXA_DE } from "./taxa-de";
@@ -183,19 +183,21 @@ export function nextStep(ctx: SessionCtx): Step | undefined {
     return { kind, species: s, q: alt ? withImage(q, alt) : q };
   }
   function contrast(s: Species, partner: Species): Step {
-    const q = makeQuestion(s, "doppel", [s, partner, ...distPool], rng);
+    const base = makeQuestion(s, "doppel", [s, partner, ...distPool], rng), alt = altImage(s, rng), q = alt ? withImage(base, alt) : base;
     return { kind: "contrast", species: s, partner, q: { ...q, prompt: { ...q.prompt, text: `Wer ist das: ${s.names.german} oder ${partner.names.german}?` }, options: shuffle([s, partner], rng).map((x) => ({ id: x.id, label: x.names.german, sub: x.names.scientific })) } };
   }
 }
 
-/** Ein anderes Foto als das Kennenlern-Foto (♂, ♀, Jungtier, Detail). */
-function altImage(s: Species, rng?: Rng): MediaAsset | undefined {
+/** Ansichten, die in den Steckbrief gehören, an denen man die Art aber nicht fair bestimmen kann (Gelege, Nester, Spuren, Präparat-Details). */
+const NOT_FOR_ID = /^(Gelege|Nest|Nesthügel|Kokon|Laich|Laichballen|Eikapsel|Eiablage|Kotsandhaufen|Maulwurfshügel|Fraß.*|Flügelfeder|Flügelmuster|Hinterleibsanhänge|Hinterende|Farbvarianten|Hexenei.*|Wurzelknollen|Ährchen|Blattwimpern|Horstbasis|Schloss mit Löffel|Sohle|Vergrößerung|Wohnröhre.*|am Bau|im Nest|Alte Fruchtkörper|Knospe|Leisten|Ring|Stachel)$/;
+
+/** Ein anderes Foto als das Kennenlern-Foto (♂, ♀, Jungtier, weitere Ansicht). */
+export function altImage(s: Species, rng?: Rng): MediaAsset | undefined {
   const m = s.media;
-  // Larven von Arthropoden taugen nicht zur Artbestimmung (wie beim Modus „stage“).
-  const young = s.group === "arthropods" ? [] : m.juvenileOrLarvaImages ?? [];
-  const alts = [m.maleImage, m.femaleImage, ...young, ...(m.detailImages ?? [])].filter((x): x is MediaAsset => !!x && x.url !== m.primaryImage?.url);
+  const young = larvaeUnfit(s) ? [] : m.juvenileOrLarvaImages ?? [];
+  const alts = [m.maleImage, m.femaleImage, ...young, ...(m.detailImages ?? []).filter((d) => !NOT_FOR_ID.test(d.detailLabel))].filter((x): x is MediaAsset => !!x && x.url !== m.primaryImage?.url);
   if (!alts.length) return undefined;
-  return rng ? (rng() < 0.5 ? alts[Math.floor(rng() * alts.length)] : undefined) : alts[0];
+  return rng ? alts[Math.floor(rng() * (alts.length + 1))] : alts[0]; // undefined = Hauptfoto, gleich wahrscheinlich
 }
 function withImage(q: Question, img: MediaAsset): Question { return { ...q, prompt: { ...q.prompt, image: img } }; }
 /** Bildpaar „A oder B?“ – nur bei zwei Fotos und Arten, die mit bloßem Auge trennbar sind (sonst ein Ratespiel). */

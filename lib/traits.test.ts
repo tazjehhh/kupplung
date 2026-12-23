@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALL_SPECIES } from "./species";
 import { traitKind } from "./traits";
+import { altImage } from "./learn";
 import { availableModes, makeQuestion, mulberry } from "./quiz";
 
 describe("Merkmale & Fragen", () => {
@@ -23,6 +24,28 @@ describe("Merkmale & Fragen", () => {
       if (!availableModes(s, ALL_SPECIES).includes("sex")) continue;
       const q = makeQuestion(s, "sex", ALL_SPECIES, mulberry(5));
       expect(q.options.length, s.id).toBe(4); expect(q.options.some((o) => o.id === q.correctId)).toBe(true);
+    }
+  });
+});
+
+describe("Fotos", () => {
+  it("fragt nie Gelege, Spuren oder Larven von Insekten und Amphibien ab", () => {
+    for (const s of ALL_SPECIES) {
+      const larvae = new Set((s.media.juvenileOrLarvaImages ?? []).map((i) => i.url));
+      for (let i = 0; i < 12; i++) {
+        const a = altImage(s, () => i / 12);
+        if (!a) continue;
+        expect(a.caption, s.id).not.toMatch(/– (Gelege|Nest|Nesthügel|Kokon|Fraß.*)$/);
+        if (s.group === "arthropods" || s.group === "amphibians") expect(larvae.has(a.url), s.id).toBe(false);
+      }
+    }
+  });
+  it("jede Art hat ein Hauptfoto mit Urheber, kein Foto kommt doppelt vor", () => {
+    for (const s of ALL_SPECIES) {
+      const m = s.media;
+      expect(m.primaryImage?.attribution, s.id).toBeTruthy();
+      const extra = (m.detailImages ?? []).map((i) => i.url);
+      expect(new Set([m.primaryImage!.url, ...extra]).size, s.id).toBe(extra.length + 1);
     }
   });
 });

@@ -46,14 +46,16 @@ export function revealImage(s: Species, q: Question): MediaAsset | undefined {
   return (text.includes("♂") && s.media.maleImage) || s.media.primaryImage;
 }
 
+/** Insektenlarven und Kaulquappen/Molchlarven sind am Foto kaum bis zur Art bestimmbar – nur im Steckbrief zeigen, nie abfragen. */
+export const larvaeUnfit = (s: Species) => s.group === "arthropods" || s.group === "amphibians";
+
 /** Welche Modi sind für eine Art möglich? */
 export function availableModes(s: Species, pool: Species[]): QMode[] {
   const m = s.media, out: QMode[] = ["traits", "hints", "taxonomy", "legal"];
   if (m.primaryImage) out.push("image");
   // Art + Geschlecht nur, wo die Art selbst am Foto bestimmbar ist und es einen Unterschied gibt.
   if (m.maleImage && m.femaleImage && fieldLevel(s) === "species" && s.identification.sexualDimorphism.hasDimorphism) out.push("sex");
-  // Arthropoden-Larven taugen kaum zur Artbestimmung – Stadienfragen nur bei Wirbeltieren/Pflanzen.
-  if (m.juvenileOrLarvaImages?.length && s.group !== "arthropods") out.push("stage");
+  if (m.juvenileOrLarvaImages?.length && !larvaeUnfit(s)) out.push("stage");
   if (s.audio?.songUrl) out.push("audio");
   if (m.primaryImage && doppelPartner(s, pool)) out.push("doppel");
   return out;
