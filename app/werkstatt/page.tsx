@@ -6,7 +6,7 @@ import { KeyRun, PinpointRun, LifecycleRun, TaxonomyBuilder, MorningConcert, Exc
 const SPECIAL = [
   { id: "key", title: "Bestimmungsschlüssel-Parcours", desc: "Echt dichotom schlüsseln: Froschlurche", C: KeyRun },
   { id: "pin", title: "Morphologie-Pinpoint", desc: "Merkmale auf Anatomie-Tafeln markieren", C: PinpointRun },
-  { id: "life", title: "Lebenszyklus-Sequenzer", desc: "Stadien in die richtige Reihenfolge bringen", C: LifecycleRun },
+  { id: "life", title: "Entwicklungszyklen", desc: "Zyklen mit Besonderheiten: Nesseltiere, Parasiten, Aal, Flussperlmuschel …", C: LifecycleRun },
   { id: "build", title: "Systematik-Baumeister", desc: "Arten Familien zuordnen", C: TaxonomyBuilder },
   { id: "concert", title: "Morgenkonzert", desc: "Mehrere Stimmen gleichzeitig heraushören", C: MorningConcert },
   { id: "exc", title: "Virtuelle Feldexkursion", desc: "6 Biotope · 10 Fundstationen · Protokoll", C: Excursion },

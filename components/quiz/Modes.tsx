@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ALL_SPECIES } from "@/lib/species";
 import type { Species } from "@/lib/types";
 import { KEYS, isSpecies } from "@/lib/keys";
+import { Photo } from "@/components/ui/Photo";
 import { PLATES } from "@/components/illustrations/Plates";
 import { mulberry, shuffle, makeQuestion, availableModes, type Question } from "@/lib/quiz";
 
@@ -31,8 +32,7 @@ export function KeyRun({ onExit }: { onExit: () => void }) {
     <Shell title="Bestimmungsschlüssel-Parcours" sub={`${key.title} · ${key.scope}`} onExit={onExit}>
       <div className="card p-3">
         <p className="mono text-[10px] text-soft">Unbekanntes Präparat</p>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        {t.media.primaryImage ? <img src={t.media.primaryImage.url} alt="Unbekanntes Präparat" className="mt-1 aspect-[3/2] w-full object-cover" />
+        {t.media.primaryImage ? <Photo src={t.media.primaryImage.url} alt="Unbekanntes Präparat" />
           : <ul className="mt-1 list-disc pl-5 text-sm">{t.identification.keyDiagnosticTraits.map((x) => <li key={x}>{x.replace(new RegExp(t.names.german, "gi"), "▒▒▒")}</li>)}</ul>}
         <p className="mono mt-1 text-[10px] text-soft">Länge {t.identification.measurements.lengthCm?.join("–")} cm</p>
       </div>
@@ -62,15 +62,18 @@ export function PinpointRun({ onExit }: { onExit: () => void }) {
     </Shell>);
 }
 
-/* ── 8 · Lebenszyklus-Sequenzer ─────────────────────────────────────── */
+/* ── 8 · Entwicklungszyklen ─────────────────────────────────────────── */
+/** Ei–Larve–Puppe–Imago und Nymphe–Imago sind bei allen Insekten gleich und damit keine Frage wert – nur Zyklen mit eigener Abfolge, je Abfolge eine Art. */
+const isStandard = (s: Species) => s.taxonomy.class === "Insecta" && !s.identification.developmentalStages.stages.some((x) => /subimago/i.test(x.stageName));
+const cyclesOf = () => [...new Map(shuffle(ALL_SPECIES.filter((s) => s.identification.developmentalStages.stages.length >= 3 && !isStandard(s)), Math.random)
+  .map((s) => [s.identification.developmentalStages.stages.map((x) => x.stageName).join(">"), s])).values()];
 export function LifecycleRun({ onExit }: { onExit: () => void }) {
-  const pool = useMemo(() => ALL_SPECIES.filter((s) => s.identification.developmentalStages.stages.length >= 3), []);
-  const pickOne = () => { const s = pool[Math.floor(Math.random() * pool.length)]!; return { s, shuffled: shuffle(s.identification.developmentalStages.stages.map((x, i) => ({ ...x, i })), Math.random) }; };
+  const pool = useMemo(cyclesOf, []); const next = useRef(0);
+  const pickOne = () => { const s = pool[next.current++ % pool.length]!; return { s, shuffled: shuffle(s.identification.developmentalStages.stages.map((x, i) => ({ ...x, i })), Math.random) }; };
   const [q, setQ] = useState(pickOne); const [order, setOrder] = useState<number[]>([]);
   const n = q.s.identification.developmentalStages.stages.length; const done = order.length === n; const ok = done && order.every((v, i) => v === i);
-  if (!pool.length) return <Shell title="Lebenszyklus-Sequenzer" onExit={onExit}><p className="text-sm text-soft">Keine Arten mit ≥ 3 Stadien vorhanden.</p></Shell>;
   return (
-    <Shell title="Lebenszyklus-Sequenzer" onExit={onExit} sub="Tippe die Stadien in der richtigen Reihenfolge an.">
+    <Shell title="Entwicklungszyklen" onExit={onExit} sub="Tippe die Stadien in der richtigen Reihenfolge an.">
       <p className="font-display text-2xl">{q.s.names.german} <span className="latin text-base text-soft">{q.s.names.scientific}</span></p>
       <ol className="grid gap-2">{q.shuffled.map((st) => { const pos = order.indexOf(st.i); return (
         <li key={st.i}><button disabled={pos >= 0 || done} onClick={() => setOrder((o) => [...o, st.i])}
@@ -171,10 +174,9 @@ export function Excursion({ onExit }: { onExit: () => void }) {
     <Shell title={bio.name} onExit={onExit} sub={done ? "Exkursion abgeschlossen" : `Station ${i + 1} von ${stations.length}`}>
       {!done && q && (<>
         <p className="text-sm">{q.mode === "audio" ? "Aus dem Gebüsch ertönt es …" : q.mode === "traits" || q.mode === "hints" ? "Im Feldbuch notiert:" : "Fund am Wegesrand:"}</p>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        {q.prompt.image && <img src={q.prompt.image.url} alt="Fund" className="card aspect-[3/2] w-full object-cover" />}
+        {q.prompt.image && <Photo src={q.prompt.image.url} alt="Fund" />}
         {q.prompt.audioUrl && <audio src={audioSrc(q.prompt.audioUrl)} controls autoPlay className="w-full" />}
-        {(q.prompt.lines ?? q.prompt.hints?.slice(1, 4))?.map((l) => <p key={l} className="text-sm">· {l}</p>)}
+        {(q.prompt.lines ?? q.prompt.hints)?.map((l) => <p key={l} className="text-sm">· {l}</p>)}
         <div className="grid gap-2 sm:grid-cols-2">{q.options.map((o) => <button key={o.id} onClick={() => { setLog((L) => [...L, { q, given: o.id, ok: o.id === q.correctId }]); setI((x) => x + 1); }}
           className="card min-h-12 p-2 text-left"><span className="font-display text-lg">{o.label}</span></button>)}</div></>)}
       {log.length > 0 && <table className="mono w-full text-xs"><caption className="text-left text-soft">Kartierungsprotokoll</caption><tbody>{log.map((l, k) => (

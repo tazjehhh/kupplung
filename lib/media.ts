@@ -1,4 +1,7 @@
-import type { Species } from "./types";
+import type { MediaAsset, Species } from "./types";
+
+/** Bildausschnitt für quadratische Vorschaubilder: auf das Tier/die Pflanze statt stur auf die Mitte. */
+export const focusStyle = (img?: MediaAsset) => (img?.focus ? { objectPosition: `${img.focus[0]}% ${img.focus[1]}%` } : undefined);
 
 /** Präfix für Dateien aus public/ (GitHub Pages liegt unter /<repo>/). */
 export const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";

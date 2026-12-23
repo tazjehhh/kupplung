@@ -4,10 +4,11 @@ import { Check, X, Lightbulb, Link2, PenLine, Keyboard, MousePointerClick, Circl
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ALL_SPECIES, SPECIES_BY_ID } from "@/lib/species";
 import { getDB } from "@/lib/db";
-import { audioSrc } from "@/lib/media";
+import { audioSrc, focusStyle } from "@/lib/media";
 import { mulberry, revealImage } from "@/lib/quiz";
 import { matchTyped } from "@/lib/answer";
 import { FlagPhoto } from "./FlagPhoto";
+import { Photo } from "@/components/ui/Photo";
 import { TAXA_DE } from "@/lib/taxa-de";
 import { currentMonth } from "@/lib/format";
 import { compareHref, exploreHref } from "@/lib/routes";
@@ -29,7 +30,6 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
   const ctx = useRef<(SessionCtx & { prog: Map<string, Progress>; graded: Set<string> }) | null>(null);
   const [step, setStep] = useState<Step | null | undefined>(undefined);
   const [chosen, setChosen] = useState<string | null>(null);
-  const [zoomed, setZoomed] = useState(true);
   const [typing, setTyping] = useState(false);
   const [typed, setTyped] = useState<{ text: string; exact: boolean } | null>(null);
   useEffect(() => { setTyping(localStorage.getItem(TYPE_KEY) === "1"); }, []);
@@ -38,7 +38,7 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
 
   const advance = useCallback(() => {
     const c = ctx.current!; c.now = Date.now();
-    setStep(nextStep(c) ?? null); setChosen(null); setTyped(null); setZoomed(true); scrollTo(0, 0);
+    setStep(nextStep(c) ?? null); setChosen(null); setTyped(null); scrollTo(0, 0);
   }, []);
 
   useEffect(() => {
@@ -111,13 +111,7 @@ export function Session({ focus, practice = false, onExit, onAgain }: { focus: F
       </div>
       <h2 className="font-display text-2xl leading-tight text-primary">{q.prompt.text}</h2>
 
-      {q.prompt.image && (
-        <div className="card relative aspect-[4/3] overflow-hidden">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={q.prompt.image.url} alt="" className="h-full w-full object-cover transition-transform duration-500"
-            style={q.mode === "zoom" && zoomed && !chosen ? { transform: "scale(3)", transformOrigin: "45% 45%" } : undefined} />
-          {q.mode === "zoom" && zoomed && !chosen && <button onClick={() => setZoomed(false)} className="mono absolute bottom-2 right-2 min-h-11 bg-surface/90 px-3 text-xs">Ganzes Bild</button>}
-        </div>)}
+      {q.prompt.image && <Photo src={q.prompt.image.url} alt="" />}
       {q.prompt.image && chosen && <FlagPhoto key={q.key} speciesId={step.species.id} image={q.prompt.image} />}
       {q.prompt.audioUrl && <audio key={q.key} src={audioSrc(q.prompt.audioUrl)} controls autoPlay className="w-full" />}
       {q.prompt.lines && <ul className="card space-y-1 p-4 text-sm">{q.prompt.lines.map((l, i) => <li key={i}>· {l}</li>)}</ul>}
@@ -165,8 +159,7 @@ function TypedAnswer({ onSubmit, onDontKnow }: { onSubmit: (t: string) => void; 
 function RevealPhoto({ step }: { step: Step }) {
   const img = revealImage(step.species, step.q);
   if (!img) return null;
-  // eslint-disable-next-line @next/next/no-img-element
-  return <div><img src={img.url} alt={img.caption} className="aspect-[4/3] w-full rounded-lg object-cover" /><FlagPhoto key={step.q.key} speciesId={step.species.id} image={img} /></div>;
+  return <div><Photo src={img.url} alt={img.caption} /><FlagPhoto key={step.q.key} speciesId={step.species.id} image={img} /></div>;
 }
 
 function Reveal({ step, knew }: { step: Step; knew: boolean }) {
@@ -257,6 +250,6 @@ function Summary({ log, prog, practice, onExit, onAgain }: { log: SessionCtx["lo
 function SpList({ list }: { list: Species[] }) {
   return <ul className="mt-2 grid grid-cols-2 gap-2">{list.map((s) => <li key={s.id}><Link href={`/art/${s.id}/`} className="flex min-h-12 items-center gap-2">
     {/* eslint-disable-next-line @next/next/no-img-element */}
-    {s.media.primaryImage && <img src={s.media.primaryImage.thumbnailUrl ?? s.media.primaryImage.url} alt="" className="h-12 w-12 shrink-0 object-cover" />}
+    {s.media.primaryImage && <img src={s.media.primaryImage.thumbnailUrl ?? s.media.primaryImage.url} alt="" style={focusStyle(s.media.primaryImage)} className="h-12 w-12 shrink-0 object-cover" />}
     <span className="text-sm leading-tight">{s.names.german}</span></Link></li>)}</ul>;
 }

@@ -104,7 +104,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Klimaxbaumart; Bucheckern als Mastnahrung für Wildschwein, Eichelhäher, Kleiber; Höhlenbaum."
     },
     "conservation": {
@@ -246,7 +245,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Höchste Zahl assoziierter Insektenarten unter heimischen Gehölzen; Eicheln als Mast."
     },
     "conservation": {
@@ -356,7 +354,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Schnittverträgliches Heckengehölz; Samen für Kernbeißer."
     },
     "conservation": {
@@ -499,7 +496,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pionier- und Edellaubbaum; durch Hymenoscyphus fraxineus bedroht."
     },
     "conservation": {
@@ -642,7 +638,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Nektarquelle für Bienen; Samen giftig für Pferde (Hypoglycin A)."
     },
     "conservation": {
@@ -751,7 +746,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Wichtige Bienenweide im Hochsommer."
     },
     "conservation": {
@@ -860,7 +854,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pioniergehölz; Pollen starkes Allergen."
     },
     "conservation": {
@@ -971,7 +964,6 @@
         3,
         4
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Ufersicherung; Stickstofffixierung durch Frankia; Samen für Erlenzeisig."
     },
     "conservation": {
@@ -1079,7 +1071,6 @@
       "phenologyMonths": [
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pionierbaum nährstoffarmer Standorte; Mykorrhiza mit vielen Pilzen."
     },
     "conservation": {
@@ -1192,7 +1183,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Wichtigste Forstbaumart; Lebensraum für Buchdrucker (Ips typographus)."
     },
     "conservation": {
@@ -1303,7 +1293,6 @@
         3,
         4
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Arillus Vogelnahrung (Drossel), Samen werden unverdaut verbreitet."
     },
     "conservation": {
@@ -1419,7 +1408,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Früchte Nahrung für über 60 Vogelarten."
     },
     "conservation": {
@@ -1529,7 +1517,6 @@
         3,
         4
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Frühe Pollen- und Nektarquelle; Raupenfutter des Großen Schillerfalters."
     },
     "conservation": {
@@ -1645,7 +1632,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Zeigt Stickstoffüberschuss; Beeren für Vögel."
     },
     "conservation": {
@@ -1755,7 +1741,6 @@
         2,
         3
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Nüsse für Haselmaus, Eichhörnchen, Eichelhäher."
     },
     "conservation": {
@@ -1864,7 +1849,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Brutplatz für Neuntöter; Früchte für Vögel."
     },
     "conservation": {
@@ -1976,7 +1960,6 @@
         3,
         4
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Brutstrauch für Neuntöter; Raupenfutter für Segelfalter und Pflaumen-Zipfelfalter."
     },
     "conservation": {
@@ -2086,7 +2069,6 @@
         3,
         4
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Frühblüher für Hummeln und Falter."
     },
     "conservation": {
@@ -2196,7 +2178,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Futterpflanze der Pfaffenhütchen-Gespinstmotte."
     },
     "conservation": {
@@ -2306,7 +2287,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Säurezeiger; Beeren für Auerhuhn, Bär (Alpen), Fuchs."
     },
     "conservation": {
@@ -2417,7 +2397,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Stickstoffmangelzeiger; Bienentracht ('Heidehonig')."
     },
     "conservation": {
@@ -2525,7 +2504,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Späte Nektarquelle; Winterfrüchte für Vögel."
     },
     "conservation": {
@@ -2631,7 +2609,6 @@
       "phenologyMonths": [
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hagebutten Winternahrung für Vögel."
     },
     "conservation": {
@@ -2744,7 +2721,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Raupenfutter für Tagpfauenauge, Kleiner Fuchs, Admiral; N-Zeiger."
     },
     "conservation": {
@@ -2857,7 +2833,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Geophyt; Frühjahrsgeophyt nutzt Lichtphase vor Laubaustrieb."
     },
     "conservation": {
@@ -2971,7 +2946,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Weideunkraut; Pollen für Solitärbienen."
     },
     "conservation": {
@@ -3083,7 +3057,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Nässezeiger."
     },
     "conservation": {
@@ -3205,7 +3178,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Frühblüher; Blätter vor der Blüte früher Vitamin-C-Quelle (Skorbut)."
     },
     "conservation": {
@@ -3319,7 +3291,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hummelblume (langrüsselige Hummeln)."
     },
     "conservation": {
@@ -3431,7 +3402,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Magerkeitszeiger; frühe Bienenweide."
     },
     "conservation": {
@@ -3553,7 +3523,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Ackerwildkraut; Heilpflanze (Chamazulen, Bisabolol)."
     },
     "conservation": {
@@ -3672,7 +3641,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Ackerwildkraut, Pionierpflanze."
     },
     "conservation": {
@@ -3789,7 +3757,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Wichtige Frühjahrstracht; Apomixis."
     },
     "conservation": {
@@ -3909,7 +3876,6 @@
         11,
         12
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Trittzeiger; Pollenquelle."
     },
     "conservation": {
@@ -4021,7 +3987,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Magerkeits- und Säurezeiger."
     },
     "conservation": {
@@ -4140,7 +4105,6 @@
         3,
         4
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Rohbodenpionier, Lehm- und Verdichtungszeiger."
     },
     "conservation": {
@@ -4254,7 +4218,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Insektenweide; Heilpflanze."
     },
     "conservation": {
@@ -4374,7 +4337,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Futterpflanze des Jakobskrautbärs; Problempflanze in Pferdeweiden."
     },
     "conservation": {
@@ -4486,7 +4448,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Stickstofffixierung (Rhizobium); Hummelblume."
     },
     "conservation": {
@@ -4598,7 +4559,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Stickstofffixierer; Bienenweide."
     },
     "conservation": {
@@ -4710,7 +4670,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Raupenfutter für Bläulinge und Widderchen."
     },
     "conservation": {
@@ -4819,7 +4778,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hummelblume; extraflorale Nektarien für Ameisen."
     },
     "conservation": {
@@ -4935,7 +4893,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Stickstoffzeiger; Pollen für Fliegen und Käfer."
     },
     "conservation": {
@@ -5053,7 +5010,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Giftpflanze; Coniin (Hinrichtung des Sokrates)."
     },
     "conservation": {
@@ -5166,7 +5122,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Stickstoffzeiger; Insektenweide."
     },
     "conservation": {
@@ -5276,7 +5231,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Invasive Art der Unionsliste (VO (EU) 1143/2014)."
     },
     "conservation": {
@@ -5389,7 +5343,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Stickstoffzeiger."
     },
     "conservation": {
@@ -5502,7 +5455,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Futterpflanze des Schwalbenschwanzes."
     },
     "conservation": {
@@ -5616,7 +5568,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hummelblume; Stickstoffzeiger."
     },
     "conservation": {
@@ -5727,7 +5678,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Frühe Hummelblume; für Pferde giftig."
     },
     "conservation": {
@@ -5838,7 +5788,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hummelblume; Trockenheits- und Kalkzeiger."
     },
     "conservation": {
@@ -5951,7 +5900,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Wirtspflanze von Ameisenbläulingen."
     },
     "conservation": {
@@ -6063,7 +6011,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Nässezeiger."
     },
     "conservation": {
@@ -6172,7 +6119,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Kahlschlagpflanze; Früchte durch Tiere verbreitet."
     },
     "conservation": {
@@ -6281,7 +6227,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Magerkeitszeiger."
     },
     "conservation": {
@@ -6392,7 +6337,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Epizoochorie (Fell)."
     },
     "conservation": {
@@ -6503,7 +6447,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Nässezeiger; Pollenblume."
     },
     "conservation": {
@@ -6614,7 +6557,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Raupenfutter des Aurorafalters; N-Zeiger."
     },
     "conservation": {
@@ -6732,7 +6674,6 @@
         11,
         12
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pionierpflanze; Archäophyt."
     },
     "conservation": {
@@ -6840,7 +6781,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Raupenfutter des Aurorafalters; Feuchtezeiger."
     },
     "conservation": {
@@ -6949,7 +6889,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Kesselfallenblume, Bestäubung durch Sandbienen."
     },
     "conservation": {
@@ -7064,7 +7003,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Täuschblume; Zeiger für ungedüngte Feuchtwiesen."
     },
     "conservation": {
@@ -7180,7 +7118,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pionierorchidee; stammt von sexualtäuschenden Vorfahren ab, bestäubt sich heute meist selbst."
     },
     "conservation": {
@@ -7292,7 +7229,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Wespenblume."
     },
     "conservation": {
@@ -7407,7 +7343,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Bestäubung durch Schlupfwespen und Käfer."
     },
     "conservation": {
@@ -7530,7 +7465,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Frühjahrsgeophyt; Massenbestände prägen den Auwald-Aspekt."
     },
     "conservation": {
@@ -7642,7 +7576,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Rhizomgeophyt; Beeren von Vögeln verbreitet."
     },
     "conservation": {
@@ -7760,7 +7693,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Weidegift für Vieh; Zeiger für wechselfeuchte Wiesen."
     },
     "conservation": {
@@ -7871,7 +7803,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Kalk- und Feuchtezeiger im Wald."
     },
     "conservation": {
@@ -7982,7 +7913,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Schlagflurpflanze; Beeren von Vögeln verbreitet."
     },
     "conservation": {
@@ -8091,7 +8021,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hummelblume; Schlagflurpflanze."
     },
     "conservation": {
@@ -8202,7 +8131,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Starker Schattenzeiger (L=1)."
     },
     "conservation": {
@@ -8313,7 +8241,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Buchenwald-Kennart."
     },
     "conservation": {
@@ -8426,7 +8353,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hummelblume; Autochorie."
     },
     "conservation": {
@@ -8537,7 +8463,7 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph, zusätzlich Insektenfang (Karnivorie)",
+      "dietOrNutrition": "Insektenfang (Karnivorie)",
       "ecologicalRole": "Karnivore; Zeiger für extrem nährstoffarme, saure Standorte."
     },
     "conservation": {
@@ -8648,7 +8574,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Verlandungspionier."
     },
     "conservation": {
@@ -8760,7 +8685,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Wirtspflanze von Phengaris alcon."
     },
     "conservation": {
@@ -8873,7 +8797,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Windblütig; Heilpflanze."
     },
     "conservation": {
@@ -8984,7 +8907,6 @@
         9,
         10
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pionier; Samen für Finkenvögel."
     },
     "conservation": {
@@ -9093,7 +9015,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Kalkzeiger, Ameisenverbreitung."
     },
     "conservation": {
@@ -9202,7 +9123,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pollenblume; Heilpflanze."
     },
     "conservation": {
@@ -9313,7 +9233,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Hummel- und Falterblume; Heterostylie."
     },
     "conservation": {
@@ -9424,7 +9343,6 @@
         2,
         3
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Frühe Bienentracht."
     },
     "conservation": {
@@ -9539,7 +9457,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Futtergras."
     },
     "conservation": {
@@ -9650,7 +9567,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Kennart der Glatthaferwiesen."
     },
     "conservation": {
@@ -9763,7 +9679,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Trittzeiger; Hauptgras intensiver Weiden."
     },
     "conservation": {
@@ -9876,7 +9791,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Röhrichtbildner; Lebensraum für Rohrsänger und Rohrdommel."
     },
     "conservation": {
@@ -9986,7 +9900,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Säure- und Magerkeitszeiger; vom Vieh gemieden."
     },
     "conservation": {
@@ -10098,7 +10011,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Wechselfeuchte- und Verdichtungszeiger."
     },
     "conservation": {
@@ -10207,7 +10119,6 @@
         5,
         6
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Magerkeitszeiger; Heuduft-Bildner."
     },
     "conservation": {
@@ -10318,7 +10229,6 @@
         4,
         5
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Torfbildner; Zeiger nährstoffarmer, saurer Moore."
     },
     "conservation": {
@@ -10431,7 +10341,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Waldzeiger."
     },
     "conservation": {
@@ -10539,7 +10448,6 @@
         6,
         7
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Säurezeiger."
     },
     "conservation": {
@@ -10654,7 +10562,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Säurezeiger; Weidegift."
     },
     "conservation": {
@@ -10766,7 +10673,6 @@
         8,
         9
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Waldbodenpflanze."
     },
     "conservation": {
@@ -10905,7 +10811,6 @@
         3,
         4
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Verdichtungs- und Staunässezeiger; Kieselsäure."
     },
     "conservation": {
@@ -11015,7 +10920,6 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Pionier saurer Rohhumusböden."
     },
     "conservation": {
@@ -11151,7 +11055,7 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph; Wasser über Oberfläche",
+      "dietOrNutrition": "Wasser über Oberfläche",
       "ecologicalRole": "Bodenbedeckung, Wasserspeicher."
     },
     "conservation": {
@@ -11262,7 +11166,7 @@
         7,
         8
       ],
-      "dietOrNutrition": "Photoautotroph; säuert Umgebung durch Ionenaustausch an",
+      "dietOrNutrition": "Säuert Umgebung durch Ionenaustausch an",
       "ecologicalRole": "Torfbildner, Wasserspeicher."
     },
     "conservation": {
@@ -11383,7 +11287,6 @@
         11,
         12
       ],
-      "dietOrNutrition": "Photoautotroph",
       "ecologicalRole": "Säurezeiger; Polster als Mikrohabitat."
     },
     "conservation": {

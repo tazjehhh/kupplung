@@ -8,6 +8,8 @@ export interface MediaAsset {
   url: string; thumbnailUrl?: string; caption: string;
   sexOrStage?: "male" | "female" | "juvenile" | "larva" | "breeding" | "non_breeding" | "habitus" | "detail";
   license: string; attribution: string;
+  /** Lage des Motivs in Prozent (x, y), falls es nicht in der Bildmitte liegt – für beschnittene Vorschaubilder. */
+  focus?: [number, number];
   sourceApi: "wikimedia" | "inaturalist" | "gbif" | "local_svg";
 }
 
@@ -45,7 +47,8 @@ export interface Species {
     };
   };
   ecology: { habitats: string[]; distributionGermany: string; distributionRegions: string[];
-    phenologyMonths: number[]; dietOrNutrition: string; ecologicalRole: string };
+    /** Bei Pflanzen nur, wenn es vom Üblichen abweicht (Karnivorie, Mykorrhiza …). */
+    phenologyMonths: number[]; dietOrNutrition?: string; ecologicalRole: string };
   conservation: {
     redListGermany: RedList; redListTrend?: "decreasing" | "stable" | "increasing" | "unknown";
     bnatschgStatus: "none" | "besonders_geschuetzt" | "streng_geschuetzt"; bartschv: boolean;

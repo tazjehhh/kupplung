@@ -1,6 +1,7 @@
 "use client";
 import { Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { focusStyle } from "@/lib/media";
 import { useSearchParams } from "next/navigation";
 import { ALL_SPECIES, SPECIES_BY_ID } from "@/lib/species";
 import { GROUPS, type GroupId, type RedList, type Species } from "@/lib/types";
@@ -62,7 +63,7 @@ function Photos({ list }: { list: Species[] }) {
       {[0, 1, 2].map((i) => {
         const s = list[i], u = s && thumb(s);
         // eslint-disable-next-line @next/next/no-img-element
-        return u ? <img key={i} src={u} alt="" loading="lazy" className="aspect-square w-full object-cover" /> : <div key={i} className="aspect-square bg-bg" />;
+        return u ? <img key={i} src={u} alt="" loading="lazy" style={focusStyle(s!.media.primaryImage)} className="aspect-square w-full object-cover" /> : <div key={i} className="aspect-square bg-bg" />;
       })}
     </div>
   );
@@ -88,7 +89,7 @@ function SpeciesRow({ s, prog }: { s: Species; prog: Prog }) {
   return (
     <Link href={`/art/${s.id}/`} className="card flex min-h-11 items-center gap-3 p-2.5 hover:border-accent">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      {u ? <img src={u} alt="" loading="lazy" className="size-16 shrink-0 object-cover" /> : <div className="size-16 shrink-0 bg-bg" />}
+      {u ? <img src={u} alt="" loading="lazy" style={focusStyle(s.media.primaryImage)} className="size-16 shrink-0 object-cover" /> : <div className="size-16 shrink-0 bg-bg" />}
       <div className="min-w-0 flex-1">
         <h3 className="font-display truncate text-xl leading-tight text-primary">{s.names.german}</h3>
         <p className="latin truncate text-sm text-soft">{s.names.scientific}</p>

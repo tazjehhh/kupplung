@@ -2,7 +2,7 @@
 import { useState } from "react";
 import type { MediaAsset, Species } from "@/lib/types";
 import { Binocular } from "@/components/lab/Binocular";
-import { SplitSlider } from "@/components/lab/SplitSlider";
+import { Photo } from "@/components/ui/Photo";
 
 type Tab = { key: string; label: string; asset: MediaAsset };
 
@@ -34,8 +34,8 @@ export function MorphViewer({ s }: { s: Species }) {
           className={`mono min-h-11 shrink-0 rounded-lg border px-3 text-xs transition-colors ${cur === "split" ? "border-accent bg-surface text-accent" : "border-line text-soft"}`}>♂ | ♀ Vergleich</button>}
       </div>
       {cur === "split" && canSplit ? (
-        <SplitSlider left={/* eslint-disable-next-line @next/next/no-img-element */<img src={m.maleImage!.url} alt={m.maleImage!.caption} className="h-full w-full object-cover" />}
-          right={/* eslint-disable-next-line @next/next/no-img-element */<img src={m.femaleImage!.url} alt={m.femaleImage!.caption} className="h-full w-full object-cover" />} />
+        <div className="space-y-3">{([["♂", m.maleImage!], ["♀", m.femaleImage!]] as const).map(([sex, a]) => (
+          <figure key={sex}><Photo src={a.url} alt={a.caption} maxSvh={38} /><figcaption className="mono mt-1 text-xs text-accent">{sex}</figcaption></figure>))}</div>
       ) : t && <Binocular key={t.key} src={t.asset.url} alt={t.asset.caption} hotspots={detail && "hotspots" in detail ? detail.hotspots : []} />}
     </div>
   );

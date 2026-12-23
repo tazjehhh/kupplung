@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Hotspot } from "@/lib/types";
+import { frameStyle, useRatio } from "@/components/ui/Photo";
 
 const ZOOMS = [2, 4, 6] as const;
 
@@ -16,6 +17,7 @@ export function Binocular({ src, alt, hotspots = [], lensPx = 170 }: {
   const [pins, setPins] = useState(false);
   const [open, setOpen] = useState<number | null>(null);
   const zoom = ZOOMS[zi]!;
+  const { ratio, imgProps } = useRatio(src);
 
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
@@ -36,12 +38,12 @@ export function Binocular({ src, alt, hotspots = [], lensPx = 170 }: {
 
   return (
     <figure>
-      <div ref={box} className="card relative aspect-[3/2] w-full select-none overflow-hidden"
-        style={{ cursor: on ? "none" : "zoom-in", touchAction: on ? "none" : "pan-y" }} onPointerMove={move} onPointerDown={move}
+      <div ref={box} className="card relative select-none overflow-hidden"
+        style={{ ...frameStyle(ratio, 60), cursor: on ? "none" : "zoom-in", touchAction: on ? "none" : "pan-y" }} onPointerMove={move} onPointerDown={move}
         onClick={() => setOn((v) => !v)}
         onWheel={(e) => { if (on) { setZi((i) => Math.min(2, Math.max(0, i + (e.deltaY < 0 ? 1 : -1)))); } }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt={alt} className="h-full w-full object-cover" draggable={false} />
+        <img {...imgProps} src={src} alt={alt} className="h-full w-full object-contain" draggable={false} />
         {pins && hotspots.map((p, i) => (
           <button key={i} aria-label={p.label} onClick={(e) => { e.stopPropagation(); setOpen(open === i ? null : i); }}
             className="mono absolute grid h-8 w-8 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-accent bg-surface text-[10px] text-accent"

@@ -171,7 +171,7 @@ export function nextStep(ctx: SessionCtx): Step | undefined {
 
   function ask(s: Species, kind: StepKind, level: "first" | "vary" | "hard"): Step {
     const firstAlt = level === "first" ? altImage(s) : undefined;
-    const prefer: QMode[] = level === "first" ? ["image", "audio", "traits"] : level === "vary" ? ["image", "audio", "traits", "hints", "sex", "stage"] : ["zoom", "hints", "stage", "sex", "doppelTrait", "audio", "traits"];
+    const prefer: QMode[] = level === "first" ? ["image", "audio", "traits"] : level === "vary" ? ["image", "audio", "traits", "hints", "sex", "stage"] : ["image", "hints", "stage", "sex", "audio", "traits"];
     const avail = availableModes(s, distPool).filter((m) => !(level === "first" && m === "image" && !firstAlt)); // direkt nach dem Kennenlernen nie dasselbe Foto
     const modes = prefer.filter((m) => avail.includes(m));
     // Abwechslung mit Sinn: die am wenigsten geübte Facette (Sehen/Hören/Merkmale) zuerst, und nicht zweimal hintereinander dieselbe Frageart

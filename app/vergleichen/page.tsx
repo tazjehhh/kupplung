@@ -9,6 +9,7 @@ import { sizeCm, taxonomicSplit, BNAT, MONTHS_DE } from "@/lib/format";
 import { SpeciesPicker } from "@/components/archive/SpeciesPicker";
 import { RedListBadge } from "@/components/archive/Badges";
 import { SpectrogramPlayer } from "@/components/lab/SpectrogramPlayer";
+import { Photo } from "@/components/ui/Photo";
 import type { Species } from "@/lib/types";
 
 export default function Vergleichen() {
@@ -39,7 +40,7 @@ function Compare() {
         <div className="-mx-4 overflow-x-auto px-4"><div className="grid min-w-max gap-3" style={{ gridTemplateColumns: `repeat(${list.length}, minmax(15rem, 1fr))` }}>
           {list.map((s) => { const img = s.media.primaryImage; return (
             <div key={s.id} className="card overflow-hidden">
-              <div className="relative aspect-[4/3] bg-bg">{img && /* eslint-disable-next-line @next/next/no-img-element */ <img src={img.url} alt={img.caption} className="h-full w-full object-cover" />}
+              <div className="relative flex min-h-44 items-center bg-bg [contain:inline-size]">{img && <Photo src={img.url} alt={img.caption} maxSvh={34} />}
                 <button onClick={() => lb.toggle(s.id)} aria-label={`${s.names.german} entfernen`} className="mono absolute right-1 top-1 grid h-11 w-11 place-items-center rounded-lg bg-surface/90"><X size={18} strokeWidth={1.5} aria-hidden /></button></div>
               <div className="space-y-3 p-3">
                 <Link href={`/art/${s.id}/`}><h2 className="font-display text-2xl leading-none text-primary">{s.names.german}</h2><p className="latin text-soft">{s.names.scientific}</p></Link>
