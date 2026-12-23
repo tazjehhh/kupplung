@@ -2,7 +2,7 @@ import type { Species } from "./types.ts";
 
 const PREFIX: Record<Species["group"], string> = {
   plants: "PLA", mammals: "MAM", amphibians: "AMP", reptiles: "REP", birds: "AVE", arthropods: "ART", fish: "FIS",
-  lampreys: "LAM", mollusks: "MOL", annelids: "ANN", cnidarians: "CNI", platyhelminthes: "PLH", echinoderms: "ECH",
+  lampreys: "LAM", mollusks: "MOL", annelids: "ANN", cnidarians: "CNI", platyhelminthes: "PLH", echinoderms: "ECH", fungi: "FUN",
 };
 const RL = ["0", "1", "2", "3", "G", "R", "V", "*", "D", "nb", "♦"];
 const nonEmpty = (v: unknown) => typeof v === "string" ? v.trim().length > 0 : Array.isArray(v) ? v.length > 0 : v != null;
@@ -16,7 +16,7 @@ export function validateSpecies(s: Species): string[] {
   if (sci !== `${s.taxonomy?.genus} ${s.taxonomy?.species}`) e.push(`${id}: Binomen ≠ genus+species`);
   for (const [k, v] of Object.entries({ german: s.names?.german, authorYear: s.names?.authorYear, summary: s.identification?.summary,
     keyTraits: s.identification?.keyDiagnosticTraits, habitats: s.ecology?.habitats, distribution: s.ecology?.distributionGermany,
-    phenology: s.ecology?.phenologyMonths, diet: s.ecology?.dietOrNutrition, role: s.ecology?.ecologicalRole,
+    phenology: s.ecology?.phenologyMonths, diet: s.group === "plants" ? "-" : s.ecology?.dietOrNutrition, role: s.ecology?.ecologicalRole,
     legal: s.conservation?.legalSummary, family: s.taxonomy?.family, order: s.taxonomy?.order, class: s.taxonomy?.class }))
     if (!nonEmpty(v)) e.push(`${id}: Pflichtfeld ${k} leer`);
   if ((s.identification?.keyDiagnosticTraits?.length ?? 0) < 2) e.push(`${id}: mind. 2 Schlüsselmerkmale`);

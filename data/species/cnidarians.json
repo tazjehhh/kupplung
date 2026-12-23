@@ -89,14 +89,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747550700/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/747550700/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40849142/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40849142/small.jpeg",
         "caption": "Grüne Hydra – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Hannes Dahm, some rights reserved (CC BY) · iNaturalist Beob. 406847679",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) 大肚魚, some rights reserved (CC BY-NC), uploaded by 大肚魚 · iNaturalist Foto 40849142",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40849151/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40849151/small.jpeg",
+          "caption": "Grüne Hydra – Tentakelkranz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) 大肚魚, some rights reserved (CC BY-NC), uploaded by 大肚魚 · iNaturalist Foto 40849151",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Tentakelkranz"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338680765/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/338680765/small.jpeg",
+          "caption": "Grüne Hydra – mit Knospe",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Patrick Hacker, some rights reserved (CC BY) · iNaturalist Beob. 192870039",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Knospe"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -210,14 +232,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666426897/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/666426897/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5483509/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5483509/small.jpg",
         "caption": "Gemeine Hydra – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Thomas Gyselinck, some rights reserved (CC BY) · iNaturalist Beob. 365030653",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Proyecto Agua, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 5483509",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112720427/large.png",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112720427/small.png",
+          "caption": "Gemeine Hydra – ganzer Polyp",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Vicente Franch Meneu, some rights reserved (CC BY-NC) · iNaturalist Beob. 69467046",
+          "sourceApi": "inaturalist",
+          "detailLabel": "ganzer Polyp"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -357,14 +391,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725743150/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725743150/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109959697/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109959697/small.jpg",
         "caption": "Süßwasserqualle – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY) · iNaturalist Beob. 395784013",
+        "attribution": "(c) Павлик Лисицын, some rights reserved (CC BY), uploaded by Павлик Лисицын · iNaturalist Foto 109959697",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178347568/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178347568/small.jpg",
+          "caption": "Süßwasserqualle – Schrägansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) domindo, some rights reserved (CC BY-NC) · iNaturalist Foto 178347568",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schrägansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722992778/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/722992778/small.jpg",
+          "caption": "Süßwasserqualle – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Anne Holz, some rights reserved (CC BY-NC) · iNaturalist Beob. 394375444",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320445977/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/320445977/small.jpeg",
+          "caption": "Süßwasserqualle – Gruppe",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) felixf, some rights reserved (CC BY-NC) · iNaturalist Beob. 183520194",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gruppe"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -531,12 +597,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259517928/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259517928/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7741428/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7741428/small.jpeg",
         "caption": "Ohrenqualle – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Charlie Barber, some rights reserved (CC BY) · iNaturalist Beob. 150497012",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Stefan, some rights reserved (CC BY-NC), uploaded by Stefan · iNaturalist Foto 7741428",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -548,6 +614,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Fraser Higgins, some rights reserved (CC BY) · iNaturalist Beob. 336567972",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17663369/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17663369/small.jpeg",
+          "caption": "Ohrenqualle – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) mfeaver, some rights reserved (CC BY), uploaded by mfeaver · iNaturalist Foto 17663369",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492583365/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/492583365/small.jpg",
+          "caption": "Ohrenqualle – Aufsicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bianca Bahlert, some rights reserved (CC BY-NC), uploaded by Bianca Bahlert · iNaturalist Foto 492583365",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Aufsicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597761440/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597761440/small.jpg",
+          "caption": "Ohrenqualle – Mundarme",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Tony Gilbert, some rights reserved (CC BY-SA), uploaded by Tony Gilbert · iNaturalist Foto 597761440",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Mundarme"
         }
       ]
     },
@@ -711,14 +809,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709657278/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/709657278/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711508470/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/711508470/small.jpg",
         "caption": "Gelbe Haarqualle – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) darmozrac, some rights reserved (CC BY) · iNaturalist Beob. 387539079",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) sam_aeostomeae, some rights reserved (CC BY-NC) · iNaturalist Foto 711508470",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112465681/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112465681/small.jpeg",
+          "caption": "Gelbe Haarqualle – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daniel Rodrigues, some rights reserved (CC BY-NC), uploaded by Daniel Rodrigues · iNaturalist Foto 112465681",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712145387/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/712145387/small.jpg",
+          "caption": "Gelbe Haarqualle – Schirm",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) sam_aeostomeae, some rights reserved (CC BY-NC) · iNaturalist Foto 712145387",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schirm"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47514484/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47514484/small.jpg",
+          "caption": "Gelbe Haarqualle – angespült",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) majca, some rights reserved (CC BY-NC) · iNaturalist Foto 47514484",
+          "sourceApi": "inaturalist",
+          "detailLabel": "angespült"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -874,14 +1004,40 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409446650/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409446650/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181434003/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181434003/small.jpeg",
         "caption": "Kompassqualle – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Markéta Žlebková, some rights reserved (CC BY-SA) · iNaturalist Beob. 230588391",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris · iNaturalist Foto 181434003",
+        "focus": [
+          38,
+          45
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350915708/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350915708/small.jpeg",
+          "caption": "Kompassqualle – Schirm",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) philwilkinson, some rights reserved (CC BY-NC), uploaded by philwilkinson · iNaturalist Foto 350915708",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schirm"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268410579/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268410579/small.jpg",
+          "caption": "Kompassqualle – Schwimmhaltung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Kostas Aristeidou, some rights reserved (CC BY-NC), uploaded by Kostas Aristeidou · iNaturalist Foto 268410579",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schwimmhaltung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1041,14 +1197,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6750817/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6750817/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328654816/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328654816/small.jpg",
         "caption": "Blumenkohlqualle – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jon Mortin, some rights reserved (CC BY) · iNaturalist Beob. 5481338",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) cambrilsclubnatacio, some rights reserved (CC BY-NC) · iNaturalist Foto 328654816",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64427428/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64427428/small.jpg",
+          "caption": "Blumenkohlqualle – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Roberto Ghiglia, some rights reserved (CC BY-NC), uploaded by Roberto Ghiglia · iNaturalist Foto 64427428",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542761904/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/542761904/small.jpg",
+          "caption": "Blumenkohlqualle – Mundarme",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Elena Fraile Valdés, some rights reserved (CC BY-NC), uploaded by Elena Fraile Valdés · iNaturalist Foto 542761904",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Mundarme"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58146118/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58146118/small.jpg",
+          "caption": "Blumenkohlqualle – angespült",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) katunchik, some rights reserved (CC BY), uploaded by katunchik · iNaturalist Foto 58146118",
+          "sourceApi": "inaturalist",
+          "detailLabel": "angespült"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1160,14 +1348,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629209844/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629209844/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3627665/large.JPG",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3627665/small.JPG",
         "caption": "Seenelke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Adi Peter, some rights reserved (CC BY) · iNaturalist Beob. 345271873",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy · iNaturalist Foto 3627665",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11464534/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11464534/small.jpeg",
+          "caption": "Seenelke – weiße und orange Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Stefan, some rights reserved (CC BY-NC), uploaded by Stefan · iNaturalist Foto 11464534",
+          "sourceApi": "inaturalist",
+          "detailLabel": "weiße und orange Form"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2104415/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2104415/small.jpg",
+          "caption": "Seenelke – Kolonie",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy · iNaturalist Foto 2104415",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kolonie"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1276,14 +1486,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23295542/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23295542/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3629984/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3629984/small.jpg",
         "caption": "Pferdeaktinie – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Ane Hos, some rights reserved (CC BY) · iNaturalist Beob. 15575632",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) mnolito, some rights reserved (CC BY-NC), uploaded by mnolito · iNaturalist Foto 3629984",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60993449/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60993449/small.jpeg",
+          "caption": "Pferdeaktinie – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Stefan, some rights reserved (CC BY-NC), uploaded by Stefan · iNaturalist Foto 60993449",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53579247/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53579247/small.jpeg",
+          "caption": "Pferdeaktinie – Aufsicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Don Loarie, some rights reserved (CC BY), uploaded by Don Loarie · iNaturalist Foto 53579247",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Aufsicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45534559/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45534559/small.jpg",
+          "caption": "Pferdeaktinie – eingezogen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Benjamin, some rights reserved (CC BY-NC), uploaded by Benjamin · iNaturalist Foto 45534559",
+          "sourceApi": "inaturalist",
+          "detailLabel": "eingezogen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1399,14 +1641,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596777/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596777/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490556046/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/490556046/small.jpeg",
         "caption": "Dickhörnige Seerose – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 99353759",
+        "attribution": "(c) Tony Gilbert, some rights reserved (CC BY-SA) · iNaturalist Beob. 272666090",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2220795/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2220795/small.jpg",
+          "caption": "Dickhörnige Seerose – rot gestreifte Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) anonymous, some rights reserved (CC BY-NC) · iNaturalist Foto 2220795",
+          "sourceApi": "inaturalist",
+          "detailLabel": "rot gestreifte Form"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596777/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596777/small.jpeg",
+          "caption": "Dickhörnige Seerose – Schrägansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 99353759",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schrägansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { focusStyle } from "@/lib/media";
 import { useEffect, useState } from "react";
 import { SPECIES_BY_ID } from "@/lib/species";
 import { currentMonth } from "@/lib/format";
@@ -43,7 +44,7 @@ export function TodayCard() {
         <h2 className="font-display mb-2 text-xl text-primary">Zuletzt kennengelernt</h2>
         <ul className="grid grid-cols-3 gap-2 sm:grid-cols-6">{recent.map((s) => <li key={s.id}><Link href={`/art/${s.id}/`} className="block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          {s.media.primaryImage ? <img src={s.media.primaryImage.thumbnailUrl ?? s.media.primaryImage.url} alt="" className="aspect-square w-full object-cover" /> : <div className="aspect-square w-full bg-line" />}
+          {s.media.primaryImage ? <img src={s.media.primaryImage.thumbnailUrl ?? s.media.primaryImage.url} alt="" style={focusStyle(s.media.primaryImage)} className="aspect-square w-full object-cover" /> : <div className="aspect-square w-full bg-line" />}
           <span className="mt-1 block text-xs leading-tight">{s.names.german}</span></Link></li>)}</ul>
       </section>}
     </div>

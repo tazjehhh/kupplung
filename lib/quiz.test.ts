@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { ALL_SPECIES } from "./species";
-import { makeQuestion, availableModes, fuzzyMatch, mulberry, nextQuestion, confusionPairs, redact } from "./quiz";
+import { makeQuestion, availableModes, mulberry, nextQuestion, confusionPairs, redact } from "./quiz";
 
 const r = mulberry(42);
 describe("Quiz-Engine", () => {
@@ -10,11 +10,6 @@ describe("Quiz-Engine", () => {
       expect(q.options.map((o) => o.id)).toContain(q.correctId);
       expect(new Set(q.options.map((o) => o.id)).size).toBe(q.options.length);
     }
-  });
-  it("Freitext toleriert Tippfehler, lehnt Fremdes ab", () => {
-    const s = ALL_SPECIES.find((x) => x.id === "DE-AVE-001")!;
-    expect(fuzzyMatch("Mönchsgrasmücke", s)).toBe("exact"); expect(fuzzyMatch("monchsgrasmuecke", s)).toBe("close");
-    expect(fuzzyMatch("sylvia atricapila", s)).toBe("close"); expect(fuzzyMatch("Amsel", s)).toBe(false);
   });
   it("Hinweise verraten den Namen nicht", () => {
     const s = ALL_SPECIES[0]!; expect(redact(`Die ${s.names.german} ist`, s)).not.toContain(s.names.german);

@@ -35,7 +35,7 @@ function Lernen() {
         <button onClick={() => start(focus, { practice: true })} className="btn w-full">Frei üben – ohne neue Arten, zählt trotzdem</button>
       </div>
       <section><h2 className="font-display mb-2 text-xl text-primary">Worauf hast du Lust?</h2><FocusPicker value={focus} onChange={setFocus} /></section>
-      <p className="text-sm text-soft">Spezialübungen (Lebenszyklus, Exkursion …) findest du in der <Link href="/werkstatt/" className="underline">Werkstatt</Link>.</p>
+      <p className="text-sm text-soft">Spezialübungen (Bestimmungsschlüssel, Exkursion …) findest du in der <Link href="/werkstatt/" className="underline">Werkstatt</Link>.</p>
     </div>
   );
 }

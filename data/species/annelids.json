@@ -25,8 +25,7 @@
       "keyDiagnosticTraits": [
         "Länge 9–30 cm, Vorderende kräftig rotviolett pigmentiert",
         "Hinterende paddelförmig abgeflacht",
-        "Clitellum orange, Segmente 31/32–37",
-        "Prostomium tanylob (Kopflappen teilt Segment 1 vollständig)"
+        "Clitellum orange, Segmente 31/32–37"
       ],
       "measurements": {
         "lengthCm": [
@@ -56,6 +55,13 @@
           "speciesName": "Lumbricus rubellus",
           "distinctionCriteria": "Lumbricus rubellus bleibt kleiner (6–15 cm), hat das Clitellum auf Segment 26/27–32 und kein abgeflachtes Hinterende."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Lumbricus terrestris/herculeus/rubellus nur über Clitellumlage, Prostomium und Borsten (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Prostomium tanylob (Kopflappen teilt Segment 1 vollständig)"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -99,14 +105,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16911219/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16911219/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369071390/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/369071390/small.jpeg",
         "caption": "Tauwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 11820629",
+        "license": "CC BY 4.0",
+        "attribution": "(c) alicia penney, some rights reserved (CC BY), uploaded by alicia penney · iNaturalist Foto 369071390",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2746352/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2746352/small.JPG",
+          "caption": "Tauwurm – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) tiskolin, some rights reserved (CC BY-NC), uploaded by tiskolin · iNaturalist Foto 2746352",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72655098/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72655098/small.jpg",
+          "caption": "Tauwurm – Vorderende mit Gürtel",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Марина Горбунова-Ëлкина, some rights reserved (CC BY-NC), uploaded by Марина Горбунова-Ëлкина · iNaturalist Foto 72655098",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderende mit Gürtel"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601790396/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601790396/small.jpg",
+          "caption": "Tauwurm – Paarung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY-NC), uploaded by Jeremiah Degenhardt · iNaturalist Foto 601790396",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paarung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -177,6 +215,10 @@
           "distinctionCriteria": "Eisenia andrei ist einheitlich dunkelrot ohne helle Bänderung; Trennung oft nur molekular sicher."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gebänderter roter Kompostwurm (E. andrei einfarbig rot)"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -222,14 +264,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61957582/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61957582/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1273764/large.",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1273764/small.",
         "caption": "Kompostwurm – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 39048305",
+        "attribution": "(c) Steve Kerr, some rights reserved (CC BY), uploaded by Steve Kerr · iNaturalist Foto 1273764",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1273765/large.",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1273765/small.",
+          "caption": "Kompostwurm – mit Gürtel",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Steve Kerr, some rights reserved (CC BY), uploaded by Steve Kerr · iNaturalist Foto 1273765",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Gürtel"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223774/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223774/small.jpg",
+          "caption": "Kompostwurm – Ringelung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) J. Maughn, some rights reserved (CC BY-NC), uploaded by J. Maughn · iNaturalist Foto 223774",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Ringelung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602110162/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/602110162/small.jpg",
+          "caption": "Kompostwurm – Habitus",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Jonas V., some rights reserved (CC BY) · iNaturalist Beob. 331859760",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Habitus"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -272,7 +346,6 @@
       "keyDiagnosticTraits": [
         "Rücken olivgrün mit 6 rotbraunen, schwarz gefleckten Längsbinden",
         "Bauch grünlich mit schwarzen Randflecken",
-        "3 Kiefer mit je ca. 80 Zähnchen (Y-förmiger Biss)",
         "Länge gestreckt bis 15 cm, 5 Paar Augen"
       ],
       "measurements": {
@@ -299,6 +372,13 @@
           "speciesName": "Hirudo verbana",
           "distinctionCriteria": "Hirudo verbana hat einen ungefleckten, gelblichen Bauch und orange Längsbinden; Hirudo medicinalis einen schwarz gefleckten Bauch."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Hirudo medicinalis/verbana nur über Bauchfärbung und Genitalanatomie sicher trennbar"
+      },
+      "loupeTraits": [
+        "3 Kiefer mit je ca. 80 Zähnchen (Y-förmiger Biss)"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -345,9 +425,31 @@
         "caption": "Medizinischer Blutegel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) ajott, some rights reserved (CC BY) · iNaturalist Beob. 38344231",
+        "attribution": "(c) ajott, some rights reserved (CC BY), uploaded by ajott · iNaturalist Foto 60927015",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58921718/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58921718/small.jpg",
+          "caption": "Medizinischer Blutegel – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) mgreilhuber, some rights reserved (CC BY-NC), uploaded by mgreilhuber · iNaturalist Foto 58921718",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58921722/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58921722/small.jpg",
+          "caption": "Medizinischer Blutegel – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) mgreilhuber, some rights reserved (CC BY-NC), uploaded by mgreilhuber · iNaturalist Foto 58921722",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -391,7 +493,6 @@
       "keyDiagnosticTraits": [
         "Oberseite einfarbig grau bis schwarzgrün, oft unregelmäßig dunkel gefleckt",
         "Bauch heller, oft orange-gelblich",
-        "Kiefer schwach mit wenigen stumpfen Zähnen",
         "Länge bis 15 cm, 5 Augenpaare"
       ],
       "measurements": {
@@ -419,6 +520,13 @@
           "distinctionCriteria": "Rollegel (Erpobdella octoculata) ist kleiner (bis 6 cm), hat 4 Augenpaare und keine Kiefer.",
           "speciesId": "DE-ANN-005"
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Großer einfarbig dunkler Egel ohne Längsbinden"
+      },
+      "loupeTraits": [
+        "Kiefer schwach mit wenigen stumpfen Zähnen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -461,14 +569,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41647551/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41647551/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236273867/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/236273867/small.jpg",
         "caption": "Pferdeegel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Philipp Pavelka, some rights reserved (CC BY) · iNaturalist Beob. 26807077",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Chris Schuster, some rights reserved (CC BY-SA) · iNaturalist Foto 236273867",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3973149/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3973149/small.JPG",
+          "caption": "Pferdeegel – ausgestreckt",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 3973149",
+          "sourceApi": "inaturalist",
+          "detailLabel": "ausgestreckt"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107925443/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107925443/small.jpeg",
+          "caption": "Pferdeegel – zusammengezogen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 107925443",
+          "sourceApi": "inaturalist",
+          "detailLabel": "zusammengezogen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -508,9 +638,7 @@
     "identification": {
       "summary": "Häufigster Egel unserer Gewässer, braun mit gelblichen Querflecken, kieferlos. Verschluckt kleine Wirbellose im Ganzen.",
       "keyDiagnosticTraits": [
-        "4 Augenpaare (2 Gruppen am Vorderrand)",
         "Braun mit unregelmäßigen gelben Flecken/Querreihen",
-        "Keine Kiefer, kein Rüssel",
         "Kokons flach, braun-oval an Steinen"
       ],
       "measurements": {
@@ -537,6 +665,14 @@
           "speciesName": "Erpobdella testacea",
           "distinctionCriteria": "Erpobdella testacea ist ungefleckt hellbraun, E. octoculata gelb gefleckt."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Erpobdella octoculata/testacea/nigricollis nur über Augenzahl, Pigmentierung und Genitalöffnung (Binokular) sicher"
+      },
+      "loupeTraits": [
+        "4 Augenpaare (2 Gruppen am Vorderrand)",
+        "Keine Kiefer, kein Rüssel"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -584,14 +720,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649733462/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/649733462/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/142520371/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/142520371/small.jpeg",
         "caption": "Rollegel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 356294128",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Lola Smirnova, some rights reserved (CC BY-NC), uploaded by Lola Smirnova · iNaturalist Foto 142520371",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50908398/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50908398/small.jpeg",
+          "caption": "Rollegel – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Gennadiy Okatov, some rights reserved (CC BY-NC), uploaded by Gennadiy Okatov · iNaturalist Foto 50908398",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -634,8 +782,7 @@
       "keyDiagnosticTraits": [
         "Körper zylindrisch, schlank, 2–5 cm",
         "Vorder- und Hintersaugnapf deutlich abgesetzt, hinterer größer als Körperbreite",
-        "Graugrün mit hellen Flecken und Querbändern",
-        "Rüssel statt Kiefer"
+        "Graugrün mit hellen Flecken und Querbändern"
       ],
       "measurements": {
         "lengthCm": [
@@ -657,6 +804,13 @@
           "distinctionCriteria": "Rollegel ist abgeflacht, braun-gelb gefleckt und hat keine abgesetzten großen Saugnäpfe.",
           "speciesId": "DE-ANN-005"
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Piscicola geometra/Cystobranchus nur über Saugnäpfe, Augen und Pulsationsbläschen (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Rüssel statt Kiefer"
       ],
       "taxonSpecificData": {
         "fishZone": "Ektoparasit in allen Fischregionen, v. a. Brachsen- bis Äschenregion",
@@ -705,14 +859,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420299057/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/420299057/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56343076/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56343076/small.jpg",
         "caption": "Fischegel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 236258488",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) mikkel65, some rights reserved (CC BY-NC), uploaded by mikkel65 · iNaturalist Foto 56343076",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138678189/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/138678189/small.jpeg",
+          "caption": "Fischegel – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ryan Sealy, some rights reserved (CC BY-NC), uploaded by Ryan Sealy · iNaturalist Foto 138678189",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -753,7 +919,6 @@
       "keyDiagnosticTraits": [
         "Fadendünn, rot (Hämoglobin), 2–8 cm",
         "Kopf im Sediment, Hinterende schwingt frei im Wasser",
-        "Haarborsten und gegabelte Hakenborsten in den Rückenbündeln",
         "Massenvorkommen als rote Rasen"
       ],
       "measurements": {
@@ -775,6 +940,13 @@
           "speciesName": "Limnodrilus hoffmeisteri",
           "distinctionCriteria": "Limnodrilus hoffmeisteri hat dorsal nur Hakenborsten ohne Haarborsten; Tubifex besitzt Haarborsten."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Tubificidae: Art nur mikroskopisch (Borsten, Genitalorgane) sicher bestimmbar"
+      },
+      "loupeTraits": [
+        "Haarborsten und gegabelte Hakenborsten in den Rückenbündeln"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -822,12 +994,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5524955/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5524955/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2723958/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2723958/small.jpg",
         "caption": "Gemeiner Schlammröhrenwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Summit Metro Parks, some rights reserved (CC BY) · iNaturalist Beob. 4575735",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Christine, some rights reserved (CC BY-NC), uploaded by Christine · iNaturalist Foto 2723958",
         "sourceApi": "inaturalist"
       }
     },
@@ -895,6 +1067,10 @@
           "speciesId": "DE-ANN-009"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kothäufchen mit Fresstrichter; Schwesterart A. defodiens kaum trennbar"
+      },
       "taxonSpecificData": {
         "tracksAndSigns": "Geringelte Kotschnüre und flache Trichter im Watt.",
         "activityPattern": "cathemeral"
@@ -940,14 +1116,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375592949/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/375592949/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172093930/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172093930/small.jpeg",
         "caption": "Wattwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 212538638",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris · iNaturalist Foto 172093930",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/812529/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/812529/small.jpeg",
+          "caption": "Wattwurm – Habitus",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Auguste Le Roux, some rights reserved (CC BY) · iNaturalist Foto 812529",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Habitus"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536611590/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536611590/small.jpg",
+          "caption": "Wattwurm – auf dem Watt",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Aimie, some rights reserved (CC BY-NC), uploaded by Aimie · iNaturalist Foto 536611590",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf dem Watt"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/812527/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/812527/small.jpg",
+          "caption": "Wattwurm – Kotsandhaufen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Biopix, some rights reserved (CC BY-NC) · iNaturalist Foto 812527",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kotsandhaufen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -987,8 +1195,6 @@
     "identification": {
       "summary": "Vielborster mit deutlichem Kopf, Fühlern und Kiefern, schlängelt mit seitlichen Parapodien. Lebt in Schlickröhren auch im Brackwasser.",
       "keyDiagnosticTraits": [
-        "Kopf mit 4 Augen, Antennen und Palpen sowie 4 Paar Fühlercirren",
-        "Ausstülpbarer Rüssel mit 2 schwarzen Kiefern",
         "Roter Rückenblutgefäßstreifen, Körper grünlich bis rotbraun",
         "Länge 6–12 cm, Parapodien an allen Segmenten"
       ],
@@ -1012,6 +1218,14 @@
           "distinctionCriteria": "Wattwurm hat keinen abgesetzten Kopf, aber rote Kiemenbüschel am Mittelkörper und hinterlässt Kothäufchen.",
           "speciesId": "DE-ANN-008"
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Nereididae: Gattung/Art nur über Paragnathen, Cirren und Parapodien (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Kopf mit 4 Augen, Antennen und Palpen sowie 4 Paar Fühlercirren",
+        "Ausstülpbarer Rüssel mit 2 schwarzen Kiefern"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1057,14 +1271,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217924044/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217924044/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269612088/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/269612088/small.jpeg",
         "caption": "Seeringelwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Leon Sulmann, some rights reserved (CC BY) · iNaturalist Beob. 128304321",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Światopelk Smoczyński, some rights reserved (CC BY-NC) · iNaturalist Beob. 155947316",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159892530/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159892530/small.jpg",
+          "caption": "Seeringelwurm – Habitus",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Christine Morrow, some rights reserved (CC BY-NC) · iNaturalist Beob. 96259661",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Habitus"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478648973/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/478648973/small.jpg",
+          "caption": "Seeringelwurm – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Eryk Miksa, some rights reserved (CC BY-NC) · iNaturalist Beob. 266401846",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125418238/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/125418238/small.jpg",
+          "caption": "Seeringelwurm – schwimmend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Rita Jansen, some rights reserved (CC BY-NC-SA), uploaded by Rita Jansen · iNaturalist Foto 125418238",
+          "sourceApi": "inaturalist",
+          "detailLabel": "schwimmend"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1131,6 +1377,10 @@
           "speciesId": "DE-ANN-008"
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Fransige Röhre im Sand unverwechselbar"
+      },
       "taxonSpecificData": {
         "tracksAndSigns": "Bäumchenförmige Röhrenkronen, oft in dichten Feldern.",
         "activityPattern": "cathemeral"
@@ -1175,14 +1425,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468107916/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/468107916/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181101765/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181101765/small.jpeg",
         "caption": "Bäumchenröhrenwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jamie O'Neill, some rights reserved (CC BY) · iNaturalist Beob. 260650695",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Ana Santos, some rights reserved (CC BY-NC), uploaded by Ana Santos · iNaturalist Foto 181101765",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193731460/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/193731460/small.jpeg",
+          "caption": "Bäumchenröhrenwurm – Wohnröhre am Strand",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Patrick Taggart, some rights reserved (CC BY-NC) · iNaturalist Beob. 114747623",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Wohnröhre am Strand"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14216378/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14216378/small.jpg",
+          "caption": "Bäumchenröhrenwurm – im Sediment",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) François Roche, some rights reserved (CC BY-NC), uploaded by François Roche · iNaturalist Foto 14216378",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Sediment"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465580109/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465580109/small.jpg",
+          "caption": "Bäumchenröhrenwurm – Wurm ohne Röhre",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Nathan Jackson, some rights reserved (CC BY-NC) · iNaturalist Beob. 259269844",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Wurm ohne Röhre"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",

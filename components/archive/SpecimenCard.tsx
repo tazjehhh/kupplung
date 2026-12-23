@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Species } from "@/lib/types";
+import { focusStyle } from "@/lib/media";
 import { RedListBadge } from "./Badges";
 
 /** Schaukasten statt Standard-Card: Gestaltungsdetail je Großgruppe. */
@@ -12,7 +13,7 @@ export function SpecimenCard({ s }: { s: Species }) {
         style={insect ? { backgroundImage: "linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px)", backgroundSize: "10px 10px" } : undefined}>
         {img ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={img.thumbnailUrl ?? img.url} alt={img.caption} loading="lazy" className="h-full w-full object-cover" />
+          <img src={img.thumbnailUrl ?? img.url} alt={img.caption} loading="lazy" style={focusStyle(img)} className="h-full w-full object-cover" />
         ) : <div className="font-display grid h-full place-items-center text-4xl text-line">{s.names.german[0]}</div>}
         {plant && <><span aria-hidden className="absolute left-3 top-2 h-3 w-12 rotate-[-8deg] bg-[#e9dfc0]/80" /><span aria-hidden className="absolute bottom-2 right-3 h-3 w-12 rotate-[6deg] bg-[#e9dfc0]/80" />
           <span className="stamp absolute bottom-3 left-3 bg-surface/80 text-[8px]">Herbarium Germanicum</span></>}

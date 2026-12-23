@@ -8,8 +8,8 @@ import type { QMode } from "./quiz";
 
 export type Facet = "visual" | "acoustic" | "text";
 export const FACET_OF: Record<QMode, Facet> = {
-  image: "visual", sex: "visual", stage: "visual", zoom: "visual", doppel: "visual",
-  audio: "acoustic", traits: "text", hints: "text", doppelTrait: "text", taxonomy: "text", legal: "text",
+  image: "visual", sex: "visual", stage: "visual", doppel: "visual",
+  audio: "acoustic", traits: "text", hints: "text", taxonomy: "text", legal: "text",
 };
 
 export interface Progress {

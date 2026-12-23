@@ -1,0 +1,2692 @@
+[
+  {
+    "id": "DE-ART-151",
+    "catalogNumber": "NK-DE-ART-151",
+    "group": "arthropods",
+    "names": {
+      "german": "Vierfleck-Kreuzspinne",
+      "scientific": "Araneus quadratus",
+      "authorYear": "Clerck, 1757",
+      "english": "Four-spot Orbweaver"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Araneidae",
+      "genus": "Araneus",
+      "species": "quadratus"
+    },
+    "identification": {
+      "summary": "Große, kugelig-prall wirkende Radnetzspinne der Wiesen und Hochstauden. Der Hinterleib ist je nach Tier grün, gelb, orange bis rotbraun und trägt vier helle Punkte im Viereck. Das Netz hängt meist in Krautschichthöhe, die Spinne sitzt in einem Blattversteck am Netzrand.",
+      "keyDiagnosticTraits": [
+        "Kugeliger, praller Hinterleib (♀ bis ca. 2 cm) in Grün, Gelb, Orange bis Rotbraun",
+        "Vier helle Punkte im Viereck auf der Hinterleibsmitte, dazu helle Längsstreifen oder Flecken",
+        "Beine auffällig kräftig gelbbraun, dunkel geringelt",
+        "Radnetz in Gras und Hochstauden; Spinne sitzt meist in einem Versteck aus Blättern neben dem Netz"
+      ],
+      "loupeTraits": [
+        "Epigyne mit kurzem, breitem Scapus (Bestimmung der Weibchen)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.7,
+          2
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ deutlich größer und massiger als ♂.",
+        "maleTraits": [
+          "klein, schlank, braun",
+          "Pedipalpen mit großem Bulbus"
+        ],
+        "femaleTraits": [
+          "bis ca. 2 cm, kugelig, oft leuchtend gefärbt"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Gartenkreuzspinne ist braun mit weißem Fleckenkreuz und hängt oft an Hecken und Gebäuden; die Vierfleck-Kreuzspinne ist kugelig mit vier hellen Punkten im Viereck und lebt in Wiesen und Hochstauden."
+        },
+        {
+          "speciesName": "Eichblatt-Radspinne",
+          "distinctionCriteria": "Aculepeira ceropegia hat ein breites, helles Laubblatt-Muster (Folium) auf dem Hinterleib statt vier Einzelpunkten."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Vier Punkte im Viereck auf kugeligem Hinterleib sind im Feld kennzeichnend."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wiese",
+        "Hochstaudenflur",
+        "Heide",
+        "Waldrand"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig in offenem, extensiv genutztem Gelände; Adulte vor allem im Spätsommer bis Herbst.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Fluginsekten, die im Radnetz gefangen werden.",
+      "ecologicalRole": "Netzbauender Prädator der Krautschicht; Beute für Vögel und Grabwespen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10503092/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10503092/small.jpeg",
+        "caption": "Vierfleck-Kreuzspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 10503092",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29830415/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29830415/small.jpg",
+          "caption": "Vierfleck-Kreuzspinne – gelbe Farbform",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Andrea Peterlongo, some rights reserved (CC BY-NC), uploaded by Andrea Peterlongo · iNaturalist Foto 29830415",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gelbe Farbform"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11412582/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11412582/small.jpeg",
+          "caption": "Vierfleck-Kreuzspinne – helle Farbform",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos · iNaturalist Foto 11412582",
+          "sourceApi": "inaturalist",
+          "detailLabel": "helle Farbform"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585080612/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/585080612/small.jpg",
+          "caption": "Vierfleck-Kreuzspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Luke D Chambers, some rights reserved (CC BY-NC) · iNaturalist Beob. 323357672",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2159735,
+      "gbifAcceptedName": "Araneus quadratus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-152",
+    "catalogNumber": "NK-DE-ART-152",
+    "group": "arthropods",
+    "names": {
+      "german": "Eichblatt-Radspinne",
+      "scientific": "Aculepeira ceropegia",
+      "authorYear": "Walckenaer, 1802",
+      "english": "Oak-leaf Orbweaver"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Araneidae",
+      "genus": "Aculepeira",
+      "species": "ceropegia"
+    },
+    "identification": {
+      "summary": "Mittelgroße bis große Radnetzspinne offener Lebensräume mit auffälligem, hell gerandetem Blattmuster (Folium) auf dem Hinterleib. Sie sitzt tagsüber meist frei im Netzzentrum, oft in Hochstauden oder niedrigem Gebüsch.",
+      "keyDiagnosticTraits": [
+        "Hinterleib mit hellem, gezacktem Blatt-Muster (Folium) auf braunem bis gelbbraunem Grund",
+        "Kräftig geringelte Beine; Hinterleib breit-oval mit Schulterhöckern",
+        "Senkrechtes Radnetz in Gras und Gebüsch; Spinne sitzt oft frei im Netzzentrum"
+      ],
+      "loupeTraits": [
+        "Epigyne mit Scapus; Unterscheidung von Araneus-Arten nur über Genitalmerkmale"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.6,
+          1.4
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ größer als ♂.",
+        "maleTraits": [
+          "kleiner, schlanker, Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "größer, breiter Hinterleib mit kräftig kontrastiertem Folium"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Vierfleck-Kreuzspinne",
+          "distinctionCriteria": "Araneus quadratus hat einen kugeligen, einfarbigen Hinterleib mit vier hellen Punkten, kein breites Blattmuster."
+        },
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Die Gartenkreuzspinne zeigt ein weißes Fleckenkreuz und versteckt sich meist am Netzrand."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Das breite Blattmuster in Kombination mit der Haltung frei im Netz ist im Feld meist ausreichend; ein Abgleich mit Araneus-Arten ist ratsam."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wiese",
+        "Heide",
+        "Moor",
+        "Waldrand"
+      ],
+      "distributionGermany": "Verbreitet in ganz Deutschland, vor allem in offener Landschaft, Heiden und Mooren; Adulte im Sommer bis Frühherbst.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Fluginsekten im Radnetz.",
+      "ecologicalRole": "Netzbauender Prädator der Krautschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10754799/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10754799/small.jpeg",
+        "caption": "Eichblatt-Radspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos · iNaturalist Foto 10754799",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11032809/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11032809/small.jpeg",
+          "caption": "Eichblatt-Radspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos · iNaturalist Foto 11032809",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45155995/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45155995/small.jpeg",
+          "caption": "Eichblatt-Radspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Zdeňka Nováková, some rights reserved (CC BY-NC), uploaded by Zdeňka Nováková · iNaturalist Foto 45155995",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287887189/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287887189/small.jpg",
+          "caption": "Eichblatt-Radspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) rythiel, some rights reserved (CC BY-NC), uploaded by rythiel · iNaturalist Foto 287887189",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2159474,
+      "gbifAcceptedName": "Aculepeira ceropegia"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-153",
+    "catalogNumber": "NK-DE-ART-153",
+    "group": "arthropods",
+    "names": {
+      "german": "Schilfradspinne",
+      "scientific": "Larinioides cornutus",
+      "authorYear": "Clerck, 1757",
+      "english": "Furrow Orbweaver"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Araneidae",
+      "genus": "Larinioides",
+      "species": "cornutus"
+    },
+    "identification": {
+      "summary": "Radnetzspinne feuchter Standorte, häufig an Gewässerufern, Brücken, Zäunen und Schilf. Der Hinterleib trägt ein breites, hell gesäumtes Folium mit dunklem Mittelstreifen auf graubraunem Grund. Die Spinne versteckt sich tagsüber in Spalten nahe dem Netz.",
+      "keyDiagnosticTraits": [
+        "Graubrauner, länglich-ovaler Hinterleib mit hellem, gezacktem Mittelmuster (Folium) und dunklem Mittelband",
+        "Kräftig dunkel geringelte Beine",
+        "Radnetz an Ufern, Geländern, Brücken, Schilf; Spinne tagsüber in Spalte nahe dem Netz"
+      ],
+      "loupeTraits": [
+        "Nur über Epigyne/Pedipalpus von L. sclopetarius (Brückenkreuzspinne) sicher zu trennen; Merkmale des Folium variabel"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.6,
+          1.4
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ größer als ♂.",
+        "maleTraits": [
+          "schlanker, kleiner, Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "größer, rundlich-ovaler Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Gartenkreuzspinne trägt ein weißes Fleckenkreuz; die Schilfradspinne hat ein länglich gezacktes Blattmuster und lebt gewässernah."
+        },
+        {
+          "speciesName": "Spaltenkreuzspinne",
+          "distinctionCriteria": "Nuctenea umbratica ist deutlich abgeflacht, dunkelbraun-grau, und lebt in Rindenspalten und Ritzen."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Mit Larinioides sclopetarius (Brückenkreuzspinne) im Feld kaum sicher zu trennen; nur Gattung Larinioides ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gewässerufer",
+        "Röhricht",
+        "Siedlung",
+        "Brücken und Zäune"
+      ],
+      "distributionGermany": "In ganz Deutschland häufig, bevorzugt in Gewässernähe sowie an Gebäuden und Brücken; Adulte im Sommer bis Herbst.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Fluginsekten, auch Wasserinsekten wie Zuckmücken.",
+      "ecologicalRole": "Netzbauender Prädator der Uferzonen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287732617/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287732617/small.jpg",
+        "caption": "Schilfradspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille · iNaturalist Foto 287732617",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14485344/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14485344/small.jpg",
+          "caption": "Schilfradspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Meghan Cassidy, some rights reserved (CC BY-SA), uploaded by Meghan Cassidy · iNaturalist Foto 14485344",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180070024/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180070024/small.jpeg",
+          "caption": "Schilfradspinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Julien Bottinelli, some rights reserved (CC BY-NC) · iNaturalist Beob. 107103981",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4996278/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4996278/small.jpg",
+          "caption": "Schilfradspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by Jesse Rorabaugh · iNaturalist Foto 4996278",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2159204,
+      "gbifAcceptedName": "Larinioides cornutus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-154",
+    "catalogNumber": "NK-DE-ART-154",
+    "group": "arthropods",
+    "names": {
+      "german": "Spaltenkreuzspinne",
+      "scientific": "Nuctenea umbratica",
+      "authorYear": "Clerck, 1757",
+      "english": "Walnut Orbweaver"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Araneidae",
+      "genus": "Nuctenea",
+      "species": "umbratica"
+    },
+    "identification": {
+      "summary": "Auffällig flache, dunkelbraun-graue Radnetzspinne. Tagsüber in Spalten von Rinde, Holz und Mauerwerk, nachts im Radnetz in Spaltennähe. Der abgeflachte Körper erlaubt das Eindringen in sehr enge Ritzen.",
+      "keyDiagnosticTraits": [
+        "Stark abgeflachter, dunkelbrauner Körper mit hellem, gezacktem Folium-Muster",
+        "Hinterleib mit Schulterhöckern, relativ breit",
+        "Tagsüber in Ritzen von Rinde, Holz, Zäunen, Fensterläden; Netz nachts",
+        "Kräftige, dunkel geringelte Beine"
+      ],
+      "loupeTraits": [
+        "Epigyne mit kurzem Scapus"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.8,
+          1.5
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ größer als ♂.",
+        "maleTraits": [
+          "kleiner, Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "größer, kräftiger, eiförmiger Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Schilfradspinne",
+          "distinctionCriteria": "Larinioides cornutus ist weniger abgeflacht, lebt gewässernah und hat helleres Folium mit dunklem Mittelband."
+        },
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Fleckenkreuz und kugeligerer Hinterleib; sitzt nicht in Rindenspalten."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Stark abgeflachter, dunkler Körper in Rinden- und Holzspalten ist im Feld kennzeichnend."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Waldrand",
+        "Siedlung",
+        "Holz und Mauerwerk"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig, vor allem an Holz, Zäunen, Gebäuden und Baumstämmen; Adulte im Sommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8
+      ],
+      "dietOrNutrition": "Nachtaktive Fluginsekten wie Nachtfalter und Mücken.",
+      "ecologicalRole": "Netzbauender Prädator in Holzstrukturen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386814465/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/386814465/small.jpeg",
+        "caption": "Spaltenkreuzspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Axel Gosseries, some rights reserved (CC BY-NC) · iNaturalist Beob. 218584289",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608962484/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608962484/small.jpg",
+          "caption": "Spaltenkreuzspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Wayne Sayers, some rights reserved (CC BY-NC) · iNaturalist Beob. 335235121",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580366237/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580366237/small.jpg",
+          "caption": "Spaltenkreuzspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Luke D Chambers, some rights reserved (CC BY-NC) · iNaturalist Beob. 320947752",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2158999,
+      "gbifAcceptedName": "Nuctenea umbratica"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-155",
+    "catalogNumber": "NK-DE-ART-155",
+    "group": "arthropods",
+    "names": {
+      "german": "Herbstspinne",
+      "scientific": "Metellina segmentata",
+      "authorYear": "Clerck, 1757",
+      "english": "Autumn Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Tetragnathidae",
+      "genus": "Metellina",
+      "species": "segmentata"
+    },
+    "identification": {
+      "summary": "Kleine bis mittelgroße Radnetzspinne der Wälder und Hecken. Der Hinterleib ist rundlich, silbrig-bräunlich mit symmetrischem Muster; das Netz hängt oft schräg in niedriger Vegetation. Sie hat ihren Namen von der Hauptaktivität im Herbst.",
+      "keyDiagnosticTraits": [
+        "Rundlicher Hinterleib mit silbrig-brauner bis rötlicher Färbung und symmetrischem Blattmuster",
+        "Beine auffällig geringelt",
+        "Schräges bis senkrechtes Radnetz in niedriger Vegetation; Spinne sitzt im Zentrum"
+      ],
+      "loupeTraits": [
+        "Epigyne mit Scapus; Unterscheidung von M. mengei und M. merianae über Genitalmerkmale"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.4,
+          0.8
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ etwas größer als ♂.",
+        "maleTraits": [
+          "kleiner, schlanker; Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "größer, rundlicher, oft silbrig glänzend"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Gemeine Streckerspinne",
+          "distinctionCriteria": "Tetragnatha extensa ist lang und schlank, streckt Beine eng an Halm entlang und hat horizontal ausgerichtetes Netz."
+        },
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Größer, weißes Fleckenkreuz, kein silbrig-symmetrisches Muster."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Metellina segmentata ist vor allem von M. mengei im Feld nicht sicher zu trennen; nur Gattung Metellina ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wald",
+        "Hecke",
+        "Waldrand",
+        "Gebüsch"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig; in Wäldern und Hecken oft in großer Zahl; Adulte im Spätsommer und Herbst.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dietOrNutrition": "Fluginsekten, besonders kleine Mücken.",
+      "ecologicalRole": "Netzbauender Prädator in Wald und Hecke."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100099152/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100099152/small.jpg",
+        "caption": "Herbstspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Rasmus Allesoee, some rights reserved (CC BY-NC), uploaded by Rasmus Allesoee · iNaturalist Foto 100099152",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11176257/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11176257/small.jpg",
+          "caption": "Herbstspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jon J. Laysell, some rights reserved (CC BY-NC), uploaded by Jon J. Laysell · iNaturalist Foto 11176257",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11186194/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11186194/small.jpg",
+          "caption": "Herbstspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jon J. Laysell, some rights reserved (CC BY-NC), uploaded by Jon J. Laysell · iNaturalist Foto 11186194",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2151597,
+      "gbifAcceptedName": "Metellina segmentata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-156",
+    "catalogNumber": "NK-DE-ART-156",
+    "group": "arthropods",
+    "names": {
+      "german": "Gemeine Streckerspinne",
+      "scientific": "Tetragnatha extensa",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Common Stretch Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Tetragnathidae",
+      "genus": "Tetragnatha",
+      "species": "extensa"
+    },
+    "identification": {
+      "summary": "Langgestreckte, schlanke Spinne an Gewässerufern und in Feuchtwiesen. Tagsüber streckt sie Vorder- und Hinterbeine entlang von Halmen oder Zweigen und ist dadurch kaum zu sehen. Die großen Kieferklauen sind schon mit bloßem Auge auffällig. Sie baut ein fast waagerechtes Radnetz mit offener Mitte.",
+      "keyDiagnosticTraits": [
+        "Sehr schlanker, zylindrischer Körper mit langen Beinen",
+        "Tagsüber an Halmen, Zweigen mit nach vorn und hinten gestreckten Beinen (Tarnhaltung)",
+        "Hinterleib hell gelb- bis grünlich-braun mit silbrigem Seitenband",
+        "Fast waagerechtes Radnetz in Gewässernähe"
+      ],
+      "loupeTraits": [
+        "Große Chelizeren (Kiefer), bei ♂ mit großem Zahn; Unterscheidung der Tetragnatha-Arten über Genital und Chelizeren"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.8,
+          1.2
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Beide Geschlechter schlank; ♂ mit auffällig vergrößerten Kieferklauen.",
+        "maleTraits": [
+          "Kieferklauen verlängert und mit Zahn",
+          "Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "etwas größer, kräftigerer Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Herbstspinne",
+          "distinctionCriteria": "Metellina segmentata ist rundlicher, silbrig gezeichnet, ohne gestreckte Haltung."
+        },
+        {
+          "speciesName": "Schilfradspinne",
+          "distinctionCriteria": "Larinioides cornutus ist breit, kräftig mit Folium; keine gestreckte Haltung."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Tetragnatha extensa, T. montana, T. nigrita und weitere Arten im Feld nicht sicher trennbar; nur Gattung Tetragnatha ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Gewässerufer",
+        "Feuchtwiese",
+        "Röhricht"
+      ],
+      "distributionGermany": "Verbreitet in ganz Deutschland, vor allem in Ufer- und Feuchtbereichen; Adulte im Sommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8
+      ],
+      "dietOrNutrition": "Kleine Fluginsekten, besonders Mücken und Zuckmücken.",
+      "ecologicalRole": "Netzbauender Prädator der Uferzone; Indikator für feuchtere Vegetationsstrukturen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110491940/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110491940/small.jpeg",
+        "caption": "Gemeine Streckerspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 110491940",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513843948/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513843948/small.jpg",
+          "caption": "Gemeine Streckerspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Supii Lake Explore Center, some rights reserved (CC BY-NC), uploaded by Supii Lake Explore Center · iNaturalist Foto 513843948",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396188187/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/396188187/small.jpeg",
+          "caption": "Gemeine Streckerspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Maxime VASSEUR, some rights reserved (CC BY-NC) · iNaturalist Beob. 223604572",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2151859,
+      "gbifAcceptedName": "Tetragnatha extensa"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-157",
+    "catalogNumber": "NK-DE-ART-157",
+    "group": "arthropods",
+    "names": {
+      "german": "Zebraspringspinne",
+      "scientific": "Salticus scenicus",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Zebra Jumping Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Salticidae",
+      "genus": "Salticus",
+      "species": "scenicus"
+    },
+    "identification": {
+      "summary": "Kleine, schwarz-weiß quergebänderte Springspinne an sonnigen Wänden, Zäunen und Mauern. Sie jagt tagaktiv ohne Fangnetz, pirscht sich an Beute heran und springt sie an. Die großen vorderen Mittelaugen sind schon im Feld auffällig.",
+      "keyDiagnosticTraits": [
+        "Hinterleib mit weißen Querbändern auf schwarz bis dunkelbraun, daher „Zebra“",
+        "Gedrungener Körper, große, nach vorn gerichtete Augen",
+        "Springt ruckartig; sitzt tagsüber frei auf besonnten Wänden, Zäunen, Baumstämmen",
+        "Beine kurz, kräftig, schwarz-weiß geringelt"
+      ],
+      "loupeTraits": [
+        "Augenstellung mit vorderen Mittelaugen (AME); Genital für Artbestimmung"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.5,
+          0.8
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ mit stark vergrößerten Kieferklauen.",
+        "maleTraits": [
+          "Chelizeren mit stark vorgestreckten, großen Klauen",
+          "Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "etwas größerer Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Ameisenspringspinne",
+          "distinctionCriteria": "Myrmarachne formicaria ist schlank, ameisenähnlich, ohne Querbänderung."
+        },
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Radnetzbauer, anderer Körperbau und keine Springbewegung."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Schwarz-weiße Querbänderung kombiniert mit dem typischen Springverhalten ist im Feld sicher."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Siedlung",
+        "Mauern",
+        "Zäune",
+        "Waldrand"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig, vor allem an sonnigen Hauswänden und Zäunen; Adulte im Frühling und Sommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "dietOrNutrition": "Kleine Insekten (Fliegen, Mücken), die sie anschleicht und anspringt.",
+      "ecologicalRole": "Aktiver Jäger ohne Netz; Beute für Spinnenfresser wie Wegwespen."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/small.jpeg",
+        "caption": "Zebraspringspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 17760703",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17760703/small.jpeg",
+        "caption": "Zebraspringspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 17760703",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430239/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430239/small.jpg",
+        "caption": "Zebraspringspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Анатолий Озерной /Anatoly Ozernoy, some rights reserved (CC BY-SA), uploaded by Анатолий Озерной /Anatoly Ozernoy · iNaturalist Foto 306430239",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430245/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306430245/small.jpg",
+          "caption": "Zebraspringspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Анатолий Озерной /Anatoly Ozernoy, some rights reserved (CC BY-SA), uploaded by Анатолий Озерной /Anatoly Ozernoy · iNaturalist Foto 306430245",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2172595,
+      "gbifAcceptedName": "Salticus scenicus"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-158",
+    "catalogNumber": "NK-DE-ART-158",
+    "group": "arthropods",
+    "names": {
+      "german": "Labyrinthspinne",
+      "scientific": "Agelena labyrinthica",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Labyrinth Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Agelenidae",
+      "genus": "Agelena",
+      "species": "labyrinthica"
+    },
+    "identification": {
+      "summary": "Mittelgroße Trichterspinne mit großem, horizontalem Deckennetz, das in einen Trichter am Rand übergeht. Der Hinterleib ist braun mit hellem Mittelband und hellen Chevrons. Die Spinne sitzt am Trichtereingang und stürmt bei Erschütterung hervor.",
+      "keyDiagnosticTraits": [
+        "Waagerechtes Deckennetz mit röhrenförmigem Trichter am Rand",
+        "Hinterleib mit hellem Mittelband und dunklen V-Zeichen",
+        "Vorderkörper mit zwei dunklen Längsstreifen",
+        "Netze in Gras, Heide und Gebüsch"
+      ],
+      "loupeTraits": [
+        "Epigyne und Pedipalpen bei Agelena-Arten, Unterscheidung von Eratigena/Tegenaria über Genital"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.8,
+          1.4
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ etwas größer, ♂ schlanker.",
+        "maleTraits": [
+          "Pedipalpen mit Bulbus; Beine etwas länger"
+        ],
+        "femaleTraits": [
+          "kräftig, größerer Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-ART-138",
+          "speciesName": "Große Winkelspinne",
+          "distinctionCriteria": "Eratigena atrica lebt in Gebäuden und Gärten und baut trichterförmige Netze, ist aber größer und ohne kontrastreiche Hinterleibsmuster."
+        },
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Radnetz statt Trichternetz."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Typisches Deckennetz mit Trichter und Hinterleibsmuster sind im Feld kennzeichnend."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wiese",
+        "Heide",
+        "Gebüsch",
+        "Waldrand"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig, besonders in Offenland und lichten Wäldern; Adulte im Sommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8
+      ],
+      "dietOrNutrition": "Fluginsekten und Krabbeltiere, die auf das Netz fallen.",
+      "ecologicalRole": "Netzbauender Prädator der Krautschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374681/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374681/small.jpg",
+        "caption": "Labyrinthspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alejandro Ocampo, some rights reserved (CC BY-NC), uploaded by Alejandro Ocampo · iNaturalist Foto 277374681",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374692/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277374692/small.jpg",
+          "caption": "Labyrinthspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Alejandro Ocampo, some rights reserved (CC BY-NC), uploaded by Alejandro Ocampo · iNaturalist Foto 277374692",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72504131/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72504131/small.jpg",
+          "caption": "Labyrinthspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Tone Killick, some rights reserved (CC BY), uploaded by Tone Killick · iNaturalist Foto 72504131",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85363347/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85363347/small.jpg",
+          "caption": "Labyrinthspinne – am Wohntrichter",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Rasmus Allesoee, some rights reserved (CC BY-NC), uploaded by Rasmus Allesoee · iNaturalist Foto 85363347",
+          "sourceApi": "inaturalist",
+          "detailLabel": "am Wohntrichter"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2139576,
+      "gbifAcceptedName": "Agelena labyrinthica"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-159",
+    "catalogNumber": "NK-DE-ART-159",
+    "group": "arthropods",
+    "names": {
+      "german": "Gemeine Wolfspinne",
+      "scientific": "Pardosa amentata",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Common Wolf Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Lycosidae",
+      "genus": "Pardosa",
+      "species": "amentata"
+    },
+    "identification": {
+      "summary": "Häufige, bodenlebende Wolfspinne in Wiesen, Gärten und Waldrändern. Die Weibchen tragen den Kokon an den Spinnwarzen und später die Jungen auf dem Hinterleib. Sie jagen tagaktiv ohne Fangnetz und sind schnelle Läufer.",
+      "keyDiagnosticTraits": [
+        "Braun mit helleren Längsbändern, Mittelband hell",
+        "Schnelle Bewegungen am Boden",
+        "Weibchen mit weißem Kokon am Hinterleibsende",
+        "Große, nach vorn gerichtete Augen; Körper behaart"
+      ],
+      "loupeTraits": [
+        "Pedipalpen ♂ und Epigyne ♀ für die Bestimmung der Pardosa-Arten",
+        "Augenstellung 4-2-2 (Lycosidae)"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.4,
+          0.8
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ kleiner und dunkler, mit auffällig behaarten Pedipalpen.",
+        "maleTraits": [
+          "schwarzer Pedipalpus, auffälliger Balztanz"
+        ],
+        "femaleTraits": [
+          "trägt Kokon am Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Pardosa lugubris",
+          "distinctionCriteria": "Ähnlich gefärbt; Bestimmung nur über Pedipalpus/Epigyne."
+        },
+        {
+          "speciesId": "DE-ART-137",
+          "speciesName": "Listspinne",
+          "distinctionCriteria": "Pisaura mirabilis trägt den Kokon mit den Kieferklauen, nicht an den Spinnwarzen."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Pardosa-Arten sind im Feld nicht sicher trennbar; nur Gattung ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wiese",
+        "Garten",
+        "Waldrand",
+        "Feuchtgebiet"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig; Adulte im Frühling bis Sommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "dietOrNutrition": "Kleine Insekten und Spinnentiere.",
+      "ecologicalRole": "Bodenjäger; Beute für Vögel und Frösche."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36643279/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36643279/small.jpeg",
+        "caption": "Gemeine Wolfspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) pavouk, some rights reserved (CC BY-NC) · iNaturalist Foto 36643279",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475202269/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475202269/small.jpeg",
+          "caption": "Gemeine Wolfspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY), uploaded by Radu Teodoreanu · iNaturalist Foto 475202269",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121520588/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121520588/small.jpeg",
+          "caption": "Gemeine Wolfspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Lina Kaminskaitė, some rights reserved (CC BY-NC) · iNaturalist Beob. 74358781",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460259833/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460259833/small.jpeg",
+          "caption": "Gemeine Wolfspinne – mit Eikokon",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) lastovka, some rights reserved (CC BY-NC) · iNaturalist Beob. 256673614",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Eikokon"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2146241,
+      "gbifAcceptedName": "Pardosa amentata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-160",
+    "catalogNumber": "NK-DE-ART-160",
+    "group": "arthropods",
+    "names": {
+      "german": "Grüne Huschspinne",
+      "scientific": "Micrommata virescens",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Green Huntsman Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Sparassidae",
+      "genus": "Micrommata",
+      "species": "virescens"
+    },
+    "identification": {
+      "summary": "Auffällig grüne Jagdspinne der Waldränder, Heiden und Gebüsche. Die Weibchen sind leuchtend grün, die Männchen schlanker mit auffälliger roter und gelber Zeichnung auf dem Hinterleib. Sie jagt tagsüber und sitzt oft auf Blättern.",
+      "keyDiagnosticTraits": [
+        "♀ einheitlich leuchtend grün",
+        "♂ schlanker, Hinterleib mit rotem Mittelband und gelben Seitenstreifen",
+        "Beine lang, seitlich abstehend (Krabbenartig)",
+        "Jagt tagsüber auf Blättern und Zweigen"
+      ],
+      "loupeTraits": [
+        "Pedipalpen und Epigyne zur Absicherung der Art"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.8,
+          1.5
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "Deutlicher Geschlechtsdimorphismus in Färbung und Größe.",
+        "maleTraits": [
+          "schlank, Hinterleib mit rot-gelber Zeichnung"
+        ],
+        "femaleTraits": [
+          "größer, einheitlich grün"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-ART-140",
+          "speciesName": "Veränderliche Krabbenspinne",
+          "distinctionCriteria": "Misumena vatia kann gelblich-grünlich sein, ist aber gedrungen, krabbenartig und lauert regungslos auf Blüten; die Huschspinne läuft aktiv auf Blättern."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Leuchtend grüne ♀ bzw. rot-gelb gezeichnete ♂ sind im Feld unverwechselbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Waldrand",
+        "Heide",
+        "Gebüsch",
+        "Waldlichtung"
+      ],
+      "distributionGermany": "In Deutschland verbreitet, bevorzugt wärmere Waldrandbereiche und Heiden; Adulte im Frühsommer.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7
+      ],
+      "dietOrNutrition": "Insekten, die sie jagt oder anspringt.",
+      "ecologicalRole": "Aktiver Jäger der Strauchschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/small.jpg",
+        "caption": "Grüne Huschspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 32835364",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155116826/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155116826/small.jpg",
+        "caption": "Grüne Huschspinne ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Bogdan V. Kryzhatyuk, some rights reserved (CC BY-NC-SA), uploaded by Bogdan V. Kryzhatyuk · iNaturalist Foto 155116826",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32835364/small.jpg",
+        "caption": "Grüne Huschspinne ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 32835364",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298045001/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298045001/small.jpg",
+          "caption": "Grüne Huschspinne – Nahaufnahme",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) bugzone, some rights reserved (CC BY-NC) · iNaturalist Foto 298045001",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Nahaufnahme"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535025/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535025/small.jpg",
+          "caption": "Grüne Huschspinne – Jungspinne (Herbstfärbung)",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Marcello Consolo, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1535025",
+          "sourceApi": "inaturalist"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2161872,
+      "gbifAcceptedName": "Micrommata virescens"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-161",
+    "catalogNumber": "NK-DE-ART-161",
+    "group": "arthropods",
+    "names": {
+      "german": "Kürbisspinne",
+      "scientific": "Araniella cucurbitina",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Cucumber Green Orbweaver"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Araneidae",
+      "genus": "Araniella",
+      "species": "cucurbitina"
+    },
+    "identification": {
+      "summary": "Kleine grüne Radnetzspinne. Der Hinterleib ist hellgrün, der Vorderkörper grün bis gelb. Das Netz hängt meist in niedriger Vegetation, die Spinne sitzt im Zentrum oder im Blattversteck.",
+      "keyDiagnosticTraits": [
+        "Hellgrüner, rundlicher Hinterleib; Vorderkörper grün-gelb",
+        "Zeichnung am Hinterleib meist schlicht, Beine grünlich bis gelblich",
+        "Kleine Spinne mit Radnetz in niedriger Vegetation"
+      ],
+      "loupeTraits": [
+        "Epigyne ♀ und Pedipalpus ♂, Trennung von A. cucurbitina und A. opisthographa nur so sicher"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.4,
+          0.6
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ etwas größer als ♂.",
+        "maleTraits": [
+          "Pedipalpus mit Bulbus"
+        ],
+        "femaleTraits": [
+          "etwas größerer Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Araniella opisthographa",
+          "distinctionCriteria": "Sehr ähnliche Schwesterart; nur über Genitalmerkmale trennbar."
+        },
+        {
+          "speciesName": "Grüne Huschspinne",
+          "distinctionCriteria": "Micrommata virescens ist größer und netzlos."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Araniella cucurbitina und A. opisthographa sind im Feld nicht sicher trennbar; nur Gattung ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wald",
+        "Hecke",
+        "Garten",
+        "Gebüsch"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig; Adulte im Frühsommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7
+      ],
+      "dietOrNutrition": "Kleine Fluginsekten.",
+      "ecologicalRole": "Netzbauender Prädator der Strauch- und Krautschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173202320/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173202320/small.jpg",
+        "caption": "Kürbisspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA), uploaded by Emanuele Santarelli · iNaturalist Foto 173202320",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147277256/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/147277256/small.jpeg",
+          "caption": "Kürbisspinne – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Rafael Carbonell Font, some rights reserved (CC BY), uploaded by Rafael Carbonell Font · iNaturalist Foto 147277256",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2252538/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2252538/small.jpg",
+          "caption": "Kürbisspinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Antonio Sicuro, some rights reserved (CC BY-NC), uploaded by Antonio Sicuro · iNaturalist Foto 2252538",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213077244/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/213077244/small.jpg",
+          "caption": "Kürbisspinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Samuli Siltanen, some rights reserved (CC BY-SA), uploaded by Samuli Siltanen · iNaturalist Foto 213077244",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2158384,
+      "gbifAcceptedName": "Araniella cucurbitina"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-162",
+    "catalogNumber": "NK-DE-ART-162",
+    "group": "arthropods",
+    "names": {
+      "german": "Fettspinne (Zweipunkt-Kugelspinne)",
+      "scientific": "Steatoda bipunctata",
+      "authorYear": "(Linnaeus, 1758)",
+      "english": "Rabbit Hutch Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Theridiidae",
+      "genus": "Steatoda",
+      "species": "bipunctata"
+    },
+    "identification": {
+      "summary": "Kleine, glänzend braun-schwarze Kugelspinne in Gebäuden, Schuppen und unter Rinde. Der rundliche Hinterleib ist dunkel, bei Weibchen oft mit blasser Zeichnung. Die Spinne baut ein unregelmäßiges Haubennetz.",
+      "keyDiagnosticTraits": [
+        "Dunkel- bis schwarzbrauner, glänzender Körper",
+        "Rundlicher Hinterleib, bei ♀ mit blassen Querbändern oder Flecken",
+        "Unregelmäßiges Haubennetz in Ecken, unter Holz, an Fensterbänken"
+      ],
+      "loupeTraits": [
+        "Epigyne, Pedipalpus ♂, Bestimmung innerhalb Steatoda: S. grossa und S. nobilis"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.3,
+          0.7
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ kleiner, schlanker.",
+        "maleTraits": [
+          "Pedipalpus verdickt"
+        ],
+        "femaleTraits": [
+          "größer, kugeliger Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Steatoda nobilis",
+          "distinctionCriteria": "Größer und mit auffälliger Schädelzeichnung; in Deutschland lokal als Neozoon."
+        },
+        {
+          "speciesName": "Parasteatoda tepidariorum",
+          "distinctionCriteria": "Heller mit anderem Zeichnungsmuster."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Steatoda-Arten im Feld nicht sicher trennbar; nur Gattung ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Siedlung",
+        "Holz",
+        "Hausinneres"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet, vor allem in Gebäuden, Schuppen und Gartenhäusern.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Kleine Insekten und Spinnen.",
+      "ecologicalRole": "Haubennetzbauer; Jäger anderer Spinnen in Gebäuden."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/small.jpg",
+        "caption": "Fettspinne (Zweipunkt-Kugelspinne) – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Mick Talbot, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1009323",
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434399199/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434399199/small.jpg",
+        "caption": "Fettspinne (Zweipunkt-Kugelspinne) ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Mandy Howe, some rights reserved (CC BY-SA) · iNaturalist Foto 434399199",
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009323/small.jpg",
+        "caption": "Fettspinne (Zweipunkt-Kugelspinne) ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Mick Talbot, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1009323",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009326/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1009326/small.jpg",
+          "caption": "Fettspinne (Zweipunkt-Kugelspinne) – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Mick Talbot, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1009326",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498931856/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498931856/small.jpeg",
+          "caption": "Fettspinne (Zweipunkt-Kugelspinne) – mit Gelege",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Luke D Chambers, some rights reserved (CC BY-NC) · iNaturalist Beob. 277867659",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Gelege"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2157233,
+      "gbifAcceptedName": "Steatoda bipunctata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-163",
+    "catalogNumber": "NK-DE-ART-163",
+    "group": "arthropods",
+    "names": {
+      "german": "Speispinne",
+      "scientific": "Scytodes thoracica",
+      "authorYear": "(Latreille, 1802)",
+      "english": "Spitting Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Scytodidae",
+      "genus": "Scytodes",
+      "species": "thoracica"
+    },
+    "identification": {
+      "summary": "Blass gelbbraune Spinne mit schwarzer Zeichnung und hohem, kuppelartigem Vorderkörper. Sie speit einen klebrigen Faden auf ihre Beute und fixiert sie damit. Lebt in Gebäuden und an warmen Wänden und ist langsam, nachtaktiv.",
+      "keyDiagnosticTraits": [
+        "Blassgelbe bis hellbraune Grundfarbe mit schwarzen Flecken und Bändern",
+        "Hoher, gewölbter Vorderkörper (Cephalothorax)",
+        "Langsames, tastendes Laufen",
+        "Nachtaktiv in Gebäuden, kein Fangnetz"
+      ],
+      "loupeTraits": [
+        "Nur sechs Augen in drei Paaren; Epigyne zur Bestätigung"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.3,
+          0.6
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": false
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-ART-139",
+          "speciesName": "Große Zitterspinne",
+          "distinctionCriteria": "Pholcus phalangioides hat sehr lange, dünne Beine und hängt im Netz; Speispinne ist gedrungener und hat kurze Beine."
+        },
+        {
+          "speciesName": "Steatoda bipunctata",
+          "distinctionCriteria": "Dunkel, glänzend und mit Haubennetz."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gewölbter Vorderkörper in Kombination mit gelbbrauner Färbung und schwarzen Flecken ist im Feld meist unverwechselbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "nocturnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Siedlung",
+        "Hausinneres",
+        "Mauern"
+      ],
+      "distributionGermany": "In ganz Deutschland an warmen Wänden und in Gebäuden verbreitet; ganzjährig, Adulte im Sommer.",
+      "distributionRegions": [
+        "tiefland",
+        "mittelgebirge"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dietOrNutrition": "Kleine Insekten, die mit Giftleim fixiert werden.",
+      "ecologicalRole": "Nachtjäger in Gebäuden."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352211973/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352211973/small.jpeg",
+        "caption": "Speispinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Nataël Adam, some rights reserved (CC BY-NC) · iNaturalist Beob. 199697884",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41890560/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41890560/small.jpg",
+          "caption": "Speispinne – Habitus",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) bscrl, some rights reserved (CC BY-NC), uploaded by bscrl · iNaturalist Foto 41890560",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Habitus"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415361071/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/415361071/small.jpeg",
+          "caption": "Speispinne – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Alaric P, some rights reserved (CC BY-NC) · iNaturalist Beob. 233700528",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52877863/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52877863/small.jpeg",
+          "caption": "Speispinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 33652770",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 5168969,
+      "gbifAcceptedName": "Scytodes thoracica"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-164",
+    "catalogNumber": "NK-DE-ART-164",
+    "group": "arthropods",
+    "names": {
+      "german": "Gemeine Baldachinspinne",
+      "scientific": "Linyphia triangularis",
+      "authorYear": "(Clerck, 1757)",
+      "english": "European Hammock-weaver"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Linyphiidae",
+      "genus": "Linyphia",
+      "species": "triangularis"
+    },
+    "identification": {
+      "summary": "Kleine Baldachinspinne, die kopfüber unter ihrem Netz hängt. Der Hinterleib trägt ein charakteristisches gelb-weißes Muster mit dunkler Mitte. Das Netz hängt waagerecht im Gebüsch, die Spinne sitzt auf der Netzunterseite.",
+      "keyDiagnosticTraits": [
+        "Hinterleib mit auffälligem dunklen Blattmuster mit hellen Seitenbändern",
+        "Spinne hängt kopfüber unter dem Netz",
+        "Waagerechtes, schalenförmiges Baldachinnetz in Gebüsch und Hecken"
+      ],
+      "loupeTraits": [
+        "Pedipalpen ♂ und Epigyne ♀ für die Bestimmung der Linyphiidae"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.5,
+          0.7
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ etwas größer, ♂ schlanker.",
+        "maleTraits": [
+          "Pedipalpus verdickt"
+        ],
+        "femaleTraits": [
+          "etwas größerer Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Neriene montana",
+          "distinctionCriteria": "Ähnliche Art mit etwas anderem Zeichnungsmuster; nur über Genitalmerkmale trennbar."
+        },
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Radnetz statt Baldachinnetz."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Linyphia triangularis und L. hortensis sind im Feld nicht sicher trennbar; nur Gattung ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wald",
+        "Hecke",
+        "Gebüsch",
+        "Waldrand"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig in Gebüschen und Hecken; Adulte im Sommer bis Herbst.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Kleine Insekten, die ins Netz geraten.",
+      "ecologicalRole": "Netzbauender Prädator der Strauchschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263633/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263633/small.jpg",
+        "caption": "Gemeine Baldachinspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Line Sabroe, some rights reserved (CC BY) · iNaturalist Foto 11263633",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101908872/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101908872/small.jpg",
+          "caption": "Gemeine Baldachinspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Paolo Soldani, some rights reserved (CC BY-NC) · iNaturalist Beob. 63495168",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10221073/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10221073/small.jpeg",
+          "caption": "Gemeine Baldachinspinne – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 10221073",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263632/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11263632/small.jpg",
+          "caption": "Gemeine Baldachinspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Philippe  Garcelon, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 11263632",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2136609,
+      "gbifAcceptedName": "Linyphia triangularis"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-165",
+    "catalogNumber": "NK-DE-ART-165",
+    "group": "arthropods",
+    "names": {
+      "german": "Gemeine Krabbenspinne",
+      "scientific": "Xysticus cristatus",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Crab Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Thomisidae",
+      "genus": "Xysticus",
+      "species": "cristatus"
+    },
+    "identification": {
+      "summary": "Bodenlebende Krabbenspinne mit gedrungenem, krabbenartigem Körper. Meist braun-grau mit hellem, gezacktem Zeichnungsmuster auf dem Hinterleib. Sie lauert am Boden oder in niedriger Vegetation auf Beute.",
+      "keyDiagnosticTraits": [
+        "Krabbenartige Haltung mit seitwärts ausgestreckten Vorderbeinen",
+        "Braun-gelblich mit Zackenmuster auf Hinterleib",
+        "Lauert am Boden, Streu oder niedriger Vegetation"
+      ],
+      "loupeTraits": [
+        "Epigyne/Pedipalpus zur Artbestimmung der Xysticus-Arten"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.4,
+          0.8
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♂ kleiner, dunkler.",
+        "maleTraits": [
+          "Pedipalpus mit Bulbus"
+        ],
+        "femaleTraits": [
+          "größer, heller"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-ART-140",
+          "speciesName": "Veränderliche Krabbenspinne",
+          "distinctionCriteria": "Misumena vatia ist heller, oft weiß oder gelb, und sitzt auf Blüten."
+        },
+        {
+          "speciesName": "Xysticus kochi",
+          "distinctionCriteria": "Sehr ähnlich; nur über Genital trennbar."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Xysticus-Arten im Feld nicht sicher trennbar; nur Gattung ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Wiese",
+        "Waldrand",
+        "Heide",
+        "Garten"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig; Adulte im Frühjahr bis Sommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "dietOrNutrition": "Kleine Insekten, die aus dem Hinterhalt gefangen werden.",
+      "ecologicalRole": "Lauerjäger der Boden- und Krautschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432659352/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/432659352/small.jpeg",
+        "caption": "Gemeine Krabbenspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Colin Legg, some rights reserved (CC BY) · iNaturalist Beob. 242684800",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64860362/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64860362/small.jpeg",
+          "caption": "Gemeine Krabbenspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Pascal Dubois, some rights reserved (CC BY-NC) · iNaturalist Beob. 40910878",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408162228/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408162228/small.jpg",
+          "caption": "Gemeine Krabbenspinne – mit Beute",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bøje Rauff, some rights reserved (CC BY-NC) · iNaturalist Beob. 229911434",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit Beute"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2165052,
+      "gbifAcceptedName": "Xysticus cristatus"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-166",
+    "catalogNumber": "NK-DE-ART-166",
+    "group": "arthropods",
+    "names": {
+      "german": "Fensterspinne",
+      "scientific": "Zygiella x-notata",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Missing Sector Orbweaver"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Araneidae",
+      "genus": "Zygiella",
+      "species": "x-notata"
+    },
+    "identification": {
+      "summary": "Kleine Radnetzspinne an Fensterrahmen, Mauern und Zäunen. Das Radnetz hat einen charakteristischen freien Sektor, durch den ein Signalfaden zum Versteck der Spinne in einer Spalte am Netzrand verläuft. Der Hinterleib trägt ein hell gesäumtes, gezacktes Blattmuster.",
+      "keyDiagnosticTraits": [
+        "Radnetz mit freiem Sektor und durch ihn laufendem Signalfaden",
+        "Hinterleib mit gezacktem, hellem Blattmuster auf bräunlichem Grund",
+        "Netz an Fensterrahmen, Dachkanten, Zäunen; Spinne tagsüber in Spalte am Netzrand"
+      ],
+      "loupeTraits": [
+        "Epigyne ♀ und Pedipalpus ♂ zur Absicherung der Art"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.4,
+          0.7
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ größer als ♂.",
+        "maleTraits": [
+          "kleiner, Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "größer, kräftigerer Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesId": "DE-ART-135",
+          "speciesName": "Gartenkreuzspinne",
+          "distinctionCriteria": "Gartenkreuzspinne baut ein vollständiges Radnetz ohne freien Sektor und hat ein weißes Fleckenkreuz."
+        }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Das Radnetz mit freiem Sektor und Signalfaden ist im Feld kennzeichnend."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Siedlung",
+        "Fensterrahmen",
+        "Zäune"
+      ],
+      "distributionGermany": "In ganz Deutschland an Gebäuden und Zäunen häufig, besonders in Siedlungsnähe; Adulte im Sommer bis Herbst.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dietOrNutrition": "Kleine Fluginsekten.",
+      "ecologicalRole": "Netzbauender Prädator im Siedlungsbereich."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155689209/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155689209/small.jpg",
+        "caption": "Fensterspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Alexis Lours, some rights reserved (CC BY), uploaded by Alexis Lours · iNaturalist Foto 155689209",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335277046/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/335277046/small.jpg",
+          "caption": "Fensterspinne – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Tony Iwane, some rights reserved (CC BY-NC), uploaded by Tony Iwane · iNaturalist Foto 335277046",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191047103/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/191047103/small.jpg",
+          "caption": "Fensterspinne – im Netz",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Robert Briggs, some rights reserved (CC BY-SA), uploaded by Robert Briggs · iNaturalist Foto 191047103",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Netz"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2159658,
+      "gbifAcceptedName": "Zygiella x-notata"
+    },
+    "learningMeta": {
+      "difficulty": 2,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  },
+  {
+    "id": "DE-ART-167",
+    "catalogNumber": "NK-DE-ART-167",
+    "group": "arthropods",
+    "names": {
+      "german": "Gemeine Kugelspinne",
+      "scientific": "Enoplognatha ovata",
+      "authorYear": "(Clerck, 1757)",
+      "english": "Candy-striped Spider"
+    },
+    "taxonomy": {
+      "domain": "Eukaryota",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "subphylum": "Chelicerata",
+      "class": "Arachnida",
+      "order": "Araneae",
+      "family": "Theridiidae",
+      "genus": "Enoplognatha",
+      "species": "ovata"
+    },
+    "identification": {
+      "summary": "Kleine Kugelspinne der Hecken und Krautschicht mit rundem, glänzendem Hinterleib. Die Grundfarbe ist cremeweiß bis gelblich, oft mit roten Längsstreifen oder einem roten Mittelband. Sie lebt in Blättern, die sie zu einem Versteck zusammenzieht.",
+      "keyDiagnosticTraits": [
+        "Runder, glänzender Hinterleib, cremeweiß bis gelblich, oft mit roten Längsstreifen",
+        "Formvariable Färbung (einfarbig weiß/gelb bis rot gestreift)",
+        "Kleines, unregelmäßiges Haubennetz und Blattversteck in Hecken und Hochstauden"
+      ],
+      "loupeTraits": [
+        "Epigyne und Pedipalpus zur Unterscheidung von E. latimana und E. thoracica"
+      ],
+      "measurements": {
+        "lengthCm": [
+          0.4,
+          0.6
+        ],
+        "scaleReference": "coin"
+      },
+      "sexualDimorphism": {
+        "hasDimorphism": true,
+        "summary": "♀ kugeliger, größer.",
+        "maleTraits": [
+          "kleiner, Pedipalpen mit Bulbus"
+        ],
+        "femaleTraits": [
+          "größer, kugeliger Hinterleib"
+        ]
+      },
+      "developmentalStages": {
+        "hasDistinctStages": false,
+        "stages": []
+      },
+      "confusionSpecies": [
+        {
+          "speciesName": "Steatoda bipunctata",
+          "distinctionCriteria": "Dunkel, glänzend braun und meist an Gebäuden statt in Hecken."
+        }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Enoplognatha ovata und E. latimana sind im Feld nicht sicher trennbar; nur Gattung ansprechbar."
+      },
+      "taxonSpecificData": {
+        "activityPattern": "diurnal"
+      }
+    },
+    "ecology": {
+      "habitats": [
+        "Hecke",
+        "Hochstaudenflur",
+        "Waldrand",
+        "Garten"
+      ],
+      "distributionGermany": "In ganz Deutschland verbreitet und häufig in Hecken und Krautschicht; Adulte im Frühsommer.",
+      "distributionRegions": [
+        "nordsee",
+        "ostsee",
+        "tiefland",
+        "mittelgebirge",
+        "alpen"
+      ],
+      "phenologyMonths": [
+        5,
+        6,
+        7
+      ],
+      "dietOrNutrition": "Kleine Insekten, die im Haubennetz hängen bleiben.",
+      "ecologicalRole": "Netzbauender Prädator in Hecken und Krautschicht."
+    },
+    "conservation": {
+      "redListGermany": "*",
+      "redListTrend": "stable",
+      "bnatschgStatus": "none",
+      "bartschv": false,
+      "ffhDirective": [],
+      "euBirdsDirective": false,
+      "citesAppendix": null,
+      "legalSummary": "Nicht gesondert geschützt; allgemeiner Artenschutz nach § 39 BNatSchG."
+    },
+    "media": {
+      "primaryImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404265094/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404265094/small.jpg",
+        "caption": "Gemeine Kugelspinne – Habitus",
+        "sexOrStage": "habitus",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alexander Skevington, some rights reserved (CC BY-NC), uploaded by Alexander Skevington · iNaturalist Foto 404265094",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3833619/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3833619/small.JPG",
+          "caption": "Gemeine Kugelspinne – Form ohne Rot (lineata)",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) molanic, some rights reserved (CC BY-NC), uploaded by molanic · iNaturalist Foto 3833619",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Form ohne Rot (lineata)"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303038257/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/303038257/small.jpeg",
+          "caption": "Gemeine Kugelspinne – Form mit rotem Hinterleib (ovata)",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Nadja Baumgartner, some rights reserved (CC BY-NC) · iNaturalist Beob. 174431594",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Form mit rotem Hinterleib (ovata)"
+        }
+      ]
+    },
+    "verification": {
+      "taxonomy": "gbif",
+      "conservation": "unverified",
+      "gbifKey": 2158077,
+      "gbifAcceptedName": "Enoplognatha ovata"
+    },
+    "learningMeta": {
+      "difficulty": 3,
+      "examTags": [
+        "Uni-Grundpraktikum",
+        "Arachnologie"
+      ]
+    }
+  }
+]

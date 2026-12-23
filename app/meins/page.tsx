@@ -12,6 +12,7 @@ import { TEMPLATES, makeCards } from "@/lib/srs";
 import { toAnkiTsv, download } from "@/lib/export";
 import { PrintSheet } from "@/components/study/PrintSheet";
 import { OfflineAll } from "@/components/shell/OfflineAll";
+import { PhotoFlags } from "@/components/learn/PhotoFlags";
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="font-display mb-2 text-2xl text-primary">{children}</h2>;
 const KIND: Record<FieldNote["kind"], string> = { mnemonic: "Eselsbrücke", sighting: "Sichtung", note: "Notiz" };
@@ -97,6 +98,8 @@ export default function Meins() {
                 <li key={n.id} className="text-sm"><span className="mono text-[10px] text-soft">{new Date(n.date).toLocaleDateString("de-DE")} · {KIND[n.kind]}{n.place ? ` · ${n.place}` : ""}</span><br />{n.text}</li>))}</ul>
             </div>))}</div>)}
       </section>
+
+      <section aria-label="Gemeldete Fotos"><H>Gemeldete Fotos</H><PhotoFlags /></section>
 
       <section aria-label="Werkstatt"><H>Werkstatt</H>
         <Link href="/werkstatt/" className="card block min-h-11 p-4 hover:border-accent">

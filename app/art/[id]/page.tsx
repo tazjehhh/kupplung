@@ -15,7 +15,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   // Alles, was das Dossier von anderen Arten braucht, wird hier aufgelöst – so landet nicht der ganze Katalog im Browser-Bundle.
   const confusions: ConfusionInfo[] = s.identification.confusionSpecies.map((cs) => {
     const o = cs.speciesId ? SPECIES_BY_ID.get(cs.speciesId) : undefined;
-    return { name: o?.names.german ?? cs.speciesName, criteria: cs.distinctionCriteria, id: o?.id, thumb: o?.media.primaryImage?.url };
+    return { name: o?.names.german ?? cs.speciesName, criteria: cs.distinctionCriteria, id: o?.id, thumb: o?.media.primaryImage };
   });
   const crumbs: Crumb[] = (["class", "order", "family"] as const).map((rank) => ({ rank, name: s.taxonomy[rank], label: TAXA_DE[s.taxonomy[rank]] ?? s.taxonomy[rank] }));
   return <Dossier s={s} confusions={confusions} crumbs={crumbs} />;

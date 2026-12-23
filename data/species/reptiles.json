@@ -121,30 +121,16 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412366501/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/412366501/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230597692/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230597692/small.jpeg",
         "caption": "Europäische Sumpfschildkröte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 232132320",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332361568/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/332361568/small.jpeg",
-        "caption": "Europäische Sumpfschildkröte ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Марат Адиев, some rights reserved (CC BY) · iNaturalist Beob. 189687689",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464514324/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464514324/small.jpeg",
-        "caption": "Europäische Sumpfschildkröte ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Viktor Strenada, some rights reserved (CC BY) · iNaturalist Beob. 258845816",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Laurent Barthe, some rights reserved (CC BY-NC), uploaded by Laurent Barthe · iNaturalist Foto 230597692",
+        "focus": [
+          36,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -156,6 +142,47 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Conny Löhne, some rights reserved (CC BY) · iNaturalist Beob. 263910272",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7044782/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7044782/small.jpg",
+          "caption": "Europäische Sumpfschildkröte – Jungtier",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) katunchik, some rights reserved (CC BY), uploaded by katunchik · iNaturalist Foto 7044782",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38055753/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38055753/small.jpg",
+          "caption": "Europäische Sumpfschildkröte – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Марина Горбунова-Ëлкина, some rights reserved (CC BY-NC), uploaded by Марина Горбунова-Ëлкина · iNaturalist Foto 38055753",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2703492/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2703492/small.jpg",
+          "caption": "Europäische Sumpfschildkröte – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Alexander A. Fomichev, some rights reserved (CC BY), uploaded by Alexander A. Fomichev · iNaturalist Foto 2703492",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28421925/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28421925/small.jpg",
+          "caption": "Europäische Sumpfschildkröte – Kopf und Panzer",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Евсеева Анна, some rights reserved (CC BY-NC), uploaded by Евсеева Анна · iNaturalist Foto 28421925",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf und Panzer"
         }
       ]
     },
@@ -297,30 +324,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44355488/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44355488/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399112141/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/399112141/small.jpeg",
         "caption": "Blindschleiche – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) koha1, some rights reserved (CC BY) · iNaturalist Beob. 28453384",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Shreybae, some rights reserved (CC BY-NC), uploaded by Shreybae · iNaturalist Foto 399112141",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39936036/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39936036/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187445158/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187445158/small.jpeg",
         "caption": "Blindschleiche ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 25762242",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) davidchas, some rights reserved (CC BY-NC), uploaded by davidchas · iNaturalist Foto 187445158",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300332186/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300332186/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85497911/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85497911/small.jpeg",
         "caption": "Blindschleiche ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Buckelkopfcichlide, some rights reserved (CC BY) · iNaturalist Beob. 172965328",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) royc614, some rights reserved (CC BY-NC), uploaded by royc614 · iNaturalist Foto 85497911",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -332,6 +359,28 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Andreas Taeger, some rights reserved (CC BY) · iNaturalist Beob. 270872172",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269540966/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/269540966/small.jpeg",
+          "caption": "Blindschleiche – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Johannes Merz, some rights reserved (CC BY-NC), uploaded by Johannes Merz · iNaturalist Foto 269540966",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399112028/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/399112028/small.jpeg",
+          "caption": "Blindschleiche – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Shreybae, some rights reserved (CC BY-NC), uploaded by Shreybae · iNaturalist Foto 399112028",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
         }
       ]
     },
@@ -476,41 +525,42 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343743366/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343743366/small.jpeg",
         "caption": "Zauneidechse – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 9896561",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) klausalix, some rights reserved (CC BY-NC) · iNaturalist Foto 343743366",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13568838/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343743366/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343743366/small.jpeg",
         "caption": "Zauneidechse ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 9896561",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) klausalix, some rights reserved (CC BY-NC) · iNaturalist Foto 343743366",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221945174/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221945174/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75511707/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75511707/small.jpg",
         "caption": "Zauneidechse ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Sem Khatov, some rights reserved (CC BY) · iNaturalist Beob. 130501388",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Andrzej Oleksa, some rights reserved (CC BY-NC), uploaded by Andrzej Oleksa · iNaturalist Foto 75511707",
         "sourceApi": "inaturalist"
       },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50862707/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50862707/small.jpeg",
-          "caption": "Zauneidechse – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 32430817",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41766254/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41766254/small.jpeg",
+          "caption": "Zauneidechse – Paar",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) frankielee91, some rights reserved (CC BY-NC), uploaded by frankielee91 · iNaturalist Foto 41766254",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paar"
         }
       ]
     },
@@ -656,41 +706,34 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41190000/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41190000/small.jpeg",
         "caption": "Waldeidechse – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 73311055",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Janice Sutton, some rights reserved (CC BY-NC), uploaded by Janice Sutton · iNaturalist Foto 41190000",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379344445/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/379344445/small.jpg",
-        "caption": "Waldeidechse ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Marius K., some rights reserved (CC BY) · iNaturalist Beob. 214606889",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119666657/small.jpeg",
-        "caption": "Waldeidechse ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 73311055",
-        "sourceApi": "inaturalist"
-      },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215671742/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/215671742/small.jpeg",
-          "caption": "Waldeidechse – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) le0p0ld_d, some rights reserved (CC BY) · iNaturalist Beob. 127062906",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567237233/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/567237233/small.jpg",
+          "caption": "Waldeidechse – rötliche Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) tomaheyes, some rights reserved (CC BY-NC) · iNaturalist Foto 567237233",
+          "sourceApi": "inaturalist",
+          "detailLabel": "rötliche Färbung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49145867/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49145867/small.jpeg",
+          "caption": "Waldeidechse – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Mikhail Protasov, some rights reserved (CC BY-NC) · iNaturalist Beob. 31403069",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
         }
       ]
     },
@@ -831,41 +874,52 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518228879/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/518228879/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388683868/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388683868/small.jpg",
         "caption": "Mauereidechse – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 288183622",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) mauro_fioretto, some rights reserved (CC BY-NC) · iNaturalist Foto 388683868",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867704/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867704/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29298123/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29298123/small.jpeg",
         "caption": "Mauereidechse ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 101702219",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) nachoperez, some rights reserved (CC BY-NC), uploaded by nachoperez · iNaturalist Foto 29298123",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867627/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169867627/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164692187/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164692187/small.jpeg",
         "caption": "Mauereidechse ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 101702218",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) frankielee91, some rights reserved (CC BY-NC), uploaded by frankielee91 · iNaturalist Foto 164692187",
         "sourceApi": "inaturalist"
       },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321845314/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/321845314/small.jpeg",
-          "caption": "Mauereidechse – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC0 1.0",
-          "attribution": "no rights reserved · iNaturalist Beob. 184382912",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123423014/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123423014/small.jpg",
+          "caption": "Mauereidechse – grünrückige Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Sarah Gregg, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 123423014",
+          "sourceApi": "inaturalist",
+          "detailLabel": "grünrückige Form"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323600685/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/323600685/small.jpg",
+          "caption": "Mauereidechse – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) gavinh, some rights reserved (CC BY-NC), uploaded by gavinh · iNaturalist Foto 323600685",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
         }
       ]
     },
@@ -1005,41 +1059,44 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74355963/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74355963/small.jpg",
         "caption": "Östliche Smaragdeidechse – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Gleb Barmashenko, some rights reserved (CC BY) · iNaturalist Beob. 279911928",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Peter Stoeckl, some rights reserved (CC BY-NC), uploaded by Peter Stoeckl · iNaturalist Foto 74355963",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/502689056/small.jpeg",
-        "caption": "Östliche Smaragdeidechse ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Gleb Barmashenko, some rights reserved (CC BY) · iNaturalist Beob. 279911928",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656654067/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656654067/small.jpg",
-        "caption": "Östliche Smaragdeidechse ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) agujaceratops, some rights reserved (CC BY) · iNaturalist Beob. 359885634",
-        "sourceApi": "inaturalist"
-      },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169851416/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169851416/small.jpeg",
-          "caption": "Östliche Smaragdeidechse – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Julia Moning, some rights reserved (CC BY) · iNaturalist Beob. 101694039",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26639411/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26639411/small.jpg",
+          "caption": "Östliche Smaragdeidechse – Paar",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Siegfried Troidl, some rights reserved (CC BY-NC), uploaded by Siegfried Troidl · iNaturalist Foto 26639411",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paar"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26640862/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26640862/small.jpg",
+          "caption": "Östliche Smaragdeidechse – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Siegfried Troidl, some rights reserved (CC BY-NC), uploaded by Siegfried Troidl · iNaturalist Foto 26640862",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35548605/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35548605/small.jpg",
+          "caption": "Östliche Smaragdeidechse – aufgerichtet",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Vit Lukas, some rights reserved (CC BY-NC), uploaded by Vit Lukas · iNaturalist Foto 35548605",
+          "sourceApi": "inaturalist",
+          "detailLabel": "aufgerichtet"
         }
       ]
     },
@@ -1171,30 +1228,38 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121822096/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121822096/small.jpg",
         "caption": "Westliche Smaragdeidechse – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 16657283",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) chorthippus, some rights reserved (CC BY-NC), uploaded by chorthippus · iNaturalist Foto 121822096",
+        "focus": [
+          43,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37592633/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37592633/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121822096/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121822096/small.jpg",
         "caption": "Westliche Smaragdeidechse ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 24314174",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) chorthippus, some rights reserved (CC BY-NC), uploaded by chorthippus · iNaturalist Foto 121822096",
+        "focus": [
+          43,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25114865/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455363576/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455363576/small.jpg",
         "caption": "Westliche Smaragdeidechse ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 16657283",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Bernard DUPONT, some rights reserved (CC BY-SA) · iNaturalist Foto 455363576",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1206,6 +1271,28 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Dieter Schulten, some rights reserved (CC BY) · iNaturalist Beob. 86086465",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3573059/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3573059/small.JPG",
+          "caption": "Westliche Smaragdeidechse – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by Francesco Cecere · iNaturalist Foto 3573059",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291569816/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/291569816/small.jpeg",
+          "caption": "Westliche Smaragdeidechse – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) frankielee91, some rights reserved (CC BY-NC), uploaded by frankielee91 · iNaturalist Foto 291569816",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
         }
       ]
     },
@@ -1349,30 +1436,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469051863/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469051863/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349334990/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349334990/small.jpg",
         "caption": "Ringelnatter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jenni Ly, some rights reserved (CC BY) · iNaturalist Beob. 261118417",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718586483/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/718586483/small.jpg",
-        "caption": "Ringelnatter ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) k, some rights reserved (CC BY) · iNaturalist Beob. 392145209",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295547175/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/295547175/small.jpeg",
-        "caption": "Ringelnatter ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY) · iNaturalist Beob. 170401721",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Andreas Eichler, some rights reserved (CC BY-SA) · iNaturalist Foto 349334990",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1384,6 +1453,28 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Daniel Benák, some rights reserved (CC BY) · iNaturalist Beob. 142917323",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422665152/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/422665152/small.jpg",
+          "caption": "Ringelnatter – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Andreas Eichler, some rights reserved (CC BY-SA) · iNaturalist Foto 422665152",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63404594/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63404594/small.jpeg",
+          "caption": "Ringelnatter – graue Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) rudynature, some rights reserved (CC BY-NC), uploaded by rudynature · iNaturalist Foto 63404594",
+          "sourceApi": "inaturalist",
+          "detailLabel": "graue Färbung"
         }
       ]
     },
@@ -1517,32 +1608,34 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397384116/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/397384116/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422665145/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/422665145/small.jpg",
         "caption": "Barrenringelnatter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 224228457",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Todd Pierson, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 422665145",
         "sourceApi": "inaturalist"
       },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199158159/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199158159/small.jpeg",
-        "caption": "Barrenringelnatter ♀",
-        "sexOrStage": "female",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Gianluca Congi🪶🦆🌲, some rights reserved (CC BY-SA) · iNaturalist Beob. 117904481",
-        "sourceApi": "inaturalist"
-      },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197590184/large.jpg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/197590184/small.jpg",
-          "caption": "Barrenringelnatter – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) ruth_yibeige, some rights reserved (CC BY) · iNaturalist Beob. 117026007",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404696767/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404696767/small.jpeg",
+          "caption": "Barrenringelnatter – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Shreybae, some rights reserved (CC BY-NC), uploaded by Shreybae · iNaturalist Foto 404696767",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404696760/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404696760/small.jpeg",
+          "caption": "Barrenringelnatter – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Shreybae, some rights reserved (CC BY-NC) · iNaturalist Beob. 228081215",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
         }
       ]
     },
@@ -1676,23 +1769,44 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10864669/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10864669/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437592869/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/437592869/small.jpg",
         "caption": "Würfelnatter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA) · iNaturalist Beob. 8202085",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 437592869",
         "sourceApi": "inaturalist"
       },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518222430/large.jpg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/518222430/small.jpg",
-          "caption": "Würfelnatter – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC0 1.0",
-          "attribution": "no rights reserved · iNaturalist Beob. 288180433",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333571124/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333571124/small.jpeg",
+          "caption": "Würfelnatter – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 333571124",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9512591/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9512591/small.jpeg",
+          "caption": "Würfelnatter – schwimmend",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) carnifex, some rights reserved (CC BY), uploaded by carnifex · iNaturalist Foto 9512591",
+          "sourceApi": "inaturalist",
+          "detailLabel": "schwimmend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506934771/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/506934771/small.jpg",
+          "caption": "Würfelnatter – Habitus",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Kevin Chen, some rights reserved (CC BY-NC), uploaded by Kevin Chen · iNaturalist Foto 506934771",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Habitus"
         }
       ]
     },
@@ -1816,14 +1930,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51618677/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51618677/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678513793/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/678513793/small.jpg",
         "caption": "Schlingnatter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 16657291",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) aalvite, some rights reserved (CC BY-NC) · iNaturalist Foto 678513793",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34001161/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34001161/small.jpg",
+          "caption": "Schlingnatter – schwach gezeichnet",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) pwink, some rights reserved (CC BY-NC), uploaded by pwink · iNaturalist Foto 34001161",
+          "sourceApi": "inaturalist",
+          "detailLabel": "schwach gezeichnet"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11067053/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11067053/small.jpg",
+          "caption": "Schlingnatter – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ioana Mita, some rights reserved (CC BY-NC), uploaded by Ioana Mita · iNaturalist Foto 11067053",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1937,14 +2073,47 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567434116/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/567434116/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1843109/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1843109/small.jpg",
         "caption": "Äskulapnatter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lukas Krenn, some rights reserved (CC BY) · iNaturalist Beob. 314175575",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools · iNaturalist Foto 1843109",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659772128/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/659772128/small.jpg",
+          "caption": "Äskulapnatter – zusammengerollt",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Robinp24, some rights reserved (CC BY-NC), uploaded by Robinp24 · iNaturalist Foto 659772128",
+          "sourceApi": "inaturalist",
+          "detailLabel": "zusammengerollt"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8062656/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8062656/small.jpeg",
+          "caption": "Äskulapnatter – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Легкий Сергій Валерійович, some rights reserved (CC BY-SA) · iNaturalist Foto 8062656",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39887709/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39887709/small.jpeg",
+          "caption": "Äskulapnatter – Jungtier",
+          "sexOrStage": "juvenile",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) De France Arthur, some rights reserved (CC BY-NC), uploaded by De France Arthur · iNaturalist Foto 39887709",
+          "sourceApi": "inaturalist"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2069,32 +2238,44 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631704706/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/631704706/small.jpg",
         "caption": "Kreuzotter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 279081326",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alexey Katz, some rights reserved (CC BY-NC), uploaded by Alexey Katz · iNaturalist Foto 631704706",
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393984114/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393984114/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631704706/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/631704706/small.jpg",
         "caption": "Kreuzotter ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 222412433",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alexey Katz, some rights reserved (CC BY-NC), uploaded by Alexey Katz · iNaturalist Foto 631704706",
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/501133399/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129299/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/129299/small.jpg",
         "caption": "Kreuzotter ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 279081326",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Thomas Brown, some rights reserved (CC BY-NC), uploaded by Thomas Brown · iNaturalist Foto 129299",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158376567/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/158376567/small.jpeg",
+          "caption": "Kreuzotter – bräunliche Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) broncoblue, some rights reserved (CC BY-NC) · iNaturalist Foto 158376567",
+          "sourceApi": "inaturalist",
+          "detailLabel": "bräunliche Färbung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2201,14 +2382,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235723710/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/235723710/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533295833/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/533295833/small.jpg",
         "caption": "Aspisviper – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Samuel GUIRAUDOU, some rights reserved (CC BY) · iNaturalist Beob. 137965387",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) frankielee91, some rights reserved (CC BY-NC), uploaded by frankielee91 · iNaturalist Foto 533295833",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569906502/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/569906502/small.jpg",
+          "caption": "Aspisviper – braune Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) William K, some rights reserved (CC BY-NC), uploaded by William K · iNaturalist Foto 569906502",
+          "sourceApi": "inaturalist",
+          "detailLabel": "braune Färbung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236263445/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/236263445/small.jpg",
+          "caption": "Aspisviper – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Aloys PICHARD, some rights reserved (CC BY-NC), uploaded by Aloys PICHARD · iNaturalist Foto 236263445",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",

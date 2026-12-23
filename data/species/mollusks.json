@@ -51,6 +51,10 @@
           "distinctionCriteria": "Cornu aspersum ist kleiner (25–40 mm), runzelig mit dunklen Fleckenbändern und weißer, umgeschlagener Mündungslippe, während Helix pomatia glatter und blass gebändert ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große kugelige Schnecke mit Kalkdeckel im Winter; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -96,14 +100,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105140780/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105140780/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2536439/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2536439/small.jpg",
         "caption": "Weinbergschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 65336341",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Björn S..., some rights reserved (CC BY-SA) · iNaturalist Foto 2536439",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242989430/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242989430/small.jpeg",
+          "caption": "Weinbergschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Philip Schaffer, some rights reserved (CC BY), uploaded by Philip Schaffer · iNaturalist Foto 242989430",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2536440/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2536440/small.jpg",
+          "caption": "Weinbergschnecke – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Björn S..., some rights reserved (CC BY-SA) · iNaturalist Foto 2536440",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280664215/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/280664215/small.jpeg",
+          "caption": "Weinbergschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Sebastian J. Dunkl, some rights reserved (CC BY-NC), uploaded by Sebastian J. Dunkl · iNaturalist Foto 280664215",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -172,6 +208,10 @@
           "distinctionCriteria": "Helix pomatia ist größer, glatter, blass gebändert und hat keine weiße Lippe, während Cornu aspersum runzelig und dunkel gefleckt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gerunzeltes Gehäuse mit weißer Mündungslippe; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -213,14 +253,61 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693866680/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/693866680/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341750361/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341750361/small.jpg",
         "caption": "Gefleckte Weinbergschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Kai Löhr, some rights reserved (CC BY) · iNaturalist Beob. 379330412",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) stanze, some rights reserved (CC BY-SA) · iNaturalist Foto 341750361",
+        "focus": [
+          45,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16302570/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16302570/small.jpg",
+          "caption": "Gefleckte Weinbergschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Ferran Turmo Gort, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 16302570",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49236330/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49236330/small.jpeg",
+          "caption": "Gefleckte Weinbergschnecke – Vorderseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Stefan, some rights reserved (CC BY-NC), uploaded by Stefan · iNaturalist Foto 49236330",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164564339/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164564339/small.jpeg",
+          "caption": "Gefleckte Weinbergschnecke – auf Moos",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Rand Workman, some rights reserved (CC BY-SA), uploaded by Rand Workman · iNaturalist Foto 164564339",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Moos"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52183779/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52183779/small.jpg",
+          "caption": "Gefleckte Weinbergschnecke – Jungtier",
+          "sexOrStage": "juvenile",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ron Greer, some rights reserved (CC BY-NC), uploaded by Ron Greer · iNaturalist Foto 52183779",
+          "sourceApi": "inaturalist"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -287,6 +374,10 @@
           "distinctionCriteria": "Cepaea hortensis hat meist eine weiße Mündungslippe und ist kleiner, während C. nemoralis eine dunkelbraune Lippe hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dunkle Mündungslippe; Ausnahmen nur anatomisch klärbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -329,14 +420,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483107803/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483107803/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6050328/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6050328/small.jpg",
         "caption": "Hain-Bänderschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Alexander Pohle, some rights reserved (CC BY) · iNaturalist Beob. 268745641",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Gary Yankech, some rights reserved (CC BY-NC-SA), uploaded by Gary Yankech · iNaturalist Foto 6050328",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12299/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12299/small.jpg",
+          "caption": "Hain-Bänderschnecke – Farbvarianten",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) AnneTanne, some rights reserved (CC BY-NC) · iNaturalist Foto 12299",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Farbvarianten"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333746154/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333746154/small.jpeg",
+          "caption": "Hain-Bänderschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) H. Zell, some rights reserved (CC BY-SA) · iNaturalist Foto 333746154",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -403,6 +516,10 @@
           "distinctionCriteria": "Cepaea nemoralis hat eine dunkle Mündungslippe, während C. hortensis eine weiße Lippe hat (Ausnahmen kommen vor)."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Weiße Mündungslippe; Ausnahmen nur anatomisch klärbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -446,14 +563,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342553707/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342553707/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186514375/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/186514375/small.jpg",
         "caption": "Garten-Bänderschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 194816981",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 186514375",
+        "focus": [
+          50,
+          42
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169892779/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169892779/small.jpeg",
+          "caption": "Garten-Bänderschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) \n\nGargominy O., some rights reserved (CC BY) · iNaturalist Foto 169892779",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67498603/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67498603/small.jpg",
+          "caption": "Garten-Bänderschnecke – gebändert, kriechend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) bianca_t, some rights reserved (CC BY-NC), uploaded by bianca_t · iNaturalist Foto 67498603",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gebändert, kriechend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243351250/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243351250/small.jpeg",
+          "caption": "Garten-Bänderschnecke – gelbe Gehäuse mit heller Lippe",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Андрей Новгородский, some rights reserved (CC BY-NC), uploaded by Андрей Новгородский · iNaturalist Foto 243351250",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gelbe Gehäuse mit heller Lippe"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -521,6 +674,10 @@
           "distinctionCriteria": "Cepaea nemoralis hat glatte, einfarbige Grundfarbe mit mehreren Bändern, während Arianta braun gesprenkelt mit nur einem Band ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Braun mit gelben Flecken; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -564,14 +721,56 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42841251/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42841251/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3014202/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3014202/small.jpeg",
         "caption": "Gefleckte Schnirkelschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 27528815",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) AfroBrazilian, some rights reserved (CC BY-SA) · iNaturalist Foto 3014202",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8853827/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8853827/small.jpg",
+          "caption": "Gefleckte Schnirkelschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) portioid, some rights reserved (CC BY), uploaded by portioid · iNaturalist Foto 8853827",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8215153/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8215153/small.jpg",
+          "caption": "Gefleckte Schnirkelschnecke – kriechend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC), uploaded by Martin Grimm · iNaturalist Foto 8215153",
+          "sourceApi": "inaturalist",
+          "detailLabel": "kriechend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94037901/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/94037901/small.jpg",
+          "caption": "Gefleckte Schnirkelschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Tom Meijer, some rights reserved (CC BY-SA) · iNaturalist Foto 94037901",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505705/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505705/small.jpg",
+          "caption": "Gefleckte Schnirkelschnecke – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Aleksey Andreyanov, some rights reserved (CC BY-NC), uploaded by Aleksey Andreyanov · iNaturalist Foto 3505705",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -614,8 +813,7 @@
       "summary": "Häufigste Schließmundschnecke Mitteleuropas mit spindelförmigem, linksgewundenem Gehäuse. Die Mündung wird durch ein federndes Kalkplättchen (Clausilium) verschlossen.",
       "keyDiagnosticTraits": [
         "Gehäuse 16–18 mm, schlank spindelförmig, linksgewunden",
-        "Feine, regelmäßige Rippenstreifung",
-        "Mündung mit Lamellen und Clausilium"
+        "Feine, regelmäßige Rippenstreifung"
       ],
       "measurements": {
         "lengthCm": [
@@ -637,6 +835,13 @@
           "speciesName": "Glatte Schließmundschnecke",
           "distinctionCriteria": "Cochlodina laminata hat ein glänzend glattes, rotbraunes Gehäuse, während Alinda biplicata deutlich gerippt ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Clausiliidae: Gattung/Art nur über Mündungslamellen, Clausilium und Rippung (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Mündung mit Lamellen und Clausilium"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -680,14 +885,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/372867876/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/372867876/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10391058/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10391058/small.jpeg",
         "caption": "Gemeine Schließmundschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 210843937",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC) · iNaturalist Beob. 7882219",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10391062/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10391062/small.jpeg",
+          "caption": "Gemeine Schließmundschnecke – Mündung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 10391062",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Mündung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252758044/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252758044/small.jpg",
+          "caption": "Gemeine Schließmundschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) H. Zell, some rights reserved (CC BY-SA) · iNaturalist Foto 252758044",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/925851/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/925851/small.JPG",
+          "caption": "Gemeine Schließmundschnecke – mehrere Tiere",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 925851",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mehrere Tiere"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -726,8 +963,7 @@
       "summary": "Schließmundschnecke mit glänzendem, rotbraunem und glattem Gehäuse. Steigt bei Regen an Buchenstämmen auf.",
       "keyDiagnosticTraits": [
         "Gehäuse 15–17 mm, linksgewunden",
-        "Glatt und glänzend hornbraun",
-        "Mündung birnförmig mit Lamellen"
+        "Glatt und glänzend hornbraun"
       ],
       "measurements": {
         "lengthCm": [
@@ -749,6 +985,13 @@
           "speciesName": "Gemeine Schließmundschnecke",
           "distinctionCriteria": "Alinda biplicata ist matt und deutlich gerippt, während Cochlodina laminata glatt und glänzend ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Clausiliidae: Gattung/Art nur über Mündungslamellen, Clausilium und Rippung (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Mündung birnförmig mit Lamellen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -792,14 +1035,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373163707/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/373163707/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124501220/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/124501220/small.jpg",
         "caption": "Glatte Schließmundschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Heiko Weber, some rights reserved (CC BY) · iNaturalist Beob. 211032826",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) kuznetsovdv12, some rights reserved (CC BY-NC) · iNaturalist Foto 124501220",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331034369/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/331034369/small.jpg",
+          "caption": "Glatte Schließmundschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Mykola Borysenko, some rights reserved (CC BY), uploaded by Mykola Borysenko · iNaturalist Foto 331034369",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2022560/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2022560/small.jpg",
+          "caption": "Glatte Schließmundschnecke – Mündung",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Donald Hobern, some rights reserved (CC BY) · iNaturalist Foto 2022560",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Mündung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163292279/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163292279/small.jpeg",
+          "caption": "Glatte Schließmundschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) \n\nGargominy O., some rights reserved (CC BY) · iNaturalist Foto 163292279",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -863,6 +1138,10 @@
           "distinctionCriteria": "Oxyloma elegans ist schlanker mit spitzerem Gewinde und schmalerer Mündung, während Succinea putris bauchiger ist (sichere Trennung oft nur anatomisch)."
         }
       ],
+      "fieldId": {
+        "level": "family",
+        "note": "Succineidae: Art putris/elegans/Succinella nur über Genitalanatomie (Präparat) oder DNA sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -903,14 +1182,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451611352/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451611352/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141221501/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/141221501/small.jpg",
         "caption": "Gemeine Bernsteinschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Katherine King, some rights reserved (CC BY) · iNaturalist Beob. 252297249",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Ryszard, some rights reserved (CC BY-NC) · iNaturalist Foto 141221501",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141221502/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/141221502/small.jpg",
+          "caption": "Gemeine Bernsteinschnecke – auf Blatt",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) hedera.baltica, some rights reserved (CC BY-SA) · iNaturalist Foto 141221502",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Blatt"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28691828/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28691828/small.jpg",
+          "caption": "Gemeine Bernsteinschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Vlad Proklov, some rights reserved (CC BY-NC) · iNaturalist Foto 28691828",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -974,6 +1275,10 @@
           "distinctionCriteria": "Succinea putris ist bauchiger mit breiterer Mündung, während Oxyloma elegans schlanker ist (Genitalanatomie entscheidet)."
         }
       ],
+      "fieldId": {
+        "level": "family",
+        "note": "Succineidae: Art putris/elegans/Succinella nur über Genitalanatomie (Präparat) oder DNA sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1013,14 +1318,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391500455/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/391500455/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42421607/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42421607/small.jpg",
         "caption": "Schlanke Bernsteinschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jakob Horz, some rights reserved (CC BY) · iNaturalist Beob. 221087284",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) daniel_ferreira, some rights reserved (CC BY-NC), uploaded by daniel_ferreira · iNaturalist Foto 42421607",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79309506/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/79309506/small.jpeg",
+          "caption": "Schlanke Bernsteinschnecke – auf Schilf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Emma Woolley, some rights reserved (CC BY-NC), uploaded by Emma Woolley · iNaturalist Foto 79309506",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Schilf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91852706/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91852706/small.jpg",
+          "caption": "Schlanke Bernsteinschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Luis Orlando, some rights reserved (CC BY-NC), uploaded by Luis Orlando · iNaturalist Foto 91852706",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143117729/large.png",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/143117729/small.png",
+          "caption": "Schlanke Bernsteinschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by tasty_y · iNaturalist Foto 143117729",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1059,7 +1396,6 @@
       "summary": "Kleine, flache Schnecke mit behaartem Gehäuse (Periostrakum-Haare). Häufig in Krautsäumen und Gärten.",
       "keyDiagnosticTraits": [
         "Gehäuse 5–11 mm, flach gedrückt",
-        "Kurze, gebogene Haare (bei Altschalen abgerieben)",
         "Weiter Nabel"
       ],
       "measurements": {
@@ -1082,6 +1418,13 @@
           "speciesName": "Gefleckte Schüsselschnecke",
           "distinctionCriteria": "Discus rotundatus ist unbehaart, gerippt und rotbraun gefleckt, während Trochulus hispidus behaart ist."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Trochulus hispidus-Komplex (hispidus/sericeus/plebeius) nur über Genitalanatomie und Haare unter Lupe sicher"
+      },
+      "loupeTraits": [
+        "Kurze, gebogene Haare (bei Altschalen abgerieben)"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1126,14 +1469,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5869436/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5869436/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42048020/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42048020/small.jpeg",
         "caption": "Gemeine Haarschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 4835543",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Rob Westerduijn, some rights reserved (CC BY-NC), uploaded by Rob Westerduijn · iNaturalist Foto 42048020",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168377157/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/168377157/small.jpg",
+          "caption": "Gemeine Haarschnecke – Behaarung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Romain Dupraz, some rights reserved (CC BY-NC), uploaded by Romain Dupraz · iNaturalist Foto 168377157",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Behaarung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66798154/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66798154/small.jpeg",
+          "caption": "Gemeine Haarschnecke – Unterseite mit Nabel",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) mgreilhuber, some rights reserved (CC BY-NC), uploaded by mgreilhuber · iNaturalist Foto 66798154",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite mit Nabel"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1172,7 +1537,6 @@
       "summary": "Kleine, scheibenförmige Schnecke mit dichter Rippung und rotbraunen Querflecken. Sehr häufig unter Totholz und Steinen.",
       "keyDiagnosticTraits": [
         "Gehäuse 5–7 mm, flach, weit genabelt",
-        "Dichte, regelmäßige Querrippen",
         "Rotbraune Flammenflecken auf hellem Grund"
       ],
       "measurements": {
@@ -1195,6 +1559,13 @@
           "speciesName": "Gemeine Haarschnecke",
           "distinctionCriteria": "Trochulus hispidus ist behaart und ungefleckt, während Discus rotundatus kahl, gerippt und gefleckt ist."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Flaches Gehäuse mit Rotbraun-Flammen; Querrippung nur mit Lupe"
+      },
+      "loupeTraits": [
+        "Dichte, regelmäßige Querrippen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1242,13 +1613,45 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Discus_rotundatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13429622/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13429622/small.jpg",
         "caption": "Gefleckte Schüsselschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 2.5",
-        "attribution": "Francisco Welter Schultes · Wikimedia Commons File:Discus rotundatus.jpg",
-        "sourceApi": "wikimedia"
-      }
+        "license": "CC BY 4.0",
+        "attribution": "(c) Katja Schulz, some rights reserved (CC BY), uploaded by Katja Schulz · iNaturalist Foto 13429622",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Discus_rotundatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "caption": "Gefleckte Schüsselschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 2.5",
+          "attribution": "Francisco Welter Schultes · Wikimedia Commons File:Discus rotundatus.jpg",
+          "sourceApi": "wikimedia",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163291607/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163291607/small.jpeg",
+          "caption": "Gefleckte Schüsselschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) \n\nGargominy O., some rights reserved (CC BY) · iNaturalist Foto 163291607",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343969994/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343969994/small.jpg",
+          "caption": "Gefleckte Schüsselschnecke – Rippung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) hsug1747, some rights reserved (CC BY-NC) · iNaturalist Foto 343969994",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Rippung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1314,6 +1717,10 @@
           "distinctionCriteria": "Arianta arbustorum hat einen bedeckten Nabel und gelbe Sprenkel, während Fruticicola fruticum einen weiten Nabel hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große Strauchschnecke mit weitem Nabel; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1355,14 +1762,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506968853/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/506968853/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265951544/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/265951544/small.jpg",
         "caption": "Genabelte Strauchschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 282197434",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) wp-polzin, some rights reserved (CC BY-NC) · iNaturalist Foto 265951544",
+        "focus": [
+          60,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506968853/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/506968853/small.jpg",
+          "caption": "Genabelte Strauchschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 282197434",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169886267/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169886267/small.jpeg",
+          "caption": "Genabelte Strauchschnecke – Gehäuse mit Nabel",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) \n\nGargominy O., some rights reserved (CC BY) · iNaturalist Foto 169886267",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse mit Nabel"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90158487/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/90158487/small.jpg",
+          "caption": "Genabelte Strauchschnecke – helle Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Nikita Sevastianov, some rights reserved (CC BY-NC), uploaded by Nikita Sevastianov · iNaturalist Foto 90158487",
+          "sourceApi": "inaturalist",
+          "detailLabel": "helle Form"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1403,8 +1846,7 @@
       "keyDiagnosticTraits": [
         "Gehäuse 15–20 mm breit, linsenförmig",
         "Scharfer Peripheriekiel",
-        "Mündung mit weißer, frei abgelöster Lippe",
-        "Fein gekörnelte Oberfläche"
+        "Mündung mit weißer, frei abgelöster Lippe"
       ],
       "measurements": {
         "lengthCm": [
@@ -1426,6 +1868,13 @@
           "speciesName": "Gefleckte Schüsselschnecke",
           "distinctionCriteria": "Discus rotundatus ist viel kleiner und gerippt ohne scharfen Kiel, während Helicigona lapicida einen schneidenden Kiel hat."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Linsenförmig mit scharfem Kiel; im Feld sicher"
+      },
+      "loupeTraits": [
+        "Fein gekörnelte Oberfläche"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1469,14 +1918,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39955387/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39955387/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27994225/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27994225/small.jpg",
         "caption": "Steinpicker – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 25774656",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved, uploaded by Jesse Rorabaugh · iNaturalist Foto 27994225",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359124861/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359124861/small.jpg",
+          "caption": "Steinpicker – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Ryan Hodnett, some rights reserved (CC BY-SA) · iNaturalist Foto 359124861",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39955411/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39955411/small.jpg",
+          "caption": "Steinpicker – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin · iNaturalist Foto 39955411",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359124854/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359124854/small.jpg",
+          "caption": "Steinpicker – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Udo Schmidt, some rights reserved (CC BY-SA) · iNaturalist Foto 359124854",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1516,7 +1997,6 @@
       "summary": "Winzige, linksgewundene Windelschnecke kalkreicher Feuchtwiesen. FFH-Anhang-II-Art und Indikator für ungestörte Seggenriede.",
       "keyDiagnosticTraits": [
         "Gehäuse 1,6–1,9 mm, linksgewunden",
-        "Mündung mit mehreren Zähnchen und Einschnürung",
         "Rotbraun, fein gestreift"
       ],
       "measurements": {
@@ -1539,6 +2019,13 @@
           "speciesName": "Bauchige Windelschnecke",
           "distinctionCriteria": "Vertigo moulinsiana ist rechtsgewunden und größer (2,2–2,7 mm), während V. angustior linksgewunden ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Vertiginidae: Mikroschnecken (<2 mm) nur mit Binokular (Mündungszähnchen, Streifung) bestimmbar"
+      },
+      "loupeTraits": [
+        "Mündung mit mehreren Zähnchen und Einschnürung"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1582,14 +2069,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410612149/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/410612149/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563571519/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/563571519/small.jpg",
         "caption": "Schmale Windelschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 231206551",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Eryk Miksa, some rights reserved (CC BY-NC) · iNaturalist Beob. 312161559",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102058572/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102058572/small.jpg",
+          "caption": "Schmale Windelschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) bianca_t, some rights reserved (CC BY-NC), uploaded by bianca_t · iNaturalist Foto 102058572",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165672492/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165672492/small.jpeg",
+          "caption": "Schmale Windelschnecke – Gehäuseansichten",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) \n\nGargominy O., some rights reserved (CC BY) · iNaturalist Foto 165672492",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuseansichten"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339540650/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339540650/small.jpeg",
+          "caption": "Schmale Windelschnecke – kriechend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) alexcm, some rights reserved (CC BY-NC), uploaded by alexcm · iNaturalist Foto 339540650",
+          "sourceApi": "inaturalist",
+          "detailLabel": "kriechend"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1628,8 +2147,7 @@
       "summary": "Rechtsgewundene, bauchige Windelschnecke, die an Seggen- und Schilfhalmen hochklettert. FFH-Anhang-II-Art.",
       "keyDiagnosticTraits": [
         "Gehäuse 2,2–2,7 mm, eiförmig, rechtsgewunden",
-        "Glänzend gelbbraun",
-        "Mündung mit 4 Zähnchen"
+        "Glänzend gelbbraun"
       ],
       "measurements": {
         "lengthCm": [
@@ -1651,6 +2169,13 @@
           "speciesName": "Schmale Windelschnecke",
           "distinctionCriteria": "Vertigo angustior ist linksgewunden und kleiner, während V. moulinsiana rechtsgewunden und bauchig ist."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Vertiginidae: Mikroschnecken (<3 mm) nur mit Binokular (Mündungszähnchen) bestimmbar"
+      },
+      "loupeTraits": [
+        "Mündung mit 4 Zähnchen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -1692,14 +2217,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51631264/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51631264/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193293209/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/193293209/small.jpg",
         "caption": "Bauchige Windelschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Sigitas Juzėnas, some rights reserved (CC BY) · iNaturalist Beob. 32897359",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin · iNaturalist Foto 193293209",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51526582/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51526582/small.jpg",
+          "caption": "Bauchige Windelschnecke – Mündung",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Sigitas Juzėnas, some rights reserved (CC BY), uploaded by Sigitas Juzėnas · iNaturalist Foto 51526582",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Mündung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193293166/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/193293166/small.jpg",
+          "caption": "Bauchige Windelschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin · iNaturalist Foto 193293166",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443631265/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443631265/small.jpeg",
+          "caption": "Bauchige Windelschnecke – auf Blatt",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Maëlan ADAM, some rights reserved (CC BY-NC), uploaded by Maëlan ADAM · iNaturalist Foto 443631265",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Blatt"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1765,6 +2322,10 @@
           "distinctionCriteria": "Alinda biplicata ist linksgewunden und schlanker, während Ena montana rechtsgewunden ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Turmförmiges Gehäuse mit weißer Mündungslippe; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1805,14 +2366,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276976597/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/276976597/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74360905/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74360905/small.jpeg",
         "caption": "Berg-Turmschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) ffnaturalist, some rights reserved (CC BY) · iNaturalist Beob. 160285795",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 74360905",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78971636/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/78971636/small.jpeg",
+          "caption": "Berg-Turmschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) agujaceratops, some rights reserved (CC BY), uploaded by agujaceratops · iNaturalist Foto 78971636",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74361051/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74361051/small.jpeg",
+          "caption": "Berg-Turmschnecke – an Zweig",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 74361051",
+          "sourceApi": "inaturalist",
+          "detailLabel": "an Zweig"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350378234/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350378234/small.jpeg",
+          "caption": "Berg-Turmschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) \n\nGargominy O., some rights reserved (CC BY) · iNaturalist Foto 350378234",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1884,6 +2477,10 @@
           "distinctionCriteria": "Helix pomatia hat keinen dauerhaften Deckel und ist viel größer, während Pomatias elegans einen festen Operculum trägt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kegeliges Gehäuse mit Deckel; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -1924,14 +2521,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702222315/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/702222315/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123872236/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123872236/small.jpg",
         "caption": "Schöne Landdeckelschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jose Castro, some rights reserved (CC BY) · iNaturalist Beob. 383661027",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Gilberto Sánchez Jardón, some rights reserved (CC BY-NC), uploaded by Gilberto Sánchez Jardón · iNaturalist Foto 123872236",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32057041/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32057041/small.jpeg",
+          "caption": "Schöne Landdeckelschnecke – kriechend",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Veljo Runnel, some rights reserved (CC BY-SA), uploaded by Veljo Runnel · iNaturalist Foto 32057041",
+          "sourceApi": "inaturalist",
+          "detailLabel": "kriechend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140126323/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/140126323/small.jpg",
+          "caption": "Schöne Landdeckelschnecke – Mündung mit Deckel",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Ferran Turmo Gort, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 140126323",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Mündung mit Deckel"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344498357/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344498357/small.jpg",
+          "caption": "Schöne Landdeckelschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Patrice78500, some rights reserved (CC BY-SA) · iNaturalist Foto 344498357",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1994,6 +2623,10 @@
           "distinctionCriteria": "Oxychilus alliarius riecht bei Störung nach Knoblauch und ist dunkler, während O. cellarius geruchlos ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Oxychilus cellarius/draparnaudi/helveticus nur über Gehäusemaße, Nabelweite und Tierfärbung (Lupe) sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2040,14 +2673,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16325234/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16325234/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318139802/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318139802/small.jpeg",
         "caption": "Keller-Glanzschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Halema J, some rights reserved (CC BY) · iNaturalist Beob. 11444159",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Nataël Adam, some rights reserved (CC BY-NC) · iNaturalist Beob. 182463360",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28611473/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28611473/small.jpeg",
+          "caption": "Keller-Glanzschnecke – kriechend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) James Bailey, some rights reserved (CC BY-NC), uploaded by James Bailey · iNaturalist Foto 28611473",
+          "sourceApi": "inaturalist",
+          "detailLabel": "kriechend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12391350/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12391350/small.jpg",
+          "caption": "Keller-Glanzschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Karin Mahlfeld, David Roscoe, Frank Climo, some rights reserved (CC BY-NC), uploaded by Karin Mahlfeld, David Roscoe, Frank Climo · iNaturalist Foto 12391350",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2111,6 +2766,10 @@
           "distinctionCriteria": "Arion vulgaris ist kleiner (7–12 cm), meist ohne Sohlenrandstriche und mit orangem Schleim; sichere Trennung nur genitalanatomisch."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Arion rufus/vulgaris/ater/lusitanicus nur über Genitalanatomie sicher trennbar; Färbung variabel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2150,13 +2809,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Orange_slug.jpg/1280px-Orange_slug.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556881074/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556881074/small.jpg",
         "caption": "Rote Wegschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 3.0",
-        "attribution": "Guillaume Brocker/Gbrocker · Wikimedia Commons File:Orange slug.jpg",
-        "sourceApi": "wikimedia"
-      }
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Fabrice C, some rights reserved (CC BY-NC) · iNaturalist Beob. 308471251",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433315420/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433315420/small.jpeg",
+          "caption": "Rote Wegschnecke – leuchtend rote Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Guillaume Bach, some rights reserved (CC BY-NC) · iNaturalist Beob. 243028910",
+          "sourceApi": "inaturalist",
+          "detailLabel": "leuchtend rote Form"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597192455/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597192455/small.jpg",
+          "caption": "Rote Wegschnecke – beim Fressen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) marion mrl, some rights reserved (CC BY-NC) · iNaturalist Beob. 329450849",
+          "sourceApi": "inaturalist",
+          "detailLabel": "beim Fressen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2227,6 +2909,10 @@
           "distinctionCriteria": "Arion rufus ist größer und hat dunkle Querstriche am Sohlenrand, während A. vulgaris kleiner ist (Genitalanatomie entscheidet)."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Arion vulgaris/rufus/lusitanicus nur über Genitalanatomie sicher trennbar; Färbung variabel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2267,14 +2953,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315440405/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/315440405/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/854135/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/854135/small.jpg",
         "caption": "Spanische Wegschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 181027773",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Donald Hobern, some rights reserved (CC BY) · iNaturalist Foto 854135",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47745237/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47745237/small.jpg",
+          "caption": "Spanische Wegschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) kickpuncher, some rights reserved (CC BY-NC), uploaded by kickpuncher · iNaturalist Foto 47745237",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/854134/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/854134/small.jpg",
+          "caption": "Spanische Wegschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Donald Hobern, some rights reserved (CC BY) · iNaturalist Foto 854134",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3520425/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3520425/small.jpg",
+          "caption": "Spanische Wegschnecke – Paarung",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Drepanostoma, some rights reserved (CC BY), uploaded by Drepanostoma · iNaturalist Foto 3520425",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paarung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2338,6 +3056,10 @@
           "distinctionCriteria": "Limax cinereoniger hat einen Rückenkiel und das Atemloch hinten im Mantelschild, während Arion ater kiellos ist und das Atemloch vorn hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Arion ater/rufus/vulgaris nur über Genitalanatomie sicher trennbar; Färbung variabel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2376,14 +3098,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204082614/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204082614/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252621201/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252621201/small.jpg",
         "caption": "Schwarze Wegschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 120648487",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) simbapaws, some rights reserved (CC BY-NC) · iNaturalist Foto 252621201",
+        "focus": [
+          38,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249761051/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249761051/small.jpeg",
+          "caption": "Schwarze Wegschnecke – Kopf und Fühler",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Zoë Davis, some rights reserved (CC BY-NC), uploaded by Zoë Davis · iNaturalist Foto 249761051",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf und Fühler"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2451,6 +3189,10 @@
           "distinctionCriteria": "Limax cinereoniger ist dunkler, größer und hat eine dreigeteilte Sohle mit hellem Mittelfeld, während L. maximus eine einfarbige Sohle hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Tigermuster und Größe; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2492,14 +3234,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251868034/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251868034/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116403641/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/116403641/small.jpg",
         "caption": "Tigerschnegel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 146492207",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Frank Vassen, some rights reserved (CC BY) · iNaturalist Foto 116403641",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1712779/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1712779/small.jpg",
+          "caption": "Tigerschnegel – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Bernard DUPONT, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1712779",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21818899/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21818899/small.jpeg",
+          "caption": "Tigerschnegel – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) bobbyfingers, some rights reserved (CC BY-NC), uploaded by bobbyfingers · iNaturalist Foto 21818899",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500882044/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/500882044/small.jpg",
+          "caption": "Tigerschnegel – Paarung",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Diego González Dopico, some rights reserved (CC BY) · iNaturalist Beob. 240847276",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paarung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2564,6 +3338,10 @@
           "distinctionCriteria": "Limax maximus hat eine einfarbige Sohle und gefleckten Körper, während L. cinereoniger eine dreigeteilte Sohle hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dreigeteilte Sohle und Größe"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2603,14 +3381,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264338688/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264338688/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71511393/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71511393/small.jpeg",
         "caption": "Schwarzer Schnegel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 153076277",
+        "license": "CC BY 4.0",
+        "attribution": "(c) H. Krisp, some rights reserved (CC BY) · iNaturalist Foto 71511393",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25747216/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25747216/small.jpg",
+          "caption": "Schwarzer Schnegel – mit hellem Kielstrich",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Nikolai Vladimirov, some rights reserved (CC BY-NC), uploaded by Nikolai Vladimirov · iNaturalist Foto 25747216",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mit hellem Kielstrich"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54485732/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54485732/small.jpeg",
+          "caption": "Schwarzer Schnegel – Sohle",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 54485732",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Sohle"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2674,6 +3474,10 @@
           "distinctionCriteria": "Lehmannia marginata hat zwei dunkle Längsbinden auf dem Mantel und wässrigen Schleim, während Deroceras reticulatum genetzt ist und milchigen Schleim hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Deroceras reticulatum/agreste/invadens nur über Genitalanatomie sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2719,14 +3523,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346879149/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346879149/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17942033/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17942033/small.jpeg",
         "caption": "Genetzte Ackerschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 197010271",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Bruce Marlin, some rights reserved (CC BY-SA) · iNaturalist Foto 17942033",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11901073/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11901073/small.jpg",
+          "caption": "Genetzte Ackerschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by Jesse Rorabaugh · iNaturalist Foto 11901073",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686590/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686590/small.jpg",
+          "caption": "Genetzte Ackerschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Liam O'Brien, some rights reserved (CC BY-NC), uploaded by Liam O'Brien · iNaturalist Foto 686590",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14081215/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14081215/small.jpg",
+          "caption": "Genetzte Ackerschnecke – Paarung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow · iNaturalist Foto 14081215",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paarung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2790,6 +3626,10 @@
           "distinctionCriteria": "Deroceras reticulatum ist kleiner, genetzt und hat milchigen Schleim, während Lehmannia marginata Mantelbinden trägt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Zwei Längsbänder auf dem Mantel, Baumbewohner"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2831,14 +3671,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599147516/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599147516/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107849795/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107849795/small.jpg",
         "caption": "Baumschnegel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 330413775",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Piotr Lukasik, some rights reserved (CC BY), uploaded by Piotr Lukasik · iNaturalist Foto 107849795",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345220254/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345220254/small.jpg",
+          "caption": "Baumschnegel – kriechend",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Dieter Schulten, some rights reserved (CC BY), uploaded by Dieter Schulten · iNaturalist Foto 345220254",
+          "sourceApi": "inaturalist",
+          "detailLabel": "kriechend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252653176/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252653176/small.jpg",
+          "caption": "Baumschnegel – helle Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) meles_muscaria, some rights reserved (CC BY-NC) · iNaturalist Foto 252653176",
+          "sourceApi": "inaturalist",
+          "detailLabel": "helle Form"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2903,6 +3765,10 @@
           "distinctionCriteria": "Radix auricularia hat ein kurzes, spitzes Gewinde und ohrförmig erweiterte Mündung, während Lymnaea stagnalis ein langes, spitzes Gewinde hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Sehr große Schlammschnecke mit spitzem Gewinde"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -2945,14 +3811,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36272299/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36272299/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348225465/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348225465/small.jpg",
         "caption": "Spitzschlammschnecke – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
-        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Beob. 23442722",
+        "attribution": "(c) Kk, some rights reserved (CC BY-SA) · iNaturalist Foto 348225465",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40435407/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40435407/small.jpg",
+          "caption": "Spitzschlammschnecke – an der Wasseroberfläche",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ina Siebert, some rights reserved (CC BY-NC), uploaded by Ina Siebert · iNaturalist Foto 40435407",
+          "sourceApi": "inaturalist",
+          "detailLabel": "an der Wasseroberfläche"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184716012/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/184716012/small.jpeg",
+          "caption": "Spitzschlammschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) H. Zell, some rights reserved (CC BY-SA) · iNaturalist Foto 184716012",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3019,6 +3907,10 @@
           "distinctionCriteria": "Planorbis planorbis ist viel kleiner (bis 17 mm) und hat einen Kiel, während Planorbarius corneus groß und kiellos ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Planspirale dunkle Schnecke; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3059,14 +3951,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66700055/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66700055/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341615565/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341615565/small.jpg",
         "caption": "Posthornschnecke – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
-        "attribution": "(c) Björn Riesbeck, some rights reserved (CC BY-SA) · iNaturalist Beob. 42026031",
+        "attribution": "(c) Claus Ableiter, some rights reserved (CC BY-SA) · iNaturalist Foto 341615565",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5400358/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5400358/small.jpeg",
+          "caption": "Posthornschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Almantas Kulbis, some rights reserved (CC BY-NC), uploaded by Almantas Kulbis · iNaturalist Foto 5400358",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212799265/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/212799265/small.jpg",
+          "caption": "Posthornschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) mobbini, some rights reserved (CC BY-NC), uploaded by mobbini · iNaturalist Foto 212799265",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161525208/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161525208/small.jpeg",
+          "caption": "Posthornschnecke – Gehäuseansichten",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) H. Zell, some rights reserved (CC BY-SA) · iNaturalist Foto 161525208",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuseansichten"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3138,6 +4062,10 @@
           "distinctionCriteria": "Lymnaea stagnalis hat ein langes, spitzes Gewinde, während Ampullaceana balthica ein kurzes Gewinde hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Radix/Ampullaceana balthica/auricularia/labiata nur über Genitalanatomie oder DNA sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3181,14 +4109,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42344726/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42344726/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60533542/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60533542/small.jpeg",
         "caption": "Eiförmige Schlammschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Pavel Kacl, some rights reserved (CC BY) · iNaturalist Beob. 27229835",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Degtyarev Nikolai Ivanovich, some rights reserved (CC BY-NC), uploaded by Degtyarev Nikolai Ivanovich · iNaturalist Foto 60533542",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145951717/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/145951717/small.jpeg",
+          "caption": "Eiförmige Schlammschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) ocanire, some rights reserved (CC BY-NC) · iNaturalist Beob. 88472495",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151178625/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/151178625/small.jpeg",
+          "caption": "Eiförmige Schlammschnecke – unter Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA) · iNaturalist Beob. 91400754",
+          "sourceApi": "inaturalist",
+          "detailLabel": "unter Wasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3262,6 +4212,10 @@
           "distinctionCriteria": "Viviparus contectus hat ein spitzes Gewinde und einen offenen Nabel, während V. viviparus stumpf und eng genabelt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Stumpfe Form mit drei Bändern; Abgrenzung zu V. contectus über Gewindewinkel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3300,14 +4254,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297000259/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297000259/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55470484/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55470484/small.jpg",
         "caption": "Stumpfe Sumpfdeckelschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 171172637",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) sruccius, some rights reserved (CC BY-NC) · iNaturalist Beob. 35193801",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4451127/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4451127/small.jpeg",
+          "caption": "Stumpfe Sumpfdeckelschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) H. Zell, some rights reserved (CC BY-SA) · iNaturalist Foto 4451127",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332137630/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/332137630/small.jpg",
+          "caption": "Stumpfe Sumpfdeckelschnecke – lebend im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) marina sutormina, some rights reserved (CC BY-NC) · iNaturalist Beob. 189581112",
+          "sourceApi": "inaturalist",
+          "detailLabel": "lebend im Wasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3374,6 +4350,10 @@
           "distinctionCriteria": "Viviparus viviparus ist doppelt so groß und gebändert mit hornigem Deckel, während Bithynia tentaculata einen Kalkdeckel hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kegelig glänzend mit Deckel; Abgrenzung zu B. leachii über Windungsform"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3415,14 +4395,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275068893/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/275068893/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69660022/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/69660022/small.jpg",
         "caption": "Gemeine Schnauzenschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Andy Slater, some rights reserved (CC BY) · iNaturalist Beob. 159216697",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) mgreilhuber, some rights reserved (CC BY-NC), uploaded by mgreilhuber · iNaturalist Foto 69660022",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72952110/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72952110/small.jpeg",
+          "caption": "Gemeine Schnauzenschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 72952110",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69659681/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/69659681/small.jpg",
+          "caption": "Gemeine Schnauzenschnecke – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) mgreilhuber, some rights reserved (CC BY-NC), uploaded by mgreilhuber · iNaturalist Foto 69659681",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3484,6 +4486,10 @@
           "distinctionCriteria": "Aplexa hypnorum ist schlanker und ohne Mantelfortsätze, während Physella acuta Mantelfinger zeigt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Linksgewundenes Gehäuse und Mantelfortsätze am lebenden Tier"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3524,14 +4530,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349616948/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349616948/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1349414/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1349414/small.jpeg",
         "caption": "Spitze Blasenschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) 胡正恆(Jackson Hu), some rights reserved (CC BY) · iNaturalist Beob. 198367800",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) N yotarou, some rights reserved (CC BY-SA) · iNaturalist Foto 1349414",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646275296/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/646275296/small.jpg",
+          "caption": "Spitze Blasenschnecke – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Sakern | 永隔一江水, some rights reserved (CC BY-NC), uploaded by Sakern | 永隔一江水 · iNaturalist Foto 646275296",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159149646/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159149646/small.jpeg",
+          "caption": "Spitze Blasenschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY), uploaded by Saryu Mae 前 朝琉 · iNaturalist Foto 159149646",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3571,7 +4599,6 @@
       "summary": "Winzige Deckelschnecke aus Neuseeland, in Europa fast nur parthenogenetische Weibchen. Erreicht extrem hohe Dichten.",
       "keyDiagnosticTraits": [
         "Gehäuse 4–6 mm, schlank kegelig",
-        "Teils mit Kiel oder Borstenkranz",
         "Horniger Deckel",
         "Lebendgebärend"
       ],
@@ -3595,6 +4622,13 @@
           "speciesName": "Gemeine Schnauzenschnecke",
           "distinctionCriteria": "Bithynia tentaculata ist größer mit Kalkdeckel, während Potamopyrgus antipodarum klein und hornig gedeckelt ist."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Kleine kegelige Schnecke mit Deckel; Lupe hilfreich"
+      },
+      "loupeTraits": [
+        "Teils mit Kiel oder Borstenkranz"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -3644,14 +4678,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57162990/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57162990/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5883170/large.png",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5883170/small.png",
         "caption": "Neuseeländische Zwergdeckelschnecke – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Jacqui Geux, some rights reserved (CC BY) · iNaturalist Beob. 36182113",
+        "attribution": "(c) Michal Maňas, some rights reserved (CC BY) · iNaturalist Foto 5883170",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5883164/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5883164/small.jpeg",
+          "caption": "Neuseeländische Zwergdeckelschnecke – auf Stein",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Alexander Mrkvicka, some rights reserved (CC BY-SA) · iNaturalist Foto 5883164",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Stein"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691799/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/691799/small.jpg",
+          "caption": "Neuseeländische Zwergdeckelschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) licensed media from BioImages DwCA without owner, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 691799",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3718,6 +4774,10 @@
           "distinctionCriteria": "Ancylus fluviatilis hat ein mützenförmiges, ungewundenes Gehäuse ohne Deckel, während Theodoxus gewunden und gedeckelt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Halbkugelig mit Netzmuster und Kalkdeckel"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3757,14 +4817,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347805962/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347805962/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20781896/large.png",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20781896/small.png",
         "caption": "Gemeine Kahnschnecke – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 197469330",
+        "attribution": "(c) Michal Maňas, some rights reserved (CC BY) · iNaturalist Foto 20781896",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3333932/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3333932/small.JPG",
+          "caption": "Gemeine Kahnschnecke – Gruppe mit Eikapseln",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult · iNaturalist Foto 3333932",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gruppe mit Eikapseln"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20994189/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20994189/small.jpeg",
+          "caption": "Gemeine Kahnschnecke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Almantas Kulbis, some rights reserved (CC BY-NC), uploaded by Almantas Kulbis · iNaturalist Foto 20994189",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165194641/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165194641/small.jpg",
+          "caption": "Gemeine Kahnschnecke – Gehäusevariation",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) https://doi.org/10.3897/zse.96.48312, some rights reserved (CC BY) · iNaturalist Foto 165194641",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäusevariation"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3827,6 +4919,10 @@
           "distinctionCriteria": "Acroloxus lacustris hat die Spitze nach links geneigt und lebt in Stillgewässern, während Ancylus fluviatilis rechts geneigt ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Napfförmig mit Spitze nach hinten rechts"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -3872,14 +4968,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366336227/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366336227/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48297654/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48297654/small.jpg",
         "caption": "Flussnapfschnecke – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Markus Krieger, some rights reserved (CC BY) · iNaturalist Beob. 207124514",
+        "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult · iNaturalist Foto 48297654",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140859132/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/140859132/small.jpeg",
+          "caption": "Flussnapfschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 85595107",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130460997/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130460997/small.jpeg",
+          "caption": "Flussnapfschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) H. Zell, some rights reserved (CC BY-SA) · iNaturalist Foto 130460997",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3972,6 +5090,10 @@
           "distinctionCriteria": "Unio pictorum ist schlanker, gelblich-braun und hat Seitenleisten am Schloss, während Margaritifera nierenförmig und schwarz ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große dunkle Muschel in Bachläufen; im Feld sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4017,14 +5139,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326405095/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/326405095/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314893686/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/314893686/small.jpeg",
         "caption": "Flussperlmuschel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) F. Bemmerlein-Lux, some rights reserved (CC BY) · iNaturalist Beob. 186740721",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) alexcm, some rights reserved (CC BY-NC) · iNaturalist Beob. 180742426",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139326042/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/139326042/small.jpeg",
+          "caption": "Flussperlmuschel – Schale außen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Audun Eriksen, some rights reserved (CC BY-NC) · iNaturalist Beob. 84749754",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale außen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245310588/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245310588/small.jpg",
+          "caption": "Flussperlmuschel – Schale innen",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) \nTom Meijer, some rights reserved (CC BY-SA) · iNaturalist Foto 245310588",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale innen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4105,6 +5249,10 @@
           "distinctionCriteria": "Anodonta cygnea hat ein zahnloses Schloss und dünne Schale, während Unio pictorum Schlosszähne hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Unio pictorum/tumidus nur über Wirbelskulptur, Schalenumriss und Schloss sicher; Mischformen"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4149,14 +5297,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566681302/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/566681302/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45547323/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45547323/small.jpg",
         "caption": "Malermuschel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Anne Heckmann, some rights reserved (CC BY) · iNaturalist Beob. 313781300",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Lenka Janochova, some rights reserved (CC BY-NC), uploaded by Lenka Janochova · iNaturalist Foto 45547323",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5237736/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5237736/small.jpg",
+          "caption": "Malermuschel – Schale außen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) upupa_epops, some rights reserved (CC BY-NC), uploaded by upupa_epops · iNaturalist Foto 5237736",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale außen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11910281/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11910281/small.jpeg",
+          "caption": "Malermuschel – Schale innen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) David Howdon, some rights reserved (CC BY-NC), uploaded by David Howdon · iNaturalist Foto 11910281",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale innen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4248,6 +5418,10 @@
           "distinctionCriteria": "Anodonta anatina ist kleiner mit kräftigerem Wirbel und höherem Hinterrand; Trennung schwierig."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Anodonta cygnea/anatina/Sinanodonta nur über Schalenhöhe, Wirbel und Ligament sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4291,12 +5465,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462495363/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462495363/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186620422/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/186620422/small.jpeg",
         "caption": "Große Teichmuschel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Fyodor Pudovikov, some rights reserved (CC BY) · iNaturalist Beob. 257787474",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Alexander Mrkvicka, some rights reserved (CC BY-SA) · iNaturalist Foto 186620422",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -4308,6 +5482,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 228877587",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289228611/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/289228611/small.jpg",
+          "caption": "Große Teichmuschel – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) michael-sonniks, some rights reserved (CC BY-NC) · iNaturalist Foto 289228611",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297102524/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297102524/small.jpg",
+          "caption": "Große Teichmuschel – Schale außen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Мирослав Харьков, some rights reserved (CC BY-NC), uploaded by Мирослав Харьков · iNaturalist Foto 297102524",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale außen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250720265/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250720265/small.jpeg",
+          "caption": "Große Teichmuschel – Schale innen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Oscar Hopgood, some rights reserved (CC BY-NC), uploaded by Oscar Hopgood · iNaturalist Foto 250720265",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale innen"
         }
       ]
     },
@@ -4353,8 +5559,7 @@
       "keyDiagnosticTraits": [
         "Schale 2–4 cm, dreikantig",
         "Zickzack-Zebrastreifen",
-        "Byssusfäden",
-        "Freischwimmende Veliger-Larve"
+        "Byssusfäden"
       ],
       "measurements": {
         "lengthCm": [
@@ -4397,6 +5602,13 @@
           "speciesName": "Quagga-Muschel",
           "distinctionCriteria": "Dreissena bugensis ist rundlicher ohne scharfe Bauchkante, während D. polymorpha eine scharfe Kante hat."
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Dreikantige Muschel mit Zebrastreifen; Quagga-Muschel am Foto prüfen"
+      },
+      "loupeTraits": [
+        "Freischwimmende Veliger-Larve"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -4443,14 +5655,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14820330/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14820330/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65776387/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/65776387/small.jpeg",
         "caption": "Wandermuschel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Clifton Ladd, C.W.B., some rights reserved (CC BY) · iNaturalist Beob. 10624480",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 65776387",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65776351/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/65776351/small.jpeg",
+          "caption": "Wandermuschel – Gruppe",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 65776351",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gruppe"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59835635/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59835635/small.jpeg",
+          "caption": "Wandermuschel – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) dallenstein, some rights reserved (CC BY-NC), uploaded by dallenstein · iNaturalist Foto 59835635",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50742015/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50742015/small.jpg",
+          "caption": "Wandermuschel – Schale",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY), uploaded by Вячеслав Юсупов · iNaturalist Foto 50742015",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4515,6 +5759,10 @@
           "distinctionCriteria": "Corbicula fluminalis hat dichtere, feinere Rippen und eine höhere Schale, während C. fluminea grob gerippt ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Corbicula fluminea/fluminalis nur über Rippendichte, Schalenform und Färbung (Lupe) sicher"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4557,14 +5805,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205424063/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205424063/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329068444/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/329068444/small.jpg",
         "caption": "Grobgerippte Körbchenmuschel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) ritirene, some rights reserved (CC BY) · iNaturalist Beob. 121398376",
+        "attribution": "(c) L.J. Lamera, some rights reserved (CC BY), uploaded by L.J. Lamera · iNaturalist Foto 329068444",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503028824/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/503028824/small.jpg",
+          "caption": "Grobgerippte Körbchenmuschel – Schale",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Björn S..., some rights reserved (CC BY-SA) · iNaturalist Foto 503028824",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182703746/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182703746/small.jpg",
+          "caption": "Grobgerippte Körbchenmuschel – Schale außen",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) anonymous, some rights reserved (CC BY) · iNaturalist Foto 182703746",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale außen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2309005/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2309005/small.JPG",
+          "caption": "Grobgerippte Körbchenmuschel – Schale innen",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY), uploaded by Sam Kieschnick · iNaturalist Foto 2309005",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale innen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4651,6 +5931,10 @@
           "distinctionCriteria": "Unio pictorum ist länger, zungenförmig und gelbbraun, während Unio crassus kurz, oval und dunkel ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gedrungen, dunkel, kräftige Zähne; Unterscheidung zu U. tumidus/pictorum bei Jungtieren über Wirbelskulptur"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4697,14 +5981,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9957311/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9957311/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449723266/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449723266/small.jpeg",
         "caption": "Bachmuschel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Natalya Ivanova, some rights reserved (CC BY) · iNaturalist Beob. 7616987",
+        "attribution": "(c) Поляков Александр, some rights reserved (CC BY), uploaded by Поляков Александр · iNaturalist Foto 449723266",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605329/large.gif",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605329/small.gif",
+          "caption": "Bachmuschel – Schale außen",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Douda K, some rights reserved (CC BY-SA) · iNaturalist Foto 605329",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale außen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415095112/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/415095112/small.jpg",
+          "caption": "Bachmuschel – Schale innen",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by tasty_y · iNaturalist Foto 415095112",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale innen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449723245/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449723245/small.jpeg",
+          "caption": "Bachmuschel – von oben",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Поляков Александр, some rights reserved (CC BY), uploaded by Поляков Александр · iNaturalist Foto 449723245",
+          "sourceApi": "inaturalist",
+          "detailLabel": "von oben"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4746,8 +6062,7 @@
       "summary": "Kleine, kugelige Süßwassermuschel, die Jungtiere in Bruttaschen austrägt. Sehr häufig in Gräben und Flüssen.",
       "keyDiagnosticTraits": [
         "Schale 8–14 mm, kugelig",
-        "Hornfarben, fein gestreift",
-        "Wirbel mittig"
+        "Hornfarben, fein gestreift"
       ],
       "measurements": {
         "lengthCm": [
@@ -4768,6 +6083,13 @@
           "speciesName": "Erbsenmuscheln",
           "distinctionCriteria": "Pisidium-Arten sind kleiner (meist < 6 mm) mit nach hinten verschobenem Wirbel, während Sphaerium den Wirbel mittig hat."
         }
+      ],
+      "fieldId": {
+        "level": "family",
+        "note": "Sphaeriidae: Gattung Sphaerium/Musculium/Pisidium nur über Wirbelform und Schloss (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Wirbel mittig"
       ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
@@ -4814,14 +6136,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557707827/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557707827/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445109054/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/445109054/small.jpg",
         "caption": "Gemeine Kugelmuschel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jakob Horz, some rights reserved (CC BY) · iNaturalist Beob. 309091127",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Владимир Семашко, some rights reserved (CC BY-NC), uploaded by Владимир Семашко · iNaturalist Foto 445109054",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286612596/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286612596/small.jpeg",
+          "caption": "Gemeine Kugelmuschel – Schale",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) snaily_naily, some rights reserved (CC BY), uploaded by snaily_naily · iNaturalist Foto 286612596",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286612655/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286612655/small.jpeg",
+          "caption": "Gemeine Kugelmuschel – von oben",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) snaily_naily, some rights reserved (CC BY), uploaded by snaily_naily · iNaturalist Foto 286612655",
+          "sourceApi": "inaturalist",
+          "detailLabel": "von oben"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4909,6 +6253,10 @@
           "distinctionCriteria": "Magallana gigas ist unregelmäßig, grau und plattig ohne Byssus, während Mytilus edulis glatt keilförmig mit Byssus ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Mytilus edulis/trossulus/galloprovincialis nur genetisch sicher (Hybridzone)"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -4953,14 +6301,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587723220/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587723220/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155648869/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155648869/small.jpeg",
         "caption": "Gemeine Miesmuschel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 324687045",
+        "attribution": "(c) Steven Lamonde, some rights reserved (CC BY), uploaded by Steven Lamonde · iNaturalist Foto 155648869",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376240701/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/376240701/small.jpg",
+          "caption": "Gemeine Miesmuschel – Muschelbank",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Saspotato, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 376240701",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Muschelbank"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652956597/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/652956597/small.jpg",
+          "caption": "Gemeine Miesmuschel – unter Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Rita Jansen, some rights reserved (CC BY-NC-SA) · iNaturalist Beob. 357974091",
+          "sourceApi": "inaturalist",
+          "detailLabel": "unter Wasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5026,6 +6396,10 @@
           "distinctionCriteria": "Cerastoderma glaucum ist dünnschaliger mit weniger Rippen und lebt im Brackwasser, während C. edule im Watt lebt."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Rippige Herzmuschel im Watt; C. glaucum im Brackwasser dünnschaliger"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5069,14 +6443,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587726474/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587726474/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250116732/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250116732/small.jpg",
         "caption": "Essbare Herzmuschel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Barry Walter, some rights reserved (CC BY) · iNaturalist Beob. 324688657",
+        "attribution": "(c) kyselinasirova, some rights reserved (CC BY), uploaded by kyselinasirova · iNaturalist Foto 250116732",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177541173/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177541173/small.jpg",
+          "caption": "Essbare Herzmuschel – Schale außen",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Ryan Hodnett, some rights reserved (CC BY-SA) · iNaturalist Foto 177541173",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale außen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177541179/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177541179/small.jpg",
+          "caption": "Essbare Herzmuschel – Schale innen",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Ryan Hodnett, some rights reserved (CC BY-SA) · iNaturalist Foto 177541179",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale innen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5145,6 +6541,10 @@
           "distinctionCriteria": "Ostrea edulis ist rundlich-flach mit feineren Lamellen und in Deutschland nahezu ausgestorben, während Magallana gigas länglich und grob ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große unregelmäßige blättrige Auster; unverwechselbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5187,14 +6587,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562153666/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/562153666/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50908026/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50908026/small.jpg",
         "caption": "Pazifische Auster – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Carlos Muñoz-Amezcua, some rights reserved (CC BY) · iNaturalist Beob. 311409471",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved, uploaded by Al Kordesch · iNaturalist Foto 50908026",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51286850/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51286850/small.jpg",
+          "caption": "Pazifische Auster – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Emily Roberts, some rights reserved (CC BY), uploaded by Emily Roberts · iNaturalist Foto 51286850",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61363227/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61363227/small.jpg",
+          "caption": "Pazifische Auster – am Fels",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Kelvin Perrie, some rights reserved (CC BY-NC), uploaded by Kelvin Perrie · iNaturalist Foto 61363227",
+          "sourceApi": "inaturalist",
+          "detailLabel": "am Fels"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5258,6 +6680,10 @@
           "distinctionCriteria": "Littorina littorea ist viel kleiner und hat keinen Siphonalkanal, während Buccinum einen Kanal hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Große Meeresschnecke mit Wellenrippen"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -5301,14 +6727,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91516092/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91516092/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4405193/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4405193/small.jpg",
         "caption": "Wellhornschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 57378788",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) licensed media from BioImages DwCA without owner, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 4405193",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642376339/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642376339/small.jpg",
+          "caption": "Wellhornschnecke – unter Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) lauraharts, some rights reserved (CC BY-NC) · iNaturalist Beob. 351972958",
+          "sourceApi": "inaturalist",
+          "detailLabel": "unter Wasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184226431/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/184226431/small.jpeg",
+          "caption": "Wellhornschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Susan Marley, some rights reserved (CC BY) · iNaturalist Beob. 109321894",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4405180/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4405180/small.jpg",
+          "caption": "Wellhornschnecke – Laichballen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Roj, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 4405180",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Laichballen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5374,6 +6832,10 @@
           "distinctionCriteria": "Buccinum undatum ist viel größer mit Siphonalkanal, während Littorina littorea keinen Kanal hat."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Größte Strandschnecke, kreiselförmig mit Spirallinien"
+      },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
       }
@@ -5418,14 +6880,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306317750/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306317750/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505861/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505861/small.jpg",
         "caption": "Gemeine Strandschnecke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Fabian Orozco, some rights reserved (CC BY) · iNaturalist Beob. 176206916",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal · iNaturalist Foto 3505861",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505848/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505848/small.jpg",
+          "caption": "Gemeine Strandschnecke – Mündung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal · iNaturalist Foto 3505848",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Mündung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54594211/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54594211/small.jpg",
+          "caption": "Gemeine Strandschnecke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Teri, some rights reserved (CC BY-NC), uploaded by Teri · iNaturalist Foto 54594211",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505851/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3505851/small.jpg",
+          "caption": "Gemeine Strandschnecke – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal · iNaturalist Foto 3505851",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5493,6 +6987,10 @@
           "distinctionCriteria": "Ensis siliqua ist gerade und größer, während Ensis leei gebogen ist."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Ensis leei/magnus/siliqua nur über Krümmung, Muskelnarben und Schloss sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5536,14 +7034,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318277200/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318277200/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59245308/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59245308/small.jpg",
         "caption": "Amerikanische Schwertmuschel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Erin E., some rights reserved (CC BY) · iNaturalist Beob. 182535522",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved, uploaded by Stephen James McWilliam · iNaturalist Foto 59245308",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59245301/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59245301/small.jpg",
+          "caption": "Amerikanische Schwertmuschel – helle Schale",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by Stephen James McWilliam · iNaturalist Foto 59245301",
+          "sourceApi": "inaturalist",
+          "detailLabel": "helle Schale"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62296858/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62296858/small.jpg",
+          "caption": "Amerikanische Schwertmuschel – Strandfund",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ulf Teghammar, some rights reserved (CC BY-NC), uploaded by Ulf Teghammar · iNaturalist Foto 62296858",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Strandfund"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5608,6 +7128,10 @@
           "distinctionCriteria": "Mya truncata hat ein hinten wie abgeschnitten wirkendes (gestutztes) Ende und klafft hinten weiter, während Mya arenaria hinten gerundet-oval ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Klafft hinten, Hinterende gerundet (M. truncata abgestutzt)"
+      },
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -5651,14 +7175,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47278188/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47278188/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179762318/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179762318/small.jpg",
         "caption": "Sandklaffmuschel – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY) · iNaturalist Beob. 30268377",
+        "attribution": "(c) Jon Mortin, some rights reserved (CC BY), uploaded by Jon Mortin · iNaturalist Foto 179762318",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5893102/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5893102/small.jpg",
+          "caption": "Sandklaffmuschel – klaffende Schalen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Femorale, some rights reserved (CC BY-NC) · iNaturalist Foto 5893102",
+          "sourceApi": "inaturalist",
+          "detailLabel": "klaffende Schalen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4214447/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4214447/small.jpg",
+          "caption": "Sandklaffmuschel – Schloss mit Löffel",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Cullen Hanks, some rights reserved (CC BY-NC), uploaded by Cullen Hanks · iNaturalist Foto 4214447",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schloss mit Löffel"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115014699/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/115014699/small.jpg",
+          "caption": "Sandklaffmuschel – Schale",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) katefred, some rights reserved (CC BY-NC) · iNaturalist Foto 115014699",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schale"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5733,6 +7289,10 @@
           "distinctionCriteria": "Loligo forbesii ist schlank-torpedoförmig mit Endflossen, während Sepia breit oval mit Saum ist."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Innerer Schulp und Flossensaum; Nordsee praktisch nur S. officinalis"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -5768,23 +7328,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48352484/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48352484/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429800/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/429800/small.jpg",
         "caption": "Gemeiner Tintenfisch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Katerina Kalogerini, some rights reserved (CC BY) · iNaturalist Beob. 30927192",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Eric Burgers, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 429800",
+        "focus": [
+          35,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657895419/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657895419/small.jpg",
-        "caption": "Gemeiner Tintenfisch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) John Hepburn, some rights reserved (CC BY) · iNaturalist Beob. 360542464",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250733051/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250733051/small.jpeg",
+          "caption": "Gemeiner Tintenfisch – Streifenmuster",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Marjolein Vereijken, some rights reserved (CC BY-NC), uploaded by Marjolein Vereijken · iNaturalist Foto 250733051",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Streifenmuster"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61586337/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61586337/small.jpg",
+          "caption": "Gemeiner Tintenfisch – Tarnfärbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bernat Garrigós, some rights reserved (CC BY-NC), uploaded by Bernat Garrigós · iNaturalist Foto 61586337",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Tarnfärbung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433120812/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433120812/small.jpg",
+          "caption": "Gemeiner Tintenfisch – Laich",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Maria Emília Martins, some rights reserved (CC BY-NC-SA), uploaded by Maria Emília Martins · iNaturalist Foto 433120812",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Laich"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5849,6 +7436,10 @@
           "distinctionCriteria": "Sepia officinalis hat einen Kalkschulp und Flossensaum, während Loligo forbesii Endflossen und Gladius hat."
         }
       ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Loligo forbesii/vulgaris nur über Saugnapfringe und Tentakelkeule (Lupe) sicher trennbar"
+      },
       "taxonSpecificData": {
         "activityPattern": "crepuscular"
       }
@@ -5890,14 +7481,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597683273/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597683273/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532577319/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/532577319/small.jpg",
         "caption": "Nordischer Kalmar – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 329695383",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Ana Santos, some rights reserved (CC BY-NC) · iNaturalist Beob. 295816201",
+        "focus": [
+          75,
+          48
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519776731/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/519776731/small.jpg",
+          "caption": "Nordischer Kalmar – schwimmend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Cathy Hollingdale, some rights reserved (CC BY-NC) · iNaturalist Beob. 289003834",
+          "sourceApi": "inaturalist",
+          "detailLabel": "schwimmend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597683273/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597683273/small.jpg",
+          "caption": "Nordischer Kalmar – Strandfund",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 329695383",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Strandfund"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597310097/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597310097/small.jpg",
+          "caption": "Nordischer Kalmar – gefangen",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved · iNaturalist Beob. 329511751",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gefangen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",

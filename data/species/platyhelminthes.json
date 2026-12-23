@@ -24,7 +24,6 @@
       "summary": "Dunkle Quellplanarie mit zwei seitlichen Kopftentakeln und zwei Augen. Eiszeitrelikt sauerstoffreicher, kalter Quellen und Oberläufe.",
       "keyDiagnosticTraits": [
         "Vorderende gerade abgestutzt mit 2 seitlichen, kurzen Öhrchen/Tentakeln",
-        "2 Augen",
         "Grau bis schwarz, 1–1,6 cm",
         "Nur in Wasser < 12 °C"
       ],
@@ -53,6 +52,13 @@
           "distinctionCriteria": "Polycelis felina hat viele Augen am Kopfrand.",
           "speciesId": "DE-PLH-003"
         }
+      ],
+      "fieldId": {
+        "level": "species",
+        "note": "Gerade abgestutzter Kopf mit Öhrchen; Kaltwasser-Art; Lupe hilfreich"
+      },
+      "loupeTraits": [
+        "2 Augen"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -98,14 +104,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474174619/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474174619/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575515113/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/575515113/small.jpg",
         "caption": "Alpenstrudelwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 263901127",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Esv, some rights reserved (CC BY-SA) · iNaturalist Foto 575515113",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707974452/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/707974452/small.jpg",
+          "caption": "Alpenstrudelwurm – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) tobiasmair, some rights reserved (CC BY-NC) · iNaturalist Beob. 386668175",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77294979/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/77294979/small.jpg",
+          "caption": "Alpenstrudelwurm – Vergrößerung",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA), uploaded by Emanuele Santarelli · iNaturalist Foto 77294979",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vergrößerung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -146,7 +174,6 @@
       "summary": "Braune Fließgewässerplanarie mit deutlich dreieckigem Kopf und spitzen seitlichen Öhrchen. Häufig unter Steinen in Bächen.",
       "keyDiagnosticTraits": [
         "Kopf dreieckig mit spitzen, seitlich abstehenden Öhrchen",
-        "2 Augen in hellen Feldern ('schielender Blick')",
         "Braun, 1,5–2,5 cm",
         "Bachunterläufe/Mittelläufe"
       ],
@@ -170,6 +197,13 @@
           "distinctionCriteria": "Alpenstrudelwurm hat einen abgestutzten Kopf mit kleinen Tentakeln, keinen dreieckigen.",
           "speciesId": "DE-PLH-001"
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Dugesia gonocephala/lugubris/polychroa nur über Kopulationsapparat sicher trennbar"
+      },
+      "loupeTraits": [
+        "2 Augen in hellen Feldern ('schielender Blick')"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -215,14 +249,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5744709/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5744709/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346532589/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346532589/small.jpeg",
         "caption": "Dreieckskopfstrudelwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) purperlibel, some rights reserved (CC BY-SA) · iNaturalist Beob. 4741840",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) koblmuel, some rights reserved (CC BY-NC) · iNaturalist Foto 346532589",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179404130/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179404130/small.jpeg",
+          "caption": "Dreieckskopfstrudelwurm – am Gewässergrund",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) ingridaltmann, some rights reserved (CC BY-NC) · iNaturalist Beob. 106753881",
+          "sourceApi": "inaturalist",
+          "detailLabel": "am Gewässergrund"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384066355/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/384066355/small.jpg",
+          "caption": "Dreieckskopfstrudelwurm – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Tina Ellegaard Poulsen, some rights reserved (CC BY) · iNaturalist Beob. 217126953",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -263,7 +319,6 @@
     "identification": {
       "summary": "Dunkle Bachplanarie mit zahlreichen kleinen Augen entlang des Kopfrandes und zwei deutlichen Kopftentakeln. Bewohnt die Zone zwischen Crenobia und Dugesia.",
       "keyDiagnosticTraits": [
-        "Viele (oft >50) Augen in einer Reihe am Kopfrand",
         "2 deutliche Kopftentakel",
         "Grau-schwarz, 1–1,8 cm"
       ],
@@ -286,6 +341,13 @@
           "speciesName": "Polycelis nigra",
           "distinctionCriteria": "Polycelis nigra hat keine Kopftentakel, Kopfrand gerade."
         }
+      ],
+      "fieldId": {
+        "level": "genus",
+        "note": "Polycelis felina/nigra/tenuis nur über Augenzahl und Tentakel (Lupe/Binokular) sicher"
+      },
+      "loupeTraits": [
+        "Viele (oft >50) Augen in einer Reihe am Kopfrand"
       ],
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -330,14 +392,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649606462/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/649606462/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1969661/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1969661/small.jpg",
         "caption": "Vielaugenstrudelwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Eresus, some rights reserved (CC BY) · iNaturalist Beob. 356230324",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Eduard Solà, some rights reserved (CC BY-SA) · iNaturalist Foto 1969661",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369963278/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/369963278/small.jpeg",
+          "caption": "Vielaugenstrudelwurm – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Piana, some rights reserved (CC BY-NC) · iNaturalist Beob. 209068526",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631069187/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/631069187/small.jpg",
+          "caption": "Vielaugenstrudelwurm – auf Stein",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Elijah, some rights reserved (CC BY-NC) · iNaturalist Beob. 346219043",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Stein"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -378,8 +462,6 @@
       "summary": "Blattförmiger Saugwurm in den Gallengängen von Rind und Schaf, selten Mensch. Zwischenwirt ist die Kleine Sumpfschnecke Galba truncatula.",
       "keyDiagnosticTraits": [
         "Blattförmig, 2–3 cm, mit kegelförmigem 'Kopfzapfen'",
-        "Mund- und Bauchsaugnapf",
-        "Stark verzweigter Darm und Hoden",
         "Zwischenwirt Galba truncatula"
       ],
       "measurements": {
@@ -456,6 +538,14 @@
           "distinctionCriteria": "Kleiner Leberegel (Dicrocoelium dendriticum) ist lanzettförmig, nur ~1 cm und nutzt Landschnecken und Ameisen als Zwischenwirte."
         }
       ],
+      "fieldId": {
+        "level": "species",
+        "note": "Blattförmiger Saugwurm mit Kopfzapfen; F. magna größer ohne Zapfen"
+      },
+      "loupeTraits": [
+        "Mund- und Bauchsaugnapf",
+        "Stark verzweigter Darm und Hoden"
+      ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral"
       }
@@ -507,7 +597,29 @@
         "license": "CC BY-SA 3.0",
         "attribution": "Flukeman · Wikimedia Commons File:Fasciola hepatica.JPG",
         "sourceApi": "wikimedia"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31631937/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31631937/small.jpeg",
+          "caption": "Großer Leberegel – zwei Exemplare",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) gustavo-peretti, some rights reserved (CC BY-NC), uploaded by gustavo-peretti · iNaturalist Foto 31631937",
+          "sourceApi": "inaturalist",
+          "detailLabel": "zwei Exemplare"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559394172/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/559394172/small.jpg",
+          "caption": "Großer Leberegel – mehrere Exemplare",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Владимир Пенькевич (Vladimir Penkevich), some rights reserved (CC BY-NC) · iNaturalist Beob. 309977297",
+          "sourceApi": "inaturalist",
+          "detailLabel": "mehrere Exemplare"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -549,9 +661,7 @@
       "summary": "Winziger Bandwurm im Dünndarm von Fuchs, Marderhund und Hund. Seine Finne verursacht beim Menschen als Fehlwirt die gefährliche Alveoläre Echinokokkose.",
       "keyDiagnosticTraits": [
         "Adult nur 2–4 mm mit 3–5 Gliedern",
-        "Skolex mit 4 Saugnäpfen und Hakenkranz",
-        "Finne in Leber von Kleinnagern, tumorartig infiltrierend",
-        "Eier mikroskopisch, im Fuchskot"
+        "Finne in Leber von Kleinnagern, tumorartig infiltrierend"
       ],
       "measurements": {
         "lengthCm": [
@@ -612,6 +722,14 @@
           "distinctionCriteria": "Hundebandwurm (Echinococcus granulosus) bildet beim Zwischenwirt eine große, einkammerige Hydatide; E. multilocularis eine vielkammerige, infiltrierende Finne."
         }
       ],
+      "fieldId": {
+        "level": "family",
+        "note": "Taeniidae: Art nur über Skolexhaken/Eimorphologie (Mikroskop) oder PCR sicher; Eier nicht artspezifisch"
+      },
+      "loupeTraits": [
+        "Skolex mit 4 Saugnäpfen und Hakenkranz",
+        "Eier mikroskopisch, im Fuchskot"
+      ],
       "taxonSpecificData": {
         "activityPattern": "cathemeral",
         "tracksAndSigns": "Infektiöse Eier im Fuchskot."
@@ -657,12 +775,13 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cotton_rat_infected_with_Echinococcus_multilocularis_3MG0020_lores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13445794/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13445794/small.jpg",
         "caption": "Fuchsbandwurm – Habitus",
         "sexOrStage": "habitus",
-        "license": "Public domain",
-        "attribution": "CDC/Dr. I. Kagan · Wikimedia Commons File:Cotton rat infected with Echinococcus multilocularis 3MG0020 lores.jpg",
-        "sourceApi": "wikimedia"
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) dava123, some rights reserved (CC BY-NC) · iNaturalist Beob. 9822281",
+        "sourceApi": "inaturalist"
       }
     },
     "verification": {

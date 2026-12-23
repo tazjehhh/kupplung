@@ -5,7 +5,7 @@
  * Alles schreibt in ein Lernermodell (lib/progress.ts).
  */
 import type { GroupId, MediaAsset, Species } from "./types";
-import { makeQuestion, availableModes, distractors, shuffle, type QMode, type Question, type Rng } from "./quiz";
+import { makeQuestion, availableModes, fieldLevel, larvaeUnfit, toTaxonQuestion, distractors, shuffle, type QMode, type Question, type Rng } from "./quiz";
 import { FACET_OF, isWeak, stability, type Progress } from "./progress";
 import { LEVEL_DE, MONTH_NAMES } from "./format";
 import { TAXA_DE } from "./taxa-de";
@@ -127,7 +127,7 @@ export function nextStep(ctx: SessionCtx): Step | undefined {
     if (!needs || (!relaxed && since < (isNew && rights === 0 ? 2 : 3))) continue;
     const s = ctx.byId.get(id)!;
     const partner = lastWrong?.given ? ctx.byId.get(lastWrong.given) : undefined;
-    if (partner && partnersOf(s).includes(partner.id) && s.media.primaryImage && partner.media.primaryImage) return contrast(s, partner);
+    if (partner && partnersOf(s).includes(partner.id) && canContrast(s, partner)) return contrast(s, partner);
     return ask(s, "recall", isNew && rights === 0 ? "first" : "vary");
   }
   return undefined;
@@ -144,7 +144,7 @@ export function nextStep(ctx: SessionCtx): Step | undefined {
   if (due.length && !wantNew) {
     const s = ctx.byId.get(due[0]!.speciesId)!;
     const known = partnersOf(s).map((id) => ctx.byId.get(id)).find((x) => x && prog.has(x.id));
-    if (known && s.media.primaryImage && known.media.primaryImage && rng() < 0.35) return contrast(s, known);
+    if (known && canContrast(s, known) && rng() < 0.35) return contrast(s, known);
     return ask(s, "review", stability(due[0]!) < 3 ? "vary" : "hard");
   }
 
@@ -171,7 +171,7 @@ export function nextStep(ctx: SessionCtx): Step | undefined {
 
   function ask(s: Species, kind: StepKind, level: "first" | "vary" | "hard"): Step {
     const firstAlt = level === "first" ? altImage(s) : undefined;
-    const prefer: QMode[] = level === "first" ? ["image", "audio", "traits"] : level === "vary" ? ["image", "audio", "traits", "hints", "sex", "stage"] : ["zoom", "hints", "stage", "sex", "doppelTrait", "audio", "traits"];
+    const prefer: QMode[] = level === "first" ? ["image", "audio", "traits"] : level === "vary" ? ["image", "audio", "traits", "hints", "sex", "stage"] : ["image", "hints", "stage", "sex", "audio", "traits"];
     const avail = availableModes(s, distPool).filter((m) => !(level === "first" && m === "image" && !firstAlt)); // direkt nach dem Kennenlernen nie dasselbe Foto
     const modes = prefer.filter((m) => avail.includes(m));
     // Abwechslung mit Sinn: die am wenigsten geübte Facette (Sehen/Hören/Merkmale) zuerst, und nicht zweimal hintereinander dieselbe Frageart
@@ -183,22 +183,36 @@ export function nextStep(ctx: SessionCtx): Step | undefined {
     return { kind, species: s, q: alt ? withImage(q, alt) : q };
   }
   function contrast(s: Species, partner: Species): Step {
-    const q = makeQuestion(s, "doppel", [s, partner, ...distPool], rng);
+    const base = makeQuestion(s, "doppel", [s, partner, ...distPool], rng), alt = altImage(s, rng), q = alt ? withImage(base, alt) : base;
     return { kind: "contrast", species: s, partner, q: { ...q, prompt: { ...q.prompt, text: `Wer ist das: ${s.names.german} oder ${partner.names.german}?` }, options: shuffle([s, partner], rng).map((x) => ({ id: x.id, label: x.names.german, sub: x.names.scientific })) } };
   }
 }
 
-/** Ein anderes Foto als das Kennenlern-Foto (♂, ♀, Jungtier, Detail). */
-function altImage(s: Species, rng?: Rng): MediaAsset | undefined {
+/** Ansichten, die in den Steckbrief gehören, an denen man die Art aber nicht fair bestimmen kann (Gelege, Nester, Spuren, Präparat-Details). */
+const NOT_FOR_ID = /^(Gelege|Nest|Nesthügel|Kokon|Laich|Laichballen|Eikapsel|Eiablage|Kotsandhaufen|Maulwurfshügel|Fraß.*|Flügelfeder|Flügelmuster|Hinterleibsanhänge|Hinterende|Farbvarianten|Hexenei.*|Wurzelknollen|Ährchen|Blattwimpern|Horstbasis|Schloss mit Löffel|Sohle|Vergrößerung|Wohnröhre.*|am Bau|im Nest|Alte Fruchtkörper|Knospe|Leisten|Ring|Stachel)$/;
+
+/** Ein anderes Foto als das Kennenlern-Foto (♂, ♀, Jungtier, weitere Ansicht). */
+export function altImage(s: Species, rng?: Rng): MediaAsset | undefined {
   const m = s.media;
-  const alts = [m.maleImage, m.femaleImage, ...(m.juvenileOrLarvaImages ?? []), ...(m.detailImages ?? [])].filter((x): x is MediaAsset => !!x && x.url !== m.primaryImage?.url);
+  const young = larvaeUnfit(s) ? [] : m.juvenileOrLarvaImages ?? [];
+  const alts = [m.maleImage, m.femaleImage, ...young, ...(m.detailImages ?? []).filter((d) => !NOT_FOR_ID.test(d.detailLabel))].filter((x): x is MediaAsset => !!x && x.url !== m.primaryImage?.url);
   if (!alts.length) return undefined;
-  return rng ? (rng() < 0.5 ? alts[Math.floor(rng() * alts.length)] : undefined) : alts[0];
+  return rng ? alts[Math.floor(rng() * (alts.length + 1))] : alts[0]; // undefined = Hauptfoto, gleich wahrscheinlich
 }
-function withImage(q: Question, img: MediaAsset): Question { return { ...q, prompt: { ...q.prompt, text: "Wer ist das?", image: img } }; }
+function withImage(q: Question, img: MediaAsset): Question { return { ...q, prompt: { ...q.prompt, image: img } }; }
+/** Bildpaar „A oder B?“ – nur bei zwei Fotos und Arten, die mit bloßem Auge trennbar sind (sonst ein Ratespiel). */
+const canContrast = (a: Species, b: Species) => !!a.media.primaryImage && !!b.media.primaryImage && fieldLevel(a) === "species" && fieldLevel(b) === "species";
 
 /** Vortest: Foto (sonst Stimme/Steckbrief) + 3 Namen + „Weiß ich nicht“. Wer die Art kennt, muss sie nicht einüben. */
 export function pretestQuestion(s: Species, all: Species[], r: Rng): Question {
+  const q = speciesPretest(s, all, r); const lvl = fieldLevel(s);
+  if (lvl === "species") return q;
+  // Nur gattungs-/familiengenau bestimmbar: nach dieser Stufe fragen, „Weiß ich nicht“ bleibt.
+  const t = toTaxonQuestion(q, s, lvl, all, r);
+  return { ...t, prompt: { ...t.prompt, text: `Kennst du diese ${LEVEL_DE[lvl]}?` }, options: [...t.options, { id: DONT_KNOW, label: "Weiß ich nicht" }] };
+}
+
+function speciesPretest(s: Species, all: Species[], r: Rng): Question {
   const others = distractors(s, all, 2, r, (x) => x.taxonomy.genus !== s.taxonomy.genus);
   const options = [...shuffle([s, ...others], r).map((x) => ({ id: x.id, label: x.names.german, sub: x.names.scientific })), { id: DONT_KNOW, label: "Weiß ich nicht" }];
   const base = { key: `${s.id}:pretest:${Math.floor(r() * 1e9)}`, speciesId: s.id, answerType: "species" as const, correctId: s.id, options, explanation: "" };

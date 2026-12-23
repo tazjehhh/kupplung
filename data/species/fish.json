@@ -110,14 +110,61 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181872/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181872/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75714590/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75714590/small.jpeg",
         "caption": "Bachforelle – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jon Sullivan, some rights reserved (CC BY) · iNaturalist Beob. 944997",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Mario Vega Pérez, some rights reserved (CC BY-NC), uploaded by Mario Vega Pérez · iNaturalist Foto 75714590",
+        "focus": [
+          45,
+          45
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392839638/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392839638/small.jpg",
+          "caption": "Bachforelle – dunkel getupfte Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Alexei Poletaev, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 392839638",
+          "sourceApi": "inaturalist",
+          "detailLabel": "dunkel getupfte Form"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152774170/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152774170/small.jpeg",
+          "caption": "Bachforelle – rote Tupfen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Emilio Concari, some rights reserved (CC BY-NC), uploaded by Emilio Concari · iNaturalist Foto 152774170",
+          "sourceApi": "inaturalist",
+          "detailLabel": "rote Tupfen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34847723/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34847723/small.jpg",
+          "caption": "Bachforelle – großes Tier",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) kirk gardner, some rights reserved (CC BY), uploaded by kirk gardner · iNaturalist Foto 34847723",
+          "sourceApi": "inaturalist",
+          "detailLabel": "großes Tier"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534502266/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/534502266/small.jpg",
+          "caption": "Bachforelle – Jungfisch",
+          "sexOrStage": "juvenile",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) kary, some rights reserved (CC BY-NC), uploaded by kary · iNaturalist Foto 534502266",
+          "sourceApi": "inaturalist"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -248,14 +295,70 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22072307/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/22072307/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771652830/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/771652830/small.jpg",
         "caption": "Atlantischer Lachs – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 14789258",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) joelgillespie, some rights reserved (CC BY-NC) · iNaturalist Foto 771652830",
+        "focus": [
+          42,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325109831/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/325109831/small.jpg",
+          "caption": "Atlantischer Lachs – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Kathy Webb + Bill Depew, some rights reserved (CC BY-NC), uploaded by Kathy Webb + Bill Depew · iNaturalist Foto 325109831",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1024577/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1024577/small.jpg",
+          "caption": "Atlantischer Lachs – Blanklachs",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Michael Yannick, some rights reserved (CC BY-NC), uploaded by Michael Yannick · iNaturalist Foto 1024577",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Blanklachs"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178009492/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178009492/small.jpg",
+          "caption": "Atlantischer Lachs – springend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) stproc, some rights reserved (CC BY-NC) · iNaturalist Foto 178009492",
+          "sourceApi": "inaturalist",
+          "detailLabel": "springend"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164461241/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164461241/small.jpg",
+          "caption": "Atlantischer Lachs – Junglachs (Parr)",
+          "sexOrStage": "juvenile",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Tom Clenche, some rights reserved (CC BY-NC), uploaded by Tom Clenche · iNaturalist Foto 164461241",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16312549/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16312549/small.jpg",
+          "caption": "Atlantischer Lachs – Brut",
+          "sexOrStage": "juvenile",
+          "license": "CC BY 4.0",
+          "attribution": "(c) USFWS Endangered Species, some rights reserved (CC BY) · iNaturalist Foto 16312549",
+          "sourceApi": "inaturalist"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -381,14 +484,40 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566128954/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/566128954/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682085/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682085/small.jpg",
         "caption": "Äsche – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 313489845",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Foto 682085",
+        "focus": [
+          42,
+          55
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8339714/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8339714/small.jpg",
+          "caption": "Äsche – große Rückenflosse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Michael Tessler, some rights reserved (CC BY-NC), uploaded by Michael Tessler · iNaturalist Foto 8339714",
+          "sourceApi": "inaturalist",
+          "detailLabel": "große Rückenflosse"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64057534/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64057534/small.jpg",
+          "caption": "Äsche – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Michael Verdirame, some rights reserved (CC BY-NC), uploaded by Michael Verdirame · iNaturalist Foto 64057534",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -511,14 +640,40 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19555290/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19555290/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5352673/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5352673/small.jpeg",
         "caption": "Groppe – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 13344617",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alberto Tamietti, some rights reserved (CC BY-NC), uploaded by Alberto Tamietti · iNaturalist Foto 5352673",
+        "focus": [
+          62,
+          65
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19555290/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19555290/small.jpeg",
+          "caption": "Groppe – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 13344617",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48297610/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48297610/small.jpg",
+          "caption": "Groppe – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult · iNaturalist Foto 48297610",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -643,23 +798,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30885132/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30885132/small.jpg",
         "caption": "Elritze – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Justin Schoon, some rights reserved (CC BY) · iNaturalist Beob. 289550409",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) mikkel65, some rights reserved (CC BY-NC), uploaded by mikkel65 · iNaturalist Foto 30885132",
+        "focus": [
+          42,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/520803965/small.jpg",
-        "caption": "Elritze ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Justin Schoon, some rights reserved (CC BY) · iNaturalist Beob. 289550409",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485615917/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485615917/small.jpeg",
+          "caption": "Elritze – Laichfärbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Axel Gosseries, some rights reserved (CC BY-NC), uploaded by Axel Gosseries · iNaturalist Foto 485615917",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Laichfärbung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64057501/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64057501/small.jpg",
+          "caption": "Elritze – lebend in Küvette",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Michael Verdirame, some rights reserved (CC BY-NC), uploaded by Michael Verdirame · iNaturalist Foto 64057501",
+          "sourceApi": "inaturalist",
+          "detailLabel": "lebend in Küvette"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155910383/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155910383/small.jpg",
+          "caption": "Elritze – Fleckenzeichnung",
+          "sexOrStage": "detail",
+          "license": "CC0 1.0",
+          "attribution": "no rights reserved, uploaded by Olly Morgan · iNaturalist Foto 155910383",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Fleckenzeichnung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -777,14 +959,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711314429/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/711314429/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720194889/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720194889/small.jpg",
         "caption": "Hecht – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Emad Tahaei, some rights reserved (CC BY) · iNaturalist Beob. 388383909",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Frédéric ANDRE, some rights reserved (CC BY-NC), uploaded by Frédéric ANDRE · iNaturalist Foto 720194889",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43842211/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43842211/small.jpeg",
+          "caption": "Hecht – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) w4l3nt1n, some rights reserved (CC BY-NC) · iNaturalist Beob. 28138887",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52509343/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52509343/small.jpg",
+          "caption": "Hecht – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Dirk Godlinski, some rights reserved (CC BY-SA) · iNaturalist Foto 52509343",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216429155/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/216429155/small.jpg",
+          "caption": "Hecht – im Freiwasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC) · iNaturalist Beob. 127509168",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Freiwasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -903,14 +1117,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459513971/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459513971/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48682903/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48682903/small.jpg",
         "caption": "Zander – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Adi Peter, some rights reserved (CC BY) · iNaturalist Beob. 256308467",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Christa Rohrbach, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 48682903",
+        "focus": [
+          57,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61559013/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61559013/small.jpeg",
+          "caption": "Zander – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Михаил Анурьев, some rights reserved (CC BY-NC), uploaded by Михаил Анурьев · iNaturalist Foto 61559013",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608683718/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608683718/small.jpg",
+          "caption": "Zander – aufgestellte Rückenflossen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Miloslav Mišík, some rights reserved (CC BY-NC) · iNaturalist Beob. 335095244",
+          "sourceApi": "inaturalist",
+          "detailLabel": "aufgestellte Rückenflossen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749538413/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/749538413/small.jpg",
+          "caption": "Zander – gelbliche Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Владимир Пенькевич (Vladimir Penkevich), some rights reserved (CC BY-NC) · iNaturalist Beob. 407831965",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gelbliche Färbung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1035,14 +1285,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57688133/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57688133/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5408380/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5408380/small.jpg",
         "caption": "Flussbarsch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Possums' End, some rights reserved (CC BY) · iNaturalist Beob. 36490291",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Sascha Schulz, some rights reserved (CC BY-NC), uploaded by Sascha Schulz · iNaturalist Foto 5408380",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5408407/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5408407/small.jpg",
+          "caption": "Flussbarsch – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Sascha Schulz, some rights reserved (CC BY-NC), uploaded by Sascha Schulz · iNaturalist Foto 5408407",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194421912/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194421912/small.jpg",
+          "caption": "Flussbarsch – am Grund",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Foto 194421912",
+          "sourceApi": "inaturalist",
+          "detailLabel": "am Grund"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194421926/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194421926/small.jpg",
+          "caption": "Flussbarsch – Vorderkörper",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Christa Rohrbach, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 194421926",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderkörper"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1158,14 +1440,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646153785/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/646153785/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17719638/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17719638/small.jpg",
         "caption": "Kaulbarsch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) oskar0710, some rights reserved (CC BY) · iNaturalist Beob. 354171848",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Tiit Hunt, some rights reserved (CC BY-SA) · iNaturalist Foto 17719638",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330390026/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330390026/small.jpg",
+          "caption": "Kaulbarsch – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Francois Libert, some rights reserved (CC BY-NC) · iNaturalist Beob. 188721664",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48683050/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48683050/small.jpg",
+          "caption": "Kaulbarsch – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Christa Rohrbach, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 48683050",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1284,14 +1588,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659111972/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/659111972/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487831370/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/487831370/small.jpg",
         "caption": "Wels – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) gerardbertrand, some rights reserved (CC BY) · iNaturalist Beob. 361168093",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Ingo Rogalla, some rights reserved (CC BY-NC) · iNaturalist Beob. 271211557",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216432490/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/216432490/small.jpg",
+          "caption": "Wels – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 216432490",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96387493/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96387493/small.jpg",
+          "caption": "Wels – Kopf mit Barteln",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Bernard DUPONT, some rights reserved (CC BY-SA) · iNaturalist Foto 96387493",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf mit Barteln"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102955453/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102955453/small.jpeg",
+          "caption": "Wels – in Unterwasserpflanzen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) cleeb, some rights reserved (CC BY-NC), uploaded by cleeb · iNaturalist Foto 102955453",
+          "sourceApi": "inaturalist",
+          "detailLabel": "in Unterwasserpflanzen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1406,14 +1742,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294880442/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/294880442/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301455802/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/301455802/small.jpg",
         "caption": "Karpfen – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) pachips, some rights reserved (CC BY) · iNaturalist Beob. 170115819",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Austin D West, some rights reserved (CC BY-NC), uploaded by Austin D West · iNaturalist Foto 301455802",
+        "focus": [
+          62,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306472974/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306472974/small.jpg",
+          "caption": "Karpfen – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) jayce-the-creature-creator, some rights reserved (CC BY-NC), uploaded by jayce-the-creature-creator · iNaturalist Foto 306472974",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2754663/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2754663/small.JPG",
+          "caption": "Karpfen – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) lonnyholmes, some rights reserved (CC BY-NC), uploaded by lonnyholmes · iNaturalist Foto 2754663",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343799885/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343799885/small.jpg",
+          "caption": "Karpfen – Spiegelkarpfen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) jrfleullan, some rights reserved (CC BY-NC), uploaded by jrfleullan · iNaturalist Foto 343799885",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Spiegelkarpfen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1538,23 +1910,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246038772/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246038772/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63111635/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63111635/small.jpeg",
         "caption": "Schleie – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Genevieve Early, some rights reserved (CC BY) · iNaturalist Beob. 143462725",
+        "attribution": "(c) Paul Lewis, some rights reserved (CC BY), uploaded by Paul Lewis · iNaturalist Foto 63111635",
+        "focus": [
+          42,
+          60
+        ],
         "sourceApi": "inaturalist"
       },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194637468/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194637468/small.jpeg",
-        "caption": "Schleie ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michal Honskus, some rights reserved (CC BY) · iNaturalist Beob. 115304389",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11018992/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11018992/small.jpg",
+          "caption": "Schleie – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bradley Rasmussen, some rights reserved (CC BY-NC), uploaded by Bradley Rasmussen · iNaturalist Foto 11018992",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15103391/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15103391/small.jpeg",
+          "caption": "Schleie – goldgelbe Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bradley Rasmussen, some rights reserved (CC BY-NC), uploaded by Bradley Rasmussen · iNaturalist Foto 15103391",
+          "sourceApi": "inaturalist",
+          "detailLabel": "goldgelbe Färbung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215013779/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/215013779/small.jpg",
+          "caption": "Schleie – unter Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 215013779",
+          "sourceApi": "inaturalist",
+          "detailLabel": "unter Wasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1677,32 +2076,62 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273384/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273384/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105589260/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105589260/small.jpg",
         "caption": "Bitterling – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 44956812",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Michael Wurm, some rights reserved (CC BY-SA) · iNaturalist Foto 105589260",
+        "focus": [
+          75,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503504889/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/503504889/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105589260/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105589260/small.jpg",
         "caption": "Bitterling ♂",
         "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Nicola Crockford, some rights reserved (CC BY) · iNaturalist Beob. 280350855",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Michael Wurm, some rights reserved (CC BY-SA) · iNaturalist Foto 105589260",
+        "focus": [
+          75,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273269/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71273269/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94380091/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/94380091/small.jpeg",
         "caption": "Bitterling ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 44956773",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Viridiflavus, some rights reserved (CC BY-SA) · iNaturalist Foto 94380091",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311953755/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/311953755/small.jpg",
+          "caption": "Bitterling – ♂ von oben",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Vlad Mureșan, some rights reserved (CC BY-NC) · iNaturalist Beob. 179205774",
+          "sourceApi": "inaturalist",
+          "detailLabel": "♂ von oben"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94380092/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/94380092/small.jpg",
+          "caption": "Bitterling – schlichte Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Viridiflavus, some rights reserved (CC BY-SA) · iNaturalist Foto 94380092",
+          "sourceApi": "inaturalist",
+          "detailLabel": "schlichte Färbung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1830,14 +2259,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141509972/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/141509972/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3081184/large.png",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3081184/small.png",
         "caption": "Schlammpeitzger – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Julien Renoult, some rights reserved (CC BY) · iNaturalist Beob. 85953146",
+        "attribution": "(c) Bernt René Voss Grimm, some rights reserved (CC BY) · iNaturalist Foto 3081184",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738807302/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738807302/small.jpg",
+          "caption": "Schlammpeitzger – Kopf mit Barteln",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Николай Гурков, some rights reserved (CC BY-NC) · iNaturalist Beob. 402448089",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf mit Barteln"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81465479/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/81465479/small.jpeg",
+          "caption": "Schlammpeitzger – Streifenzeichnung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Drohvalenko Mykola, some rights reserved (CC BY-NC), uploaded by Drohvalenko Mykola · iNaturalist Foto 81465479",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Streifenzeichnung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306743906/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306743906/small.jpg",
+          "caption": "Schlammpeitzger – ganzer Körper",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Piotr Bednarek, some rights reserved (CC BY-NC) · iNaturalist Beob. 176435307",
+          "sourceApi": "inaturalist",
+          "detailLabel": "ganzer Körper"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -1953,14 +2414,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386676621/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/386676621/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26346316/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26346316/small.jpeg",
         "caption": "Barbe – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 218515332",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Andrea Kreuzhage, some rights reserved (CC BY-NC), uploaded by Andrea Kreuzhage · iNaturalist Foto 26346316",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51360/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51360/small.jpg",
+          "caption": "Barbe – Kopf mit Barteln",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Bas Kers, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 51360",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf mit Barteln"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47320311/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47320311/small.jpg",
+          "caption": "Barbe – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Peter, some rights reserved (CC BY-NC), uploaded by Peter · iNaturalist Foto 47320311",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35302375/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35302375/small.jpg",
+          "caption": "Barbe – von oben",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ina Siebert, some rights reserved (CC BY-NC), uploaded by Ina Siebert · iNaturalist Foto 35302375",
+          "sourceApi": "inaturalist",
+          "detailLabel": "von oben"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2082,14 +2575,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220346637/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220346637/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48799478/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48799478/small.jpg",
         "caption": "Brachse – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 129642377",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Peter, some rights reserved (CC BY-NC), uploaded by Peter · iNaturalist Foto 48799478",
+        "focus": [
+          58,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66844683/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66844683/small.jpg",
+          "caption": "Brachse – unter Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Hubert Szczygieł, some rights reserved (CC BY-NC), uploaded by Hubert Szczygieł · iNaturalist Foto 66844683",
+          "sourceApi": "inaturalist",
+          "detailLabel": "unter Wasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48876820/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48876820/small.jpeg",
+          "caption": "Brachse – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) garethwilson, some rights reserved (CC BY-NC), uploaded by garethwilson · iNaturalist Foto 48876820",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61559017/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61559017/small.jpeg",
+          "caption": "Brachse – Hochrückigkeit",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Михаил Анурьев, some rights reserved (CC BY-NC), uploaded by Михаил Анурьев · iNaturalist Foto 61559017",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Hochrückigkeit"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2209,14 +2738,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353575845/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353575845/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363198204/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363198204/small.jpg",
         "caption": "Rotauge – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Katherine King, some rights reserved (CC BY) · iNaturalist Beob. 200407251",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Jörg Freyhof, some rights reserved (CC BY-NC) · iNaturalist Foto 363198204",
+        "focus": [
+          42,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170582607/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170582607/small.jpg",
+          "caption": "Rotauge – unter Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Анатолий Кузьмин, some rights reserved (CC BY-NC), uploaded by Анатолий Кузьмин · iNaturalist Foto 170582607",
+          "sourceApi": "inaturalist",
+          "detailLabel": "unter Wasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75847921/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75847921/small.jpeg",
+          "caption": "Rotauge – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Vytautas, some rights reserved (CC BY-NC), uploaded by Vytautas · iNaturalist Foto 75847921",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330390014/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330390014/small.jpg",
+          "caption": "Rotauge – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Francois Libert, some rights reserved (CC BY-NC), uploaded by Francois Libert · iNaturalist Foto 330390014",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2333,14 +2898,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246089371/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246089371/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351728711/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351728711/small.jpg",
         "caption": "Rotfeder – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 143488690",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Iidkk, some rights reserved (CC BY-SA) · iNaturalist Foto 351728711",
+        "focus": [
+          65,
+          40
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138847630/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/138847630/small.jpeg",
+          "caption": "Rotfeder – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Stephanie Johnson, some rights reserved (CC BY-NC), uploaded by Stephanie Johnson · iNaturalist Foto 138847630",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187382879/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187382879/small.jpg",
+          "caption": "Rotfeder – im Schwarm",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) \nEmőke Dénes, some rights reserved (CC BY-SA) · iNaturalist Foto 187382879",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Schwarm"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66844672/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66844672/small.jpg",
+          "caption": "Rotfeder – unter Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Hubert Szczygieł, some rights reserved (CC BY-NC), uploaded by Hubert Szczygieł · iNaturalist Foto 66844672",
+          "sourceApi": "inaturalist",
+          "detailLabel": "unter Wasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2458,14 +3059,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668755507/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/668755507/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251708287/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251708287/small.jpg",
         "caption": "Döbel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 366251267",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) \nEmőke Dénes, some rights reserved (CC BY-SA) · iNaturalist Foto 251708287",
+        "focus": [
+          62,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251708279/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251708279/small.jpg",
+          "caption": "Döbel – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) \nEmőke Dénes, some rights reserved (CC BY-SA) · iNaturalist Foto 251708279",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4222770/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4222770/small.jpg",
+          "caption": "Döbel – gestreckter Körper",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Brian Gratwicke, some rights reserved (CC BY-NC) · iNaturalist Foto 4222770",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gestreckter Körper"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166091644/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/166091644/small.jpg",
+          "caption": "Döbel – im Freiwasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Roman Burkardt, some rights reserved (CC BY-NC), uploaded by Roman Burkardt · iNaturalist Foto 166091644",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Freiwasser"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -2637,12 +3274,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7596730/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7596730/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21512695/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21512695/small.jpg",
         "caption": "Europäischer Aal – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Duarte Frade, some rights reserved (CC BY) · iNaturalist Beob. 6066832",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Mattia, some rights reserved (CC BY-NC), uploaded by Mattia · iNaturalist Foto 21512695",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2654,6 +3291,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Fraser Higgins, some rights reserved (CC BY) · iNaturalist Beob. 348503085",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263878760/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263878760/small.jpeg",
+          "caption": "Europäischer Aal – Gelbaal",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Frédéric ANDRE, some rights reserved (CC BY-NC), uploaded by Frédéric ANDRE · iNaturalist Foto 263878760",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gelbaal"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78445042/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/78445042/small.jpeg",
+          "caption": "Europäischer Aal – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Pierre Corbrion, some rights reserved (CC BY-NC-SA), uploaded by Pierre Corbrion · iNaturalist Foto 78445042",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225513605/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/225513605/small.jpg",
+          "caption": "Europäischer Aal – Vorderkörper",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daniel PAVON, some rights reserved (CC BY-NC), uploaded by Daniel PAVON · iNaturalist Foto 225513605",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderkörper"
         }
       ]
     },
@@ -2768,12 +3437,13 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/St%C3%B6r_-_Sturgeon.jpg/1280px-St%C3%B6r_-_Sturgeon.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57422005/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57422005/small.jpg",
         "caption": "Europäischer Stör – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 2.0",
-        "attribution": "Aah-Yeah · Wikimedia Commons File:Stör - Sturgeon.jpg",
-        "sourceApi": "wikimedia"
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Joachim S. Müller, osa oikeuksista pidätetään (CC BY-NC-SA) · iNaturalist Foto 57422005",
+        "sourceApi": "inaturalist"
       }
     },
     "verification": {
@@ -2894,14 +3564,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557883401/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557883401/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536763621/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536763621/small.jpg",
         "caption": "Quappe – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) naokitakebayashi, some rights reserved (CC BY-SA) · iNaturalist Beob. 309173859",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Below Blue Water Diver, some rights reserved (CC BY-NC), uploaded by Below Blue Water Diver · iNaturalist Foto 536763621",
+        "focus": [
+          55,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36823359/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36823359/small.jpeg",
+          "caption": "Quappe – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) dexternienhaus, some rights reserved (CC BY-NC), uploaded by dexternienhaus · iNaturalist Foto 36823359",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189028180/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189028180/small.jpg",
+          "caption": "Quappe – Kopf mit Kinnbartel",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) cedo12, some rights reserved (CC BY-NC) · iNaturalist Foto 189028180",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf mit Kinnbartel"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145869053/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/145869053/small.jpeg",
+          "caption": "Quappe – Marmorierung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) polarina, some rights reserved (CC BY-NC) · iNaturalist Foto 145869053",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Marmorierung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3019,14 +3725,50 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327371129/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327371129/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313013/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/313013/small.jpg",
         "caption": "Bachschmerle – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) F. Bemmerlein-Lux, some rights reserved (CC BY) · iNaturalist Beob. 187224655",
+        "attribution": "(c) User:Snek01, some rights reserved (CC BY) · iNaturalist Foto 313013",
+        "focus": [
+          65,
+          58
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379834488/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/379834488/small.jpeg",
+          "caption": "Bachschmerle – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Vojtěch Vyskočil, some rights reserved (CC BY-NC), uploaded by Vojtěch Vyskočil · iNaturalist Foto 379834488",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238072903/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/238072903/small.jpg",
+          "caption": "Bachschmerle – am Grund",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ilya Burylov, some rights reserved (CC BY-NC), uploaded by Ilya Burylov · iNaturalist Foto 238072903",
+          "sourceApi": "inaturalist",
+          "detailLabel": "am Grund"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3703176/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3703176/small.JPG",
+          "caption": "Bachschmerle – Kopf mit Barteln",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult · iNaturalist Foto 3703176",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf mit Barteln"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3144,14 +3886,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409803770/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409803770/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313027/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/313027/small.jpg",
         "caption": "Steinbeißer – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 230781883",
+        "attribution": "(c) Wiki-Harfus, some rights reserved (CC BY-SA) · iNaturalist Foto 313027",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95362589/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/95362589/small.jpeg",
+          "caption": "Steinbeißer – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) parcooglionord, some rights reserved (CC BY-NC), uploaded by parcooglionord · iNaturalist Foto 95362589",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88892674/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88892674/small.jpg",
+          "caption": "Steinbeißer – Kopf und Vorderkörper",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) durnox, some rights reserved (CC BY-NC) · iNaturalist Foto 88892674",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf und Vorderkörper"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3266,13 +4030,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gobio_gobio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99043377/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99043377/small.jpg",
         "caption": "Gründling – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 2.5",
-        "attribution": "Michal Maňas · Wikimedia Commons File:Gobio gobio.jpg",
-        "sourceApi": "wikimedia"
-      }
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Museo de la Ciencia de Valladolid, some rights reserved (CC BY-SA) · iNaturalist Foto 99043377",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67569997/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67569997/small.jpg",
+          "caption": "Gründling – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Riccardo Novaga, some rights reserved (CC BY-NC), uploaded by Riccardo Novaga · iNaturalist Foto 67569997",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99043376/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99043376/small.jpg",
+          "caption": "Gründling – Fleckenzeichnung",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Foto 99043376",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Fleckenzeichnung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3390,14 +4177,30 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298014559/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298014559/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425095556/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/425095556/small.jpg",
         "caption": "Ukelei – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jenni Ly, some rights reserved (CC BY) · iNaturalist Beob. 171721388",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) United Nations Development Programme in Europe and CIS, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 425095556",
+        "focus": [
+          58,
+          50
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170589097/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170589097/small.jpg",
+          "caption": "Ukelei – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Анатолий Кузьмин, some rights reserved (CC BY-NC), uploaded by Анатолий Кузьмин · iNaturalist Foto 170589097",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3511,13 +4314,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Id%2C_Iduns_kokbok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87274207/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/87274207/small.jpg",
         "caption": "Hasel – Habitus",
         "sexOrStage": "habitus",
-        "license": "Public domain",
-        "attribution": "unbekannt · Wikimedia Commons File:Id, Iduns kokbok.jpg",
-        "sourceApi": "wikimedia"
-      }
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Ilja Fescenko, some rights reserved (CC BY-NC), uploaded by Ilja Fescenko · iNaturalist Foto 87274207",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118557164/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118557164/small.jpeg",
+          "caption": "Hasel – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Герасимов Сергей Владимирович, some rights reserved (CC BY-NC), uploaded by Герасимов Сергей Владимирович · iNaturalist Foto 118557164",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3630,14 +4446,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97236214/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97236214/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105333791/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105333791/small.jpg",
         "caption": "Nase – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 60796104",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Christa Rohrbach, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 105333791",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10315009/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10315009/small.jpg",
+          "caption": "Nase – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Aka, some rights reserved (CC BY-SA) · iNaturalist Foto 10315009",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105333790/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105333790/small.jpg",
+          "caption": "Nase – Kopf und Flossen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Christa Rohrbach, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 105333790",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf und Flossen"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3757,14 +4595,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389577291/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/389577291/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249436748/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249436748/small.jpg",
         "caption": "Aland – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 220070315",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds · iNaturalist Foto 249436748",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5379730/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5379730/small.jpeg",
+          "caption": "Aland – Großes Exemplar",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) viridiflavus, some rights reserved (CC BY-SA) · iNaturalist Foto 5379730",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Großes Exemplar"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209373957/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/209373957/small.jpg",
+          "caption": "Aland – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) kevinkclausen, some rights reserved (CC BY-NC), uploaded by kevinkclausen · iNaturalist Foto 209373957",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -3883,14 +4743,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689107942/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/689107942/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141511904/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/141511904/small.jpg",
         "caption": "Rapfen – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Emil Jantke, some rights reserved (CC BY) · iNaturalist Beob. 376868640",
+        "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult · iNaturalist Foto 141511904",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1909572/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1909572/small.jpeg",
+          "caption": "Rapfen – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Reaperman, some rights reserved (CC BY-SA) · iNaturalist Foto 1909572",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106544414/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106544414/small.jpg",
+          "caption": "Rapfen – Großes Exemplar",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) mnauky, some rights reserved (CC BY), uploaded by mnauky · iNaturalist Foto 106544414",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Großes Exemplar"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4006,14 +4888,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366086427/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366086427/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185101388/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185101388/small.jpg",
         "caption": "Karausche – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 206971537",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Alexei Poletaev, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 185101388",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73962463/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73962463/small.jpeg",
+          "caption": "Karausche – Goldbraune Färbung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) big_eels, some rights reserved (CC BY-NC) · iNaturalist Foto 73962463",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Goldbraune Färbung"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74304711/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74304711/small.jpeg",
+          "caption": "Karausche – Hochrückiges Exemplar",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Sokolov Yuriy Ivanovich, some rights reserved (CC BY-NC), uploaded by Sokolov Yuriy Ivanovich · iNaturalist Foto 74304711",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Hochrückiges Exemplar"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4137,32 +5041,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244775846/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244775846/small.jpg",
         "caption": "Dreistachliger Stichling – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 373232993",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Riccardo Novaga, some rights reserved (CC BY-NC), uploaded by Riccardo Novaga · iNaturalist Foto 244775846",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651354130/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/651354130/small.jpg",
-        "caption": "Dreistachliger Stichling ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) rowan_m, some rights reserved (CC BY) · iNaturalist Beob. 357140862",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682082017/small.jpg",
-        "caption": "Dreistachliger Stichling ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY) · iNaturalist Beob. 373232993",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457330067/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/457330067/small.jpg",
+          "caption": "Dreistachliger Stichling – Schlichtkleid",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) André Giraldi, some rights reserved (CC BY-NC), uploaded by André Giraldi · iNaturalist Foto 457330067",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schlichtkleid"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4288,14 +5186,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720018333/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720018333/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21964688/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21964688/small.jpg",
         "caption": "Neunstachliger Stichling – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Matt Berger, some rights reserved (CC BY) · iNaturalist Beob. 392860069",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Alex R, some rights reserved (CC BY-NC), uploaded by Alex R · iNaturalist Foto 21964688",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44060/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44060/small.jpg",
+          "caption": "Neunstachliger Stichling – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Cody Hough, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 44060",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4408,12 +5318,13 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Alosa_fallax.jpg/1280px-Alosa_fallax.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38263445/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38263445/small.jpg",
         "caption": "Maifisch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Hans Hillewaert · Wikimedia Commons File:Alosa fallax.jpg",
-        "sourceApi": "wikimedia"
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Gonzalo Mucientes Sandoval, some rights reserved (CC BY-NC), uploaded by Gonzalo Mucientes Sandoval · iNaturalist Foto 38263445",
+        "sourceApi": "inaturalist"
       }
     },
     "verification": {
@@ -4531,14 +5442,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214346016/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/214346016/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260343889/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260343889/small.jpg",
         "caption": "Stint – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY) · iNaturalist Beob. 126334555",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Irina Butorina, some rights reserved (CC BY-NC), uploaded by Irina Butorina · iNaturalist Foto 260343889",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317074581/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/317074581/small.jpg",
+          "caption": "Stint – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) pattedetrille, some rights reserved (CC BY-NC) · iNaturalist Beob. 181911825",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61947792/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61947792/small.jpeg",
+          "caption": "Stint – Seitenansicht (Fang)",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Grigory Evtukh, some rights reserved (CC BY-NC), uploaded by Grigory Evtukh · iNaturalist Foto 61947792",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht (Fang)"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4656,12 +5589,13 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Donaulax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2694888/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2694888/small.jpg",
         "caption": "Huchen – Habitus",
         "sexOrStage": "habitus",
-        "license": "Public domain",
-        "attribution": "Mladica · Wikimedia Commons File:Donaulax.jpg",
-        "sourceApi": "wikimedia"
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Liquid Art, some rights reserved (CC BY-SA) · iNaturalist Foto 2694888",
+        "sourceApi": "inaturalist"
       }
     },
     "verification": {
@@ -4788,14 +5722,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656436678/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656436678/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201570087/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201570087/small.jpg",
         "caption": "Zährte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Rafael Rosa, some rights reserved (CC BY-SA) · iNaturalist Beob. 359766543",
+        "license": "CC BY 4.0",
+        "attribution": "(c) Mikael Nyman, some rights reserved (CC BY) · iNaturalist Beob. 119251701",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252004280/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252004280/small.jpg",
+          "caption": "Zährte – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Sergey Ya, some rights reserved (CC BY-NC) · iNaturalist Beob. 146563336",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25084873/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25084873/small.jpg",
+          "caption": "Zährte – Kopf mit Nase",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Miroslav Fiala, some rights reserved (CC BY-NC) · iNaturalist Foto 25084873",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf mit Nase"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -4913,14 +5869,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587303701/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587303701/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76001333/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76001333/small.jpg",
         "caption": "Atlantischer Hering – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) David Balaban, some rights reserved (CC BY) · iNaturalist Beob. 324478757",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) julievanroestel, some rights reserved (CC BY-NC) · iNaturalist Foto 76001333",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85509891/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85509891/small.jpg",
+          "caption": "Atlantischer Hering – Schwarm",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Joachim S. Müller, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 85509891",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schwarm"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5038,14 +6006,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3312268/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3312268/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85579321/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85579321/small.jpg",
         "caption": "Kabeljau – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 2895889",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Joachim S. Müller, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 85579321",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85579323/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85579323/small.jpg",
+          "caption": "Kabeljau – Gruppe im Freiwasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) GRID-Arendal, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 85579323",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gruppe im Freiwasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10161618/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10161618/small.jpg",
+          "caption": "Kabeljau – Kopf mit Bartel",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Viktor V. Grøtan, some rights reserved (CC BY), uploaded by Viktor V. Grøtan · iNaturalist Foto 10161618",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf mit Bartel"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5179,14 +6169,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657965446/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657965446/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46648559/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46648559/small.jpg",
         "caption": "Scholle – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 360579051",
+        "attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult · iNaturalist Foto 46648559",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10219090/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10219090/small.jpeg",
+          "caption": "Scholle – Seitlich am Grund",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Viktor V. Grøtan, some rights reserved (CC BY), uploaded by Viktor V. Grøtan · iNaturalist Foto 10219090",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitlich am Grund"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91821571/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91821571/small.jpg",
+          "caption": "Scholle – Kopf und Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Rita Jansen, some rights reserved (CC BY-NC-SA), uploaded by Rita Jansen · iNaturalist Foto 91821571",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf und Oberseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5305,14 +6317,60 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227962409/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/227962409/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167546425/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/167546425/small.jpeg",
         "caption": "Flunder – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Julien Renoult, some rights reserved (CC BY) · iNaturalist Beob. 133803869",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Eric van den Berghe, some rights reserved (CC BY-NC), uploaded by Eric van den Berghe · iNaturalist Foto 167546425",
+        "focus": [
+          60,
+          55
+        ],
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29235852/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29235852/small.jpg",
+          "caption": "Flunder – Getarnt im Sand",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Gonzalo Mucientes Sandoval, some rights reserved (CC BY-NC), uploaded by Gonzalo Mucientes Sandoval · iNaturalist Foto 29235852",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Getarnt im Sand"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154110616/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/154110616/small.jpg",
+          "caption": "Flunder – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Perba, some rights reserved (CC BY-NC), uploaded by Perba · iNaturalist Foto 154110616",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64021268/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64021268/small.jpg",
+          "caption": "Flunder – Blindseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Michael Verdirame, some rights reserved (CC BY-NC), uploaded by Michael Verdirame · iNaturalist Foto 64021268",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Blindseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234882009/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234882009/small.jpeg",
+          "caption": "Flunder – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Pierre Corbrion, some rights reserved (CC BY-NC-SA), uploaded by Pierre Corbrion · iNaturalist Foto 234882009",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5418,14 +6476,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9765109/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9765109/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434679404/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434679404/small.jpeg",
         "caption": "Makrele – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Julien Renoult, some rights reserved (CC BY) · iNaturalist Beob. 7496873",
+        "attribution": "(c) Ludovic Trochadero, some rights reserved (CC BY) · iNaturalist Beob. 243665861",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108999811/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108999811/small.jpeg",
+          "caption": "Makrele – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) ovillegas, some rights reserved (CC BY-NC) · iNaturalist Beob. 67461684",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101591786/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101591786/small.jpeg",
+          "caption": "Makrele – Rückenzeichnung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) nhm, some rights reserved (CC BY-NC) · iNaturalist Foto 101591786",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Rückenzeichnung"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5541,14 +6621,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243729299/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243729299/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394671370/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/394671370/small.jpg",
         "caption": "Dornhai – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY) · iNaturalist Beob. 142185092",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Malcolm Francis, some rights reserved (CC BY-NC), uploaded by Malcolm Francis · iNaturalist Foto 394671370",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86554426/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/86554426/small.jpg",
+          "caption": "Dornhai – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) \nEcomare/Salko de Wolf, some rights reserved (CC BY-SA) · iNaturalist Foto 86554426",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7876104/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7876104/small.jpeg",
+          "caption": "Dornhai – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Guido Schmitz, some rights reserved (CC BY-NC), uploaded by Guido Schmitz · iNaturalist Foto 7876104",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5670,32 +6772,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10254851/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10254851/small.jpg",
         "caption": "Nagelrochen – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Ella McCausland, some rights reserved (CC BY) · iNaturalist Beob. 191701741",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) tamsynmann, some rights reserved (CC BY-NC), uploaded by tamsynmann · iNaturalist Foto 10254851",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44221897/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44221897/small.jpg",
-        "caption": "Nagelrochen ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) rmjb, some rights reserved (CC BY) · iNaturalist Beob. 28371268",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/336364310/small.jpg",
-        "caption": "Nagelrochen ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Ella McCausland, some rights reserved (CC BY) · iNaturalist Beob. 191701741",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417041184/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417041184/small.jpeg",
+          "caption": "Nagelrochen – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) seasynergy, some rights reserved (CC BY-NC) · iNaturalist Beob. 234576506",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173510037/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173510037/small.jpg",
+          "caption": "Nagelrochen – Schwimmend",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Aleksandr_Levon, some rights reserved (CC BY-NC), uploaded by Aleksandr_Levon · iNaturalist Foto 173510037",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Schwimmend"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222762031/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/222762031/small.jpeg",
+          "caption": "Nagelrochen – Eikapsel",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) goigoi, some rights reserved (CC BY-NC) · iNaturalist Beob. 130945061",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Eikapsel"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5819,23 +6935,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2683612/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2683612/small.jpg",
         "caption": "Große Seenadel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) dschigel, some rights reserved (CC BY) · iNaturalist Beob. 11373936",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) whodden, some rights reserved (CC BY-NC), uploaded by whodden · iNaturalist Foto 2683612",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16208351/small.jpg",
-        "caption": "Große Seenadel ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) dschigel, some rights reserved (CC BY) · iNaturalist Beob. 11373936",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123195209/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123195209/small.jpg",
+          "caption": "Große Seenadel – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Emil B, some rights reserved (CC BY-NC), uploaded by Emil B · iNaturalist Foto 123195209",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117454218/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117454218/small.jpg",
+          "caption": "Große Seenadel – Habitus",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daisy Salmon, some rights reserved (CC BY-NC), uploaded by Daisy Salmon · iNaturalist Foto 117454218",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Habitus"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -5949,14 +7078,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274908753/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/274908753/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696742849/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/696742849/small.jpg",
         "caption": "Aalmutter – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 159119920",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Frédéric ANDRE, some rights reserved (CC BY-NC), uploaded by Frédéric ANDRE · iNaturalist Foto 696742849",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492585208/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/492585208/small.jpg",
+          "caption": "Aalmutter – Kopf und Vorderkörper",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bianca Bahlert, some rights reserved (CC BY-NC) · iNaturalist Beob. 273950384",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf und Vorderkörper"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483615947/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483615947/small.jpeg",
+          "caption": "Aalmutter – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) lutzr, some rights reserved (CC BY-NC) · iNaturalist Beob. 269009634",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6072,14 +7223,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488175570/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/488175570/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97745599/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97745599/small.jpeg",
         "caption": "Kleiner Sandaal – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Adrien &amp; Lise, some rights reserved (CC BY) · iNaturalist Beob. 271392274",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Rita Jansen, some rights reserved (CC BY-NC-SA), uploaded by Rita Jansen · iNaturalist Foto 97745599",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170355985/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170355985/small.jpeg",
+          "caption": "Kleiner Sandaal – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) pavelfutoran, some rights reserved (CC BY-NC) · iNaturalist Foto 170355985",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206786815/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/206786815/small.jpg",
+          "caption": "Kleiner Sandaal – Seitenansicht (Fang)",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Jamie O'Neill, some rights reserved (CC BY), uploaded by Jamie O'Neill · iNaturalist Foto 206786815",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht (Fang)"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6195,14 +7368,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253274195/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253274195/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535196/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535196/small.jpg",
         "caption": "Wittling – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) rmjb, some rights reserved (CC BY) · iNaturalist Beob. 147213806",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Biopix, some rights reserved (CC BY-NC) · iNaturalist Foto 1535196",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41312123/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41312123/small.jpeg",
+          "caption": "Wittling – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Špela Puhov, some rights reserved (CC BY-NC), uploaded by Špela Puhov · iNaturalist Foto 41312123",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6319,14 +7504,26 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/578778473/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/578778473/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482094115/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482094115/small.jpeg",
         "caption": "Sprotte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) le0p0ld_d, some rights reserved (CC BY) · iNaturalist Beob. 320137177",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Unorthodox Sketch, some rights reserved (CC BY-NC) · iNaturalist Beob. 268216994",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752967742/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/752967742/small.jpg",
+          "caption": "Sprotte – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) jelle_wissink, some rights reserved (CC BY-NC) · iNaturalist Beob. 409511083",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -6449,23 +7646,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596816/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165596816/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054601/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054601/small.jpg",
         "caption": "Seeskorpion – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 99353761",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Guido Schmitz, some rights reserved (CC BY-NC), uploaded by Guido Schmitz · iNaturalist Foto 2054601",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211614718/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/211614718/small.jpg",
-        "caption": "Seeskorpion ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Cassidy Best, some rights reserved (CC BY) · iNaturalist Beob. 124824452",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13800876/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13800876/small.jpg",
+          "caption": "Seeskorpion – im Tang",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Dan Bender, some rights reserved (CC BY-NC), uploaded by Dan Bender · iNaturalist Foto 13800876",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Tang"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20226/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20226/small.jpg",
+          "caption": "Seeskorpion – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Bernd Kirschner, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 20226",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",

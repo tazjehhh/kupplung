@@ -132,12 +132,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37885628/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37885628/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159805189/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159805189/small.jpg",
         "caption": "Feuersalamander – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 24500408",
+        "attribution": "(c) Frank Vassen, some rights reserved (CC BY) · iNaturalist Foto 159805189",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -158,6 +158,46 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Taalke Janssen, some rights reserved (CC BY) · iNaturalist Beob. 330085013",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159805192/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159805192/small.jpg",
+          "caption": "Feuersalamander – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) J. Gállego, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 159805192",
+          "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159805191/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159805191/small.jpg",
+          "caption": "Feuersalamander – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Alexandre Roux, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 159805191",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100887474/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100887474/small.jpeg",
+          "caption": "Feuersalamander – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Nadja (NaWo), some rights reserved (CC BY-NC), uploaded by Nadja (NaWo) · iNaturalist Foto 100887474",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106375317/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106375317/small.jpg",
+          "caption": "Feuersalamander – gestreifte Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) jacquesjean, some rights reserved (CC BY-NC), uploaded by jacquesjean · iNaturalist Foto 106375317",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gestreifte Form"
         }
       ]
     },
@@ -277,14 +317,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398047399/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/398047399/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347912921/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347912921/small.jpg",
         "caption": "Alpensalamander – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 224572390",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Lennart Schmid, some rights reserved (CC BY-NC), uploaded by Lennart Schmid · iNaturalist Foto 347912921",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1610336/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1610336/small.jpg",
+          "caption": "Alpensalamander – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Aah-Yeah, some rights reserved (CC BY) · iNaturalist Foto 1610336",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32576369/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32576369/small.jpeg",
+          "caption": "Alpensalamander – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Joost ., some rights reserved (CC BY-NC), uploaded by Joost . · iNaturalist Foto 32576369",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1610339/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1610339/small.jpg",
+          "caption": "Alpensalamander – auf Fels",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Aah-Yeah, some rights reserved (CC BY) · iNaturalist Foto 1610339",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Fels"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -448,13 +520,62 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mesotriton_aplestris_side_view_chrischan.jpeg/1280px-Mesotriton_aplestris_side_view_chrischan.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64307604/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64307604/small.jpeg",
         "caption": "Bergmolch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 3.0",
-        "attribution": "unbekannt · Wikimedia Commons File:Mesotriton aplestris side view chrischan.jpeg",
-        "sourceApi": "wikimedia"
-      }
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) BemmelPhotography Herpetofauna, some rights reserved (CC BY-NC), uploaded by BemmelPhotography Herpetofauna · iNaturalist Foto 64307604",
+        "focus": [
+          35,
+          45
+        ],
+        "sourceApi": "inaturalist"
+      },
+      "maleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64307604/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64307604/small.jpeg",
+        "caption": "Bergmolch ♂",
+        "sexOrStage": "male",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) BemmelPhotography Herpetofauna, some rights reserved (CC BY-NC), uploaded by BemmelPhotography Herpetofauna · iNaturalist Foto 64307604",
+        "focus": [
+          35,
+          45
+        ],
+        "sourceApi": "inaturalist"
+      },
+      "femaleImage": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243188357/large.png",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243188357/small.png",
+        "caption": "Bergmolch ♀",
+        "sexOrStage": "female",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Oliver Angus, some rights reserved (CC BY-NC), uploaded by Oliver Angus · iNaturalist Foto 243188357",
+        "sourceApi": "inaturalist"
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486675297/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/486675297/small.jpg",
+          "caption": "Bergmolch – Männchen an Land",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) David Kaliss, some rights reserved (CC BY-NC), uploaded by David Kaliss · iNaturalist Foto 486675297",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Männchen an Land"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410943822/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/410943822/small.jpg",
+          "caption": "Bergmolch – Landtracht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC) · iNaturalist Beob. 231380110",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Landtracht"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -628,37 +749,10 @@
         "caption": "Teichmolch – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37979629",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60293320/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60293320/small.jpg",
-        "caption": "Teichmolch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 37979629",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130367034/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130367034/small.jpeg",
-        "caption": "Teichmolch ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 79585611",
+        "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning · iNaturalist Foto 60293320",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
-        {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135028395/large.jpg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/135028395/small.jpg",
-          "caption": "Teichmolch – Larve",
-          "sexOrStage": "larva",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 82294424",
-          "sourceApi": "inaturalist"
-        },
         {
           "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153294665/large.jpeg",
           "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/153294665/small.jpeg",
@@ -667,6 +761,37 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY) · iNaturalist Beob. 92580316",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538188573/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/538188573/small.jpg",
+          "caption": "Teichmolch – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) michal_michlewicz, some rights reserved (CC BY-NC), uploaded by michal_michlewicz · iNaturalist Foto 538188573",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125432817/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/125432817/small.jpg",
+          "caption": "Teichmolch – Männchen in Wassertracht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Vit Lukas, some rights reserved (CC BY-NC), uploaded by Vit Lukas · iNaturalist Foto 125432817",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Männchen in Wassertracht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667939791/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/667939791/small.jpg",
+          "caption": "Teichmolch – Landtracht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Hakura, some rights reserved (CC BY-NC), uploaded by Hakura · iNaturalist Foto 667939791",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Landtracht"
         }
       ]
     },
@@ -826,30 +951,16 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1822017/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1822017/small.jpg",
         "caption": "Fadenmolch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY) · iNaturalist Beob. 217958155",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385634157/small.jpg",
-        "caption": "Fadenmolch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY) · iNaturalist Beob. 217958155",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628519487/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628519487/small.jpg",
-        "caption": "Fadenmolch ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Michel Frisch, some rights reserved (CC BY) · iNaturalist Beob. 344907089",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools · iNaturalist Foto 1822017",
+        "focus": [
+          40,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -870,6 +981,28 @@
           "license": "CC BY-SA 4.0",
           "attribution": "(c) jvilla, some rights reserved (CC BY-SA) · iNaturalist Beob. 84675501",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619098016/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/619098016/small.jpg",
+          "caption": "Fadenmolch – Landtracht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 619098016",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Landtracht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267599651/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/267599651/small.jpg",
+          "caption": "Fadenmolch – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Tse Chung Yi, some rights reserved (CC BY-NC), uploaded by Tse Chung Yi · iNaturalist Foto 267599651",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
         }
       ]
     },
@@ -1037,30 +1170,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42352/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42352/small.jpg",
         "caption": "Nördlicher Kammmolch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 116677622",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/196977435/small.jpeg",
-        "caption": "Nördlicher Kammmolch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 116677622",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205298289/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205298289/small.jpeg",
-        "caption": "Nördlicher Kammmolch ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 121330070",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Todd Pierson, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 42352",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1081,6 +1196,37 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Adam Śliż, some rights reserved (CC BY) · iNaturalist Beob. 305825029",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/521267820/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/521267820/small.jpg",
+          "caption": "Nördlicher Kammmolch – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Ina Siebert, some rights reserved (CC BY-NC), uploaded by Ina Siebert · iNaturalist Foto 521267820",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424269353/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/424269353/small.jpg",
+          "caption": "Nördlicher Kammmolch – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY), uploaded by Dr. Sven Gippner · iNaturalist Foto 424269353",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636006809/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/636006809/small.jpg",
+          "caption": "Nördlicher Kammmolch – Männchen im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Alec Karcz, some rights reserved (CC BY-NC) · iNaturalist Beob. 348700097",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Männchen im Wasser"
         }
       ]
     },
@@ -1236,49 +1382,70 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404322975/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404322975/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5260017/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5260017/small.jpg",
         "caption": "Alpen-Kammmolch – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 227881666",
+        "attribution": "(c) Benny Trapp, some rights reserved (CC BY) · iNaturalist Foto 5260017",
+        "focus": [
+          58,
+          65
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847698/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847698/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5260017/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5260017/small.jpg",
         "caption": "Alpen-Kammmolch ♂",
         "sexOrStage": "male",
         "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 285861117",
+        "attribution": "(c) Benny Trapp, some rights reserved (CC BY) · iNaturalist Foto 5260017",
+        "focus": [
+          58,
+          65
+        ],
         "sourceApi": "inaturalist"
       },
       "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847644/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513847644/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285159025/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/285159025/small.jpg",
         "caption": "Alpen-Kammmolch ♀",
         "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 285861119",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) RICCARDO MATTEA, some rights reserved (CC BY-NC), uploaded by RICCARDO MATTEA · iNaturalist Foto 285159025",
         "sourceApi": "inaturalist"
       },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404020922/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404020922/small.jpeg",
-          "caption": "Alpen-Kammmolch – Larve",
-          "sexOrStage": "larva",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Daniele Marini, some rights reserved (CC BY) · iNaturalist Beob. 227723533",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6934776/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6934776/small.jpeg",
+          "caption": "Alpen-Kammmolch – Männchen in Wassertracht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daniele Seglie, some rights reserved (CC BY-NC), uploaded by Daniele Seglie · iNaturalist Foto 6934776",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Männchen in Wassertracht"
         },
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24819330/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24819330/small.jpeg",
-          "caption": "Alpen-Kammmolch – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) silk128, some rights reserved (CC BY) · iNaturalist Beob. 16489615",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395704092/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/395704092/small.jpg",
+          "caption": "Alpen-Kammmolch – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Sebastian Voitel, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 395704092",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1926336/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1926336/small.JPG",
+          "caption": "Alpen-Kammmolch – Larve",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daniele Seglie, some rights reserved (CC BY-NC), uploaded by Daniele Seglie · iNaturalist Foto 1926336",
           "sourceApi": "inaturalist"
         }
       ]
@@ -1437,32 +1604,48 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125095479/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/125095479/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14818527/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14818527/small.jpg",
         "caption": "Gelbbauchunke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Christoph Moning, some rights reserved (CC BY) · iNaturalist Beob. 76477221",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Cristina Florentina Alistar, some rights reserved (CC BY-NC) · iNaturalist Beob. 10623645",
+        "focus": [
+          38,
+          60
+        ],
         "sourceApi": "inaturalist"
       },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152671219/large.jpg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152671219/small.jpg",
-          "caption": "Gelbbauchunke – Larve",
-          "sexOrStage": "larva",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY) · iNaturalist Beob. 92226077",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241091396/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/241091396/small.jpg",
+          "caption": "Gelbbauchunke – Kahnstellung",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Guillaume Labeyrie, some rights reserved (CC BY-NC), uploaded by Guillaume Labeyrie · iNaturalist Foto 241091396",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kahnstellung"
         },
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361947138/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/361947138/small.jpeg",
-          "caption": "Gelbbauchunke – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Francesco Santoro, some rights reserved (CC BY) · iNaturalist Beob. 204752324",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43905242/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43905242/small.jpg",
+          "caption": "Gelbbauchunke – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 43905242",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/401577730/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/401577730/small.jpg",
+          "caption": "Gelbbauchunke – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 401577730",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
         }
       ]
     },
@@ -1624,21 +1807,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129811356/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/129811356/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194948225/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194948225/small.jpeg",
         "caption": "Rotbauchunke – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Marco Sommer, some rights reserved (CC BY) · iNaturalist Beob. 79264702",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388327580/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388327580/small.jpg",
-        "caption": "Rotbauchunke ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Марина Тарасова, some rights reserved (CC BY) · iNaturalist Beob. 219398483",
+        "license": "CC0 1.0",
+        "attribution": "no rights reserved, uploaded by Liubov Ilminska · iNaturalist Foto 194948225",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1650,6 +1824,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 304069784",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449932025/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449932025/small.jpg",
+          "caption": "Rotbauchunke – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 449932025",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641328191/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/641328191/small.jpg",
+          "caption": "Rotbauchunke – Unterseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 641328191",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Unterseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389727688/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/389727688/small.jpg",
+          "caption": "Rotbauchunke – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Неруш Владимир, some rights reserved (CC BY-NC), uploaded by Неруш Владимир · iNaturalist Foto 389727688",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
         }
       ]
     },
@@ -1827,21 +2033,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22746765/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/22746765/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330959493/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330959493/small.jpg",
         "caption": "Geburtshelferkröte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 15206075",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22746765/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/22746765/small.jpg",
-        "caption": "Geburtshelferkröte ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 15206075",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Nicolas HELITAS, some rights reserved (CC BY-NC), uploaded by Nicolas HELITAS · iNaturalist Foto 330959493",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1862,6 +2059,37 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Santiago Martín-Bravo, some rights reserved (CC BY) · iNaturalist Beob. 380487425",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50709368/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50709368/small.jpeg",
+          "caption": "Geburtshelferkröte – Kaulquappe",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daniele Seglie, some rights reserved (CC BY-NC), uploaded by Daniele Seglie · iNaturalist Foto 50709368",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560977313/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/560977313/small.jpg",
+          "caption": "Geburtshelferkröte – ohne Laichschnur",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 310806878",
+          "sourceApi": "inaturalist",
+          "detailLabel": "ohne Laichschnur"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446140408/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446140408/small.jpg",
+          "caption": "Geburtshelferkröte – Männchen mit Laichschnur",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Diego González Dopico, some rights reserved (CC BY), uploaded by Diego González Dopico · iNaturalist Foto 446140408",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Männchen mit Laichschnur"
         }
       ]
     },
@@ -2026,21 +2254,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476971510/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476971510/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454911173/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454911173/small.jpg",
         "caption": "Knoblauchkröte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Isabella Paleari, some rights reserved (CC BY) · iNaturalist Beob. 265533870",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476971510/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476971510/small.jpeg",
-        "caption": "Knoblauchkröte ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Isabella Paleari, some rights reserved (CC BY) · iNaturalist Beob. 265533870",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 454911173",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2061,6 +2280,27 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 125848552",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504673486/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/504673486/small.jpg",
+          "caption": "Knoblauchkröte – Kaulquappe",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daniele Seglie, some rights reserved (CC BY-NC), uploaded by Daniele Seglie · iNaturalist Foto 504673486",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34019693/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34019693/small.jpg",
+          "caption": "Knoblauchkröte – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 34019693",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
         }
       ]
     },
@@ -2228,30 +2468,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181474130/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181474130/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773057083/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773057083/small.jpg",
         "caption": "Erdkröte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 107852645",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623919547/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/623919547/small.jpg",
-        "caption": "Erdkröte ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Bianca, some rights reserved (CC BY) · iNaturalist Beob. 342596645",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76407238/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76407238/small.jpg",
-        "caption": "Erdkröte ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) sergej71, some rights reserved (CC BY) · iNaturalist Beob. 48164368",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) MadeleineCW, some rights reserved (CC BY-NC) · iNaturalist Beob. 419475844",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2265,13 +2487,54 @@
           "sourceApi": "inaturalist"
         },
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309997536/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/309997536/small.jpeg",
-          "caption": "Erdkröte – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 178176402",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73427742/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73427742/small.jpeg",
+          "caption": "Erdkröte – Kaulquappen",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Katherine Wright, some rights reserved (CC BY-NC), uploaded by Katherine Wright · iNaturalist Foto 73427742",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667664561/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/667664561/small.jpg",
+          "caption": "Erdkröte – Jungtier",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) holy66, some rights reserved (CC BY-NC), uploaded by holy66 · iNaturalist Foto 667664561",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774560854/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774560854/small.jpg",
+          "caption": "Erdkröte – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Carolyn Kyte, some rights reserved (CC BY-NC) · iNaturalist Beob. 420208910",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3291595/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3291595/small.JPG",
+          "caption": "Erdkröte – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 3291595",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483900891/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483900891/small.jpg",
+          "caption": "Erdkröte – Paar im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Adriano Losso, some rights reserved (CC BY-NC), uploaded by Adriano Losso · iNaturalist Foto 483900891",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paar im Wasser"
         }
       ]
     },
@@ -2447,30 +2710,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12884244/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12884244/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380303258/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/380303258/small.jpg",
         "caption": "Kreuzkröte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Julien Renoult, some rights reserved (CC BY) · iNaturalist Beob. 9468854",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433118922/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433118922/small.jpeg",
-        "caption": "Kreuzkröte ♂",
-        "sexOrStage": "male",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 242930394",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163428259/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163428259/small.jpeg",
-        "caption": "Kreuzkröte ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Jordi Casanovas, some rights reserved (CC BY) · iNaturalist Beob. 98186789",
+        "license": "CC BY-SA 4.0",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin · iNaturalist Foto 380303258",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2491,6 +2736,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) ahabo, some rights reserved (CC BY) · iNaturalist Beob. 166202451",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148155071/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/148155071/small.jpg",
+          "caption": "Kreuzkröte – Oberseite mit Rückenstreifen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) nessiesnaturenotebook, some rights reserved (CC BY-NC) · iNaturalist Beob. 88552668",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite mit Rückenstreifen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55163594/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55163594/small.jpg",
+          "caption": "Kreuzkröte – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Tânia Araújo, some rights reserved (CC BY-NC), uploaded by Tânia Araújo · iNaturalist Foto 55163594",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238069473/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/238069473/small.jpg",
+          "caption": "Kreuzkröte – eingegraben",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bernat Espigulé, some rights reserved (CC BY-NC), uploaded by Bernat Espigulé · iNaturalist Foto 238069473",
+          "sourceApi": "inaturalist",
+          "detailLabel": "eingegraben"
         }
       ]
     },
@@ -2658,50 +2935,44 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170592769/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170592769/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454911004/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454911004/small.jpg",
         "caption": "Wechselkröte – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY) · iNaturalist Beob. 102090452",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 454911004",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666368425/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/666368425/small.jpg",
-        "caption": "Wechselkröte ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 365000448",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666368092/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/666368092/small.jpg",
-        "caption": "Wechselkröte ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 365000429",
-        "sourceApi": "inaturalist"
-      },
-      "juvenileOrLarvaImages": [
+      "detailImages": [
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205718850/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205718850/small.jpeg",
-          "caption": "Wechselkröte – Larve",
-          "sexOrStage": "larva",
-          "license": "CC BY 4.0",
-          "attribution": "(c) ahabo, some rights reserved (CC BY) · iNaturalist Beob. 121560483",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248135126/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248135126/small.jpg",
+          "caption": "Wechselkröte – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Roberto Ghiglia, some rights reserved (CC BY-NC), uploaded by Roberto Ghiglia · iNaturalist Foto 248135126",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
         },
         {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89020251/large.jpg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89020251/small.jpg",
-          "caption": "Wechselkröte – Jugendstadium",
-          "sexOrStage": "juvenile",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Ane Hos, some rights reserved (CC BY) · iNaturalist Beob. 55886639",
-          "sourceApi": "inaturalist"
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393829079/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393829079/small.jpg",
+          "caption": "Wechselkröte – im Lebensraum",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein · iNaturalist Foto 393829079",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Lebensraum"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446818980/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446818980/small.jpg",
+          "caption": "Wechselkröte – Kopf",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) David Kaliss, some rights reserved (CC BY-NC), uploaded by David Kaliss · iNaturalist Foto 446818980",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Kopf"
         }
       ]
     },
@@ -2864,30 +3135,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25162500/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25162500/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393831666/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393831666/small.jpg",
         "caption": "Laubfrosch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 16683062",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22738367/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/22738367/small.jpg",
-        "caption": "Laubfrosch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 15201076",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498069278/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498069278/small.jpeg",
-        "caption": "Laubfrosch ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 277387413",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 393831666",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2908,6 +3161,37 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Robin Schmidt, some rights reserved (CC BY) · iNaturalist Beob. 220688505",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29757169/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29757169/small.jpg",
+          "caption": "Laubfrosch – Kaulquappe",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) knarfoh, some rights reserved (CC BY-NC), uploaded by knarfoh · iNaturalist Foto 29757169",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40678230/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40678230/small.jpeg",
+          "caption": "Laubfrosch – rufendes Männchen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 40678230",
+          "sourceApi": "inaturalist",
+          "detailLabel": "rufendes Männchen"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454911026/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454911026/small.jpg",
+          "caption": "Laubfrosch – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC) · iNaturalist Beob. 254019311",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
         }
       ]
     },
@@ -3079,42 +3363,15 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624328703/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/624328703/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54599133/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54599133/small.jpg",
         "caption": "Grasfrosch – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Bianca, some rights reserved (CC BY) · iNaturalist Beob. 342808323",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475812846/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475812846/small.jpeg",
-        "caption": "Grasfrosch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Marco Sommer, some rights reserved (CC BY) · iNaturalist Beob. 264945120",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479586249/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/479586249/small.jpeg",
-        "caption": "Grasfrosch ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Bianca, some rights reserved (CC BY) · iNaturalist Beob. 266904527",
+        "attribution": "(c) H. Krisp, some rights reserved (CC BY) · iNaturalist Foto 54599133",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
-        {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131359136/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131359136/small.jpeg",
-          "caption": "Grasfrosch – Larve",
-          "sexOrStage": "larva",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Lennart Hudel, some rights reserved (CC BY) · iNaturalist Beob. 80160520",
-          "sourceApi": "inaturalist"
-        },
         {
           "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206060814/large.jpeg",
           "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/206060814/small.jpeg",
@@ -3123,6 +3380,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) le0p0ld_d, some rights reserved (CC BY) · iNaturalist Beob. 121750000",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58247817/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58247817/small.jpeg",
+          "caption": "Grasfrosch – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Katrin Simon, some rights reserved (CC BY), uploaded by Katrin Simon · iNaturalist Foto 58247817",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171173/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171173/small.jpg",
+          "caption": "Grasfrosch – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) Jörg Hempel, some rights reserved (CC BY-SA) · iNaturalist Foto 171173",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359250602/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359250602/small.jpg",
+          "caption": "Grasfrosch – Paar",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY), uploaded by Dr. Sven Gippner · iNaturalist Foto 359250602",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paar"
         }
       ]
     },
@@ -3288,30 +3577,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261756793/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/261756793/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487622645/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/487622645/small.jpg",
         "caption": "Moorfrosch – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 151684775",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261756793/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/261756793/small.jpg",
-        "caption": "Moorfrosch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY) · iNaturalist Beob. 151684775",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487299036/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/487299036/small.jpeg",
-        "caption": "Moorfrosch ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Ксения Волянская, some rights reserved (CC BY) · iNaturalist Beob. 270931690",
+        "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY), uploaded by Dr. Sven Gippner · iNaturalist Foto 487622645",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -3323,6 +3594,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) katifungi, some rights reserved (CC BY) · iNaturalist Beob. 233153565",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270310999/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270310999/small.jpg",
+          "caption": "Moorfrosch – Paar, Männchen blau",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) nicehelix, some rights reserved (CC BY-NC) · iNaturalist Foto 270310999",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Paar, Männchen blau"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405348046/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/405348046/small.jpeg",
+          "caption": "Moorfrosch – gestreifte Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Frank Fritzlar, some rights reserved (CC BY-NC), uploaded by Frank Fritzlar · iNaturalist Foto 405348046",
+          "sourceApi": "inaturalist",
+          "detailLabel": "gestreifte Form"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121837840/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121837840/small.jpeg",
+          "caption": "Moorfrosch – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Игорь Поспелов, some rights reserved (CC BY-NC), uploaded by Игорь Поспелов · iNaturalist Foto 121837840",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
         }
       ]
     },
@@ -3484,42 +3787,15 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46171111/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46171111/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5014000/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5014000/small.jpg",
         "caption": "Springfrosch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Crap Fou, some rights reserved (CC BY) · iNaturalist Beob. 29579366",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115642987/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/115642987/small.jpeg",
-        "caption": "Springfrosch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Andrea Mologni, some rights reserved (CC BY-SA) · iNaturalist Beob. 71066158",
-        "sourceApi": "inaturalist"
-      },
-      "femaleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627203410/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/627203410/small.jpg",
-        "caption": "Springfrosch ♀",
-        "sexOrStage": "female",
-        "license": "CC BY 4.0",
-        "attribution": "(c) carnifex, some rights reserved (CC BY) · iNaturalist Beob. 344244411",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC), uploaded by Martin Grimm · iNaturalist Foto 5014000",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
-        {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427728078/large.jpeg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/427728078/small.jpeg",
-          "caption": "Springfrosch – Larve",
-          "sexOrStage": "larva",
-          "license": "CC BY 4.0",
-          "attribution": "(c) Dié 90, some rights reserved (CC BY) · iNaturalist Beob. 240105887",
-          "sourceApi": "inaturalist"
-        },
         {
           "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373275182/large.jpeg",
           "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/373275182/small.jpeg",
@@ -3528,6 +3804,37 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Sylvain Montagner, some rights reserved (CC BY) · iNaturalist Beob. 211103051",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74088203/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74088203/small.jpeg",
+          "caption": "Springfrosch – Kaulquappe",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Mirko Tomasi, some rights reserved (CC BY-NC), uploaded by Mirko Tomasi · iNaturalist Foto 74088203",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42846/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42846/small.jpg",
+          "caption": "Springfrosch – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Laurent Lebois, some rights reserved (CC BY) · iNaturalist Foto 42846",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397671283/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/397671283/small.jpg",
+          "caption": "Springfrosch – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Alexandre Roux, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 397671283",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
         }
       ]
     },
@@ -3698,21 +4005,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421360641/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/421360641/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53523637/large.jpeg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53523637/small.jpeg",
         "caption": "Kleiner Wasserfrosch – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY) · iNaturalist Beob. 236814346",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384429662/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/384429662/small.jpeg",
-        "caption": "Kleiner Wasserfrosch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY) · iNaturalist Beob. 217314172",
+        "attribution": "(c) Dmitry Kulakov, some rights reserved (CC BY), uploaded by Dmitry Kulakov · iNaturalist Foto 53523637",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -3724,6 +4022,28 @@
           "license": "CC0 1.0",
           "attribution": "no rights reserved · iNaturalist Beob. 280498297",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53523328/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53523328/small.jpeg",
+          "caption": "Kleiner Wasserfrosch – Vorderansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Dmitry Kulakov, some rights reserved (CC BY), uploaded by Dmitry Kulakov · iNaturalist Foto 53523328",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Vorderansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175489222/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175489222/small.jpeg",
+          "caption": "Kleiner Wasserfrosch – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Ramunė Vakarė, some rights reserved (CC BY-NC-SA), uploaded by Ramunė Vakarė · iNaturalist Foto 175489222",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
         }
       ]
     },
@@ -3898,23 +4218,47 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152775121/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152775121/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1958664/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1958664/small.jpg",
         "caption": "Teichfrosch – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Carroll, some rights reserved (CC BY) · iNaturalist Beob. 92283399",
+        "attribution": "(c) Luciano 95, some rights reserved (CC BY) · iNaturalist Foto 1958664",
         "sourceApi": "inaturalist"
       },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152775121/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152775121/small.jpg",
-        "caption": "Teichfrosch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Carroll, some rights reserved (CC BY) · iNaturalist Beob. 92283399",
-        "sourceApi": "inaturalist"
-      }
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63831319/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63831319/small.jpeg",
+          "caption": "Teichfrosch – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Martin Grud Jensen, some rights reserved (CC BY-NC), uploaded by Martin Grud Jensen · iNaturalist Foto 63831319",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62173590/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62173590/small.jpg",
+          "caption": "Teichfrosch – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Frej Schmedes, some rights reserved (CC BY-NC), uploaded by Frej Schmedes · iNaturalist Foto 62173590",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        }
+      ],
+      "juvenileOrLarvaImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90966242/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/90966242/small.jpg",
+          "caption": "Teichfrosch – Kaulquappe",
+          "sexOrStage": "larva",
+          "license": "CC BY-SA 4.0",
+          "attribution": "(c) \nPiet Spaans, some rights reserved (CC BY-SA) · iNaturalist Foto 90966242",
+          "sourceApi": "inaturalist"
+        }
+      ]
     },
     "audio": {
       "songUrl": "",
@@ -4077,21 +4421,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442381404/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/442381404/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11067279/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11067279/small.jpg",
         "caption": "Seefrosch – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Hannes Dahm, some rights reserved (CC BY) · iNaturalist Beob. 247666561",
-        "sourceApi": "inaturalist"
-      },
-      "maleImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658476676/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/658476676/small.jpg",
-        "caption": "Seefrosch ♂",
-        "sexOrStage": "male",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Stanislav Murashkin, some rights reserved (CC BY) · iNaturalist Beob. 360839271",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Ioana Mita, some rights reserved (CC BY-NC), uploaded by Ioana Mita · iNaturalist Foto 11067279",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -4112,6 +4447,47 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Dmitry Ivanov, some rights reserved (CC BY) · iNaturalist Beob. 116538800",
           "sourceApi": "inaturalist"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4098234/large.JPG",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4098234/small.JPG",
+          "caption": "Seefrosch – Kaulquappe",
+          "sexOrStage": "larva",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Daniele Seglie, some rights reserved (CC BY-NC), uploaded by Daniele Seglie · iNaturalist Foto 4098234",
+          "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11208/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11208/small.jpg",
+          "caption": "Seefrosch – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Petra & Wilfried, some rights reserved (CC BY) · iNaturalist Foto 11208",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355831503/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/355831503/small.jpg",
+          "caption": "Seefrosch – im Wasser",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC-SA 4.0",
+          "attribution": "(c) Charos Pix, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 355831503",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Wasser"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36580588/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36580588/small.jpg",
+          "caption": "Seefrosch – rufendes Männchen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) velensky, some rights reserved (CC BY-NC) · iNaturalist Foto 36580588",
+          "sourceApi": "inaturalist",
+          "detailLabel": "rufendes Männchen"
         }
       ]
     },

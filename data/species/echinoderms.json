@@ -116,12 +116,12 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144311554/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/144311554/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486710101/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/486710101/small.jpg",
         "caption": "Gemeiner Seestern – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA) · iNaturalist Beob. 87527651",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "(c) Alexander Semenov, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 486710101",
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -133,6 +133,38 @@
           "license": "CC BY 4.0",
           "attribution": "(c) Blake Ross, some rights reserved (CC BY) · iNaturalist Beob. 372052043",
           "sourceApi": "inaturalist"
+        }
+      ],
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2041852/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2041852/small.jpg",
+          "caption": "Gemeiner Seestern – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Guido Schmitz, some rights reserved (CC BY-NC), uploaded by Guido Schmitz · iNaturalist Foto 2041852",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204078466/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204078466/small.jpg",
+          "caption": "Gemeiner Seestern – auf Fels",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Jamie O'Neill, some rights reserved (CC BY), uploaded by Jamie O'Neill · iNaturalist Foto 204078466",
+          "sourceApi": "inaturalist",
+          "detailLabel": "auf Fels"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6209914/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6209914/small.jpg",
+          "caption": "Gemeiner Seestern – beim Muschelfressen",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Stefan, some rights reserved (CC BY-NC), uploaded by Stefan · iNaturalist Foto 6209914",
+          "sourceApi": "inaturalist",
+          "detailLabel": "beim Muschelfressen"
         }
       ]
     },
@@ -242,14 +274,46 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394687856/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/394687856/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177826260/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177826260/small.jpg",
         "caption": "Kammseestern – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY-SA 4.0",
-        "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA) · iNaturalist Beob. 222791994",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris · iNaturalist Foto 177826260",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299580782/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/299580782/small.jpeg",
+          "caption": "Kammseestern – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Frédéric ANDRE, some rights reserved (CC BY-NC), uploaded by Frédéric ANDRE · iNaturalist Foto 299580782",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123195087/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123195087/small.jpg",
+          "caption": "Kammseestern – Randplatten und Stacheln",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Emil B, some rights reserved (CC BY-NC), uploaded by Emil B · iNaturalist Foto 123195087",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Randplatten und Stacheln"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364784615/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/364784615/small.jpeg",
+          "caption": "Kammseestern – orange Form",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Killian Marcel, some rights reserved (CC BY-NC) · iNaturalist Beob. 206255641",
+          "sourceApi": "inaturalist",
+          "detailLabel": "orange Form"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -357,14 +421,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595318064/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595318064/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27005177/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27005177/small.jpg",
         "caption": "Großer Schlangenstern – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
-        "attribution": "(c) Roland Gromes, some rights reserved (CC BY) · iNaturalist Beob. 328519752",
+        "attribution": "(c) Bernard Picton, some rights reserved (CC BY), uploaded by Bernard Picton · iNaturalist Foto 27005177",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254043664/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/254043664/small.jpeg",
+          "caption": "Großer Schlangenstern – Körperscheibe",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Gaël Covain, some rights reserved (CC BY-NC), uploaded by Gaël Covain · iNaturalist Foto 254043664",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Körperscheibe"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23289880/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23289880/small.jpg",
+          "caption": "Großer Schlangenstern – Oberseite",
+          "sexOrStage": "detail",
+          "license": "CC BY 4.0",
+          "attribution": "(c) Bernard Picton, some rights reserved (CC BY), uploaded by Bernard Picton · iNaturalist Foto 23289880",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Oberseite"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -500,14 +586,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535506814/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/535506814/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588848173/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588848173/small.jpg",
         "caption": "Strandseeigel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC0 1.0",
-        "attribution": "no rights reserved · iNaturalist Beob. 297362688",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) Nathan Jackson, some rights reserved (CC BY-NC) · iNaturalist Beob. 325250973",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14418395/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14418395/small.jpg",
+          "caption": "Strandseeigel – im Lebensraum",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Poul Erik Rasmussen, some rights reserved (CC BY-NC), uploaded by Poul Erik Rasmussen · iNaturalist Foto 14418395",
+          "sourceApi": "inaturalist",
+          "detailLabel": "im Lebensraum"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346049252/large.jpeg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346049252/small.jpeg",
+          "caption": "Strandseeigel – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Lisa_James, some rights reserved (CC BY-NC) · iNaturalist Beob. 196584814",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
@@ -617,14 +725,36 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364135307/large.jpg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/364135307/small.jpg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67236678/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67236678/small.jpg",
         "caption": "Herzigel – Habitus",
         "sexOrStage": "habitus",
-        "license": "CC BY 4.0",
-        "attribution": "(c) Julia Henning, some rights reserved (CC BY) · iNaturalist Beob. 205908793",
+        "license": "CC BY-NC 4.0",
+        "attribution": "(c) John Sear, some rights reserved (CC BY-NC), uploaded by John Sear · iNaturalist Foto 67236678",
         "sourceApi": "inaturalist"
-      }
+      },
+      "detailImages": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100140685/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100140685/small.jpg",
+          "caption": "Herzigel – Seitenansicht",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) Bernat Garrigós, some rights reserved (CC BY-NC), uploaded by Bernat Garrigós · iNaturalist Foto 100140685",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Seitenansicht"
+        },
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344965798/large.jpg",
+          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344965798/small.jpg",
+          "caption": "Herzigel – Gehäuse",
+          "sexOrStage": "detail",
+          "license": "CC BY-NC 4.0",
+          "attribution": "(c) G. L. Grammer, some rights reserved (CC BY-NC), uploaded by G. L. Grammer · iNaturalist Foto 344965798",
+          "sourceApi": "inaturalist",
+          "detailLabel": "Gehäuse"
+        }
+      ]
     },
     "verification": {
       "taxonomy": "gbif",
