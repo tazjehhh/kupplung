@@ -77,12 +77,12 @@ export function SpectrogramPlayer({ src: rawSrc, mnemonic, label }: { src: strin
         <canvas ref={canvas} className="h-40 w-full bg-primary" style={{ imageRendering: "auto" }} />
         {loop && <div className="absolute inset-y-0 border-x border-accent bg-accent/20" style={{ left: `${(loop[0] / dur) * 100}%`, width: `${((loop[1] - loop[0]) / dur) * 100}%` }} />}
         <div className="absolute inset-y-0 w-px bg-accent" style={{ left: `${(t / dur) * 100}%` }} />
-        {[0, 2, 4, 6, 8, 10].map((k) => <span key={k} className="mono absolute left-1 text-[9px] text-white/70" style={{ top: `${100 - (k / MAX_KHZ) * 100}%` }}>{k}k</span>)}
+        {[0, 2, 4, 6, 8, 10].map((k) => <span key={k} className="mono absolute left-1 text-[13px] text-white/70" style={{ top: `${100 - (k / MAX_KHZ) * 100}%` }}>{k}k</span>)}
       </div>
       <audio ref={audio} src={src} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} />
       <div className="mono mt-2 flex flex-wrap items-center gap-3 text-xs">
-        <button onClick={toggle} className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg border border-line px-3 py-1" aria-label={playing ? "Pause" : "Abspielen"}>{playing ? <Pause size={16} strokeWidth={1.5} aria-hidden /> : <Play size={16} strokeWidth={1.5} aria-hidden />}<span className="hidden md:inline">[A]</span></button>
-        {[0.5, 0.75, 1].map((r) => <button key={r} aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 rounded-lg min-w-11 border px-2 py-1 ${rate === r ? "border-accent text-accent" : "border-line"}`}>{r}×</button>)}
+        <button onClick={toggle} className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 border border-line px-3 py-1" aria-label={playing ? "Pause" : "Abspielen"}>{playing ? <Pause size={16} strokeWidth={1.5} aria-hidden /> : <Play size={16} strokeWidth={1.5} aria-hidden />}<span className="hidden md:inline">[A]</span></button>
+        {[0.5, 0.75, 1].map((r) => <button key={r} aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 min-w-11 border px-2 py-1 ${rate === r ? "border-accent text-accent" : "border-line"}`}>{r}×</button>)}
         <label className="flex min-h-11 items-center gap-1"><input type="checkbox" checked={keepPitch} onChange={(e) => setKeepPitch(e.target.checked)} />Tonhöhe halten</label>
         {loop && <button onClick={() => setLoop(null)} className="min-h-11 underline">Loop löschen</button>}
         <span className="text-soft">{t.toFixed(1)} / {duration.toFixed(1)} s · Strophe ziehen = Loop</span>

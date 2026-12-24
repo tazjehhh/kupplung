@@ -32,4 +32,11 @@ describe("getippte Antworten", () => {
   it("Unsinn bleibt falsch", () => {
     expect(matchTyped("xyz", by("Steinpilz"), ALL_SPECIES)).toMatchObject({ correct: false, species: undefined });
   });
+  it("nimmt eindeutige Kurznamen an, mehrdeutige nicht", () => {
+    const end = (e: string) => ALL_SPECIES.find((s) => s.names.german.endsWith(` ${e}`))!;
+    expect(matchTyped("Efeu", end("Efeu"), ALL_SPECIES).correct).toBe(true);
+    expect(matchTyped("T. merula", by("Amsel"), ALL_SPECIES).correct).toBe(true);
+    expect(matchTyped("Hahnenfuß", by("Scharfer Hahnenfuß"), ALL_SPECIES).correct).toBe(ALL_SPECIES.filter((s) => s.names.german.endsWith("Hahnenfuß")).length === 1);
+    expect(matchTyped("Meise", by("Kohlmeise"), ALL_SPECIES).correct).toBe(false);
+  });
 });

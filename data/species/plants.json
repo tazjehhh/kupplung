@@ -30,10 +30,10 @@
       ],
       "measurements": {
         "heightCm": [
-          20,
-          40
+          2000,
+          4000
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -227,10 +227,10 @@
       ],
       "measurements": {
         "heightCm": [
-          20,
-          40
+          2000,
+          4000
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -404,10 +404,10 @@
       ],
       "measurements": {
         "heightCm": [
-          10,
-          25
+          1000,
+          2500
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -538,10 +538,10 @@
       ],
       "measurements": {
         "heightCm": [
-          20,
-          40
+          2000,
+          4000
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -718,10 +718,10 @@
       ],
       "measurements": {
         "heightCm": [
-          20,
-          35
+          2000,
+          3500
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -884,10 +884,10 @@
       ],
       "measurements": {
         "heightCm": [
-          20,
-          30
+          2000,
+          3000
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -1028,10 +1028,10 @@
       ],
       "measurements": {
         "heightCm": [
-          15,
-          25
+          1500,
+          2500
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -1182,10 +1182,10 @@
       ],
       "measurements": {
         "heightCm": [
-          15,
-          25
+          1500,
+          2500
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -1338,10 +1338,10 @@
       ],
       "measurements": {
         "heightCm": [
-          15,
-          40
+          1500,
+          4000
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -1475,10 +1475,10 @@
       ],
       "measurements": {
         "heightCm": [
-          30,
-          50
+          3000,
+          5000
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -1631,10 +1631,10 @@
       ],
       "measurements": {
         "heightCm": [
-          5,
-          15
+          500,
+          1500
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -1781,10 +1781,10 @@
       ],
       "measurements": {
         "heightCm": [
-          5,
-          15
+          500,
+          1500
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -1916,10 +1916,10 @@
       ],
       "measurements": {
         "heightCm": [
-          3,
-          10
+          300,
+          1000
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -2072,10 +2072,10 @@
       ],
       "measurements": {
         "heightCm": [
-          3,
-          7
+          300,
+          700
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -2223,10 +2223,10 @@
       ],
       "measurements": {
         "heightCm": [
-          2,
-          6
+          200,
+          600
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -2377,10 +2377,10 @@
       ],
       "measurements": {
         "heightCm": [
-          2,
-          8
+          200,
+          800
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -2524,10 +2524,10 @@
       ],
       "measurements": {
         "heightCm": [
-          1,
-          4
+          100,
+          400
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -2669,10 +2669,10 @@
       ],
       "measurements": {
         "heightCm": [
-          0.3,
-          1.2
+          30,
+          120
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -2814,10 +2814,10 @@
       ],
       "measurements": {
         "heightCm": [
-          2,
-          6
+          200,
+          600
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -2968,10 +2968,10 @@
       ],
       "measurements": {
         "heightCm": [
-          0.15,
-          0.5
+          15,
+          50
         ],
-        "scaleReference": "coin"
+        "scaleReference": "hand"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -3124,10 +3124,10 @@
       ],
       "measurements": {
         "heightCm": [
-          0.2,
-          0.8
+          20,
+          80
         ],
-        "scaleReference": "coin"
+        "scaleReference": "hand"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -3249,10 +3249,10 @@
       ],
       "measurements": {
         "heightCm": [
-          0.1,
-          20
+          10,
+          2000
         ],
-        "scaleReference": "hand"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false
@@ -3392,10 +3392,10 @@
       ],
       "measurements": {
         "heightCm": [
-          1,
-          3
+          100,
+          300
         ],
-        "scaleReference": "coin"
+        "scaleReference": "human"
       },
       "sexualDimorphism": {
         "hasDimorphism": false

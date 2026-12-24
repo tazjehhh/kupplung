@@ -182,7 +182,7 @@ export const TAXA_DE: Record<string, string> = {
   "Sepiida": "Sepien",
   "Siluriformes": "Welsartige",
   "Solanales": "Nachtschattenartige",
-  "Soricomorpha": "Spitzmausartige",
+  "Eulipotyphla": "Insektenfresser",
   "Spatangoida": "Herzigel",
   "Sphaeriida": "Kugelmuschelartige",
   "Sphagnales": "Torfmoosartige",

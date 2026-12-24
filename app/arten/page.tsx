@@ -17,7 +17,7 @@ import { TreeWheel } from "@/components/explore/TreeWheel";
 const INDEX = ALL_SPECIES.map((s) => ({ s, t: searchText(s) }));
 const TREE = indexTree(buildTree(ALL_SPECIES));
 const RLS: RedList[] = ["0", "1", "2", "3", "G", "R", "V", "D", "*", "nb", "♦"];
-const sel = "mono min-h-11 rounded-lg border border-line bg-surface px-2 text-xs";
+const sel = "mono min-h-11 border border-line bg-surface px-2 text-xs";
 const PAGE = 60;
 type Prog = ReadonlyMap<string, Progress> | null;
 
@@ -54,12 +54,12 @@ function Legend({ ids, prog }: { ids: string[]; prog: Prog }) {
   const c = useMemo(() => (prog ? countLevels(ids, prog) : null), [ids, prog]);
   if (!c) return null;
   const unk = c.total - c.solid - c.learning - c.new;
-  return <p className="mono mt-1.5 text-[11px] leading-relaxed text-soft">{c.solid} sicher · {c.learning} im Aufbau · {c.new} neu · {unk} noch unbekannt</p>;
+  return <p className="mono mt-1.5 text-[13px] leading-relaxed text-soft">{c.solid} sicher · {c.learning} im Aufbau · {c.new} neu · {unk} noch unbekannt</p>;
 }
 
 function Photos({ list }: { list: Species[] }) {
   return (
-    <div className="grid w-28 shrink-0 grid-cols-3 gap-0.5 overflow-hidden rounded-lg sm:w-36">
+    <div className="grid w-28 shrink-0 grid-cols-3 gap-0.5 overflow-hidden sm:w-36">
       {[0, 1, 2].map((i) => {
         const s = list[i], u = s && thumb(s);
         // eslint-disable-next-line @next/next/no-img-element
@@ -77,7 +77,7 @@ function NodeCard({ n, prog }: { n: TaxNode; prog: Prog }) {
       <div className="min-w-0 flex-1">
         <h3 className="font-display truncate text-xl leading-tight text-primary">{de(n)}</h3>
         {hasDe(n) && <p className="latin truncate text-sm text-soft">{n.name}</p>}
-        <p className="mono mt-0.5 text-[10px] text-soft">{LEVEL_DE[n.rank as keyof typeof LEVEL_DE]} · {ids.length} {ids.length === 1 ? "Art" : "Arten"}</p>
+        <p className="mono mt-0.5 text-[13px] text-soft">{LEVEL_DE[n.rank as keyof typeof LEVEL_DE]} · {ids.length} {ids.length === 1 ? "Art" : "Arten"}</p>
         <div className="mt-1.5"><Bar ids={ids} prog={prog} className="h-1.5" /></div>
       </div>
     </Link>
@@ -94,7 +94,7 @@ function SpeciesRow({ s, prog }: { s: Species; prog: Prog }) {
         <h3 className="font-display truncate text-xl leading-tight text-primary">{s.names.german}</h3>
         <p className="latin truncate text-sm text-soft">{s.names.scientific}</p>
       </div>
-      <span className={`mono shrink-0 border px-1.5 py-0.5 text-[10px] ${l === "solid" ? "border-accent text-accent" : l === "learning" ? "border-primary text-primary" : "border-line text-soft"}`}>
+      <span className={`mono shrink-0 border px-1.5 py-0.5 text-[13px] ${l === "solid" ? "border-accent text-accent" : l === "learning" ? "border-primary text-primary" : "border-line text-soft"}`}>
         {l ? LEVEL_LABEL[l] : "unbekannt"}</span>
     </Link>
   );
@@ -116,7 +116,7 @@ function Explorer({ p, prog }: { p: string | null; prog: Prog }) {
   const nodes = items.filter((i) => i.kind === "node"), spec = items.filter((i) => i.kind === "species");
   return (
     <div>
-      <div role="tablist" aria-label="Ansicht" className="mb-2 grid grid-cols-2 rounded-lg border border-line p-1 text-sm">
+      <div role="tablist" aria-label="Ansicht" className="mb-2 grid grid-cols-2 border border-line p-1 text-sm">
         {(["liste", "rad"] as const).map((v) => <button key={v} role="tab" aria-selected={view === v} onClick={() => pick(v)}
           className={`min-h-11 rounded-md px-3 transition-colors ${view === v ? "bg-surface text-ink shadow-sm" : "text-soft"}`}>{v === "liste" ? "Liste" : "Baum des Lebens"}</button>)}
       </div>
@@ -191,8 +191,8 @@ function Arten() {
       <div className="sticky top-14 z-10 -mx-4 mt-3 bg-bg/95 px-4 py-2 backdrop-blur md:top-16 md:mx-0 md:px-0">
         <div className="flex gap-2">
           <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name, Familie, Merkmal …"
-            aria-label="Suche" className="min-h-11 min-w-0 flex-1 rounded-lg border border-line bg-surface px-3 text-base md:text-sm" />
-          <button onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mono min-h-11 rounded-lg border border-line px-3 text-xs">Filter{active ? ` (${active})` : ""}</button>
+            aria-label="Suche" className="min-h-11 min-w-0 flex-1 border border-line bg-surface px-3 text-base md:text-sm" />
+          <button onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mono min-h-11 border border-line px-3 text-xs">Filter{active ? ` (${active})` : ""}</button>
         </div>
         <div className={`${open ? "flex" : "hidden"} mt-2 flex-wrap gap-2`}>
           <select className={sel} value={group} onChange={(e) => setGroup(e.target.value as GroupId)} aria-label="Gruppe">

@@ -15,11 +15,10 @@ export function Header() {
   const cur = (h: string) => (h === tab ? "page" : undefined);
   return (
     <>
-      <header className="sticky top-0 z-20 border-b border-line bg-bg/90 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center gap-x-8 px-4 py-2 md:px-5 md:py-3">
+      <header className="sticky top-0 z-20 bg-bg">
+        <div className="mx-auto flex max-w-7xl items-center gap-x-8 px-4 py-1 md:px-5 md:py-3">
           <Link href="/" className="min-w-0 flex-1 leading-none md:flex-none">
-            <span className="font-display text-2xl font-medium text-primary">Naturkabinett</span>
-            <span className="block truncate text-xs text-soft">Artenkenntnis für Deutschland</span>
+            <span className="font-display text-2xl text-primary">Naturkabinett</span>
           </Link>
           <nav aria-label="Hauptnavigation" className="hidden flex-1 gap-x-5 text-sm md:flex">
             {TABS.map(({ href, label }) => (
@@ -29,11 +28,11 @@ export function Header() {
         </div>
       </header>
       <nav aria-label="Hauptnavigation (mobil)"
-        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 border-t border-line bg-surface/95 backdrop-blur md:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 border-t border-line bg-surface md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
         {TABS.map(({ href, label }) => { const Icon = ICON[href]; return (
           <Link key={href} href={href} aria-current={cur(href)}
-            className="flex min-h-14 flex-col items-center justify-center text-xs text-soft gap-1 transition-colors aria-[current]:text-accent">
+            className="relative flex min-h-14 flex-col items-center justify-center gap-1 text-[13px] font-semibold text-soft before:absolute before:inset-x-7 before:-top-px before:h-[5px] aria-[current]:text-ink aria-[current]:before:border aria-[current]:before:border-[#14171A] aria-[current]:before:bg-mark">
             <Icon size={20} strokeWidth={1.5} aria-hidden />{label}</Link>); })}
       </nav>
     </>

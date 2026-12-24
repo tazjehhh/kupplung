@@ -12,6 +12,7 @@ import { TEMPLATES, makeCards } from "@/lib/srs";
 import { toAnkiTsv, download } from "@/lib/export";
 import { PrintSheet } from "@/components/study/PrintSheet";
 import { OfflineAll } from "@/components/shell/OfflineAll";
+import { SpeciesField } from "@/components/learn/SpeciesField";
 import { PhotoFlags } from "@/components/learn/PhotoFlags";
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="font-display mb-2 text-2xl text-primary">{children}</h2>;
@@ -63,14 +64,13 @@ export default function Meins() {
 
   return (
     <div className="space-y-10">
-      <header><h1 className="font-display text-3xl text-primary md:text-4xl">Meins</h1>
-        <p className="text-sm text-soft">Dein Lernstand, deine Notizen und alles zum Mitnehmen.</p></header>
+      <header><h1 className="font-display text-3xl text-primary md:text-4xl">Meins</h1></header>
 
-      <section aria-label="Deine Sammlung"><H>Deine Sammlung</H>
-        {!prog ? <p className="mono text-sm text-soft">Lädt …</p> : counts.total === 0 ? <p className="text-sm text-soft">Noch nichts gelernt. Starte im Tab „Lernen“ – hier siehst du dann deinen Fortschritt.</p> : (
+      <section aria-label="Lernstand"><H>Lernstand</H>
+        {!prog ? <p className="mono text-sm text-soft">Lädt …</p> : (
           <div className="space-y-2">
-            <p className="text-sm">{counts.new} neu · {counts.learning} im Aufbau · {counts.solid} sicher</p>
-            {LEVELS.map((l) => (
+            <SpeciesField prog={prog} />
+            {counts.total > 0 && LEVELS.map((l) => (
               <details key={l} className="card p-3">
                 <summary className="flex min-h-11 cursor-pointer items-center font-display text-xl">{LEVEL_LABEL[l]} <span className="mono ml-2 text-xs text-soft">({byLevel[l].length})</span></summary>
                 {byLevel[l].length === 0 ? <p className="text-sm text-soft">Noch keine Arten.</p> : (
@@ -80,7 +80,7 @@ export default function Meins() {
       </section>
 
       <section aria-label="Knifflige Paare"><H>Knifflige Paare</H>
-        {pairs.length === 0 ? <p className="text-sm text-soft">Noch keine Verwechslungen – gut so.</p> : (<>
+        {pairs.length === 0 ? <p className="text-sm text-soft">Noch keine Verwechslungen.</p> : (<>
           <ul className="space-y-2">{pairs.map((p) => (
             <li key={p.truth + p.given} className="card flex flex-wrap items-center justify-between gap-2 p-3 text-sm">
               <span>Du hast <b>{nameOf(p.truth)}</b> {p.n}× für <b>{nameOf(p.given)}</b> gehalten.</span>
@@ -95,7 +95,7 @@ export default function Meins() {
             <div key={sid} className="card p-3">
               {SPECIES_BY_ID.has(sid) ? <Link href={`/art/${sid}/`} className="font-display inline-flex min-h-11 items-center text-xl text-primary underline decoration-accent">{nameOf(sid)}</Link> : <p className="font-display text-xl text-primary">{sid === "EXKURSION" ? "Exkursionen" : sid}</p>}
               <ul className="space-y-1.5">{list.map((n) => (
-                <li key={n.id} className="text-sm"><span className="mono text-[10px] text-soft">{new Date(n.date).toLocaleDateString("de-DE")} · {KIND[n.kind]}{n.place ? ` · ${n.place}` : ""}</span><br />{n.text}</li>))}</ul>
+                <li key={n.id} className="text-sm"><span className="mono text-[13px] text-soft">{new Date(n.date).toLocaleDateString("de-DE")} · {KIND[n.kind]}{n.place ? ` · ${n.place}` : ""}</span><br />{n.text}</li>))}</ul>
             </div>))}</div>)}
       </section>
 

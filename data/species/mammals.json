@@ -15,7 +15,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Erinaceomorpha",
+      "order": "Eulipotyphla",
       "family": "Erinaceidae",
       "genus": "Erinaceus",
       "species": "europaeus"
@@ -161,7 +161,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Sorex",
       "species": "araneus"
@@ -309,7 +309,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Sorex",
       "species": "minutus"
@@ -436,7 +436,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Sorex",
       "species": "coronatus"
@@ -573,7 +573,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Sorex",
       "species": "alpinus"
@@ -711,7 +711,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Neomys",
       "species": "fodiens"
@@ -870,7 +870,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Neomys",
       "species": "anomalus"
@@ -1018,7 +1018,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Crocidura",
       "species": "russula"
@@ -1155,7 +1155,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Crocidura",
       "species": "leucodon"
@@ -1292,7 +1292,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Soricidae",
       "genus": "Crocidura",
       "species": "suaveolens"
@@ -1440,7 +1440,7 @@
       "phylum": "Chordata",
       "subphylum": "Vertebrata",
       "class": "Mammalia",
-      "order": "Soricomorpha",
+      "order": "Eulipotyphla",
       "family": "Talpidae",
       "genus": "Talpa",
       "species": "europaea"
@@ -2281,30 +2281,14 @@
     },
     "media": {
       "primaryImage": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413599199/large.jpeg",
-        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/413599199/small.jpeg",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743534358/large.jpg",
+        "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/743534358/small.jpg",
         "caption": "Fransenfledermaus – Habitus",
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
-        "attribution": "(c) soebe, some rights reserved (CC BY-NC) · iNaturalist Beob. 232777503",
-        "focus": [
-          43,
-          50
-        ],
+        "attribution": "(c) Kamil Zięba, some rights reserved (CC BY-NC) · iNaturalist Beob. 404849979",
         "sourceApi": "inaturalist"
-      },
-      "detailImages": [
-        {
-          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743534358/large.jpg",
-          "thumbnailUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/743534358/small.jpg",
-          "caption": "Fransenfledermaus – Kopf",
-          "sexOrStage": "detail",
-          "license": "CC BY-NC 4.0",
-          "attribution": "(c) Kamil Zięba, some rights reserved (CC BY-NC) · iNaturalist Beob. 404849979",
-          "sourceApi": "inaturalist",
-          "detailLabel": "Kopf"
-        }
-      ]
+      }
     },
     "verification": {
       "taxonomy": "gbif",
@@ -13351,7 +13335,7 @@
           },
           {
             "stageName": "Adult",
-            "description": "Ausgewachsenes Tier ohne Flecken (außer artspezifisch).",
+            "description": "Ausgewachsenes Tier ohne Flecken.",
             "keyTraits": [
               "Fleckung verloren",
               "artspezifische Färbung"
@@ -13562,7 +13546,7 @@
           },
           {
             "stageName": "Adult",
-            "description": "Ausgewachsenes Tier ohne Flecken (außer artspezifisch).",
+            "description": "Sommerfell mit bleibender weißer Fleckung.",
             "keyTraits": [
               "Fleckung verloren",
               "artspezifische Färbung"
@@ -13770,7 +13754,7 @@
           },
           {
             "stageName": "Adult",
-            "description": "Ausgewachsenes Tier ohne Flecken (außer artspezifisch).",
+            "description": "Sommerfell mit bleibender weißer Fleckung.",
             "keyTraits": [
               "Fleckung verloren",
               "artspezifische Färbung"
@@ -13968,7 +13952,7 @@
           },
           {
             "stageName": "Adult",
-            "description": "Ausgewachsenes Tier ohne Flecken (außer artspezifisch).",
+            "description": "Ausgewachsenes Tier ohne Flecken.",
             "keyTraits": [
               "Fleckung verloren",
               "artspezifische Färbung"

@@ -42,3 +42,10 @@ export function taxonomicSplit(list: Species[]): { shared?: string; sharedName?:
   for (const l of LEVELS) { if (new Set(list.map((s) => s.taxonomy[l])).size > 1) return { shared: last && LEVEL_DE[last], sharedName: last && list[0]!.taxonomy[last], splitsAt: LEVEL_DE[l] }; last = l; }
   return { shared: "Art", sharedName: list[0]?.names.scientific };
 }
+
+/** Maßangabe: ab 1 m in Metern, sonst in cm (bzw. mm unter 1 cm). */
+export function fmtRange([a, b]: [number, number]): string {
+  const de = (n: number) => String(Math.round(n * 100) / 100).replace(".", ",");
+  if (b >= 100) return `${de(a / 100)}–${de(b / 100)} m`;
+  return b < 1 ? `${de(a * 10)}–${de(b * 10)} mm` : `${de(a)}–${de(b)} cm`;
+}

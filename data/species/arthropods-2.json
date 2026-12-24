@@ -4401,7 +4401,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -4616,7 +4616,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -4803,7 +4803,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -4994,7 +4994,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -5186,7 +5186,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -5359,7 +5359,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -5555,7 +5555,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -5747,7 +5747,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -5922,7 +5922,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -6094,7 +6094,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -6277,7 +6277,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -6459,7 +6459,7 @@
           },
           {
             "stageName": "Imago",
-            "description": "Voll geflügelt bzw. mit artypischen Flügeln, geschlechtsreif.",
+            "description": "Geschlechtsreif, Flügel in endgültiger Länge.",
             "keyTraits": [
               "ausgebildete Flügel/Legeröhre"
             ]
@@ -10280,8 +10280,8 @@
       },
       "confusionSpecies": [
         {
-          "speciesName": "Schmetterlinge",
-          "distinctionCriteria": "Schmetterlinge haben Schuppen statt Haaren."
+          "speciesName": "Andere Köcherfliegen (Limnephilidae)",
+          "distinctionCriteria": "Viele Arten sind ähnlich braun gemustert; sicher nur über Flügelgeäder und Genital."
         }
       ],
       "fieldId": {

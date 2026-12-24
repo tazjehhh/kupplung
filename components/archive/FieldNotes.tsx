@@ -32,9 +32,9 @@ export function FieldNotes({ speciesId }: { speciesId: string }) {
       </form>
       <ul className="mt-3 space-y-2">{notes.map((n) => (
         <li key={n.id} className="border-l-2 border-accent pl-3 text-sm">
-          <span className="mono text-[10px] text-soft">{KIND[n.kind]} · {new Date(n.date).toLocaleDateString("de-DE")}{n.place ? ` · ${n.place}` : ""}</span>
+          <span className="mono text-[13px] text-soft">{KIND[n.kind]} · {new Date(n.date).toLocaleDateString("de-DE")}{n.place ? ` · ${n.place}` : ""}</span>
           <p>{n.text}</p>
-          <button onClick={async () => { await getDB().notes.delete(n.id); void load(); }} className="mono min-h-8 text-[10px] text-soft underline">löschen</button></li>))}</ul>
+          <button onClick={async () => { await getDB().notes.delete(n.id); void load(); }} className="mono min-h-8 text-[13px] text-soft underline">löschen</button></li>))}</ul>
     </section>
   );
 }

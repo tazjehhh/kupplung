@@ -36,6 +36,6 @@ export function CardFace({ t, s, side }: { t: CardTemplate; s: Species; side: "f
     <div className="flex h-full flex-col justify-center gap-2 p-4">
       <p className="font-display text-3xl leading-none text-primary">{b.title}</p><p className="latin text-soft">{b.sub}</p>
       <ul className="mt-2 space-y-1 text-sm">{b.lines.map((l) => <li key={l}>· {l}</li>)}</ul>
-      <p className="mono mt-auto text-right text-[10px] text-soft">{s.catalogNumber}</p>
+      <p className="mono mt-auto text-right text-[13px] text-soft">{s.catalogNumber}</p>
     </div>);
 }
