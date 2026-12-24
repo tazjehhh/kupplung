@@ -133,6 +133,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 395002101",
+        "focus": [
+          58,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -340,6 +344,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 532418860",
+        "focus": [
+          52,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -516,6 +524,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 532201137",
+        "focus": [
+          50,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -724,6 +736,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Donald Hobern, some rights reserved (CC BY) · iNaturalist Foto 344124",
+        "focus": [
+          45,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -909,6 +925,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Kim Falck, some rights reserved (CC BY-NC), uploaded by Kim Falck · iNaturalist Foto 160398067",
+        "focus": [
+          50,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1062,6 +1082,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) scarabaeus_58, some rights reserved (CC BY-NC) · iNaturalist Foto 258873",
+        "focus": [
+          48,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1230,6 +1254,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Izabella Farr, some rights reserved (CC BY-NC), uploaded by Izabella Farr · iNaturalist Foto 141237136",
+        "focus": [
+          42,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1393,6 +1421,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Raphaël Grellety, some rights reserved (CC BY-NC), uploaded by Raphaël Grellety · iNaturalist Foto 215677165",
+        "focus": [
+          48,
+          46
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1541,6 +1573,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA), uploaded by Roberto Sindaco · iNaturalist Foto 1574734",
+        "focus": [
+          48,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1708,6 +1744,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Dana Li, some rights reserved (CC BY-NC), uploaded by Dana Li · iNaturalist Foto 381912136",
+        "focus": [
+          45,
+          51
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1870,6 +1910,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) oldbilluk, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 2377913",
+        "focus": [
+          55,
+          33
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2031,6 +2075,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 555300831",
+        "focus": [
+          55,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2215,6 +2263,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC) · iNaturalist Beob. 83686055",
+        "focus": [
+          55,
+          60
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2346,12 +2398,12 @@
       "confusionSpecies": [
         {
           "speciesName": "Kleiner Bombardierkäfer",
-          "distinctionCriteria": "Brachinus explodens ist kleiner und hat ein schwarz gefärbtes drittes Fühlerglied, während B. crepitans einfarbig gelbe Fühler hat."
+          "distinctionCriteria": "Brachinus explodens ist kleiner (4–7 mm statt 7–10 mm); im Gelände bleibt oft nur die Gattung."
         }
       ],
       "fieldId": {
         "level": "genus",
-        "note": "Brachinus crepitans/explodens/psephophorus nur über Flügeldeckenskulptur und -behaarung sowie Tarsen (Lupe/Binokular) sicher trennbar"
+        "note": "Brachinus crepitans und B. explodens unterscheiden sich im Gelände vor allem in der Größe; sicher nur mit Lupe."
       },
       "taxonSpecificData": {
         "activityPattern": "nocturnal"
@@ -2395,6 +2447,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Francis Birlenbach, some rights reserved (CC BY-NC), uploaded by Francis Birlenbach · iNaturalist Foto 115204885",
+        "focus": [
+          48,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2558,6 +2614,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Michał Górski, some rights reserved (CC BY-NC), uploaded by Michał Górski · iNaturalist Foto 351656962",
+        "focus": [
+          45,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2752,6 +2812,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY), uploaded by Alexis Tinker-Tsavalas · iNaturalist Foto 63106443",
+        "focus": [
+          46,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -2927,6 +2991,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 30978499",
+        "focus": [
+          52,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -3116,6 +3184,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Katja Schulz, some rights reserved (CC BY) · iNaturalist Foto 6767266",
+        "focus": [
+          52,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -3301,6 +3373,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Vit Lukas, some rights reserved (CC BY-NC), uploaded by Vit Lukas · iNaturalist Foto 35663821",
+        "focus": [
+          45,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -3456,6 +3532,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) anonymous, some rights reserved (CC BY-NC) · iNaturalist Foto 25110131",
+        "focus": [
+          48,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -3636,6 +3716,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) katunchik, some rights reserved (CC BY), uploaded by katunchik · iNaturalist Foto 5144970",
+        "focus": [
+          52,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -3831,6 +3915,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Pentti Ketola, some rights reserved (CC BY-NC) · iNaturalist Beob. 261094005",
+        "focus": [
+          45,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -4168,6 +4256,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 62615492",
+        "focus": [
+          58,
+          65
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -4346,6 +4438,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Frank Vassen, some rights reserved (CC BY) · iNaturalist Foto 605123501",
+        "focus": [
+          58,
+          60
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -4508,6 +4604,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Martin Rejzek, some rights reserved (CC BY-NC) · iNaturalist Beob. 223611679",
+        "focus": [
+          50,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -4667,6 +4767,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Mike Kerry, some rights reserved (CC BY), uploaded by Mike Kerry · iNaturalist Foto 379451264",
+        "focus": [
+          52,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -4814,6 +4918,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) pfadfinder, some rights reserved (CC BY-NC) · iNaturalist Beob. 28990206",
+        "focus": [
+          38,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -4973,6 +5081,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 58588171",
+        "focus": [
+          52,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -5135,6 +5247,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ryszard, some rights reserved (CC BY-NC) · iNaturalist Foto 99192927",
+        "focus": [
+          48,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -5295,6 +5411,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Bill Keim, some rights reserved (CC BY) · iNaturalist Foto 5845889",
+        "focus": [
+          48,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -5445,6 +5565,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC) · iNaturalist Beob. 36934898",
+        "focus": [
+          60,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -5565,7 +5689,7 @@
       "confusionSpecies": [
         {
           "speciesName": "Schwarzhörniger Totengräber",
-          "distinctionCriteria": "Nicrophorus vespilloides hat gerade Hinterschienen und eine Fühlerkeule mit schwarzem Basisglied, während N. vespillo deutlich gebogene Hinterschienen und eine ganz orange Fühlerkeule hat."
+          "distinctionCriteria": "Nicrophorus vespilloides hat gerade Hinterschienen und eine ganz schwarze Fühlerkeule, während N. vespillo deutlich gebogene Hinterschienen und eine ganz orange Fühlerkeule hat."
         }
       ],
       "fieldId": {
@@ -5619,6 +5743,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Henri Paye, some rights reserved (CC BY-NC) · iNaturalist Beob. 131169452",
+        "focus": [
+          50,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -5767,6 +5895,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Marie Lou Legrand, some rights reserved (CC BY-NC), uploaded by Marie Lou Legrand · iNaturalist Foto 70743865",
+        "focus": [
+          55,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -5939,6 +6071,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin · iNaturalist Foto 45181309",
+        "focus": [
+          45,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6103,6 +6239,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) S. Rae, some rights reserved (CC BY) · iNaturalist Foto 4710619",
+        "focus": [
+          50,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6284,6 +6424,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Jörg Hempel, some rights reserved (CC BY-SA) · iNaturalist Foto 460765",
+        "focus": [
+          50,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -6477,6 +6621,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin · iNaturalist Foto 53928483",
+        "focus": [
+          50,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -6668,6 +6816,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) roy pilcher, some rights reserved (CC BY-NC), uploaded by roy pilcher · iNaturalist Foto 9506438",
+        "focus": [
+          50,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6848,6 +7000,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) russellwellard, some rights reserved (CC BY-NC) · iNaturalist Foto 209611218",
+        "focus": [
+          48,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -7037,6 +7193,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 716540806",
+        "focus": [
+          50,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -7223,6 +7383,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain · iNaturalist Foto 309298602",
+        "focus": [
+          50,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -7414,6 +7578,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) frahome, some rights reserved (CC BY-NC), uploaded by frahome · iNaturalist Foto 108029619",
+        "focus": [
+          48,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -7590,6 +7758,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) Luciano Giussani, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 9448",
+        "focus": [
+          55,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -7794,6 +7966,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Jon Mortin, some rights reserved (CC BY), uploaded by Jon Mortin · iNaturalist Foto 520808",
+        "focus": [
+          48,
+          58
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -7979,6 +8155,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) gailhampshire, some rights reserved (CC BY) · iNaturalist Foto 3803186",
+        "focus": [
+          50,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -8174,6 +8354,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Laurence Livermore, some rights reserved (CC BY-NC) · iNaturalist Foto 17365",
+        "focus": [
+          45,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -8355,6 +8539,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Norbert Sauberer, some rights reserved (CC BY-NC), uploaded by Norbert Sauberer · iNaturalist Foto 650192277",
+        "focus": [
+          47,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -8555,6 +8743,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain · iNaturalist Foto 66021879",
+        "focus": [
+          50,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -8736,6 +8928,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) lugachev_vitaly, some rights reserved (CC BY), uploaded by lugachev_vitaly · iNaturalist Foto 30565267",
+        "focus": [
+          50,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -8921,6 +9117,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) xulescu_g, some rights reserved (CC BY-SA) · iNaturalist Foto 60444672",
+        "focus": [
+          50,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -9296,6 +9496,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Didier, some rights reserved (CC BY-SA) · iNaturalist Foto 17380",
+        "focus": [
+          52,
+          57
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -9502,6 +9706,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC), uploaded by Martin Grimm · iNaturalist Foto 3518784",
+        "focus": [
+          50,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -9720,6 +9928,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Leon Haag-Fank, some rights reserved (CC BY) · iNaturalist Beob. 391209251",
+        "focus": [
+          58,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -9924,6 +10136,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Gitte Langgaard Jensen, some rights reserved (CC BY-NC), uploaded by Gitte Langgaard Jensen · iNaturalist Foto 44315094",
+        "focus": [
+          43,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -10106,6 +10322,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Chris van Swaay, some rights reserved (CC BY-NC), uploaded by Chris van Swaay · iNaturalist Foto 41317876",
+        "focus": [
+          50,
+          62
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -10282,6 +10502,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) Keith Martin-Smith, some rights reserved (CC BY-NC-SA), uploaded by Keith Martin-Smith · iNaturalist Foto 195267524",
+        "focus": [
+          48,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -10463,6 +10687,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ursula0406, some rights reserved (CC BY-NC) · iNaturalist Beob. 311111296",
+        "focus": [
+          30,
+          30
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -10630,6 +10858,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Eddy Van 3000, some rights reserved (CC BY-SA) · iNaturalist Foto 9449",
+        "focus": [
+          52,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -10808,6 +11040,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Stas &amp; Lana, some rights reserved (CC BY-NC), uploaded by Stas &amp; Lana · iNaturalist Foto 2168557",
+        "focus": [
+          48,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -10995,6 +11231,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Smudge 9000, some rights reserved (CC BY-SA) · iNaturalist Foto 103024387",
+        "focus": [
+          38,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -11180,6 +11420,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 31525728",
+        "focus": [
+          50,
+          43
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -11354,6 +11598,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Michał Brzeziński, some rights reserved (CC BY-NC) · iNaturalist Beob. 176523850",
+        "focus": [
+          50,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -11540,6 +11788,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) nutzl0s, some rights reserved (CC BY-NC), uploaded by nutzl0s · iNaturalist Foto 67194061",
+        "focus": [
+          50,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -11743,6 +11995,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Bill Lucas, some rights reserved (CC BY-NC), uploaded by Bill Lucas · iNaturalist Foto 43060997",
+        "focus": [
+          47,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -11902,6 +12158,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) celyncoed, some rights reserved (CC BY-NC) · iNaturalist Foto 718156",
+        "focus": [
+          50,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -12072,6 +12332,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 169622107",
+        "focus": [
+          50,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12232,6 +12496,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 40161831",
+        "focus": [
+          55,
+          57
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12390,6 +12658,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) gordoncomstock, some rights reserved (CC BY-NC) · iNaturalist Foto 385304385",
+        "focus": [
+          52,
+          34
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12551,6 +12823,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) juhas89, some rights reserved (CC BY-NC) · iNaturalist Foto 195353899",
+        "focus": [
+          52,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12604,7 +12880,7 @@
     "identification": {
       "summary": "Frühe Mauerbiene mit schwarzem Kopf und Thorax und rotem Hinterleib; wichtiger Obstbestäuber.",
       "keyDiagnosticTraits": [
-        "Kopf und Thorax schwarz behaart",
+        "Thorax schwarz behaart, Kopf beim ♀ schwarz, beim ♂ mit weißer Gesichtsbehaarung",
         "Hinterleib fuchsrot",
         "fliegt schon ab März"
       ],
@@ -12696,6 +12972,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Stefan, some rights reserved (CC BY-NC), uploaded by Stefan · iNaturalist Foto 63397781",
+        "focus": [
+          57,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12845,6 +13125,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) benoitteyssendier, some rights reserved (CC BY-NC), uploaded by benoitteyssendier · iNaturalist Foto 68094694",
+        "focus": [
+          52,
+          43
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -13010,6 +13294,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) sheriff_kelly, some rights reserved (CC BY-NC), uploaded by sheriff_kelly · iNaturalist Foto 33908017",
+        "focus": [
+          52,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -13178,6 +13466,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) frank007, some rights reserved (CC BY-NC), uploaded by frank007 · iNaturalist Foto 313393397",
+        "focus": [
+          53,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [

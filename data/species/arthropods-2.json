@@ -26,7 +26,7 @@
         "Kopf und Thorax rotbraun gezeichnet, nicht schwarz-gelb",
         "Hinterleib gelb mit braunschwarzer Basis",
         "Körperlänge 18–35 mm",
-        "Kopfschild hinter den Augen deutlich verbreitert (Scheitel breit)"
+        "Kopf hinter den Augen deutlich verbreitert"
       ],
       "measurements": {
         "lengthCm": [
@@ -134,6 +134,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ryszard, some rights reserved (CC BY-NC) · iNaturalist Foto 55845561",
+        "focus": [
+          62,
+          49
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -315,6 +319,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 6661326",
+        "focus": [
+          45,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -487,6 +495,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) ingridaltmann, some rights reserved (CC BY) · iNaturalist Foto 276576436",
+        "focus": [
+          52,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -663,6 +675,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Bill Keim, some rights reserved (CC BY) · iNaturalist Foto 64465661",
+        "focus": [
+          45,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -844,6 +860,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Татьяна Дензанова, some rights reserved (CC BY-NC), uploaded by Татьяна Дензанова · iNaturalist Foto 152889803",
+        "focus": [
+          52,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1027,6 +1047,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Jonghyun Park, some rights reserved (CC BY), uploaded by Jonghyun Park · iNaturalist Foto 377334603",
+        "focus": [
+          52,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1199,6 +1223,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Quentin Gaillard, some rights reserved (CC BY-NC), uploaded by Quentin Gaillard · iNaturalist Foto 123006730",
+        "focus": [
+          48,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1372,6 +1400,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Vitaliy Khustochka, some rights reserved (CC BY-NC) · iNaturalist Foto 41416",
+        "focus": [
+          45,
+          32
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1545,6 +1577,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Rasmus Allesoee, some rights reserved (CC BY-NC), uploaded by Rasmus Allesoee · iNaturalist Foto 170799495",
+        "focus": [
+          50,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1714,6 +1750,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Thomas Bresson, some rights reserved (CC BY) · iNaturalist Foto 16473",
+        "focus": [
+          48,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -1890,6 +1930,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) David Kaposi, some rights reserved (CC BY-NC), uploaded by David Kaposi · iNaturalist Foto 12025737",
+        "focus": [
+          51,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2056,6 +2100,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) frankielee91, some rights reserved (CC BY-NC), uploaded by frankielee91 · iNaturalist Foto 92933023",
+        "focus": [
+          46,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -2415,6 +2463,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Hennadii Tarasenko, some rights reserved (CC BY-NC), uploaded by Hennadii Tarasenko · iNaturalist Foto 148342913",
+        "focus": [
+          46,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -2785,6 +2837,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Ludivine Lamare, some rights reserved (CC BY), uploaded by Ludivine Lamare · iNaturalist Foto 205761223",
+        "focus": [
+          56,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -2952,6 +3008,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Anxos Romeo Barreiro, some rights reserved (CC BY-NC), uploaded by Anxos Romeo Barreiro · iNaturalist Foto 49846011",
+        "focus": [
+          56,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -3122,6 +3182,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ray Scally, some rights reserved (CC BY-NC), uploaded by Ray Scally · iNaturalist Foto 70145683",
+        "focus": [
+          47,
+          32
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -3286,6 +3350,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Andy Gooden, some rights reserved (CC BY-NC), uploaded by Andy Gooden · iNaturalist Foto 39295466",
+        "focus": [
+          45,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -3462,6 +3530,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Norbert Sauberer, some rights reserved (CC BY-NC), uploaded by Norbert Sauberer · iNaturalist Foto 90017798",
+        "focus": [
+          56,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -3644,6 +3716,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jiri Hodecek, some rights reserved (CC BY-NC), uploaded by Jiri Hodecek · iNaturalist Foto 67913859",
+        "focus": [
+          60,
+          36
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -3777,7 +3853,7 @@
         },
         {
           "speciesName": "Gemeine Becherjungfer",
-          "distinctionCriteria": "Enallagma cyathigerum hat einen pilzförmigen Fleck und nur einen Antehumeralstreif ohne Schulterstrich."
+          "distinctionCriteria": "Enallagma cyathigerum hat auf Segment 2 einen pilzförmigen Fleck, einen breiteren blauen Antehumeralstreif und nur einen kurzen schwarzen Strich an der Thoraxseite (Azurjungfern zwei)."
         }
       ],
       "fieldId": {
@@ -3827,6 +3903,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Roger Sanderson, some rights reserved (CC BY-NC) · iNaturalist Foto 15107",
+        "focus": [
+          66,
+          22
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -4202,6 +4282,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain · iNaturalist Foto 60541411",
+        "focus": [
+          72,
+          34
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -4378,6 +4462,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Erik Lerbæk, some rights reserved (CC BY-NC), uploaded by Erik Lerbæk · iNaturalist Foto 10607935",
+        "focus": [
+          62,
+          59
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -4586,6 +4674,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Corinna Herr, some rights reserved (CC BY-NC), uploaded by Corinna Herr · iNaturalist Foto 83050665",
+        "focus": [
+          46,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -4771,6 +4863,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) AJC1, some rights reserved (CC BY-SA) · iNaturalist Foto 4318295",
+        "focus": [
+          45,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -4957,6 +5053,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) tuggip_t, some rights reserved (CC BY-NC) · iNaturalist Foto 116765936",
+        "focus": [
+          44,
+          54
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -5146,6 +5246,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC), uploaded by Martin Grimm · iNaturalist Foto 4331150",
+        "focus": [
+          45,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -5510,6 +5614,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Zdeňka Nováková, some rights reserved (CC BY-NC), uploaded by Zdeňka Nováková · iNaturalist Foto 76702257",
+        "focus": [
+          52,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -5874,6 +5982,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA) · iNaturalist Foto 94129349",
+        "focus": [
+          48,
+          49
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6043,6 +6155,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) sabine-g, some rights reserved (CC BY-NC) · iNaturalist Foto 311041169",
+        "focus": [
+          50,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6220,6 +6336,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Vlad Proklov, some rights reserved (CC BY-NC) · iNaturalist Foto 60665351",
+        "focus": [
+          42,
+          46
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6595,6 +6715,10 @@
         "sexOrStage": "habitus",
         "license": "CC0 1.0",
         "attribution": "no rights reserved, uploaded by Richard Fuller · iNaturalist Foto 79611144",
+        "focus": [
+          44,
+          58
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6767,6 +6891,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Katja Schulz, some rights reserved (CC BY) · iNaturalist Foto 5974873",
+        "focus": [
+          55,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -6938,6 +7066,10 @@
         "sexOrStage": "habitus",
         "license": "CC0 1.0",
         "attribution": "no rights reserved, uploaded by Isaac Caswell · iNaturalist Foto 84926871",
+        "focus": [
+          62,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -7284,6 +7416,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) David Jeffrey Ringer, some rights reserved (CC BY-NC), uploaded by David Jeffrey Ringer · iNaturalist Foto 170283525",
+        "focus": [
+          55,
+          28
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -7464,6 +7600,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, bazı hakları saklıdır (CC BY-NC), yükleyen: Jakob Fahr · iNaturalist Foto 913106",
+        "focus": [
+          60,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -7812,6 +7952,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ina Siebert, some rights reserved (CC BY-NC), uploaded by Ina Siebert · iNaturalist Foto 11551966",
+        "focus": [
+          50,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -8003,6 +8147,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) hobiecat, some rights reserved (CC BY-NC), uploaded by hobiecat · iNaturalist Foto 19770890",
+        "focus": [
+          42,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -8167,6 +8315,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) Anne Sorbes, some rights reserved (CC BY-NC-SA), uploaded by Anne Sorbes · iNaturalist Foto 702621",
+        "focus": [
+          58,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -8336,6 +8488,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Nikolai Vladimirov, some rights reserved (CC BY-NC), uploaded by Nikolai Vladimirov · iNaturalist Foto 25416362",
+        "focus": [
+          50,
+          46
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -8410,7 +8566,7 @@
       "keyDiagnosticTraits": [
         "rot mit schwarzen Flecken",
         "Membran meist fehlend",
-        "schwarzes Dreieck am Halsschild"
+        "schwarzes Dreieck (Schildchen), Halsschild rot gerandet"
       ],
       "measurements": {
         "lengthCm": [
@@ -8652,6 +8808,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Nikolai Vladimirov, some rights reserved (CC BY-NC), uploaded by Nikolai Vladimirov · iNaturalist Foto 23751973",
+        "focus": [
+          52,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -8829,6 +8989,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Christian Sørensen, some rights reserved (CC BY-NC), uploaded by Christian Sørensen · iNaturalist Foto 558104784",
+        "focus": [
+          53,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -9002,6 +9166,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ryszard, some rights reserved (CC BY-NC) · iNaturalist Foto 162025200",
+        "focus": [
+          48,
+          43
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -9158,6 +9326,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Stela Beatričė, some rights reserved (CC BY-NC), uploaded by Stela Beatričė · iNaturalist Foto 242773561",
+        "focus": [
+          53,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -9476,6 +9648,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Denys K., some rights reserved (CC BY-NC), uploaded by Denys K. · iNaturalist Foto 254706204",
+        "focus": [
+          50,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -9628,6 +9804,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Nash Turley, some rights reserved (CC BY), uploaded by Nash Turley · iNaturalist Foto 133493010",
+        "focus": [
+          52,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -9982,6 +10162,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain · iNaturalist Foto 44647280",
+        "focus": [
+          42,
+          57
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -10279,7 +10463,7 @@
         {
           "speciesId": "DE-ART-132",
           "speciesName": "Eintagsfliege",
-          "distinctionCriteria": "Eintagsfliegen haben drei Schwanzfäden."
+          "distinctionCriteria": "Eintagsfliegen halten die Flügel in Ruhe senkrecht über dem Körper und haben sehr kurze Fühler; Schwanzfäden zwei oder drei."
         }
       ],
       "fieldId": {
@@ -10494,6 +10678,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) hedera.baltica, some rights reserved (CC BY-SA) · iNaturalist Foto 156036389",
+        "focus": [
+          47,
+          62
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -10656,6 +10844,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ouwesok, some rights reserved (CC BY-NC) · iNaturalist Foto 119144638",
+        "focus": [
+          55,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -10834,6 +11026,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY), uploaded by Alexis Tinker-Tsavalas · iNaturalist Foto 255749818",
+        "focus": [
+          49,
+          32
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -10917,7 +11113,7 @@
     "identification": {
       "summary": "Eine der größten Hausspinnen Mitteleuropas mit Beinspannweite bis über 7 cm. Sie baut flächige Trichternetze in Kellern, Schuppen, Garagen und im Garten und läuft vor allem im Spätsommer und Herbst, wenn die Männchen auf Partnersuche gehen, durch Häuser. Harmlos für Menschen.",
       "keyDiagnosticTraits": [
-        "Körper 10–18 mm, Beinspannweite bis über 7 cm; Beine lang, behaart und dunkel geringelt",
+        "Körper 10–18 mm, Beinspannweite bis über 7 cm; Beine lang, behaart und einfarbig braun",
         "Vorderkörper hellbraun mit dunklem Muster, Hinterleib graubraun mit hellen Winkelflecken",
         "Flaches Deckengespinst mit Trichter als Wohnröhre, ohne Klebfäden"
       ],
@@ -10945,7 +11141,7 @@
       "confusionSpecies": [
         {
           "speciesName": "Hauswinkelspinne",
-          "distinctionCriteria": "Tegenaria domestica ist kleiner (♀ 8–12 mm), blasser, kurzbeiniger und weniger kontrastreich gezeichnet und lebt fast nur in Gebäuden."
+          "distinctionCriteria": "Tegenaria domestica ist kleiner (♀ 8–12 mm), blasser und kurzbeiniger, hat schwach geringelte Beine und lebt fast nur in Gebäuden."
         },
         {
           "speciesName": "Riesen-Winkelspinne",
@@ -11010,6 +11206,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Marcin Jasiński, some rights reserved (CC BY) · iNaturalist Beob. 94742323",
+        "focus": [
+          38,
+          46
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -11170,6 +11370,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) cleeb, some rights reserved (CC BY-NC) · iNaturalist Beob. 195781119",
+        "focus": [
+          50,
+          35
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -11310,6 +11514,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Brian Starzomski, some rights reserved (CC BY-NC), uploaded by Brian Starzomski · iNaturalist Foto 46630917",
+        "focus": [
+          53,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -11482,6 +11690,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Steve Kerr, some rights reserved (CC BY), uploaded by Steve Kerr · iNaturalist Foto 1219792",
+        "focus": [
+          53,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -11664,6 +11876,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Marie Lou Legrand, some rights reserved (CC BY-NC), uploaded by Marie Lou Legrand · iNaturalist Foto 99165842",
+        "focus": [
+          47,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -11832,6 +12048,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Julian Fuchs, some rights reserved (CC BY-NC), uploaded by Julian Fuchs · iNaturalist Foto 355369366",
+        "focus": [
+          42,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -11981,6 +12201,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Katja Schulz, some rights reserved (CC BY) · iNaturalist Foto 5656249",
+        "focus": [
+          47,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12149,6 +12373,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) thephoxinus, some rights reserved (CC BY-NC), uploaded by thephoxinus · iNaturalist Foto 55576668",
+        "focus": [
+          45,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12205,7 +12433,7 @@
         "Weißlich-türkiser „Signal“-Fleck am Gelenk der Scherenfinger",
         "Scheren glatt, Scherenunterseite leuchtend rot",
         "Panzer glatt, Körperlänge 8–16 cm; braun bis rötlichbraun",
-        "Rostrum ohne Seitendornen"
+        "Scheren breit und glatt, Seiten des Vorderpanzers ohne Dornen"
       ],
       "measurements": {
         "lengthCm": [
@@ -12232,7 +12460,7 @@
         {
           "speciesId": "DE-ART-145",
           "speciesName": "Edelkrebs",
-          "distinctionCriteria": "Edelkrebs hat raue, gekörnte Scheren ohne hellen Fleck und doppelte Postorbitalleisten."
+          "distinctionCriteria": "Edelkrebs hat raue, gekörnte Scheren ohne hellen Fleck am Gelenk und eine rote Gelenkhaut."
         },
         {
           "speciesName": "Kamberkrebs",
@@ -12296,6 +12524,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 1088043",
+        "focus": [
+          52,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12484,6 +12716,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC), uploaded by Benoît Segerer · iNaturalist Foto 164795017",
+        "focus": [
+          47,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12637,6 +12873,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Nicola Simoncini, some rights reserved (CC BY), uploaded by Nicola Simoncini · iNaturalist Foto 14875940",
+        "focus": [
+          40,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12781,6 +13021,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) portioid, some rights reserved (CC BY), uploaded by portioid · iNaturalist Foto 8520488",
+        "focus": [
+          45,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -12933,6 +13177,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Ryzhkov Oleg, some rights reserved (CC BY-NC), uploaded by Ryzhkov Oleg · iNaturalist Foto 63650116",
+        "focus": [
+          45,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
