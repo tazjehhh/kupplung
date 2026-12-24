@@ -122,6 +122,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) Alexander Semenov, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 486710101",
+        "focus": [
+          52,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -280,6 +284,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris · iNaturalist Foto 177826260",
+        "focus": [
+          47,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -427,6 +435,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Bernard Picton, some rights reserved (CC BY), uploaded by Bernard Picton · iNaturalist Foto 27005177",
+        "focus": [
+          54,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -592,6 +604,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Nathan Jackson, some rights reserved (CC BY-NC) · iNaturalist Beob. 325250973",
+        "focus": [
+          47,
+          52
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -731,6 +747,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) John Sear, some rights reserved (CC BY-NC), uploaded by John Sear · iNaturalist Foto 67236678",
+        "focus": [
+          50,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [

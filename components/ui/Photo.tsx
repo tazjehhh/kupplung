@@ -17,7 +17,7 @@ export function Photo({ src, alt, maxSvh = 46 }: { src: string; alt: string; max
   const [open, setOpen] = useState(false);
   return (
     <>
-      <button type="button" onClick={() => setOpen(true)} aria-label="Foto vergrößern" className="card block cursor-zoom-in overflow-hidden p-0" style={frameStyle(ratio, maxSvh)}>
+      <button type="button" onClick={() => setOpen(true)} aria-label="Foto vergrößern" className="block cursor-zoom-in overflow-hidden p-0" style={frameStyle(ratio, maxSvh)}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img key={src} {...imgProps} src={src} alt={alt} className="h-full w-full object-contain" />
       </button>

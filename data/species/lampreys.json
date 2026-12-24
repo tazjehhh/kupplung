@@ -319,6 +319,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Tiit Hunt, some rights reserved (CC BY-SA) · iNaturalist Foto 322844834",
+        "focus": [
+          68,
+          60
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -483,6 +487,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Conall, some rights reserved (CC BY-NC) · iNaturalist Beob. 297551139",
+        "focus": [
+          45,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [

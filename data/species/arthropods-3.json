@@ -114,6 +114,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 10503092",
+        "focus": [
+          52,
+          58
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -276,6 +280,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos · iNaturalist Foto 10754799",
+        "focus": [
+          52,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -439,6 +447,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille · iNaturalist Foto 287732617",
+        "focus": [
+          37,
+          65
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -512,7 +524,7 @@
     "identification": {
       "summary": "Auffällig flache, dunkelbraun-graue Radnetzspinne. Tagsüber in Spalten von Rinde, Holz und Mauerwerk, nachts im Radnetz in Spaltennähe. Der abgeflachte Körper erlaubt das Eindringen in sehr enge Ritzen.",
       "keyDiagnosticTraits": [
-        "Stark abgeflachter, dunkelbrauner Körper mit hellem, gezacktem Folium-Muster",
+        "Stark abgeflachter, dunkelbrauner Körper; dunkles Folium mit hellem, gewelltem Rand",
         "Hinterleib mit Schulterhöckern, relativ breit",
         "Tagsüber in Ritzen von Rinde, Holz, Zäunen, Fensterläden; Netz nachts",
         "Kräftige, dunkel geringelte Beine"
@@ -600,6 +612,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Axel Gosseries, some rights reserved (CC BY-NC) · iNaturalist Beob. 218584289",
+        "focus": [
+          62,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -753,6 +769,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Rasmus Allesoee, some rights reserved (CC BY-NC), uploaded by Rasmus Allesoee · iNaturalist Foto 100099152",
+        "focus": [
+          49,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -904,6 +924,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel · iNaturalist Foto 110491940",
+        "focus": [
+          38,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1059,6 +1083,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr · iNaturalist Foto 17760703",
+        "focus": [
+          38,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -1131,7 +1159,7 @@
       "summary": "Mittelgroße Trichterspinne mit großem, horizontalem Deckennetz, das in einen Trichter am Rand übergeht. Der Hinterleib ist braun mit hellem Mittelband und hellen Chevrons. Die Spinne sitzt am Trichtereingang und stürmt bei Erschütterung hervor.",
       "keyDiagnosticTraits": [
         "Waagerechtes Deckennetz mit röhrenförmigem Trichter am Rand",
-        "Hinterleib mit hellem Mittelband und dunklen V-Zeichen",
+        "Hinterleib mit hellem Mittelband und hellen V-Zeichen auf dunklem Grund",
         "Vorderkörper mit zwei dunklen Längsstreifen",
         "Netze in Gras, Heide und Gebüsch"
       ],
@@ -1220,6 +1248,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Alejandro Ocampo, some rights reserved (CC BY-NC), uploaded by Alejandro Ocampo · iNaturalist Foto 277374681",
+        "focus": [
+          45,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1385,6 +1417,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) pavouk, some rights reserved (CC BY-NC) · iNaturalist Foto 36643279",
+        "focus": [
+          56,
+          47
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1540,6 +1576,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei · iNaturalist Foto 32835364",
+        "focus": [
+          45,
+          37
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -1709,6 +1749,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA), uploaded by Emanuele Santarelli · iNaturalist Foto 173202320",
+        "focus": [
+          49,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1870,6 +1914,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) Mick Talbot, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 1009323",
+        "focus": [
+          59,
+          37
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -2031,6 +2079,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Nataël Adam, some rights reserved (CC BY-NC) · iNaturalist Beob. 199697884",
+        "focus": [
+          50,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2135,7 +2187,7 @@
       "confusionSpecies": [
         {
           "speciesName": "Neriene montana",
-          "distinctionCriteria": "Ähnliche Art mit etwas anderem Zeichnungsmuster; nur über Genitalmerkmale trennbar."
+          "distinctionCriteria": "Beine dunkel geringelt, Vorderkörper ohne gegabelten dunklen Mittelstreif."
         },
         {
           "speciesId": "DE-ART-135",
@@ -2194,6 +2246,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Line Sabroe, some rights reserved (CC BY) · iNaturalist Foto 11263633",
+        "focus": [
+          51,
+          43
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2356,6 +2412,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Colin Legg, some rights reserved (CC BY) · iNaturalist Beob. 242684800",
+        "focus": [
+          56,
+          46
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2459,7 +2519,7 @@
         "note": "Das Radnetz mit freiem Sektor und Signalfaden ist im Feld kennzeichnend."
       },
       "taxonSpecificData": {
-        "activityPattern": "diurnal"
+        "activityPattern": "nocturnal"
       }
     },
     "ecology": {
@@ -2504,6 +2564,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY 4.0",
         "attribution": "(c) Alexis Lours, some rights reserved (CC BY), uploaded by Alexis Lours · iNaturalist Foto 155689209",
+        "focus": [
+          51,
+          40
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2650,6 +2714,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Alexander Skevington, some rights reserved (CC BY-NC), uploaded by Alexander Skevington · iNaturalist Foto 404265094",
+        "focus": [
+          50,
+          56
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [

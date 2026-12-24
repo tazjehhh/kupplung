@@ -110,6 +110,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Esv, some rights reserved (CC BY-SA) · iNaturalist Foto 575515113",
+        "focus": [
+          60,
+          38
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -255,6 +259,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) koblmuel, some rights reserved (CC BY-NC) · iNaturalist Foto 346532589",
+        "focus": [
+          45,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -398,6 +406,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Eduard Solà, some rights reserved (CC BY-SA) · iNaturalist Foto 1969661",
+        "focus": [
+          45,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -596,6 +608,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 3.0",
         "attribution": "Flukeman · Wikimedia Commons File:Fasciola hepatica.JPG",
+        "focus": [
+          48,
+          45
+        ],
         "sourceApi": "wikimedia"
       },
       "detailImages": [
@@ -781,6 +797,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) dava123, some rights reserved (CC BY-NC) · iNaturalist Beob. 9822281",
+        "focus": [
+          45,
+          46
+        ],
         "sourceApi": "inaturalist"
       }
     },

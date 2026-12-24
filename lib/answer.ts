@@ -16,6 +16,10 @@ const namesOf = (s: Species) => {
   return n;
 };
 
+/** Letztes Wort des deutschen Namens („Europäischer Dachs“ → „dachs“, „Busch-Windröschen“ → „windroeschen“) und „T. merula“. */
+const shortsOf = (s: Species) => { const [g, sp] = s.names.scientific.split(" ");
+  return [s.names.german.split(/[ -]/).at(-1)!, ...(sp ? [`${g![0]} ${sp}`] : [])].map(norm); };
+
 /** Abstand der (normalisierten) Eingabe zum nächstliegenden Namen der Art, oder undefined, wenn außerhalb der Toleranz. */
 function distance(x: string, s: Species): number | undefined {
   let best: number | undefined;
@@ -43,5 +47,7 @@ export function matchTyped(input: string, target: Species, all: Species[]): { co
     if (other?.d === 0) break;
   }
   if (d !== undefined && (d === 0 || other?.d !== 0)) return { correct: true, species: target, exact: d === 0 };
+  // Kurzname reicht, wenn er im ganzen Bestand nur diese Art meint
+  if (other?.d !== 0) { const hits = all.filter((s) => shortsOf(s).includes(x)); if (hits.length === 1) return { correct: hits[0]!.id === target.id, species: hits[0], exact: true }; }
   return { correct: false, species: other?.s, exact: other?.d === 0 };
 }

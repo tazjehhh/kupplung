@@ -5,12 +5,12 @@ import { ALL_SPECIES } from "./species";
 import { traitKind, type TraitKind } from "./traits";
 
 export type Modality = QuizAnswer["modality"];
-export type QMode = "image" | "sex" | "stage" | "audio" | "traits" | "hints" | "doppel" | "taxonomy" | "legal";
+export type QMode = "image" | "sex" | "stage" | "audio" | "traits" | "hints" | "doppel" | "pair" | "taxonomy" | "legal";
 export const MODE_INFO: Record<QMode, { label: string; modality: Modality }> = {
   image: { label: "Bild-Bestimmung", modality: "visual" }, sex: { label: "♂/♀-Bestimmung", modality: "visual" },
   stage: { label: "Larven & Jugendstadien", modality: "visual" },
   audio: { label: "Stimmen", modality: "acoustic" }, traits: { label: "Merkmals-Steckbrief", modality: "text" },
-  hints: { label: "Wer bin ich?", modality: "text" }, doppel: { label: "Doppelgänger-Arena", modality: "visual" },
+  hints: { label: "Wer bin ich?", modality: "text" }, doppel: { label: "A oder B?", modality: "visual" }, pair: { label: "Zwei Fotos", modality: "visual" },
    taxonomy: { label: "Systematik", modality: "taxonomy" },
   legal: { label: "Naturschutzrecht", modality: "legal" },
 };
@@ -18,7 +18,9 @@ export const MODE_INFO: Record<QMode, { label: string; modality: Modality }> = {
 export interface Option { id: string; label: string; sub?: string }
 export interface Question {
   key: string; mode: QMode; speciesId: string;
-  prompt: { text: string; image?: MediaAsset; audioUrl?: string; hints?: string[]; lines?: string[]; pair?: [string, string] };
+  prompt: { text: string; image?: MediaAsset; audioUrl?: string; hints?: string[]; lines?: string[]; pair?: [string, string];
+    /** Zwei Fotos nebeneinander, Antwort = Tipp auf ein Foto */
+    photos?: Array<{ id: string; image: MediaAsset }> };
   /** "species": Antwort ist eine Art (MC oder Freitext); "option": feste Auswahl */
   answerType: "species" | "option"; options: Option[]; correctId: string; explanation: string;
 }
@@ -41,7 +43,7 @@ const sp = (x: Species): Option => ({ id: x.id, label: x.names.german, sub: x.na
 
 /** Foto zur Auflösung, wenn die Frage selbst keins zeigte – bei ♂-Merkmalen bevorzugt das Männchen. */
 export function revealImage(s: Species, q: Question): MediaAsset | undefined {
-  if (q.prompt.image) return undefined;
+  if (q.prompt.image || q.prompt.photos) return undefined;
   const text = [...(q.prompt.lines ?? []), ...(q.prompt.hints ?? [])].join(" ");
   return (text.includes("♂") && s.media.maleImage) || s.media.primaryImage;
 }
@@ -118,8 +120,9 @@ function speciesQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): Ques
         // Bei nur familiengenau bestimmbaren Arten wird die Familie gefragt – dann nicht im Hinweis verraten.
         fieldLevel(s) === "family" ? de(s.taxonomy.order) : `${de(s.taxonomy.order)}, Familie ${de(s.taxonomy.family)}`] }, options: opts(), explanation: why }; }
     case "doppel": { const o = doppelPartner(s, pool)!;
-      return { ...base, prompt: { text: `Doppelgänger-Arena: ${s.names.german} oder ${o.names.german}?`, image: s.media.primaryImage, pair: [s.id, o.id] },
+      return { ...base, prompt: { text: `${s.names.german} oder ${o.names.german}?`, image: s.media.primaryImage, pair: [s.id, o.id] },
         options: shuffle([sp(s), sp(o)], r), explanation: s.identification.confusionSpecies.find((c) => c.speciesId === o.id)!.distinctionCriteria }; }
+    case "pair": return pairQuestion(s, doppelPartner(s, pool)!, r);
     case "taxonomy": { const lvl = r() < 0.5 ? "family" : "order"; const correct = s.taxonomy[lvl];
       const others = shuffle([...new Set(pool.filter((x) => x.taxonomy.class === s.taxonomy.class || x.group === s.group).map((x) => x.taxonomy[lvl]))].filter((f) => f !== correct), r).slice(0, 3);
       return { ...base, answerType: "option", correctId: correct, prompt: { text: `Zu welcher ${lvl === "family" ? "Familie" : "Ordnung"} gehört ${s.names.german} (${s.names.scientific})?` },
@@ -133,6 +136,14 @@ function speciesQuestion(s: Species, mode: QMode, pool: Species[], r: Rng): Ques
       const all = ["keiner", "II", "IV", "II+IV", "V", "II+V", "IV+V"]; const o = shuffle([...new Set([id, ...shuffle(all, r)])].slice(0, 4), r);
       return { ...base, answerType: "option", correctId: id, prompt: { text: `FFH-Richtlinie: In welchen Anhängen steht ${s.names.german}?` }, options: o.map((x) => ({ id: x, label: x === "keiner" ? "in keinem" : `Anhang ${x}` })), explanation: c.legalSummary }; }
   }
+}
+
+/** „Welches ist die Weidenmeise?“ – beide Fotos nebeneinander. Direkter Vergleich trennt ähnliche Arten am besten. */
+export function pairQuestion(s: Species, o: Species, r: Rng, img: (x: Species) => MediaAsset = (x) => x.media.primaryImage!): Question {
+  const c = s.identification.confusionSpecies.find((x) => x.speciesId === o.id) ?? o.identification.confusionSpecies.find((x) => x.speciesId === s.id);
+  return { key: `${s.id}:pair:${Math.floor(r() * 1e9)}`, mode: "pair", speciesId: s.id, answerType: "species", correctId: s.id,
+    prompt: { text: `Welches Foto zeigt: ${s.names.german}?`, photos: shuffle([s, o], r).map((x) => ({ id: x.id, image: img(x) })) },
+    options: [sp(s), sp(o)], explanation: c?.distinctionCriteria ?? "" };
 }
 
 /** Entfernt Art- und Gattungsnamen aus Hinweistexten. */

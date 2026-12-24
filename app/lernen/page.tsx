@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { Suspense, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Session, ROUND } from "@/components/learn/Session";
+import { Session } from "@/components/learn/Session";
 import { FocusPicker, LAST_FOCUS, lastFocus } from "@/components/learn/FocusPicker";
 import { currentMonth } from "@/lib/format";
 import { learnHref } from "@/lib/routes";
@@ -25,17 +25,15 @@ function Lernen() {
     onExit={() => router.push("/")} onAgain={() => { setRun((r) => r + 1); scrollTo(0, 0); }} />;
   const due = prog ? dueCount(prog, Date.now()) : 0;
   return (
-    <div className="space-y-6">
-      <header><h1 className="font-display text-3xl text-primary md:text-4xl">Lernen</h1>
-        <p className="text-sm text-soft">Eine Runde dauert ca. 5 Minuten ({ROUND} Aufgaben). Sie mischt neue Arten, Wiederholungen und Doppelgänger – passend zu dem, was du schon kannst.</p></header>
-      <div className="space-y-2">
-        <button onClick={() => start(focus)} className="card flex w-full items-center justify-between gap-3 border-accent bg-accent p-4 text-left text-bg">
-          <span><span className="mono block text-xs opacity-80">Runde starten · {due > 0 ? `${due} fällig` : "neue Arten warten"}</span>
-            <span className="font-display block text-3xl">{focusLabel(focus, currentMonth())}</span></span><span aria-hidden className="text-3xl">▶</span></button>
-        <button onClick={() => start(focus, { practice: true })} className="btn w-full">Frei üben – ohne neue Arten, zählt trotzdem</button>
+    <div className="mx-auto max-w-xl space-y-6">
+      <h1 className="font-display text-4xl">Gezielt üben</h1>
+      <FocusPicker value={focus} onChange={setFocus} />
+      <div className="sticky bottom-[calc(3.5rem+env(safe-area-inset-bottom))] -mx-4 flex gap-2 bg-bg px-4 py-2 md:bottom-0">
+        <button onClick={() => start(focus, { practice: true })} className="btn min-h-14">Nur Bekanntes</button>
+        <button onClick={() => start(focus)} className="btn btn-accent min-h-14 flex-1 flex-col text-lg"><span>Runde starten</span>
+          <span className="text-sm font-normal">{focusLabel(focus, currentMonth())}{due > 0 ? `, ${due} fällig` : ""}</span></button>
       </div>
-      <section><h2 className="font-display mb-2 text-xl text-primary">Worauf hast du Lust?</h2><FocusPicker value={focus} onChange={setFocus} /></section>
-      <p className="text-sm text-soft">Spezialübungen (Bestimmungsschlüssel, Exkursion …) findest du in der <Link href="/werkstatt/" className="underline">Werkstatt</Link>.</p>
+      <p className="text-sm text-soft">Bestimmungsschlüssel, Exkursion und Weiteres stehen in der <Link href="/werkstatt/" className="underline">Werkstatt</Link>.</p>
     </div>
   );
 }

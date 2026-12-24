@@ -330,6 +330,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Shreybae, some rights reserved (CC BY-NC), uploaded by Shreybae · iNaturalist Foto 399112141",
+        "focus": [
+          45,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -531,6 +535,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) klausalix, some rights reserved (CC BY-NC) · iNaturalist Foto 343743366",
+        "focus": [
+          42,
+          48
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -712,6 +720,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Janice Sutton, some rights reserved (CC BY-NC), uploaded by Janice Sutton · iNaturalist Foto 41190000",
+        "focus": [
+          45,
+          55
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -880,6 +892,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) mauro_fioretto, some rights reserved (CC BY-NC) · iNaturalist Foto 388683868",
+        "focus": [
+          60,
+          46
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -1065,6 +1081,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Peter Stoeckl, some rights reserved (CC BY-NC), uploaded by Peter Stoeckl · iNaturalist Foto 74355963",
+        "focus": [
+          42,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1442,6 +1462,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-SA 4.0",
         "attribution": "(c) Andreas Eichler, some rights reserved (CC BY-SA) · iNaturalist Foto 349334990",
+        "focus": [
+          42,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "juvenileOrLarvaImages": [
@@ -1614,6 +1638,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC-SA 4.0",
         "attribution": "(c) Todd Pierson, some rights reserved (CC BY-NC-SA) · iNaturalist Foto 422665145",
+        "focus": [
+          45,
+          58
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1775,6 +1803,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab · iNaturalist Foto 437592869",
+        "focus": [
+          50,
+          42
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -1936,6 +1968,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) aalvite, some rights reserved (CC BY-NC) · iNaturalist Foto 678513793",
+        "focus": [
+          45,
+          60
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2079,6 +2115,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools · iNaturalist Foto 1843109",
+        "focus": [
+          60,
+          60
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [
@@ -2244,6 +2284,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) Alexey Katz, some rights reserved (CC BY-NC), uploaded by Alexey Katz · iNaturalist Foto 631704706",
+        "focus": [
+          55,
+          45
+        ],
         "sourceApi": "inaturalist"
       },
       "maleImage": {
@@ -2388,6 +2432,10 @@
         "sexOrStage": "habitus",
         "license": "CC BY-NC 4.0",
         "attribution": "(c) frankielee91, some rights reserved (CC BY-NC), uploaded by frankielee91 · iNaturalist Foto 533295833",
+        "focus": [
+          52,
+          50
+        ],
         "sourceApi": "inaturalist"
       },
       "detailImages": [

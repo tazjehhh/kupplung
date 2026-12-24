@@ -31,10 +31,10 @@ export function KeyRun({ onExit }: { onExit: () => void }) {
   return (
     <Shell title="Bestimmungsschlüssel-Parcours" sub={`${key.title} · ${key.scope}`} onExit={onExit}>
       <div className="card p-3">
-        <p className="mono text-[10px] text-soft">Unbekanntes Präparat</p>
+        <p className="mono text-[13px] text-soft">Unbekanntes Präparat</p>
         {t.media.primaryImage ? <Photo src={t.media.primaryImage.url} alt="Unbekanntes Präparat" />
           : <ul className="mt-1 list-disc pl-5 text-sm">{t.identification.keyDiagnosticTraits.map((x) => <li key={x}>{x.replace(new RegExp(t.names.german, "gi"), "▒▒▒")}</li>)}</ul>}
-        <p className="mono mt-1 text-[10px] text-soft">Länge {t.identification.measurements.lengthCm?.join("–")} cm</p>
+        <p className="mono mt-1 text-[13px] text-soft">Länge {t.identification.measurements.lengthCm?.join("–")} cm</p>
       </div>
       <ol className="mono space-y-1 text-xs text-soft">{path.map((p) => <li key={p.step}>{p.step}{p.choice}: {steps.get(p.step)![p.choice].text}</li>)}</ol>
       {!end && cur && <div className="grid gap-2">{(["a", "b"] as const).map((c) => (

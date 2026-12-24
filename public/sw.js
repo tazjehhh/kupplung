@@ -1,6 +1,6 @@
 /* Naturkabinett Service Worker – offline im Wald.
  * Seiten: Netz zuerst (Cache nur offline) · gehashte Build-Dateien und Fotos/Audio: Cache zuerst */
-const VERSION = "nk-v6";
+const VERSION = "nk-v7";
 const PAGES = "nk-pages";
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
 /* Muss zu OFFLINE_PAGES in lib/routes.ts passen */
